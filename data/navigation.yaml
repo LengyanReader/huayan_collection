@@ -177,6 +177,8 @@ navigation:
         action: {type: call, fn: switchGapView, args: [cat-chapters]}
       - label: 文本关联
         action: {type: call, fn: switchGapView, args: [cat-crossrefs]}
+      - label: 儒学与经学
+        action: {type: link, href: ../articles/ruxue-overview.html}
       - label: 道教与道藏
         action: {type: link, href: ../articles/daozang-tongkao.html}
 

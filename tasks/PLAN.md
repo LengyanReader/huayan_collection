@@ -1300,3 +1300,12 @@ P0 收尾：T300/T301↔Toh 187、T298↔藏 32、T281 三章、T309 归属；�
 
 #### 停做条件
 - 来源不能支持即标〔待核〕；目录解析口径须写明；strict、引文回源或真实 DOM 未全绿，不称完成。
+
+### L.556（独立文章）· 2026-12-01 · 《儒学综述》入站（第二批：附录与收尾）
+
+- **完成范围**：凡例＋开篇＋正文十五节＋结语＋参考来源＋附录 A（四大论争长编）／B（三十人阅读坐标）／C（存疑十五条）；40,670 CJK、262,020 字符、18 幅静态 SVG、26 个 EN 对应块、228 个目录锚点。
+- **证据**：`workspace/ruxue/manifest.json` 91 个来源快照（A1–A16／B1–B40 分级锚点）；`workspace/ruxue/quotes.yaml` 登记 160 条直引，`verify_quotes.py` 字符级回源 160/160 且均见于正文。
+- **页面与注册**：登记 `ruxue-overview`（分组「儒学与经学」、`order_in_group: 1`、`updated_at: 2026-11-29`）、`group_order` 与 gap 页侧栏「儒学与经学」入口；`articles/ruxue-overview.html` 经 `verify_demo.py` 全项通过。
+- **真实 DOM**：390px 与 1440px 同源 iframe 视口无横向溢出、18 幅 SVG、228 个锚点全部可解析、26 个 EN 块可整页显隐（26→0→26）、22 个章节折叠、控制台错误 0。
+- **门禁备注**：`verify_demo.py` 余下 3 项报错（haiyun draft／t1 bikan）经复验源自他批未提交的 `data/research/t1_bikan_evidence.yaml`「C14→X14」改名；还原 HEAD 版本后 `verify_t1_bikan.py` 返回 ALL CHECKS PASSED，与本文无关。
+- **后续**：周公与道家两篇待收尾后统一重建 `articles/index.html`、`tabs/gap.html` 并提交。本地 commit，无 push／发布。

@@ -4630,3 +4630,11 @@ done(
 - **未竟边界**：正文第十七节列 11 项，含未逐卷校勘、万历续藏卷数未定、正统藏种数异说、阙经目录成书年代、历代卷数多为二手、敦煌未计数、佛道论辩只取一方、民间宗教边界、物质形态未实物比对、域外收藏未普查、数字资源 metadata 未核；附录 C 另列 20 条待办。
 - **能力声明**：`traceable-sources`（`core/05-provenance-and-integrity.md`）、`verification-gate`（`core/04-verification-and-gates.md`）、frontend-design；停做条件为「来源不能支持即标〔待核〕，引文或真实 DOM 未全绿不称完成」。
 - **状态**：道藏篇两批均已交付；儒学篇第二批附录仍待后续批次。未 commit、未 push、未远程发布。
+## L.556（独立文章）· 2026-12-01 · 《儒学综述》附录与收尾入站
+
+- **交付**：正文十五节＋凡例＋结语＋参考来源＋附录 A/B/C，40.7 千 CJK、262,020 字符、18 幅静态 SVG、26 个 EN 对应块；附录 A 四大论争（孟荀／朱陆／汉宋／体用）、附录 B 三十人阅读坐标（B1–B6）、附录 C 存疑十五条。
+- **来源与引文**：91 个来源快照，分级锚点 A1–A16／B1–B40；`workspace/ruxue/quotes.yaml` 160 条直引经 `verify_quotes.py` 字符级回源 160/160 且均见于正文。
+- **页面**：`articles/ruxue-overview.html` 在 `verify_demo.py` 中全项通过；390／1440px 无横向溢出、18 图、228 锚点、26 EN 块显隐、22 章节折叠、console 0。
+- **注册**：`ruxue-overview`（「儒学与经学」、order 1、updated_at 2026-11-29）、group_order 与 gap 侧栏入口。
+- **门禁说明**：verify_demo 另 3 项报错（haiyun／t1 bikan）复验为他批未提交的 `t1_bikan_evidence.yaml` C14→X14 改名所致，还原 HEAD 即全绿，与本文无关。
+- **状态**：本地 commit；未 push、未发布。周公、道家两篇收尾后统一重建索引页。

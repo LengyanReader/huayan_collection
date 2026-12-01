@@ -1,0 +1,175 @@
+# 儒学综述 · 直接引文登记表
+# 每条 text 必须逐字见于 sources/<key>.txt（标点、空白不计；字形须一致）。
+# 代本：zh.wikisource.org，见 manifest.json（含 revid 与访问时间）。
+quotes:
+  # ── 論語 ──
+  - {id: q01, key: lunyu_01, text: 學而時習之，不亦說乎, note: 論語·學而}
+  - {id: q02, key: lunyu_02, text: 吾十有五而志于學, note: 論語·爲政}
+  - {id: q03, key: lunyu_02, text: 道之以政，齊之以刑，民免而無恥, note: 論語·爲政}
+  - {id: q04, key: lunyu_02, text: 學而不思則罔，思而不學則殆, note: 論語·爲政}
+  - {id: q05, key: lunyu_04, text: 吾道一以貫之, note: 論語·里仁}
+  - {id: q06, key: lunyu_04, text: 君子喻於義，小人喻於利, note: 論語·里仁}
+  - {id: q07, key: lunyu_04, text: 朝聞道，夕死可矣, note: 論語·里仁}
+  - {id: q08, key: lunyu_06, text: 質勝文則野，文勝質則史, note: 論語·雍也}
+  - {id: q09, key: lunyu_06, text: 敬鬼神而遠之, note: 論語·雍也}
+  - {id: q10, key: lunyu_06, text: 中庸之爲德也, note: 論語·雍也}
+  - {id: q11, key: lunyu_11, text: 未知生，焉知死, note: 論語·先進}
+  - {id: q12, key: lunyu_12, text: 克己復禮爲仁, note: 論語·顏淵}
+  - {id: q13, key: lunyu_12, text: 君君，臣臣，父父，子子, note: 論語·顏淵}
+  - {id: q14, key: lunyu_13, text: 名不正，則言不順, note: 論語·子路}
+  - {id: q15, key: lunyu_13, text: 君子和而不同，小人同而不和, note: 論語·子路}
+  - {id: q16, key: lunyu_15, text: 有教無類, note: 論語·衞靈公}
+  - {id: q17, key: lunyu_15, text: 人能弘道，非道弘人, note: 論語·衞靈公}
+  - {id: q18, key: lunyu_16, text: 不患寡而患不均, note: 論語·季氏}
+  - {id: q19, key: lunyu_17, text: 性相近也，習相遠也, note: 論語·陽貨}
+  # ── 孟子 ──
+  - {id: q20, key: mengzi_gaozi_shang, text: 人性之善也，猶水之就下也, note: 孟子·告子上}
+  - {id: q21, key: mengzi_gaozi_shang, text: 惻隱之心，人皆有之, note: 孟子·告子上}
+  - {id: q22, key: mengzi_jinxin_xia, text: 民為貴，社稷次之，君為輕, note: 孟子·盡心下}
+  - {id: q23, key: mengzi_jinxin_shang, text: 盡其心者，知其性也, note: 孟子·盡心上}
+  - {id: q24, key: mengzi_tengwengong_shang, text: 勞心者治人，勞力者治於人, note: 孟子·滕文公上}
+  - {id: q25, key: mengzi_tengwengong_shang, text: 有恒產者有恒心, note: 孟子·滕文公上}
+  - {id: q26, key: mengzi_jinxin_shang, text: 得天下英才而教育之, note: 孟子·盡心上}
+  - {id: q27, key: mengzi_gongsunchou_shang, text: 我善養吾浩然之氣, note: 孟子·公孫丑上}
+  # ── 荀子 ──
+  - {id: q28, key: xunzi_xinge, text: 人之性惡，其善者僞也, note: 荀子·性惡}
+  - {id: q29, key: xunzi_tianlun, text: 天行有常，不為堯存，不為桀亡, note: 荀子·天論}
+  - {id: q30, key: xunzi_quanxue, text: 學不可以已, note: 荀子·勸學}
+  - {id: q31, key: xunzi_quanxue, text: 靑，取之於藍而靑於藍, note: 荀子·勸學}
+  - {id: q32, key: xunzi_lilun, text: 故禮者養也, note: 荀子·禮論}
+  - {id: q33, key: xunzi_feishierzi, text: 略法先王而不知其統, note: 荀子·非十二子}
+  # ── 大學 中庸 禮記 ──
+  - {id: q34, key: liji_daxue, text: 大學之道，在明明德，在親民，在止於至善, note: 禮記·大學}
+  - {id: q35, key: liji_daxue, text: 物格而後知至, note: 禮記·大學}
+  - {id: q36, key: liji_daxue, text: 壹是皆以脩身爲本, note: 禮記·大學}
+  - {id: q37, key: liji_zhongyong, text: 天命之謂性，率性之謂道，修道之謂教, note: 禮記·中庸}
+  - {id: q38, key: liji_zhongyong, text: 博學之，審問之，慎思之，明辨之，篤行之, note: 禮記·中庸}
+  - {id: q39, key: liji_zhongyong, text: 中也者，天下之大本也, note: 禮記·中庸}
+  - {id: q40, key: liji_liyun, text: 大道之行也，天下爲公, note: 禮記·禮運}
+  - {id: q41, key: liji_quli_shang, text: 禮尚往來, note: 禮記·曲禮上}
+  - {id: q42, key: liji_xueji, text: 玉不琢，不成器, note: 禮記·學記}
+  - {id: q43, key: liji_yueji, text: 樂者，天地之和也, note: 禮記·樂記}
+  # ── 易 書 詩 春秋 ──
+  - {id: q44, key: yijing_qian, text: 天行健，君子以自強不息, note: 周易·乾·象}
+  - {id: q45, key: yizhuan_xici_shang, text: 一陰一陽之謂道, note: 易傳·繫辭上}
+  - {id: q46, key: yizhuan_xici_shang, text: 形而上者謂之道，形而下者謂之器, note: 易傳·繫辭上}
+  - {id: q47, key: yizhuan_xici_xia, text: 窮則變，變則通，通則久, note: 易傳·繫辭下}
+  - {id: q48, key: shangshu_yaodian, text: 克明俊德, note: 尚書·堯典}
+  - {id: q49, key: shijing_guanju, text: 關關雎鳩，在河之洲, note: 詩經·周南·關雎}
+  - {id: q50, key: shijing_guanju, text: 詩者，志之所之也, note: 毛詩序}
+  - {id: q51, key: zuozhuan_zhao, text: 夫禮，天之經也，地之義也，民之行也, note: 左傳·昭公二十五年}
+  # ── 漢書 繁露 ──
+  - {id: q52, key: hanshu_yiwenzhi, text: 儒家者流，蓋出於司徒之官, note: 漢書·藝文志}
+  - {id: q53, key: hanshu_yiwenzhi, text: 諸子十家，其可觀者九家而已, note: 漢書·藝文志}
+  - {id: q54, key: hanshu_dongzhongshu, text: 道之大原出于天，天不變，道亦不變, note: 漢書·董仲舒傳}
+  - {id: q55, key: chunqiufanlu_11, text: 天亦人之曽祖父也, note: 春秋繁露·為人者天}
+  - {id: q56, key: chunqiufanlu_10, text: 循三綱五紀, note: 春秋繁露·深察名號}
+  # ── 唐宋 ──
+  - {id: q57, key: yuandao, text: 博愛之謂仁, note: 韓愈·原道}
+  - {id: q58, key: yuandao, text: 堯以是傳之舜, note: 韓愈·原道}
+  - {id: q59, key: taijitushuo, text: 自無極而為太極, note: 周敦頤·太極圖說（代本作「自無極而為太極」）}
+  - {id: q60, key: tongshu, text: 誠者，聖人之本, note: 周敦頤·通書}
+  - {id: q61, key: ximing, text: 民，吾同胞；物，吾與也, note: 張載·西銘}
+  # ── 宋明 ──
+  - {id: q62, key: jinsilu_02, text: 爲天地立心, note: 張載語·近思錄}
+  - {id: q63, key: jinsilu_02, text: 涵養須用敬, note: 程頤語·近思錄}
+  - {id: q64, key: jinsilu_01, text: 性即理也, note: 程頤語·近思錄}
+  - {id: q65, key: daxue_zhangju, text: 所謂致知在格物者, note: 朱熹·大學章句補傳}
+  - {id: q66, key: xiangshan_02, text: 心即理, note: 陸九淵·與李宰書}
+  - {id: q67, key: chuanxilu_shang, text: 心即理也, note: 王陽明·傳習錄上}
+  - {id: q68, key: chuanxilu_shang, text: 知是行之始，行是知之成, note: 王陽明·傳習錄上}
+  - {id: q69, key: chuanxilu_zhong, text: 致良知, note: 王陽明·傳習錄中}
+  - {id: q70, key: chuanxilu_xia, text: 見滿街人都是聖人, note: 王陽明·傳習錄下}
+  - {id: q71, key: chuanxilu_xia, text: 無善無惡是心之體, note: 王陽明·傳習錄下}
+  # ── 明清 ──
+  - {id: q72, key: mingyi, text: 古者以天下為主，君為客, note: 黃宗羲·明夷待訪錄·原君}
+  - {id: q73, key: mingyi, text: 天下之大害者，君而已矣, note: 黃宗羲·明夷待訪錄·原君}
+  - {id: q74, key: mengzi_ziyi, text: 死於理，其誰憐之, note: 戴震·孟子字義疏證}
+  - {id: q75, key: mengzi_ziyi, text: 是理者存乎欲者也, note: 戴震·孟子字義疏證}
+  - {id: q76, key: wenshi_tongyi, text: 六經皆史也, note: 章學誠·文史通義·易教上}
+  # ── 補編：正文所引而前表未收者 ──
+  - {id: q77, key: lunyu_07, text: 述而不作，信而好古, note: 論語·述而}
+  - {id: q78, key: lunyu_09, text: 吾少也賤，故多能鄙事, note: 論語·子罕}
+  - {id: q79, key: lunyu_12, text: 愛人, note: 論語·顏淵}
+  - {id: q80, key: lunyu_12, text: 己所不欲，勿施於人, note: 論語·顏淵}
+  - {id: q81, key: lunyu_06, text: 己欲立而立人，己欲達而達人, note: 論語·雍也}
+  - {id: q82, key: lunyu_12, text: 爲仁由己，而由人乎哉, note: 論語·顏淵}
+  - {id: q83, key: lunyu_12, text: 非禮勿視，非禮勿聽，非禮勿言，非禮勿動, note: 論語·顏淵}
+  - {id: q84, key: lunyu_04, text: 夫子之道，忠恕而已矣, note: 論語·里仁}
+  - {id: q85, key: lunyu_17, text: 禮云禮云，玉帛云乎哉？樂云樂云，鐘鼓云乎哉？, note: 論語·陽貨}
+  - {id: q86, key: lunyu_03, text: 人而不仁，如禮何？人而不仁，如樂何？, note: 論語·八佾}
+  - {id: q87, key: lunyu_06, text: 質勝文則野，文勝質則史。文質彬彬，然後君子。, note: 論語·雍也}
+  - {id: q88, key: lunyu_12, text: 信如君不君，臣不臣，父不父，子不子，雖有粟，吾得而食諸？, note: 論語·顏淵}
+  - {id: q89, key: lunyu_13, text: 衞君待子而爲政，子將奚先, note: 論語·子路}
+  - {id: q90, key: lunyu_13, text: 必也正名乎, note: 論語·子路}
+  - {id: q91, key: lunyu_01, text: 弟子入則孝，出則弟，謹而信，汎愛眾，而親仁。行有餘力，則以學文, note: 論語·學而}
+  - {id: q92, key: lunyu_02, text: 溫故而知新，可以爲師矣, note: 論語·爲政}
+  - {id: q93, key: lunyu_02, text: 知之爲知之，不知爲不知，是知也, note: 論語·爲政}
+  - {id: q94, key: lunyu_07, text: 三人行，必有我師焉；擇其善者而從之，其不善者而改之, note: 論語·述而}
+  - {id: q95, key: lunyu_04, text: 見賢思齊焉，見不賢而內自省也, note: 論語·里仁}
+  - {id: q96, key: lunyu_02, text: 君子周而不比，小人比而不周, note: 論語·爲政}
+  - {id: q97, key: lunyu_07, text: 君子坦蕩蕩，小人長戚戚, note: 論語·述而}
+  - {id: q98, key: lunyu_15, text: 君子義以爲質，禮以行之，孫以出之，信以成之, note: 論語·衞靈公}
+  - {id: q99, key: lunyu_16, text: 君子有三畏：畏天命，畏大人，畏聖人之言, note: 論語·季氏}
+  - {id: q100, key: lunyu_20, text: 不知命，無以爲君子也, note: 論語·堯曰}
+  - {id: q101, key: lunyu_03, text: 祭如在，祭神如神在, note: 論語·八佾}
+  - {id: q102, key: lunyu_06, text: 中庸之爲德也，其至矣乎！民鮮久矣。, note: 論語·雍也}
+  - {id: q103, key: lunyu_02, text: 道之以政，齊之以刑，民免而無恥；道之以德，齊之以禮，有恥且格。, note: 論語·爲政}
+  - {id: q104, key: lunyu_16, text: 不患寡而患不均，不患貧而患不安, note: 論語·季氏}
+  - {id: q105, key: mengzi_jinxin_shang, text: 盡其心者，知其性也；知其性，則知天矣。, note: 孟子·盡心上}
+  - {id: q106, key: mengzi_gongsunchou_shang, text: 至大至剛，以直養而無害，則塞于天地之間, note: 孟子·公孫丑上}
+  - {id: q107, key: mengzi_jinxin_xia, text: 養心莫善於寡欲, note: 孟子·盡心下}
+  - {id: q108, key: xunzi_tianlun, text: 制天命而用之, note: 荀子·天論}
+  - {id: q109, key: xunzi_lilun, text: 兩者相持而長, note: 荀子·禮論}
+  - {id: q110, key: shangshu_kanggao, text: 惟命不于常, note: 尚書·康誥}
+  - {id: q111, key: shangshu_zhaogao, text: 皇天上帝，改厥元子, note: 尚書·召誥}
+  - {id: q112, key: shiji_qin2, text: 非博士官所職，天下敢有藏詩、書、百家語者，悉詣守、尉雜燒之, note: 史記·秦始皇本紀}
+  - {id: q113, key: hanshu_yiwenzhi, text: 儒家者流，蓋出於司徒之官，助人君順陰陽、明教化者也。, note: 漢書·藝文志}
+  - {id: q114, key: suishu_rulin2, text: 南人約簡，得其英華；北學深蕪，窮其枝葉。, note: 隋書·儒林傳}
+  - {id: q115, key: yuandao, text: 博愛之謂仁，行而宜之之謂義，由是而之焉之謂道，足乎己無待於外之謂德。, note: 韓愈·原道}
+  - {id: q116, key: yuandao, text: 堯以是傳之舜，舜以是傳之禹，禹以是傳之湯，湯以是傳之文武周公，文武周公傳之孔子，孔子傳之孟軻。軻之死，不得其傳焉。, note: 韓愈·原道}
+  - {id: q117, key: taijitushuo, text: 自無極而為太極。太極動而生陽，動極而靜，靜而生陰，靜極復動。一動一靜，互為其根；分陰分陽，兩儀立焉。, note: 周敦頤·太極圖說}
+  - {id: q118, key: tongshu, text: 誠，五常之本，百行之原也。, note: 周敦頤·通書·誠下}
+  - {id: q119, key: ximing, text: 稱父，坤稱母。予茲藐焉，乃混然中處。故天地之塞，吾其體；天地之帥，吾其性。民，吾同胞；物，吾與也。, note: 張載·西銘}
+  - {id: q120, key: jinsilu_02, text: 爲天地立心，爲生民立道，爲去聖繼絕學，爲萬世開太平, note: 張載語·近思錄卷二}
+  - {id: q121, key: jinsilu_02, text: 涵養須用敬，進學則在致知, note: 程頤語·近思錄卷二}
+  - {id: q122, key: daxue_zhangju, text: 所謂致知在格物者，言欲致吾之知，在即物而窮其理也。, note: 朱熹·大學章句補傳}
+  - {id: q123, key: xiangshan_02, text: 人皆有是心，心皆具是理，心即理也。, note: 陸九淵·與李宰書}
+  - {id: q124, key: mingyi, text: 古者以天下為主，君為客，凡君之所畢世而經營者，為天下也。, note: 黃宗羲·明夷待訪錄·原君}
+  - {id: q125, key: mengzi_ziyi, text: 人死於法，猶有憐之者；死於理，其誰憐之！, note: 戴震·孟子字義疏證}
+  - {id: q126, key: mengzi_ziyi, text: 以情之不爽失為理, note: 戴震·孟子字義疏證}
+  - {id: q127, key: wenshi_tongyi, text: 古人不著書，古人未嘗離事而言理，六經皆先王之政典也。, note: 章學誠·文史通義·易教上}
+  - {id: q128, key: rizhilu_jishi_13, text: 保天下者，匹夫之賤與有責焉耳矣, note: 顧炎武·日知錄·正始}
+  - {id: q129, key: mengzi_lianghuiwang_shang, text: 老吾老以及人之老，幼吾幼以及人之幼, note: 孟子·梁惠王上}
+  - {id: q130, key: mengzi_lilou_shang, text: 嫂溺，援之以手者，權也, note: 孟子·離婁上}
+  - {id: q131, key: hanfeizi_xianxue, text: 儒分爲八, note: 韓非子·顯學}
+  - {id: q132, key: zhuangzi_tianxia, text: 內聖外王之道, note: 莊子·天下}
+  - {id: q133, key: liji_jiaotesheng, text: 幼從父兄，嫁從夫，夫死從子, note: 禮記·郊特牲}
+  - {id: q134, key: liji_jingjie, text: 温柔敦厚，詩教也, note: 禮記·經解}
+  # ── 第二批：原稿与附录中可回源而未登记者 ──
+  - {id: q135, key: hanshu_yiwenzhi, text: 游文於六經之中, note: 漢書·藝文志}
+  - {id: q136, key: mengzi_lilou_shang, text: 天命靡常, note: 詩經·大雅·文王，孟子·離婁下引}
+  - {id: q137, key: xiangshan_02, text: 禮者，理也, note: 陸九淵文獻所見「禮者理也」}
+  - {id: q138, key: chuanxilu_shang, text: 仁者以天地萬物為一體, note: 程顥語，《傳習錄上》引}
+  - {id: q139, key: mengzi_gaozi_shang, text: 先立乎其大者, note: 孟子·告子上}
+  - {id: q140, key: mengzi_tengwengong_shang, text: 父子有親，君臣有義，夫婦有別，長幼有序，朋友有信, note: 孟子·滕文公上}
+  - {id: q141, key: mengzi_lilou_shang, text: 男女授受不親, note: 孟子·離婁上}
+  - {id: q142, key: jinsilu_02, text: 乾稱父，坤稱母。予茲藐焉，乃混然中處。故天地之塞，吾其體。天地之帥，吾其性。民吾同胞，物吾與也。, note: 張載·西銘，《近思錄》卷二}
+  - {id: q143, key: zhuzi_yulei_13b, text: 飲食者，天理也；要求美，人欲也, note: 朱熹語類卷十三（所據代本作「要求美」）}
+  - {id: q144, key: lunyu_14, text: 是知其不可而爲之者與, note: 論語·憲問}
+  - {id: q145, key: zhouli_tianguan, text: 四曰儒，以道得民, note: 周禮·天官·大宰}
+  - {id: q146, key: moe_ru, text: 柔也。術士之偁。从人，需聲。（人朱切）, note: 說文解字·人部，教育部異體字字典釋形}
+  - {id: q147, key: moe_ru, text: 儒，諸侯保氏有六藝以教民者, note: 鄭玄注，教育部異體字字典「儒」條釋義所引}
+  - {id: q148, key: lunyu_06, text: 女爲君子儒，無爲小人儒, note: 論語·雍也}
+  - {id: q149, key: liji_ruxing, text: 儒有席上之珍以待聘，夙夜強學以待問，懷忠信以待舉，力行以待取, note: 禮記·儒行}
+  - {id: q150, key: liji_ruxing, text: 不隕穫於貧賤，不充詘於富貴, note: 禮記·儒行（所據代本作「隕穫」）}
+  - {id: q151, key: xunzi_ruxiao, text: 儒者法先王，隆禮義，謹乎臣子而致貴其上者也, note: 荀子·儒效}
+  - {id: q152, key: xunzi_ruxiao, text: 埶在人上則王公之材也，在人下則社稷之臣，國君之寶也, note: 荀子·儒效（維基代本作「埶」「稷」「寶」）}
+  - {id: q153, key: xunzi_ruxiao, text: 儒者在本朝則美政，在下位則美俗, note: 荀子·儒效（本地 SBCK 作「夲朝」）}
+  - {id: q154, key: mozi_gongmeng, text: 儒之道足以喪天下者，四政焉, note: 墨子·公孟}
+  - {id: q155, key: mozi_gongmeng, text: 公孟子義章甫、搢忽、儒服, note: 墨子·公孟（維基代本作「搢忽」，識典頁作「搢𥚆」）}
+  - {id: q156, key: mengzi_tengwengong_shang, text: 儒者之道, note: 孟子·滕文公上}
+  - {id: q157, key: mengzi_jinxin_xia, text: 逃墨必歸於楊，逃楊必歸於儒, note: 孟子·盡心下}
+  - {id: q158, key: hanfeizi_xianxue, text: 世之顯學，儒、墨也。儒之所至，孔丘也, note: 韓非子·顯學}
+  - {id: q159, key: xunzi_feishierzi, text: 是子張氏之賤儒也, note: 荀子·非十二子}
+  - {id: q160, key: lunyu_13, text: 使於四方，不能專對, note: 論語·子路；所論為一般從政者能力，非儒者專職}

@@ -1,0 +1,697 @@
+{
+ "lunyu_01": {
+  "title": "論語/學而第一",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E5%AD%B8%E8%80%8C%E7%AC%AC%E4%B8%80",
+  "revid": null,
+  "fetched_at": "2026-11-28T06:57:53+08:00",
+  "chars": 779
+ },
+ "lunyu_02": {
+  "title": "論語/爲政第二",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E7%88%B2%E6%94%BF%E7%AC%AC%E4%BA%8C",
+  "revid": null,
+  "fetched_at": "2026-11-28T06:57:54+08:00",
+  "chars": 1377
+ },
+ "lunyu_03": {
+  "title": "論語/八佾第三",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E5%85%AB%E4%BD%BE%E7%AC%AC%E4%B8%89",
+  "revid": null,
+  "fetched_at": "2026-11-28T06:57:55+08:00",
+  "chars": 1433
+ },
+ "lunyu_04": {
+  "title": "論語/里仁第四",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E9%87%8C%E4%BB%81%E7%AC%AC%E5%9B%9B",
+  "revid": null,
+  "fetched_at": "2026-11-28T06:57:56+08:00",
+  "chars": 1190
+ },
+ "lunyu_05": {
+  "title": "論語/公冶長第五",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E5%85%AC%E5%86%B6%E9%95%B7%E7%AC%AC%E4%BA%94",
+  "revid": null,
+  "fetched_at": "2026-11-28T06:57:57+08:00",
+  "chars": 1633
+ },
+ "lunyu_06": {
+  "title": "論語/雍也第六",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E9%9B%8D%E4%B9%9F%E7%AC%AC%E5%85%AD",
+  "revid": null,
+  "fetched_at": "2026-11-28T06:57:57+08:00",
+  "chars": 1546
+ },
+ "lunyu_07": {
+  "title": "論語/述而第七",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E8%BF%B0%E8%80%8C%E7%AC%AC%E4%B8%83",
+  "revid": null,
+  "fetched_at": "2026-11-28T06:57:58+08:00",
+  "chars": 1464
+ },
+ "lunyu_08": {
+  "title": "論語/泰伯第八",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E6%B3%B0%E4%BC%AF%E7%AC%AC%E5%85%AB",
+  "revid": null,
+  "fetched_at": "2026-11-28T06:57:59+08:00",
+  "chars": 969
+ },
+ "lunyu_09": {
+  "title": "論語/子罕第九",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E5%AD%90%E7%BD%95%E7%AC%AC%E4%B9%9D",
+  "revid": null,
+  "fetched_at": "2026-11-28T06:58:00+08:00",
+  "chars": 1294
+ },
+ "lunyu_10": {
+  "title": "論語/鄉黨第十",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E9%84%89%E9%BB%A8%E7%AC%AC%E5%8D%81",
+  "revid": null,
+  "fetched_at": "2026-11-28T06:58:01+08:00",
+  "chars": 969
+ },
+ "lunyu_11": {
+  "title": "論語/先進第十一",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E5%85%88%E9%80%B2%E7%AC%AC%E5%8D%81%E4%B8%80",
+  "revid": null,
+  "fetched_at": "2026-11-28T06:58:02+08:00",
+  "chars": 1703
+ },
+ "lunyu_12": {
+  "title": "論語/顏淵第十二",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E9%A1%8F%E6%B7%B5%E7%AC%AC%E5%8D%81%E4%BA%8C",
+  "revid": null,
+  "fetched_at": "2026-11-28T06:58:03+08:00",
+  "chars": 1595
+ },
+ "lunyu_13": {
+  "title": "論語/子路第十三",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E5%AD%90%E8%B7%AF%E7%AC%AC%E5%8D%81%E4%B8%89",
+  "revid": null,
+  "fetched_at": "2026-11-28T06:58:04+08:00",
+  "chars": 1694
+ },
+ "lunyu_14": {
+  "title": "論語/憲問第十四",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E6%86%B2%E5%95%8F%E7%AC%AC%E5%8D%81%E5%9B%9B",
+  "revid": null,
+  "fetched_at": "2026-11-28T06:58:05+08:00",
+  "chars": 2221
+ },
+ "lunyu_15": {
+  "title": "論語/衞靈公第十五",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E8%A1%9E%E9%9D%88%E5%85%AC%E7%AC%AC%E5%8D%81%E4%BA%94",
+  "revid": null,
+  "fetched_at": "2026-11-28T06:58:06+08:00",
+  "chars": 1793
+ },
+ "lunyu_16": {
+  "title": "論語/季氏第十六",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E5%AD%A3%E6%B0%8F%E7%AC%AC%E5%8D%81%E5%85%AD",
+  "revid": null,
+  "fetched_at": "2026-11-28T06:58:06+08:00",
+  "chars": 1266
+ },
+ "lunyu_17": {
+  "title": "論語/陽貨第十七",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E9%99%BD%E8%B2%A8%E7%AC%AC%E5%8D%81%E4%B8%83",
+  "revid": null,
+  "fetched_at": "2026-11-28T06:58:07+08:00",
+  "chars": 1577
+ },
+ "lunyu_18": {
+  "title": "論語/微子第十八",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E5%BE%AE%E5%AD%90%E7%AC%AC%E5%8D%81%E5%85%AB",
+  "revid": null,
+  "fetched_at": "2026-11-28T06:58:08+08:00",
+  "chars": 910
+ },
+ "lunyu_19": {
+  "title": "論語/子張第十九",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E5%AD%90%E5%BC%B5%E7%AC%AC%E5%8D%81%E4%B9%9D",
+  "fetched_at": "2026-11-28T07:02:25+08:00",
+  "chars": 1288,
+  "page_id": "50744",
+  "revid": null
+ },
+ "lunyu_20": {
+  "title": "論語/堯曰第二十",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E5%A0%AF%E6%9B%B0%E7%AC%AC%E4%BA%8C%E5%8D%81",
+  "fetched_at": "2026-11-28T07:02:25+08:00",
+  "chars": 749,
+  "page_id": "50745",
+  "revid": null
+ },
+ "mengzi_lianghuiwang_shang": {
+  "title": "孟子/梁惠王上",
+  "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E6%A2%81%E6%83%A0%E7%8E%8B%E4%B8%8A",
+  "fetched_at": "2026-11-28T07:02:25+08:00",
+  "chars": 3430,
+  "page_id": "10609",
+  "revid": null
+ },
+ "mengzi_gongsunchou_shang": {
+  "title": "孟子/公孫丑上",
+  "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E5%85%AC%E5%AD%AB%E4%B8%91%E4%B8%8A",
+  "fetched_at": "2026-11-28T07:02:25+08:00",
+  "chars": 3583,
+  "page_id": "11647",
+  "revid": null
+ },
+ "mengzi_tengwengong_shang": {
+  "title": "孟子/滕文公上",
+  "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E6%BB%95%E6%96%87%E5%85%AC%E4%B8%8A",
+  "fetched_at": "2026-11-28T07:02:25+08:00",
+  "chars": 3311,
+  "page_id": "11649",
+  "revid": null
+ },
+ "mengzi_lilou_shang": {
+  "title": "孟子/離婁上",
+  "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E9%9B%A2%E5%A9%81%E4%B8%8A",
+  "fetched_at": "2026-11-28T07:02:25+08:00",
+  "chars": 3788,
+  "page_id": "11651",
+  "revid": null
+ },
+ "mengzi_wanchang_shang": {
+  "title": "孟子/萬章上",
+  "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E8%90%AC%E7%AB%A0%E4%B8%8A",
+  "fetched_at": "2026-11-28T07:02:25+08:00",
+  "chars": 3554,
+  "page_id": "11654",
+  "revid": null
+ },
+ "mengzi_gaozi_shang": {
+  "title": "孟子/告子上",
+  "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E5%91%8A%E5%AD%90%E4%B8%8A",
+  "fetched_at": "2026-11-28T07:02:25+08:00",
+  "chars": 3636,
+  "page_id": "11655",
+  "revid": null
+ },
+ "mengzi_jinxin_shang": {
+  "title": "孟子/盡心上",
+  "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E7%9B%A1%E5%BF%83%E4%B8%8A",
+  "fetched_at": "2026-11-28T07:02:25+08:00",
+  "chars": 3640,
+  "page_id": "11657",
+  "revid": null
+ },
+ "mengzi_jinxin_xia": {
+  "title": "孟子/盡心下",
+  "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E7%9B%A1%E5%BF%83%E4%B8%8B",
+  "fetched_at": "2026-11-28T07:02:25+08:00",
+  "chars": 3408,
+  "page_id": "11658",
+  "revid": null
+ },
+ "liji_daxue": {
+  "title": "禮記/大學",
+  "url": "https://zh.wikisource.org/wiki/%E7%A6%AE%E8%A8%98/%E5%A4%A7%E5%AD%B8",
+  "fetched_at": "2026-11-28T07:02:25+08:00",
+  "chars": 2389,
+  "page_id": "16021",
+  "revid": null
+ },
+ "liji_zhongyong": {
+  "title": "禮記/中庸",
+  "url": "https://zh.wikisource.org/wiki/%E7%A6%AE%E8%A8%98/%E4%B8%AD%E5%BA%B8",
+  "fetched_at": "2026-11-28T07:02:25+08:00",
+  "chars": 4588,
+  "page_id": "7122",
+  "revid": null
+ },
+ "liji_liyun": {
+  "title": "禮記/禮運",
+  "url": "https://zh.wikisource.org/wiki/%E7%A6%AE%E8%A8%98/%E7%A6%AE%E9%81%8B",
+  "fetched_at": "2026-11-28T07:02:25+08:00",
+  "chars": 3623,
+  "page_id": "13903",
+  "revid": null
+ },
+ "liji_xueji": {
+  "title": "禮記/學記",
+  "url": "https://zh.wikisource.org/wiki/%E7%A6%AE%E8%A8%98/%E5%AD%B8%E8%A8%98",
+  "fetched_at": "2026-11-28T07:02:25+08:00",
+  "chars": 1582,
+  "page_id": "24472",
+  "revid": null
+ },
+ "liji_yueji": {
+  "title": "禮記/樂記",
+  "url": "https://zh.wikisource.org/wiki/%E7%A6%AE%E8%A8%98/%E6%A8%82%E8%A8%98",
+  "fetched_at": "2026-11-28T07:02:25+08:00",
+  "chars": 6540,
+  "page_id": "33230",
+  "revid": null
+ },
+ "liji_quli_shang": {
+  "title": "禮記/曲禮上",
+  "url": "https://zh.wikisource.org/wiki/%E7%A6%AE%E8%A8%98/%E6%9B%B2%E7%A6%AE%E4%B8%8A",
+  "fetched_at": "2026-11-28T07:02:29+08:00",
+  "chars": 4472,
+  "page_id": "21850",
+  "revid": null
+ },
+ "yijing_qian": {
+  "title": "周易/乾",
+  "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E4%B9%BE",
+  "fetched_at": "2026-11-28T07:02:29+08:00",
+  "chars": 1496,
+  "page_id": "12563",
+  "revid": null
+ },
+ "yizhuan_xici_shang": {
+  "title": "易傳/繫辭上",
+  "url": "https://zh.wikisource.org/wiki/%E6%98%93%E5%82%B3/%E7%B9%AB%E8%BE%AD%E4%B8%8A",
+  "fetched_at": "2026-11-28T07:02:29+08:00",
+  "chars": 2996,
+  "page_id": "12682",
+  "revid": null
+ },
+ "yizhuan_xici_xia": {
+  "title": "易傳/繫辭下",
+  "url": "https://zh.wikisource.org/wiki/%E6%98%93%E5%82%B3/%E7%B9%AB%E8%BE%AD%E4%B8%8B",
+  "fetched_at": "2026-11-28T07:02:29+08:00",
+  "chars": 2829,
+  "page_id": "12685",
+  "revid": null
+ },
+ "shangshu_yaodian": {
+  "title": "尚書/堯典",
+  "url": "https://zh.wikisource.org/wiki/%E5%B0%9A%E6%9B%B8/%E5%A0%AF%E5%85%B8",
+  "fetched_at": "2026-11-28T07:02:29+08:00",
+  "chars": 1636,
+  "page_id": "7014",
+  "revid": null
+ },
+ "shangshu_hongfan": {
+  "title": "尚書/洪範",
+  "url": "https://zh.wikisource.org/wiki/%E5%B0%9A%E6%9B%B8/%E6%B4%AA%E7%AF%84",
+  "fetched_at": "2026-11-28T07:02:29+08:00",
+  "chars": 1416,
+  "page_id": "7053",
+  "revid": null
+ },
+ "shijing_guanju": {
+  "title": "詩經/關雎",
+  "url": "https://zh.wikisource.org/wiki/%E8%A9%A9%E7%B6%93/%E9%97%9C%E9%9B%8E",
+  "fetched_at": "2026-11-28T07:02:29+08:00",
+  "chars": 2166,
+  "page_id": "7594",
+  "revid": null
+ },
+ "xunzi_quanxue": {
+  "title": "荀子/勸學篇",
+  "url": "https://zh.wikisource.org/wiki/%E8%8D%80%E5%AD%90/%E5%8B%B8%E5%AD%B8%E7%AF%87",
+  "fetched_at": "2026-11-28T07:02:29+08:00",
+  "chars": 3869,
+  "page_id": "12046",
+  "revid": null
+ },
+ "xunzi_xinge": {
+  "title": "荀子/性惡篇",
+  "url": "https://zh.wikisource.org/wiki/%E8%8D%80%E5%AD%90/%E6%80%A7%E6%83%A1%E7%AF%87",
+  "fetched_at": "2026-11-28T07:02:29+08:00",
+  "chars": 3642,
+  "page_id": "12081",
+  "revid": null
+ },
+ "xunzi_tianlun": {
+  "title": "荀子/天論篇",
+  "url": "https://zh.wikisource.org/wiki/%E8%8D%80%E5%AD%90/%E5%A4%A9%E8%AB%96%E7%AF%87",
+  "fetched_at": "2026-11-28T07:02:29+08:00",
+  "chars": 2150,
+  "page_id": "12073",
+  "revid": null
+ },
+ "xunzi_lilun": {
+  "title": "荀子/禮論篇",
+  "url": "https://zh.wikisource.org/wiki/%E8%8D%80%E5%AD%90/%E7%A6%AE%E8%AB%96%E7%AF%87",
+  "fetched_at": "2026-11-28T07:02:29+08:00",
+  "chars": 4997,
+  "page_id": "12077",
+  "revid": null
+ },
+ "xunzi_feishierzi": {
+  "title": "荀子/非十二子篇",
+  "url": "https://zh.wikisource.org/wiki/%E8%8D%80%E5%AD%90/%E9%9D%9E%E5%8D%81%E4%BA%8C%E5%AD%90%E7%AF%87",
+  "fetched_at": "2026-11-28T07:02:29+08:00",
+  "chars": 1920,
+  "page_id": "12060",
+  "revid": null
+ },
+ "chunqiufanlu": {
+  "title": "春秋繁露",
+  "url": "https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E7%B9%81%E9%9C%B2",
+  "fetched_at": "2026-11-28T07:02:29+08:00",
+  "chars": 735,
+  "page_id": "24753",
+  "revid": null
+ },
+ "yuandao": {
+  "title": "原道",
+  "url": "https://zh.wikisource.org/wiki/%E5%8E%9F%E9%81%93",
+  "fetched_at": "2026-11-28T07:02:29+08:00",
+  "chars": 1747,
+  "page_id": "10060",
+  "revid": null
+ },
+ "taijitushuo": {
+  "title": "太極圖說",
+  "url": "https://zh.wikisource.org/wiki/%E5%A4%AA%E6%A5%B5%E5%9C%96%E8%AA%AA",
+  "fetched_at": "2026-11-28T07:02:29+08:00",
+  "chars": 331,
+  "page_id": "29461",
+  "revid": null
+ },
+ "tongshu": {
+  "title": "通書",
+  "url": "https://zh.wikisource.org/wiki/%E9%80%9A%E6%9B%B8",
+  "fetched_at": "2026-11-28T07:02:33+08:00",
+  "chars": 3968,
+  "page_id": "43359",
+  "revid": null
+ },
+ "ximing": {
+  "title": "西銘",
+  "url": "https://zh.wikisource.org/wiki/%E8%A5%BF%E9%8A%98",
+  "fetched_at": "2026-11-28T07:02:33+08:00",
+  "chars": 448,
+  "page_id": "29863",
+  "revid": null
+ },
+ "zhengmeng": {
+  "title": "正蒙",
+  "url": "https://zh.wikisource.org/wiki/%E6%AD%A3%E8%92%99",
+  "fetched_at": "2026-11-28T07:02:33+08:00",
+  "chars": 279,
+  "page_id": "29860",
+  "revid": null
+ },
+ "erchng_yishu": {
+  "title": "二程遺書",
+  "url": "https://zh.wikisource.org/wiki/%E4%BA%8C%E7%A8%8B%E9%81%BA%E6%9B%B8",
+  "fetched_at": "2026-11-28T07:02:33+08:00",
+  "chars": 1041,
+  "page_id": "114425",
+  "revid": null
+ },
+ "jinsilu_01": {
+  "title": "近思錄/卷01",
+  "url": "https://zh.wikisource.org/wiki/%E8%BF%91%E6%80%9D%E9%8C%84/%E5%8D%B701",
+  "fetched_at": "2026-11-28T07:02:33+08:00",
+  "chars": 4261,
+  "page_id": "42818",
+  "revid": null
+ },
+ "jinsilu_02": {
+  "title": "近思錄/卷02",
+  "url": "https://zh.wikisource.org/wiki/%E8%BF%91%E6%80%9D%E9%8C%84/%E5%8D%B702",
+  "fetched_at": "2026-11-28T07:02:33+08:00",
+  "chars": 7866,
+  "page_id": "42819",
+  "revid": null
+ },
+ "jinsilu_04": {
+  "title": "近思錄/卷04",
+  "url": "https://zh.wikisource.org/wiki/%E8%BF%91%E6%80%9D%E9%8C%84/%E5%8D%B704",
+  "fetched_at": "2026-11-28T07:02:33+08:00",
+  "chars": 5127,
+  "page_id": "42821",
+  "revid": null
+ },
+ "chuanxilu_shang": {
+  "title": "傳習錄/卷上",
+  "url": "https://zh.wikisource.org/wiki/%E5%82%B3%E7%BF%92%E9%8C%84/%E5%8D%B7%E4%B8%8A",
+  "fetched_at": "2026-11-28T07:02:33+08:00",
+  "chars": 27383,
+  "page_id": "888115",
+  "revid": null
+ },
+ "chuanxilu_zhong": {
+  "title": "傳習錄/卷中",
+  "url": "https://zh.wikisource.org/wiki/%E5%82%B3%E7%BF%92%E9%8C%84/%E5%8D%B7%E4%B8%AD",
+  "fetched_at": "2026-11-28T07:02:33+08:00",
+  "chars": 33420,
+  "page_id": "888118",
+  "revid": null
+ },
+ "chuanxilu_xia": {
+  "title": "傳習錄/卷下",
+  "url": "https://zh.wikisource.org/wiki/%E5%82%B3%E7%BF%92%E9%8C%84/%E5%8D%B7%E4%B8%8B",
+  "fetched_at": "2026-11-28T07:02:33+08:00",
+  "chars": 25624,
+  "page_id": "888119",
+  "revid": null
+ },
+ "mingyi": {
+  "title": "明夷待訪錄",
+  "url": "https://zh.wikisource.org/wiki/%E6%98%8E%E5%A4%B7%E5%BE%85%E8%A8%AA%E9%8C%84",
+  "fetched_at": "2026-11-28T07:02:33+08:00",
+  "chars": 23740,
+  "page_id": "11346",
+  "revid": null
+ },
+ "rizhilu": {
+  "title": "日知錄",
+  "url": "https://zh.wikisource.org/wiki/%E6%97%A5%E7%9F%A5%E9%8C%84",
+  "fetched_at": "2026-11-28T07:02:33+08:00",
+  "chars": 295,
+  "page_id": "11454",
+  "revid": null
+ },
+ "mengzi_ziyi": {
+  "title": "孟子字義疏證",
+  "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90%E5%AD%97%E7%BE%A9%E7%96%8F%E8%AD%89",
+  "fetched_at": "2026-11-28T07:02:33+08:00",
+  "chars": 34932,
+  "page_id": "61409",
+  "revid": null
+ },
+ "wenshi_tongyi": {
+  "title": "文史通義/卷1",
+  "url": "https://zh.wikisource.org/wiki/%E6%96%87%E5%8F%B2%E9%80%9A%E7%BE%A9/%E5%8D%B71",
+  "fetched_at": "2026-11-28T07:02:33+08:00",
+  "chars": 19197,
+  "page_id": "101473",
+  "revid": null
+ },
+ "hanshu_yiwenzhi": {
+  "title": "漢書/卷030",
+  "url": "https://zh.wikisource.org/wiki/%E6%BC%A2%E6%9B%B8/%E5%8D%B7030",
+  "fetched_at": "2026-11-28T07:03:08+08:00",
+  "chars": 12937,
+  "page_id": "19656",
+  "revid": null
+ },
+ "hanshu_dongzhongshu": {
+  "title": "漢書/卷056",
+  "url": "https://zh.wikisource.org/wiki/%E6%BC%A2%E6%9B%B8/%E5%8D%B7056",
+  "fetched_at": "2026-11-28T07:03:08+08:00",
+  "chars": 9246,
+  "page_id": "19681",
+  "revid": null
+ },
+ "chunqiufanlu_10": {
+  "title": "春秋繁露 (四庫全書本)/卷10",
+  "url": "https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E7%B9%81%E9%9C%B2_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B710",
+  "fetched_at": "2026-11-28T07:03:08+08:00",
+  "chars": 3381,
+  "page_id": "212824",
+  "revid": null
+ },
+ "chunqiufanlu_11": {
+  "title": "春秋繁露 (四庫全書本)/卷11",
+  "url": "https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E7%B9%81%E9%9C%B2_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B711",
+  "fetched_at": "2026-11-28T07:03:08+08:00",
+  "chars": 4018,
+  "page_id": "212825",
+  "revid": null
+ },
+ "erchng_18": {
+  "title": "二程遺書/卷18",
+  "url": "https://zh.wikisource.org/wiki/%E4%BA%8C%E7%A8%8B%E9%81%BA%E6%9B%B8/%E5%8D%B718",
+  "fetched_at": "2026-11-28T07:03:09+08:00",
+  "chars": 41523,
+  "page_id": "136745",
+  "revid": null
+ },
+ "rizhilu_13": {
+  "title": "日知錄/卷13",
+  "url": "https://zh.wikisource.org/wiki/%E6%97%A5%E7%9F%A5%E9%8C%84/%E5%8D%B713",
+  "fetched_at": "2026-11-28T07:03:09+08:00",
+  "chars": 17709,
+  "page_id": "13043",
+  "revid": null
+ },
+ "zuozhuan_zhao": {
+  "title": "春秋左氏傳/昭公",
+  "url": "https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3/%E6%98%AD%E5%85%AC",
+  "fetched_at": "2026-11-28T07:03:09+08:00",
+  "chars": 61515,
+  "page_id": "9683",
+  "revid": null
+ },
+ "gongyang_yin": {
+  "title": "春秋公羊傳/隱公",
+  "url": "https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E5%85%AC%E7%BE%8A%E5%82%B3/%E9%9A%B1%E5%85%AC",
+  "fetched_at": "2026-11-28T07:03:09+08:00",
+  "chars": 1532,
+  "page_id": "11230",
+  "revid": null
+ },
+ "daxue_zhangju": {
+  "title": "大學章句",
+  "url": "https://zh.wikisource.org/wiki/%E5%A4%A7%E5%AD%B8%E7%AB%A0%E5%8F%A5",
+  "fetched_at": "2026-11-28T07:03:09+08:00",
+  "chars": 2617,
+  "page_id": "62047",
+  "revid": null
+ },
+ "xiangshan_02": {
+  "title": "象山集 (四庫全書本)/卷02",
+  "url": "https://zh.wikisource.org/wiki/%E8%B1%A1%E5%B1%B1%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B702",
+  "fetched_at": "2026-11-28T07:03:09+08:00",
+  "chars": 6836,
+  "page_id": "292032",
+  "revid": null
+ },
+ "rizhilu_18": {
+  "title": "日知錄/卷18",
+  "url": "https://zh.wikisource.org/wiki/%E6%97%A5%E7%9F%A5%E9%8C%84/%E5%8D%B718",
+  "fetched_at": "2026-11-28T07:05:47+08:00",
+  "chars": 16209,
+  "page_id": "31680",
+  "revid": null
+ },
+ "rizhilu_jishi_17": {
+  "title": "日知錄集釋/17",
+  "url": "https://zh.wikisource.org/wiki/%E6%97%A5%E7%9F%A5%E9%8C%84%E9%9B%86%E9%87%8B/17",
+  "fetched_at": "2026-11-28T07:05:47+08:00",
+  "chars": 23073,
+  "page_id": "727307",
+  "revid": null
+ },
+ "shiji_qin": {
+  "title": "史記/卷006",
+  "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98/%E5%8D%B7006",
+  "revid": "11062714",
+  "fetched_at": "2026-11-29T09:43:15+08:00",
+  "chars": 26
+ },
+ "rizhilu_jishi_13": {
+  "title": "日知錄集釋/13",
+  "url": "https://zh.wikisource.org/wiki/%E6%97%A5%E7%9F%A5%E9%8C%84%E9%9B%86%E9%87%8B/13",
+  "revid": "727303",
+  "fetched_at": "2026-11-29T09:43:15+08:00",
+  "chars": 21638
+ },
+ "shangshu_kanggao": {
+  "title": "尚書/康誥",
+  "url": "https://zh.wikisource.org/wiki/%E5%B0%9A%E6%9B%B8/%E5%BA%B7%E8%AA%A5",
+  "revid": "7060",
+  "fetched_at": "2026-11-29T09:43:15+08:00",
+  "chars": 1332
+ },
+ "shangshu_zhaogao": {
+  "title": "尚書/召誥",
+  "url": "https://zh.wikisource.org/wiki/%E5%B0%9A%E6%9B%B8/%E5%8F%AC%E8%AA%A5",
+  "revid": "7066",
+  "fetched_at": "2026-11-29T09:43:15+08:00",
+  "chars": 929
+ },
+ "liji_jingjie": {
+  "title": "禮記/經解",
+  "url": "https://zh.wikisource.org/wiki/%E7%A6%AE%E8%A8%98/%E7%B6%93%E8%A7%A3",
+  "revid": "61500",
+  "fetched_at": "2026-11-29T09:43:15+08:00",
+  "chars": 949
+ },
+ "hanfeizi_xianxue": {
+  "title": "韓非子/顯學",
+  "url": "https://zh.wikisource.org/wiki/%E9%9F%93%E9%9D%9E%E5%AD%90/%E9%A1%AF%E5%AD%B8",
+  "revid": "109726",
+  "fetched_at": "2026-11-29T09:43:15+08:00",
+  "chars": 2690
+ },
+ "zhuangzi_tianxia": {
+  "title": "莊子/天下",
+  "url": "https://zh.wikisource.org/wiki/%E8%8E%8A%E5%AD%90/%E5%A4%A9%E4%B8%8B",
+  "revid": "12018",
+  "fetched_at": "2026-11-29T09:43:15+08:00",
+  "chars": 3388
+ },
+ "liji_jiaotesheng": {
+  "title": "禮記/郊特牲",
+  "url": "https://zh.wikisource.org/wiki/%E7%A6%AE%E8%A8%98/%E9%83%8A%E7%89%B9%E7%89%B2",
+  "revid": "31621",
+  "fetched_at": "2026-11-29T09:43:15+08:00",
+  "chars": 3692
+ },
+ "sanzijing": {
+  "title": "三字經",
+  "url": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%AD%97%E7%B6%93",
+  "revid": "78",
+  "fetched_at": "2026-11-29T09:43:15+08:00",
+  "chars": 236
+ },
+ "shiji_qin2": {
+  "title": "史記 (維基文庫點校本)/卷006",
+  "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B7006",
+  "revid": "170160",
+  "fetched_at": "2026-11-29T09:44:17+08:00",
+  "chars": 15660
+ },
+ "suishu_rulin2": {
+  "title": "隋書 (四庫全書本)/卷75",
+  "url": "https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B775",
+  "revid": "236432",
+  "fetched_at": "2026-11-29T09:44:17+08:00",
+  "chars": 9340
+ },
+ "zhuzi_yulei_13b": {
+  "title": "朱子語類 (四庫全書本)/卷013",
+  "url": "https://zh.wikisource.org/wiki/%E6%9C%B1%E5%AD%90%E8%AA%9E%E9%A1%9E_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7013",
+  "revid": "256597",
+  "fetched_at": "2026-11-29T09:44:17+08:00",
+  "chars": 12107
+ },
+ "zhouli_tianguan": {
+  "title": "周禮/天官冢宰",
+  "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E7%A6%AE/%E5%A4%A9%E5%AE%98%E5%86%A2%E5%AE%B0",
+  "revid": "2605877",
+  "fetched_at": "2026-11-29T13:14:03+08:00",
+  "chars": 11231
+ },
+ "liji_ruxing": {
+  "title": "禮記/儒行",
+  "url": "https://zh.wikisource.org/wiki/%E7%A6%AE%E8%A8%98/%E5%84%92%E8%A1%8C",
+  "revid": "11117453",
+  "fetched_at": "2026-11-29T13:14:03+08:00",
+  "chars": 1354
+ },
+ "mozi_gongmeng": {
+  "title": "墨子/公孟",
+  "url": "https://zh.wikisource.org/wiki/%E5%A2%A8%E5%AD%90/%E5%85%AC%E5%AD%9F",
+  "revid": "2637050",
+  "fetched_at": "2026-11-29T13:14:03+08:00",
+  "chars": 3393
+ },
+ "xunzi_ruxiao": {
+  "title": "荀子/儒效篇",
+  "url": "https://zh.wikisource.org/wiki/%E8%8D%80%E5%AD%90/%E5%84%92%E6%95%88%E7%AF%87",
+  "revid": "367073",
+  "fetched_at": "2026-11-29T13:14:03+08:00",
+  "chars": 5011
+ },
+ "moe_ru": {
+  "title": "教育部《異體字字典》A00253 儒",
+  "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=2270",
+  "revid": null,
+  "fetched_at": "2026-11-29",
+  "chars": 266,
+  "source_type": "official_rendered_page_verbatim_excerpt",
+  "extraction_note": "逐字摘錄說文釋形、釋義第1條及形體資料表；並非維基文庫代本。"
+ }
+}
