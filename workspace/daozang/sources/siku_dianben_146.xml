@@ -1,0 +1,95 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="zh">
+  <siteinfo>
+    <sitename>Wikisource</sitename>
+    <dbname>zhwikisource</dbname>
+    <base>https://zh.wikisource.org/wiki/Wikisource:%E9%A6%96%E9%A1%B5</base>
+    <generator>MediaWiki 1.48.0-wmf.6</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Media</namespace>
+      <namespace key="-1" case="first-letter">Special</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Talk</namespace>
+      <namespace key="2" case="first-letter">User</namespace>
+      <namespace key="3" case="first-letter">User talk</namespace>
+      <namespace key="4" case="first-letter">Wikisource</namespace>
+      <namespace key="5" case="first-letter">Wikisource talk</namespace>
+      <namespace key="6" case="first-letter">File</namespace>
+      <namespace key="7" case="first-letter">File talk</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">MediaWiki talk</namespace>
+      <namespace key="10" case="first-letter">Template</namespace>
+      <namespace key="11" case="first-letter">Template talk</namespace>
+      <namespace key="12" case="first-letter">Help</namespace>
+      <namespace key="13" case="first-letter">Help talk</namespace>
+      <namespace key="14" case="first-letter">Category</namespace>
+      <namespace key="15" case="first-letter">Category talk</namespace>
+      <namespace key="100" case="first-letter">Portal</namespace>
+      <namespace key="101" case="first-letter">Portal talk</namespace>
+      <namespace key="102" case="first-letter">Author</namespace>
+      <namespace key="103" case="first-letter">Author talk</namespace>
+      <namespace key="104" case="first-letter">Page</namespace>
+      <namespace key="105" case="first-letter">Page talk</namespace>
+      <namespace key="106" case="first-letter">Index</namespace>
+      <namespace key="107" case="first-letter">Index talk</namespace>
+      <namespace key="108" case="first-letter">Transwiki</namespace>
+      <namespace key="109" case="first-letter">Transwiki talk</namespace>
+      <namespace key="114" case="first-letter">Translation</namespace>
+      <namespace key="115" case="first-letter">Translation talk</namespace>
+      <namespace key="710" case="first-letter">TimedText</namespace>
+      <namespace key="711" case="first-letter">TimedText talk</namespace>
+      <namespace key="828" case="first-letter">Module</namespace>
+      <namespace key="829" case="first-letter">Module talk</namespace>
+      <namespace key="1728" case="first-letter">Event</namespace>
+      <namespace key="1729" case="first-letter">Event talk</namespace>
+      <namespace key="2600" case="first-letter">Topic</namespace>
+    </namespaces>
+  </siteinfo>
+  <page>
+    <title>欽定四庫全書總目 (四庫全書本)/子部/卷146</title>
+    <ns>0</ns>
+    <id>7356567</id>
+    <revision>
+      <id>9547015</id>
+      <timestamp>2026-09-11T23:47:37Z</timestamp>
+      <contributor>
+        <username>PacmanD</username>
+        <id>20553</id>
+      </contributor>
+      <comment>建子部卷一百四十六頁，嵌入文淵閣本第0003冊葉4297a至葉4413b</comment>
+      <origin>9547015</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="659" sha1="jqjky4ovpepqkipifb0p0k200zf6jpf" xml:space="preserve">&lt;!--
+
+請根據四庫全書掃描版校對本頁，標準見[[Wikisource:四庫全書原文]]。加標點請另外建立頁面。
+
+--&gt;{{SKQS header
+|title=欽定四庫全書總目
+|section=卷一百四十六　&lt;br&gt;子部五十六　道家類
+|prev=子部五十五　釋家類
+|prev_link=卷145
+|next=子部五十七　道家類存目
+|next_link=卷147
+|type=子
+}}
+{{Transclude pages
+|文淵閣四庫全書_0003冊.djvu
+|1079
+|1108
+|fromsection=葉4297a
+|tosection=葉4413b
+}}
+{{SKQS footer
+|title=欽定四庫全書總目
+|section=卷一百四十六
+|prev=卷一百四十五
+|prev_link=卷145
+|next=卷一百四十七
+|next_link=卷147
+|type=子
+}}{{PD-old}}</text>
+      <sha1>jqjky4ovpepqkipifb0p0k200zf6jpf</sha1>
+    </revision>
+  </page>
+</mediawiki>

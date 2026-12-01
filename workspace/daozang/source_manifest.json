@@ -1,0 +1,58 @@
+{
+ "cbeta_T52n2116_bianweilu.txt": {
+  "chars": 56679,
+  "bytes": 157679
+ },
+ "cbeta_T52n2116_bianweilu.xml": {
+  "chars": 150251,
+  "bytes": 251479
+ },
+ "daojiao_zongyuan.txt": {
+  "chars": 831,
+  "bytes": 2489
+ },
+ "daozang_quejing_mulu.txt": {
+  "chars": 9000,
+  "bytes": 24612
+ },
+ "qianziwen.xml": {
+  "chars": 5952,
+  "bytes": 8834
+ },
+ "qianziwen_clean.txt": {
+  "chars": 1020,
+  "bytes": 3025
+ },
+ "siku_daojia_xiaoxu.txt": {
+  "chars": 23913,
+  "bytes": 71017
+ },
+ "siku_daozang_mulu_tiyao.txt": {
+  "chars": 1030,
+  "bytes": 3090
+ },
+ "siku_dianben_146.xml": {
+  "chars": 4090,
+  "bytes": 4505
+ },
+ "siku_yunji_tiyao.txt": {
+  "chars": 3514,
+  "bytes": 10442
+ },
+ "siku_zongmu_146_daojia.txt": {
+  "chars": 23925,
+  "bytes": 71040
+ },
+ "wanli_xudaozang_catalog.txt": {
+  "chars": 934,
+  "bytes": 2491
+ },
+ "wikipedia_daozang_D.txt": {
+  "chars": 3235,
+  "bytes": 8908
+ },
+ "zhengtong_daozang_catalog.txt": {
+  "chars": 25511,
+  "bytes": 68844
+ }
+}

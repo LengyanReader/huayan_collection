@@ -2,6 +2,19 @@ sources:
 - topic_studies
 - huayan_masters
 others:
+- id: daozang-tongkao
+  group: 道教与道藏
+  family: daozang
+  order_in_group: 1
+  icon: ☯
+  title: 道藏通考
+  title_en: 'The Daozang: Compilation, Structure, and Boundaries of a Daoist Canon'
+  title_sub: 辨名 · 编纂史 · 三洞四辅 · 十二类 · 实测分布 · 版本与藏外
+  doc: docs/道教研究/道藏通考.md
+  back:
+    tab: gap
+    label: 文献页 · 道教与道藏
+  updated_at: '2026-12-01'
 - id: mimi
   group: 宗派与判教
   family: sect_panjiiao
@@ -977,6 +990,9 @@ others:
   views: [lou-yulie]
 
 group_order:
+- key: 道教与道藏
+  icon: ☯
+  summary: 辨名 · 编纂史 · 三洞四辅 · 实测分布 · 版本与藏外
 - key: 经论茶歇
   icon: 📖
   summary: 华严经细读系列 · 3 总纲 + 17 单品（依品次第 1→17）
@@ -1013,3 +1029,4 @@ group_icons:
   前沿议题: 💻
   人物与学人: 👤
   其他: 📂
+  道教与道藏: ☯
