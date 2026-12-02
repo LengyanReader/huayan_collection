@@ -4778,7 +4778,7 @@ done(
 ## L.558·完成（獨立文章）· 2026-12-02 · 《孔子》篇交付記錄
 
 - **成篇**：`docs/宗派研究/孔子：史料、觀念與後世形象.md`，18 節＋附錄 A（年表）／B（引文章次索引）／C（未竟書目）；正文繁體（決策 #23），行文從「簡明、高效、準確、古雅」。
-- **規模**：CJK 17,688、全檔 57,978 字符、表格 19、自繪 SVG 7 幅、`EN corresponding` 19 段。
+- **規模**：CJK 17,683、全檔 57,973 字符、表格 19、自繪 SVG 7 幅、`EN corresponding` 19 段。
 - **引文**：78 條，全部由本地快照切片生成並逐字回源；`workspace/kongzi/verify_quotes.py` 四段檢查（manifest 雜湊／校驗器自測／逐條回源／正文使用）→ ALL CHECKS PASSED。
 - **門禁**：`.harness/check.py .` → OK；`check_snapshots.py` 逐檔關鍵詞與 SHA 全綠。
 - **入站**：`data/translation/standalone_articles.yaml` 第 72 條（id `kongzi`，儒學與經學 order 3）；`data/navigation.yaml` 文獻目錄側欄增一條；`build.py` 重建 `web/demo/articles/kongzi.html`、`articles/index.html`、`tabs/gap.html`（共 137 篇）。
