@@ -38,30 +38,6 @@ others:
     tab: gap
     label: 文献页 · 儒学与经学
   updated_at: '2026-11-29'
-- id: ruxue-overview
-  group: 儒学与经学
-  family: ruxue
-  order_in_group: 1
-  title: 儒学综述
-  title_en: 'Confucianism: Classics, Lineages, Institutions, and East Asian Worlds'
-  title_sub: 经典与经学 · 思想谱系 · 制度社会 · 东亚与世界
-  doc: docs/宗派研究/儒学综述.md
-  back:
-    tab: gap
-    label: 文献页 · 儒学与经学
-  updated_at: '2026-11-29'
-- id: ruxue-overview
-  group: 儒学与经学
-  family: ruxue
-  order_in_group: 1
-  title: 儒学综述
-  title_en: 'Confucianism: Classics, Lineages, Institutions, and East Asian Worlds'
-  title_sub: 经典与经学 · 思想谱系 · 制度社会 · 东亚与世界
-  doc: docs/宗派研究/儒学综述.md
-  back:
-    tab: gap
-    label: 文献页 · 儒学与经学
-  updated_at: '2026-11-29'
 - id: daozang-tongkao
   group: 道教与道藏
   family: daozang
