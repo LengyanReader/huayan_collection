@@ -181,6 +181,8 @@ navigation:
         action: {type: link, href: ../articles/ruxue-overview.html}
       - label: 周公：历史人物与礼乐典范
         action: {type: link, href: ../articles/zhougong.html}
+      - label: 孔子：史料、觀念與後世形象
+        action: {type: link, href: ../articles/kongzi.html}
       - label: 道家与道教
         action: {type: link, href: ../articles/daojia-origins.html}
       - label: 道教与道藏

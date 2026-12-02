@@ -1,0 +1,758 @@
+{
+ "shiji_kongzi_shijia_dj": {
+  "title": "史記 (維基文庫點校本)/卷047",
+  "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B7047",
+  "revid": "13509115",
+  "fetched_at": "2026-12-02T14:49:31+08:00",
+  "chars": 9712,
+  "sha256": {
+   "txt": "226b0f6481c36e947dfc8877dfb62410eea76b84a3852a984d4b5c7415f3bc3a",
+   "wiki.txt": "455195ae055c09b312a55097823fd3b87c1abb719e5b13db3adac6971a960193"
+  },
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《史記》維基文庫點校本，數字代本；引文照錄，字形不歸一。"
+ },
+ "zuozhuan_ding": {
+  "title": "春秋左氏傳/定公",
+  "url": "https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3/%E5%AE%9A%E5%85%AC",
+  "revid": "2371915",
+  "fetched_at": "2026-12-02T14:49:31+08:00",
+  "chars": 14026,
+  "sha256": {
+   "txt": "0ce31862e474844f928b4391138e10726d5dcca354ba3981876e8e0d6d4dd3dd",
+   "wiki.txt": "69e3443da32fefbebcbb81f8bfd9043878601e3259a0e15ce87580e8bfcd3267"
+  },
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《春秋左氏傳》維基文庫本，底本句讀作「．」；正文引用改用現代標點，字形照錄。"
+ },
+ "zuozhuan_ai": {
+  "title": "春秋左氏傳/哀公",
+  "url": "https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3/%E5%93%80%E5%85%AC",
+  "revid": "7908334",
+  "fetched_at": "2026-12-02T14:49:31+08:00",
+  "chars": 22510,
+  "sha256": {
+   "txt": "2ea4190e9155681e80745b17092384384fbf5b3661ebb96fb37dce59f66580df",
+   "wiki.txt": "2fe01855c5fabd4f665426a9fa75100b8c98fc2d8549b5513153fb2670a3b767"
+  },
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《春秋左氏傳》維基文庫本，底本句讀作「．」；正文引用改用現代標點，字形照錄。"
+ },
+ "guoyu_luyu_xia": {
+  "title": "國語/卷05",
+  "url": "https://zh.wikisource.org/wiki/%E5%9C%8B%E8%AA%9E/%E5%8D%B705",
+  "revid": "2004681",
+  "fetched_at": "2026-12-02T14:49:31+08:00",
+  "chars": 12232,
+  "sha256": {
+   "txt": "09e167026eaba15cb59bdd4452056c654ab0c6164f9acbb3c1afcd02e3081af6",
+   "wiki.txt": "d09eba7d03fafe9d9bbfa563cfa651c375295b4351c07dba2dd058669f7dbf7f"
+  },
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《國語》維基文庫本，數字代本；書中稱孔丘多作「仲尼」。"
+ },
+ "liji_tangong_shang": {
+  "title": "禮記/檀弓上",
+  "url": "https://zh.wikisource.org/wiki/%E7%A6%AE%E8%A8%98/%E6%AA%80%E5%BC%93%E4%B8%8A",
+  "revid": "11117078",
+  "fetched_at": "2026-12-02T14:49:31+08:00",
+  "chars": 6689,
+  "sha256": {
+   "txt": "e7121a0512f9340ff0a9f0caab26157a44eaee9595b084478ccc945a1ebf4120",
+   "wiki.txt": "3bfd9e97ef733cf278e5433cba39a39f919c645307c64657fb7f3424e9288645"
+  },
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《禮記》維基文庫本，數字代本。"
+ },
+ "liji_tangong_xia": {
+  "title": "禮記/檀弓下",
+  "url": "https://zh.wikisource.org/wiki/%E7%A6%AE%E8%A8%98/%E6%AA%80%E5%BC%93%E4%B8%8B",
+  "revid": "11117079",
+  "fetched_at": "2026-12-02T14:49:31+08:00",
+  "chars": 6745,
+  "sha256": {
+   "txt": "6dcb27ddfe1e6982507ef75c21da4839d9be3602423dbeac03cdfcdeedb1dd66",
+   "wiki.txt": "07a02e5e344b148a59f4f72f2d64b60576a491d0da6dcbb769744a608b45a886"
+  },
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《禮記》維基文庫本，數字代本。"
+ },
+ "kongzi_jiayu_01": {
+  "title": "孔子家語/卷一",
+  "url": "https://zh.wikisource.org/wiki/%E5%AD%94%E5%AD%90%E5%AE%B6%E8%AA%9E/%E5%8D%B7%E4%B8%80",
+  "revid": "2575573",
+  "fetched_at": "2026-12-02T14:49:31+08:00",
+  "chars": 10952,
+  "sha256": {
+   "txt": "ed59c681738b2dcf77a76709dad3566945c2f7c95c67631de7edbb4183b4a6ab",
+   "wiki.txt": "1fe663167887d0f2b73e1e6559808ec97f6b95f791b7331531a76fed164cc13d"
+  },
+  "usable_for_quotes": true,
+  "evidence_tier": "C",
+  "edition_note": "《孔子家語》維基文庫本，數字代本，頁內夾有舊注；材料層次屬魏晉傳本，只作後世材料層（C）。"
+ },
+ "hanshu_yiwenzhi": {
+  "title": "漢書/卷030",
+  "url": "https://zh.wikisource.org/wiki/%E6%BC%A2%E6%9B%B8/%E5%8D%B7030",
+  "revid": "7908197",
+  "fetched_at": "2026-12-02T14:49:31+08:00",
+  "chars": 12937,
+  "sha256": {
+   "txt": "4779e07dc712ebbabc25b74caf3fbd8b83fcc1bc9f10bec9cde79ffd286da3c8",
+   "wiki.txt": "11a3016cb4a21721f7a715fb380161a8323750d5830291163a930f117cd8a849"
+  },
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《漢書》維基文庫本，數字代本。"
+ },
+ "songshi_lizhi": {
+  "title": "宋史/卷105",
+  "url": "https://zh.wikisource.org/wiki/%E5%AE%8B%E5%8F%B2/%E5%8D%B7105",
+  "revid": "2631989",
+  "fetched_at": "2026-12-02T14:49:35+08:00",
+  "chars": 8452,
+  "sha256": {
+   "txt": "d52eb8b960c41d8a0cd62b7bce382c520ece829ca9a3405f068dc312141a5ea0",
+   "wiki.txt": "4318814c55089b28d0052ea6f962b134274b0c4704e68bf13e5fb26f339c88a5"
+  },
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《宋史》維基文庫本，數字代本；所載為宋代廟祀與加諡。"
+ },
+ "mengzi_tengwengong_xia": {
+  "title": "孟子/滕文公下",
+  "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E6%BB%95%E6%96%87%E5%85%AC%E4%B8%8B",
+  "revid": "2636985",
+  "fetched_at": "2026-12-02T14:49:35+08:00",
+  "chars": 3447,
+  "sha256": {
+   "txt": "d0cb0c38ff576d54b9e5667225b1b39618289c49e6b85001c9c2ddf341756f12",
+   "wiki.txt": "b06fdb2590532d46b0a5086a8ad073ab7555b72af53cb31decb795d5e710ac2d"
+  },
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《孟子》維基文庫本，數字代本。"
+ },
+ "shiji_zhongni_dizi_dj": {
+  "title": "史記 (維基文庫點校本)/卷067",
+  "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B7067",
+  "revid": "13509309",
+  "fetched_at": "2026-12-02T14:50:16+08:00",
+  "chars": 7347,
+  "sha256": {
+   "txt": "cd8c97294a275f433f1197531830b7f0d7ed1fba484f7efadc1a80003ac8e3a2",
+   "wiki.txt": "ff2588f730071334686669a5c2956fee00ef5d1a87194032a5245ab2b2456f67"
+  },
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《史記》維基文庫點校本，數字代本；引文照錄，字形不歸一。"
+ },
+ "shiji_ru_lin_dj": {
+  "title": "史記 (維基文庫點校本)/卷121",
+  "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B7121",
+  "revid": "13509785",
+  "fetched_at": "2026-12-02T14:50:16+08:00",
+  "chars": 4243,
+  "sha256": {
+   "txt": "8f530da8da8266ab439f8e4d6a097493df8028038a9a23821f83b8fcee693fce",
+   "wiki.txt": "08a0c65020d27c2bfa2a62c24017f7849491122e9b73b9ce0693d660613e2c33"
+  },
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《史記》維基文庫點校本，數字代本；引文照錄，字形不歸一。"
+ },
+ "suishu_jingjizhi_1": {
+  "title": "隋書 (四庫全書本)/卷32",
+  "url": "https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B732",
+  "revid": "582034",
+  "fetched_at": "2026-12-02T14:50:16+08:00",
+  "chars": 18947,
+  "sha256": {
+   "txt": "48672636a111a9d9000b0155a6af3d4134c90ae195517208c3c2199022f15d57",
+   "wiki.txt": "60166be1efebb19ec1e4b2c5e88eb72cc058414151c00d68c790cf14a7f716ba"
+  },
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《隋書（四庫全書本）》維基文庫本，數字代本，底本無句讀；引文標點為本文所加。"
+ },
+ "jiutangshu_liyi": {
+  "title": "舊唐書/卷24",
+  "url": "https://zh.wikisource.org/wiki/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B724",
+  "revid": "7904773",
+  "fetched_at": "2026-12-02T14:50:16+08:00",
+  "chars": 14567,
+  "sha256": {
+   "txt": "8b1d47b54719f976b92535353555e4a369f16a1c2b019a245bd989f0f391e431",
+   "wiki.txt": "9264ed109e752e22254abaec2e57b568e10ec34e3f59212364b9f7f6ffc4eb5f"
+  },
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《舊唐書》維基文庫本，數字代本；所載為開元二十七年追諡。"
+ },
+ "lunyu_zhushu_01": {
+  "title": "論語注疏 (四庫全書本)/卷01",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E%E6%B3%A8%E7%96%8F_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B701",
+  "revid": "524861",
+  "fetched_at": "2026-12-02T14:51:48+08:00",
+  "chars": 7555,
+  "sha256": {
+   "txt": "66c3e823b03f00623d0325f6193957cef46cf13ae30a87fd683574de3d10bd3a",
+   "wiki.txt": "4f99f8a0c020b9b289007855c1f1f05c3a2282bbb34afd87626439f36cdcb079"
+  },
+  "usable_for_quotes": true,
+  "evidence_tier": "C",
+  "edition_note": "《論語注疏（四庫全書本）》維基文庫本，數字代本，含何晏集解與邢昺疏。"
+ },
+ "lunyu_zhushu_01_c": {
+  "title": "論語註疏/序",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E%E8%A8%BB%E7%96%8F/%E5%BA%8F",
+  "revid": "2099892",
+  "fetched_at": "2026-12-02T14:51:48+08:00",
+  "chars": 5931,
+  "sha256": {
+   "txt": "e0411944a6d62e972ce342e98329a632d9e9952e72f4d1cefd8ff9fdfa6712b0",
+   "wiki.txt": "dba5e18ce9c7abeff17243c34b597ef71dd14bc82307fc2baea141cae94194a9"
+  },
+  "usable_for_quotes": true,
+  "evidence_tier": "C",
+  "edition_note": "《論語注疏（四庫全書本）》維基文庫本，數字代本，含何晏集解與邢昺疏。"
+ },
+ "chunqiu_ai": {
+  "title": "春秋經/哀公",
+  "url": "https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E7%B6%93/%E5%93%80%E5%85%AC",
+  "revid": "2620452",
+  "fetched_at": "2026-12-02T14:51:48+08:00",
+  "chars": 1402,
+  "sha256": {
+   "txt": "a05ea725178825a9970d714e0a82d2c28359705754ac20d025282a276b213812",
+   "wiki.txt": "a05ea725178825a9970d714e0a82d2c28359705754ac20d025282a276b213812"
+  },
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《春秋經》維基文庫本，數字代本。"
+ },
+ "lunyu_01": {
+  "title": "論語/學而第一",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E5%AD%B8%E8%80%8C%E7%AC%AC%E4%B8%80",
+  "revid": null,
+  "fetched_at": "2026-11-28T06:57:53+08:00",
+  "chars": 779,
+  "sha256": {
+   "txt": "1a40f3aa69f990b80a57947af348bc6a1c660f8591294b2009ace6bc97b9cfdc"
+  },
+  "copied_from": "workspace/ruxue/sources/lunyu_01.txt",
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《論語》維基文庫本（分章標號如「一之二」），數字代本；字形照錄（爲／説／衆等不歸一）。"
+ },
+ "lunyu_02": {
+  "title": "論語/爲政第二",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E7%88%B2%E6%94%BF%E7%AC%AC%E4%BA%8C",
+  "revid": null,
+  "fetched_at": "2026-11-28T06:57:54+08:00",
+  "chars": 1377,
+  "sha256": {
+   "txt": "7f81f5b9b43a31c7d823ea2f46de2e6b115b135857649a071f0e5db8e8f59d76"
+  },
+  "copied_from": "workspace/ruxue/sources/lunyu_02.txt",
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《論語》維基文庫本（分章標號如「一之二」），數字代本；字形照錄（爲／説／衆等不歸一）。"
+ },
+ "lunyu_03": {
+  "title": "論語/八佾第三",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E5%85%AB%E4%BD%BE%E7%AC%AC%E4%B8%89",
+  "revid": null,
+  "fetched_at": "2026-11-28T06:57:55+08:00",
+  "chars": 1433,
+  "sha256": {
+   "txt": "0bf6dedfdc3f17bc832dd9fa0e4f952bea8528877db7b7553b142f74868e93c3"
+  },
+  "copied_from": "workspace/ruxue/sources/lunyu_03.txt",
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《論語》維基文庫本（分章標號如「一之二」），數字代本；字形照錄（爲／説／衆等不歸一）。"
+ },
+ "lunyu_04": {
+  "title": "論語/里仁第四",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E9%87%8C%E4%BB%81%E7%AC%AC%E5%9B%9B",
+  "revid": null,
+  "fetched_at": "2026-11-28T06:57:56+08:00",
+  "chars": 1190,
+  "sha256": {
+   "txt": "ef8548487bc2f1f75b0d5479a62776d695d069f8ffecd251eb537d610825a18b"
+  },
+  "copied_from": "workspace/ruxue/sources/lunyu_04.txt",
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《論語》維基文庫本（分章標號如「一之二」），數字代本；字形照錄（爲／説／衆等不歸一）。"
+ },
+ "lunyu_05": {
+  "title": "論語/公冶長第五",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E5%85%AC%E5%86%B6%E9%95%B7%E7%AC%AC%E4%BA%94",
+  "revid": null,
+  "fetched_at": "2026-11-28T06:57:57+08:00",
+  "chars": 1633,
+  "sha256": {
+   "txt": "3bbc632608c8cc99e368d9294c14a99deaf733ad973f04d6996c7df4aa7bbe4c"
+  },
+  "copied_from": "workspace/ruxue/sources/lunyu_05.txt",
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《論語》維基文庫本（分章標號如「一之二」），數字代本；字形照錄（爲／説／衆等不歸一）。"
+ },
+ "lunyu_06": {
+  "title": "論語/雍也第六",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E9%9B%8D%E4%B9%9F%E7%AC%AC%E5%85%AD",
+  "revid": null,
+  "fetched_at": "2026-11-28T06:57:57+08:00",
+  "chars": 1546,
+  "sha256": {
+   "txt": "2f46a45126eeea95650bb3dfdeea469c58f7613cd65de6e00ad0212dd58ce1cb"
+  },
+  "copied_from": "workspace/ruxue/sources/lunyu_06.txt",
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《論語》維基文庫本（分章標號如「一之二」），數字代本；字形照錄（爲／説／衆等不歸一）。"
+ },
+ "lunyu_07": {
+  "title": "論語/述而第七",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E8%BF%B0%E8%80%8C%E7%AC%AC%E4%B8%83",
+  "revid": null,
+  "fetched_at": "2026-11-28T06:57:58+08:00",
+  "chars": 1464,
+  "sha256": {
+   "txt": "2855022b200462cea7ce782e37774c9a5d630deed3577ab1a6c93a2fc6918abf"
+  },
+  "copied_from": "workspace/ruxue/sources/lunyu_07.txt",
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《論語》維基文庫本（分章標號如「一之二」），數字代本；字形照錄（爲／説／衆等不歸一）。"
+ },
+ "lunyu_08": {
+  "title": "論語/泰伯第八",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E6%B3%B0%E4%BC%AF%E7%AC%AC%E5%85%AB",
+  "revid": null,
+  "fetched_at": "2026-11-28T06:57:59+08:00",
+  "chars": 969,
+  "sha256": {
+   "txt": "1f1760efdd5812881cd3c54e21b486935e0aa4d8b9cc988783160dab742d9054"
+  },
+  "copied_from": "workspace/ruxue/sources/lunyu_08.txt",
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《論語》維基文庫本（分章標號如「一之二」），數字代本；字形照錄（爲／説／衆等不歸一）。"
+ },
+ "lunyu_09": {
+  "title": "論語/子罕第九",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E5%AD%90%E7%BD%95%E7%AC%AC%E4%B9%9D",
+  "revid": null,
+  "fetched_at": "2026-11-28T06:58:00+08:00",
+  "chars": 1294,
+  "sha256": {
+   "txt": "033c61e3ad986fc704c91fd5fed9aff811cae1d9c91db40ffc52e966bd668689"
+  },
+  "copied_from": "workspace/ruxue/sources/lunyu_09.txt",
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《論語》維基文庫本（分章標號如「一之二」），數字代本；字形照錄（爲／説／衆等不歸一）。"
+ },
+ "lunyu_10": {
+  "title": "論語/鄉黨第十",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E9%84%89%E9%BB%A8%E7%AC%AC%E5%8D%81",
+  "revid": null,
+  "fetched_at": "2026-11-28T06:58:01+08:00",
+  "chars": 969,
+  "sha256": {
+   "txt": "50b400e8ac6d053df10bd4f49881741f1b2d6cd8530d1a5d78d2fcf15f01c9e2"
+  },
+  "copied_from": "workspace/ruxue/sources/lunyu_10.txt",
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《論語》維基文庫本（分章標號如「一之二」），數字代本；字形照錄（爲／説／衆等不歸一）。"
+ },
+ "lunyu_11": {
+  "title": "論語/先進第十一",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E5%85%88%E9%80%B2%E7%AC%AC%E5%8D%81%E4%B8%80",
+  "revid": null,
+  "fetched_at": "2026-11-28T06:58:02+08:00",
+  "chars": 1703,
+  "sha256": {
+   "txt": "9c6b626952a62b6a8c942827aaca0396c952c4a398f9f49570d4c1d296582863"
+  },
+  "copied_from": "workspace/ruxue/sources/lunyu_11.txt",
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《論語》維基文庫本（分章標號如「一之二」），數字代本；字形照錄（爲／説／衆等不歸一）。"
+ },
+ "lunyu_12": {
+  "title": "論語/顏淵第十二",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E9%A1%8F%E6%B7%B5%E7%AC%AC%E5%8D%81%E4%BA%8C",
+  "revid": null,
+  "fetched_at": "2026-11-28T06:58:03+08:00",
+  "chars": 1595,
+  "sha256": {
+   "txt": "0fc5829c56b5393c64e238f26cf24c60dcda828f2204acdee4e565fad8b373b9"
+  },
+  "copied_from": "workspace/ruxue/sources/lunyu_12.txt",
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《論語》維基文庫本（分章標號如「一之二」），數字代本；字形照錄（爲／説／衆等不歸一）。"
+ },
+ "lunyu_13": {
+  "title": "論語/子路第十三",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E5%AD%90%E8%B7%AF%E7%AC%AC%E5%8D%81%E4%B8%89",
+  "revid": null,
+  "fetched_at": "2026-11-28T06:58:04+08:00",
+  "chars": 1694,
+  "sha256": {
+   "txt": "9cdc2cca696f2ab6338812ce617862bcf680da81e76b5f6135afc0c871a32740"
+  },
+  "copied_from": "workspace/ruxue/sources/lunyu_13.txt",
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《論語》維基文庫本（分章標號如「一之二」），數字代本；字形照錄（爲／説／衆等不歸一）。"
+ },
+ "lunyu_14": {
+  "title": "論語/憲問第十四",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E6%86%B2%E5%95%8F%E7%AC%AC%E5%8D%81%E5%9B%9B",
+  "revid": null,
+  "fetched_at": "2026-11-28T06:58:05+08:00",
+  "chars": 2221,
+  "sha256": {
+   "txt": "a9afd410867646679614a9e17cd099e0627b62a4ef6b065ec02a613dc7e9a825"
+  },
+  "copied_from": "workspace/ruxue/sources/lunyu_14.txt",
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《論語》維基文庫本（分章標號如「一之二」），數字代本；字形照錄（爲／説／衆等不歸一）。"
+ },
+ "lunyu_15": {
+  "title": "論語/衞靈公第十五",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E8%A1%9E%E9%9D%88%E5%85%AC%E7%AC%AC%E5%8D%81%E4%BA%94",
+  "revid": null,
+  "fetched_at": "2026-11-28T06:58:06+08:00",
+  "chars": 1793,
+  "sha256": {
+   "txt": "27a60583411511a0f43b479dbf4cc171dd6dfe8af60a469ec152e28aa959266b"
+  },
+  "copied_from": "workspace/ruxue/sources/lunyu_15.txt",
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《論語》維基文庫本（分章標號如「一之二」），數字代本；字形照錄（爲／説／衆等不歸一）。"
+ },
+ "lunyu_16": {
+  "title": "論語/季氏第十六",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E5%AD%A3%E6%B0%8F%E7%AC%AC%E5%8D%81%E5%85%AD",
+  "revid": null,
+  "fetched_at": "2026-11-28T06:58:06+08:00",
+  "chars": 1266,
+  "sha256": {
+   "txt": "67ac2e9743ad2d02ee9c8ecf64ed54ace63aeb41c82265e97e6757c12cfdfa95"
+  },
+  "copied_from": "workspace/ruxue/sources/lunyu_16.txt",
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《論語》維基文庫本（分章標號如「一之二」），數字代本；字形照錄（爲／説／衆等不歸一）。"
+ },
+ "lunyu_17": {
+  "title": "論語/陽貨第十七",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E9%99%BD%E8%B2%A8%E7%AC%AC%E5%8D%81%E4%B8%83",
+  "revid": null,
+  "fetched_at": "2026-11-28T06:58:07+08:00",
+  "chars": 1577,
+  "sha256": {
+   "txt": "d745ae8e354c03f3c9d0b1db7a5d37f3bbf286dff17ff453ee6987b98994f38d"
+  },
+  "copied_from": "workspace/ruxue/sources/lunyu_17.txt",
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《論語》維基文庫本（分章標號如「一之二」），數字代本；字形照錄（爲／説／衆等不歸一）。"
+ },
+ "lunyu_18": {
+  "title": "論語/微子第十八",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E5%BE%AE%E5%AD%90%E7%AC%AC%E5%8D%81%E5%85%AB",
+  "revid": null,
+  "fetched_at": "2026-11-28T06:58:08+08:00",
+  "chars": 910,
+  "sha256": {
+   "txt": "bd054188525e34753f6a0d87c4cdfa3baebe71f04bf97545f781fbfa026007eb"
+  },
+  "copied_from": "workspace/ruxue/sources/lunyu_18.txt",
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《論語》維基文庫本（分章標號如「一之二」），數字代本；字形照錄（爲／説／衆等不歸一）。"
+ },
+ "lunyu_19": {
+  "title": "論語/子張第十九",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E5%AD%90%E5%BC%B5%E7%AC%AC%E5%8D%81%E4%B9%9D",
+  "revid": null,
+  "fetched_at": "2026-11-28T07:02:25+08:00",
+  "chars": 1288,
+  "sha256": {
+   "txt": "baac71851fcc403188ed4bacaa9dcfbb6dcf7d9864a2d9850338d811ff34d9ca"
+  },
+  "copied_from": "workspace/ruxue/sources/lunyu_19.txt",
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《論語》維基文庫本（分章標號如「一之二」），數字代本；字形照錄（爲／説／衆等不歸一）。"
+ },
+ "lunyu_20": {
+  "title": "論語/堯曰第二十",
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E5%A0%AF%E6%9B%B0%E7%AC%AC%E4%BA%8C%E5%8D%81",
+  "revid": null,
+  "fetched_at": "2026-11-28T07:02:25+08:00",
+  "chars": 749,
+  "sha256": {
+   "txt": "065299da1dd8fb32067b40aca3497929fc39e761cb58fbb79e1be68a52396aa0"
+  },
+  "copied_from": "workspace/ruxue/sources/lunyu_20.txt",
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《論語》維基文庫本（分章標號如「一之二」），數字代本；字形照錄（爲／説／衆等不歸一）。"
+ },
+ "mengzi_lianghuiwang_shang": {
+  "title": "孟子/梁惠王上",
+  "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E6%A2%81%E6%83%A0%E7%8E%8B%E4%B8%8A",
+  "revid": null,
+  "fetched_at": "2026-11-28T07:02:25+08:00",
+  "chars": 3430,
+  "sha256": {
+   "txt": "ae62e3582e867545bce5f6203751aa3b14f50ea64cf5215a73d33dd34254d8db"
+  },
+  "copied_from": "workspace/ruxue/sources/mengzi_lianghuiwang_shang.txt",
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《孟子》維基文庫本，數字代本。"
+ },
+ "mengzi_gongsunchou_shang": {
+  "title": "孟子/公孫丑上",
+  "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E5%85%AC%E5%AD%AB%E4%B8%91%E4%B8%8A",
+  "revid": null,
+  "fetched_at": "2026-11-28T07:02:25+08:00",
+  "chars": 3583,
+  "sha256": {
+   "txt": "4f24ef106ec15cdd53a0c32e07c7d4334d4d88b533a2855e087fd622d9188cb2"
+  },
+  "copied_from": "workspace/ruxue/sources/mengzi_gongsunchou_shang.txt",
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《孟子》維基文庫本，數字代本。"
+ },
+ "mengzi_tengwengong_shang": {
+  "title": "孟子/滕文公上",
+  "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E6%BB%95%E6%96%87%E5%85%AC%E4%B8%8A",
+  "revid": null,
+  "fetched_at": "2026-11-28T07:02:25+08:00",
+  "chars": 3311,
+  "sha256": {
+   "txt": "41a0d3d92e11e8ee83b64c1bc268d8917ecc3c14eaa5e778fb17f79ee57be0b9"
+  },
+  "copied_from": "workspace/ruxue/sources/mengzi_tengwengong_shang.txt",
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《孟子》維基文庫本，數字代本。"
+ },
+ "mengzi_lilou_shang": {
+  "title": "孟子/離婁上",
+  "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E9%9B%A2%E5%A9%81%E4%B8%8A",
+  "revid": null,
+  "fetched_at": "2026-11-28T07:02:25+08:00",
+  "chars": 3788,
+  "sha256": {
+   "txt": "e13b5f2b71a049de8158289e7dcdffb5204230aa288d91d26a66782ab567f6b7"
+  },
+  "copied_from": "workspace/ruxue/sources/mengzi_lilou_shang.txt",
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《孟子》維基文庫本，數字代本。"
+ },
+ "mengzi_wanchang_shang": {
+  "title": "孟子/萬章上",
+  "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E8%90%AC%E7%AB%A0%E4%B8%8A",
+  "revid": null,
+  "fetched_at": "2026-11-28T07:02:25+08:00",
+  "chars": 3554,
+  "sha256": {
+   "txt": "e65d8d5ac66122d91b3f60cc50fab867ccb6cc840133d877b1f35f30cecf710b"
+  },
+  "copied_from": "workspace/ruxue/sources/mengzi_wanchang_shang.txt",
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《孟子》維基文庫本，數字代本。"
+ },
+ "mengzi_gaozi_shang": {
+  "title": "孟子/告子上",
+  "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E5%91%8A%E5%AD%90%E4%B8%8A",
+  "revid": null,
+  "fetched_at": "2026-11-28T07:02:25+08:00",
+  "chars": 3636,
+  "sha256": {
+   "txt": "52b8c286eb08d4cc30e245ecce68628a461cffaa9c90dcbfc28261106feb047a"
+  },
+  "copied_from": "workspace/ruxue/sources/mengzi_gaozi_shang.txt",
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《孟子》維基文庫本，數字代本。"
+ },
+ "mengzi_jinxin_shang": {
+  "title": "孟子/盡心上",
+  "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E7%9B%A1%E5%BF%83%E4%B8%8A",
+  "revid": null,
+  "fetched_at": "2026-11-28T07:02:25+08:00",
+  "chars": 3640,
+  "sha256": {
+   "txt": "58a847e7b94470b946375a8b04652e88084f01fbcebc7118f99b7a232adcfa88"
+  },
+  "copied_from": "workspace/ruxue/sources/mengzi_jinxin_shang.txt",
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《孟子》維基文庫本，數字代本。"
+ },
+ "mengzi_jinxin_xia": {
+  "title": "孟子/盡心下",
+  "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E7%9B%A1%E5%BF%83%E4%B8%8B",
+  "revid": null,
+  "fetched_at": "2026-11-28T07:02:25+08:00",
+  "chars": 3408,
+  "sha256": {
+   "txt": "0ed7b2a314a0827a625c06bc6d6c9ae00a92a0ea5ebe7f488dbadb3a4afa0aa1"
+  },
+  "copied_from": "workspace/ruxue/sources/mengzi_jinxin_xia.txt",
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《孟子》維基文庫本，數字代本。"
+ },
+ "xunzi_quanxue": {
+  "title": "荀子/勸學篇",
+  "url": "https://zh.wikisource.org/wiki/%E8%8D%80%E5%AD%90/%E5%8B%B8%E5%AD%B8%E7%AF%87",
+  "revid": null,
+  "fetched_at": "2026-11-28T07:02:29+08:00",
+  "chars": 3869,
+  "sha256": {
+   "txt": "9ac2aff9f5530a926d04be7feab803453040eff7650b48eef4f986c3886c0160"
+  },
+  "copied_from": "workspace/ruxue/sources/xunzi_quanxue.txt",
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《荀子》維基文庫本，數字代本。"
+ },
+ "xunzi_xinge": {
+  "title": "荀子/性惡篇",
+  "url": "https://zh.wikisource.org/wiki/%E8%8D%80%E5%AD%90/%E6%80%A7%E6%83%A1%E7%AF%87",
+  "revid": null,
+  "fetched_at": "2026-11-28T07:02:29+08:00",
+  "chars": 3642,
+  "sha256": {
+   "txt": "0d2637842199f8a19455cd5a7d474d29630fe7e3d9605df2017957139b399f96"
+  },
+  "copied_from": "workspace/ruxue/sources/xunzi_xinge.txt",
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《荀子》維基文庫本，數字代本。"
+ },
+ "xunzi_tianlun": {
+  "title": "荀子/天論篇",
+  "url": "https://zh.wikisource.org/wiki/%E8%8D%80%E5%AD%90/%E5%A4%A9%E8%AB%96%E7%AF%87",
+  "revid": null,
+  "fetched_at": "2026-11-28T07:02:29+08:00",
+  "chars": 2150,
+  "sha256": {
+   "txt": "60432da8b5a161350cdb43168bdaf228286849af4e37cd2522b6fc9db2e6222b"
+  },
+  "copied_from": "workspace/ruxue/sources/xunzi_tianlun.txt",
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《荀子》維基文庫本，數字代本。"
+ },
+ "xunzi_lilun": {
+  "title": "荀子/禮論篇",
+  "url": "https://zh.wikisource.org/wiki/%E8%8D%80%E5%AD%90/%E7%A6%AE%E8%AB%96%E7%AF%87",
+  "revid": null,
+  "fetched_at": "2026-11-28T07:02:29+08:00",
+  "chars": 4997,
+  "sha256": {
+   "txt": "a1be2939ac74d2e5ae5ac0ed09b56db02b5cca0e37e3951afba937ea32377ea4"
+  },
+  "copied_from": "workspace/ruxue/sources/xunzi_lilun.txt",
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《荀子》維基文庫本，數字代本。"
+ },
+ "xunzi_feishierzi": {
+  "title": "荀子/非十二子篇",
+  "url": "https://zh.wikisource.org/wiki/%E8%8D%80%E5%AD%90/%E9%9D%9E%E5%8D%81%E4%BA%8C%E5%AD%90%E7%AF%87",
+  "revid": null,
+  "fetched_at": "2026-11-28T07:02:29+08:00",
+  "chars": 1920,
+  "sha256": {
+   "txt": "de1855b582dc86c79d1567d4311ea6d83c88d83502b15f5d089b682f716a661c"
+  },
+  "copied_from": "workspace/ruxue/sources/xunzi_feishierzi.txt",
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《荀子》維基文庫本，數字代本。"
+ },
+ "xunzi_ruxiao": {
+  "title": "荀子/儒效篇",
+  "url": "https://zh.wikisource.org/wiki/%E8%8D%80%E5%AD%90/%E5%84%92%E6%95%88%E7%AF%87",
+  "revid": "367073",
+  "fetched_at": "2026-11-29T13:14:03+08:00",
+  "chars": 5011,
+  "sha256": {
+   "txt": "ff4a02ee86a3b3fad75beca039ff01f6774025ea8986531e715e02cbd19098df"
+  },
+  "copied_from": "workspace/ruxue/sources/xunzi_ruxiao.txt",
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《荀子》維基文庫本，數字代本。"
+ },
+ "liji_ruxing": {
+  "title": "禮記/儒行",
+  "url": "https://zh.wikisource.org/wiki/%E7%A6%AE%E8%A8%98/%E5%84%92%E8%A1%8C",
+  "revid": "11117453",
+  "fetched_at": "2026-11-29T13:14:03+08:00",
+  "chars": 1354,
+  "sha256": {
+   "txt": "e40f081b1c3b735d02b78ebe203adfffd09756ca78d9c04338a53e62b402ee2a"
+  },
+  "copied_from": "workspace/ruxue/sources/liji_ruxing.txt",
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《禮記》維基文庫本，數字代本。"
+ },
+ "shangshu_yaodian": {
+  "title": "尚書/堯典",
+  "url": "https://zh.wikisource.org/wiki/%E5%B0%9A%E6%9B%B8/%E5%A0%AF%E5%85%B8",
+  "revid": null,
+  "fetched_at": "2026-11-28T07:02:29+08:00",
+  "chars": 1636,
+  "sha256": {
+   "txt": "1e1ee97555e3da226cb4e88f5e5a9d55b5b7b9aeab9404900b8ef46bb054e887"
+  },
+  "copied_from": "workspace/ruxue/sources/shangshu_yaodian.txt",
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《尚書》維基文庫本，數字代本。"
+ },
+ "zuozhuan_zhao": {
+  "title": "春秋左氏傳/昭公",
+  "url": "https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3/%E6%98%AD%E5%85%AC",
+  "revid": null,
+  "fetched_at": "2026-11-28T07:03:09+08:00",
+  "chars": 61515,
+  "sha256": {
+   "txt": "875637730ab7ccd1fd2b95ba79fae0f7754b1c4c8d385de0bfea3786491e36b4"
+  },
+  "copied_from": "workspace/ruxue/sources/zuozhuan_zhao.txt",
+  "usable_for_quotes": true,
+  "evidence_tier": "B",
+  "edition_note": "《春秋左氏傳》維基文庫本，底本句讀作「．」；正文引用改用現代標點，字形照錄。"
+ }
+}

@@ -14,6 +14,18 @@ others:
     tab: gap
     label: 文献页 · 儒学与经学
   updated_at: '2026-11-30'
+- id: kongzi
+  group: 儒学与经学
+  family: ruxue
+  order_in_group: 3
+  title: 孔子：史料、觀念與後世形象
+  title_en: 'Confucius: Sources, Ideas, and the Making of a Sage'
+  title_sub: 五層史料 · 論語其書 · 生平證據 · 仁禮君子 · 弟子與六經 · 後世形象
+  doc: docs/宗派研究/孔子：史料、觀念與後世形象.md
+  back:
+    tab: gap
+    label: 文献页 · 儒学与经学
+  updated_at: '2026-12-02'
 - id: daojia-origins
   group: 道家与道教
   family: daojia
