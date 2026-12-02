@@ -1,0 +1,838 @@
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    
+
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<base href="/mu/">
+<title>上海博物馆</title>
+
+<link rel="icon" href="site/img/favicon.ico">
+<link href="site2/cdn/normalize/8.0.1/normalize.min.css" type="text/css" rel="stylesheet" />
+<link href="site2/cdn/hint.css/2.7.0/hint.min.css" type="text/css" rel="stylesheet" />
+
+<!-- museum-icon library -->
+<link rel="stylesheet" href="site2/iconfont/font_4234991_8ps0vjd9fxu/iconfont.css">
+<!-- museum-char-icon library -->
+<link rel="stylesheet" href="site2/iconfont/font_4243180_1u3k9y3kwal/iconfont.css">
+<!-- museum-timeline library -->
+<link rel="stylesheet" href="site2/iconfont/font_4874642_gi9lcx03si6/iconfont.css">
+
+<link rel="stylesheet" href="site2/css/public-font.css">
+<link rel="stylesheet" href="site2/css/public.css">
+<link rel="stylesheet" href="site2/css/old.css">
+
+<script src="site2/cdn/cash/8.1.5/cash.min.js" type="application/javascript"></script>
+    
+
+<link rel="stylesheet" href="site2/lib/luxbar.min.css">
+<link href="site2/cdn/tippy.js/6.3.7/tippy.min.css" type="text/css" rel="stylesheet" />
+<link href="site2/cdn/tippy.js/6.3.7/themes/light.min.css" type="text/css" rel="stylesheet" />
+<link href="site2/cdn/toastify-js/1.12.0/toastify.min.css" type="text/css" rel="stylesheet" />
+<link rel="stylesheet" href="site2/lib/swiper/swiper-bundle.min.css">
+<link rel="stylesheet" href="site2/lib/fancybox/fancybox.min.css">
+<link rel="stylesheet" href="site2/cdn/simplebar/6.3.2/simplebar.min.css">
+<link rel="stylesheet" href="site2/cdn/overlayscrollbars/2.11.4/styles/overlayscrollbars.min.css">
+<link rel="stylesheet" href="site2/lib/tagger/tagger.min.css">
+<link rel="stylesheet" href="site2/css/luxbar.css">
+<link rel="stylesheet" href="site2/css/headroom.css">
+<link rel="stylesheet" href="site2/css/tippy.css">
+<link rel="stylesheet" href="site2/css/fancybox.css">
+<link rel="stylesheet" href="site2/css/top.css">
+<link rel="stylesheet" href="site2/css/banner.css">
+<link rel="stylesheet" href="site2/css/bottom.css">
+<link rel="stylesheet" href="site2/lib/mailchimp/classic-061523.css">
+<link rel="stylesheet" href="site2/css/newsletter.css">
+
+<link rel="stylesheet" href="site2/cdn/spin.js/spin.css">
+<script src="site2/cdn/spin.js/spin.umd.js"></script>
+
+<script src="site2/cdn/gsap/3.13.0/gsap.min.js" type="application/javascript"></script>
+<script src="site2/cdn/gsap/3.13.0/ScrollToPlugin.min.js" type="application/javascript"></script>
+<script src="site2/cdn/gsap/3.13.0/MotionPathPlugin.min.js" type="application/javascript"></script>
+<script src="site2/cdn/gsap/3.13.0/ScrollTrigger.min.js" type="application/javascript"></script>
+
+<script src="site2/cdn/URI.js/1.19.11/URI.min.js" type="application/javascript"></script>
+<script src="site2/cdn/holder/2.9.8/holder.min.js" type="application/javascript"></script>
+<script src="site2/cdn/handlebars.js/4.7.8/handlebars.min.js" type="application/javascript"></script>
+<script src="site2/cdn/axios/1.11.0/axios.min.js"></script>
+<script src="site2/cdn/infinite-ajax-scroll/3.1.0/infinite-ajax-scroll.min.js"></script>
+<script src="site2/cdn/jquery.imagesloaded/5.0.0/imagesloaded.pkgd.min.js" type="application/javascript"></script>
+<script src="site2/cdn/masonry/4.2.2/masonry.pkgd.min.js" type="application/javascript"></script>
+
+<script src="site2/cdn/popper.js/2.11.8/umd/popper.min.js" type="application/javascript"></script>
+<script src="site2/cdn/tippy.js/6.3.7/tippy.umd.min.js" type="application/javascript"></script>
+<script src="site2/cdn/toastify-js/1.12.0/toastify.min.js" type="application/javascript"></script>
+
+<script src="site2/lib/swiper/swiper-bundle.min.js"></script>
+<script src="site2/lib/fancybox/fancybox.umd.min.js"></script>
+<script src="site2/lib/fancybox/zh_CN.umd.min.js"></script>
+<script src="site2/cdn/simplebar/6.3.2/simplebar.min.js"></script>
+<script src="site2/cdn/overlayscrollbars/2.11.4/browser/overlayscrollbars.browser.es6.min.js"></script>
+<script src="site2/cdn/headroom/0.12.0/headroom.min.js" type="application/javascript"></script>
+<script src="//res.wx.qq.com/open/js/jweixin-1.6.0.js"></script>
+<script src="site/lib/validatorjs/validator.min.js"></script>
+<script src="site2/lib/svg-inject.min.js"></script>
+<script src="site2/lib/tagger/tagger.min.js"></script>
+<script src="site2/js/uri.js"></script>
+<script src="site2/js/handlebars.js"></script>
+<script src="site2/js/ajax.js"></script>
+<script src="site2/js/wechat.js"></script>
+<script src="site2/js/utils.js"></script>
+    
+
+<meta name="client-type" content="m">
+<style>
+    .site-panel-title {
+        font-size: 30px;
+    }
+
+    .site-button {
+        border-radius: 12px / 50%;
+        font-size: 14px;
+        letter-spacing: 1px;
+    }
+
+    .en .site-article p {
+        text-align: left;
+    }
+</style>
+    <style>
+        .site-article .title {
+            text-align: left;
+        }
+
+        .site-article .subtitle {
+            font-weight: 500;
+            text-align: left;
+        }
+
+        #wall1 {
+            --columns: 2;
+            --gutter-width: 10px;
+            margin: 20px 0;
+        }
+
+        #wall1 .pic {
+            width: 100%;
+        }
+
+        #wall1 .name {
+            line-height: 1.5;
+            text-align: justify;
+        }
+
+        .en #wall1 .name {
+            font-size: 14px;
+            text-align: left;
+        }
+
+        .resource {
+            --swiper-theme-color: var(--site-main-color);
+            --swiper-navigation-size: 30px;
+            --swiper-navigation-sides-offset: 5px;
+            position: relative;
+            padding: 0 0 0 20px;
+            margin: 20px -20px;
+        }
+
+        #swiper1 .swiper-slide {
+            flex-shrink: 1;
+            width: auto;
+        }
+
+        #swiper1 .pic {
+            width: auto;
+            height: 150px;
+        }
+
+        #swiper1 .name {
+            margin-top: 10px;
+            line-height: 1.5;
+            text-align: justify;
+        }
+
+        .en #swiper1 .name {
+            text-align: left;
+        }
+    </style>
+</head>
+<body class="ch">
+    
+
+
+    <div id="full-text-search-box" class="mobile" style="display: none;" data-selectable>
+        <div class="site-dialog-content">
+            <div class="columns">
+                <div class="left">
+                    <input type="text" name="full-text-search-text" placeholder="请输入搜索内容" autocomplete="off">
+                </div>
+                <div class="button" onclick="fullTextSearchOnClick();">确定</div>
+            </div>
+        </div>
+    </div>
+    <div class="luxbar luxbar-static">
+        <input type="checkbox" id="luxbar-checkbox" class="luxbar-checkbox">
+        <div class="luxbar-menu luxbar-menu-light">
+            <ul class="luxbar-navigation">
+                <li class="luxbar-header">
+                    <a class="luxbar-brand" href="frontend/pg/m/index" title="首页">
+                        <img src="site2/svg/logo.svg" class="logo" onload="SVGInject(this);">
+                    </a>
+                    <div style="display: flex; align-items: center; gap: 15px;">
+                        <!--
+                        <a href="frontend/pg/m/index?a11y=2" class="site-link" title="关怀版">关怀版</a>
+                        -->
+                        <a href="javascript:void(0);" onclick="adjustForMobileAria();aria.oldFixedStart();" class="site-link" title="关怀版">关怀版</a>
+                        <a id="language-button" href="javascript:void(0);" class="site-link">
+                            中文&nbsp;<span class="iconfont icon-caret-down" style="font-size: 0.8em;"></span>
+                        </a>
+                        <a href="javascript:void(0);" class="site-link" data-fancybox="full-text-search-box" data-src="#full-text-search-box" title="搜索">
+                            <span class="iconfont icon-magnifying-glass"></span>
+                        </a>
+                        <label for="luxbar-checkbox" class="luxbar-hamburger luxbar-hamburger-spin" onclick="$('body').toggleClass('luxbar-hide-scrollbar');">
+                            <span></span>
+                        </label>
+                    </div>
+                </li>
+                <li class="luxbar-item dropdown">
+                    <a href="javascript:void(0);" title="到访" onclick="javascript:luxbarMenuClick(this);">到访</a>
+                    <ul>
+                        <li class="luxbar-item">
+                            <a href="frontend/pg/m/service/visit-east" title="东馆">东馆</a>
+                        </li>
+                        <li class="luxbar-item">
+                            <a href="frontend/pg/m/service/visit-west" title="人民广场馆">人民广场馆</a>
+                        </li>
+                    </ul>
+                    <a class="site-link arrow" onclick="javascript:luxbarMenuClick(this);">
+                        <span class="iconfont icon-angle-down"></span>
+                    </a>
+                </li>
+                <li class="luxbar-item dropdown">
+                    <a href="javascript:void(0);" onclick="javascript:luxbarMenuClick(this);">参观与活动</a>
+                    <ul>
+                        <li class="luxbar-item">
+                            <a href="frontend/pg/m/display/gallery-east">
+                                常设展览
+                                <span class="iconfont icon-pipe"></span>
+                                东馆
+                            </a>
+                        </li>
+                        <li class="luxbar-item">
+                            <a href="frontend/pg/m/display/gallery-west">
+                                常设展览
+                                <span class="iconfont icon-pipe"></span>
+                                人民广场馆
+                            </a>
+                        </li>
+                        <li class="luxbar-item">
+                            <a href="frontend/pg/m/interact/interact">
+                                互动体验
+                                <span class="iconfont icon-pipe"></span>
+                                东馆
+                            </a>
+                        </li>
+                        <li class="luxbar-item">
+                            <a href="frontend/pg/m/display/offline-exhibit">特别展览</a>
+                        </li>
+                        <li class="luxbar-item">
+                            <a href="frontend/pg/m/infomation/activity-code">教育活动</a>
+                        </li>
+                        <li class="luxbar-item">
+                            <a href="frontend/pg/m/service/guide">人工讲解</a>
+                        </li>
+                        <li class="luxbar-item">
+                            <a href="frontend/pg/m/infomation/team-reservation">团队预约</a>
+                        </li>
+                    </ul>
+                    <a class="site-link arrow" onclick="javascript:luxbarMenuClick(this);">
+                        <span class="iconfont icon-angle-down"></span>
+                    </a>
+                </li>
+                <li class="luxbar-item dropdown">
+                    <a href="javascript:void(0);" title="信息" onclick="javascript:luxbarMenuClick(this);">信息</a>
+                    <ul>
+                        <li class="luxbar-item">
+                            <a href="frontend/pg/m/infomation/news?type=all" title="新闻与公告">新闻与公告</a>
+                        </li>
+                        <li class="luxbar-item">
+                            <a href="frontend/pg/m/infomation/about" title="信息公开">信息公开</a>
+                        </li>
+                        <li class="luxbar-item">
+                            <a href="frontend/pg/m/infomation/privacy" title="隐私条款">隐私条款</a>
+                        </li>
+                        <li class="luxbar-item">
+                            <a href="frontend/pg/m/infomation/download-claim" title="版权声明">版权声明</a>
+                        </li>
+                    </ul>
+                    <a class="site-link arrow" onclick="javascript:luxbarMenuClick(this);">
+                        <span class="iconfont icon-angle-down"></span>
+                    </a>
+                </li>
+                <li class="luxbar-item dropdown">
+                    <a href="javascript:void(0);" onclick="javascript:luxbarMenuClick(this);">典藏</a>
+                    <ul>
+                        <li class="luxbar-item">
+                            <a href="frontend/pg/m/lib/index">数字文物库</a>
+                        </li>
+                        <li class="luxbar-item">
+                            <a href="frontend/pg/m/collection/antique">典藏精选</a>
+                        </li>
+                        <li class="luxbar-item">
+                            <a href="frontend/pg/m/infomation/three-object">三维藏品</a>
+                        </li>
+                        <li class="luxbar-item">
+                            <a href="frontend/pg/m/infomation/ar">AR藏品</a>
+                        </li>
+                    </ul>
+                    <a class="site-link arrow" onclick="javascript:luxbarMenuClick(this);">
+                        <span class="iconfont icon-angle-down"></span>
+                    </a>
+                </li>
+                <li class="luxbar-item dropdown">
+                    <a href="javascript:void(0);" onclick="javascript:luxbarMenuClick(this);">专题</a>
+                    <ul>
+                        <li class="luxbar-item">
+                            <a href="frontend/pg/m/display/online-exhibit">网展</a>
+                        </li>
+                        <li class="luxbar-item">
+                            <a href="frontend/pg/m/infomation/museum-video?type=exhibition">视频</a>
+                        </li>
+                        <li class="luxbar-item">
+                            <a href="frontend/pg/m/infomation/three-dimensions?type=special">全景展厅</a>
+                        </li>
+                        <li class="luxbar-item">
+                            <a href="frontend/pg/m/infomation/classic-object">经典回眸</a>
+                        </li>
+                    </ul>
+                    <a class="site-link arrow" onclick="javascript:luxbarMenuClick(this);">
+                        <span class="iconfont icon-angle-down"></span>
+                    </a>
+                </li>
+                <li class="luxbar-item dropdown">
+                    <a href="javascript:void(0);" onclick="javascript:luxbarMenuClick(this);">数创</a>
+                    <ul>
+                        <li class="luxbar-item">
+                            <a href="frontend/pg/m/infomation/poster">海报</a>
+                        </li>
+                        <li class="luxbar-item">
+                            <a href="frontend/pg/m/infomation/desktop">桌面</a>
+                        </li>
+                        <li class="luxbar-item">
+                            <a href="frontend/pg/m/infomation/manual">手册</a>
+                        </li>
+                    </ul>
+                    <a class="site-link arrow" onclick="javascript:luxbarMenuClick(this);">
+                        <span class="iconfont icon-angle-down"></span>
+                    </a>
+                </li>
+                <li class="luxbar-item dropdown">
+                    <a href="javascript:void(0);" onclick="javascript:luxbarMenuClick(this);">研究</a>
+                    <ul>
+                        <li class="luxbar-item">
+                            <a href="frontend/pg/m/research/museum-research?researchTypeCode=JOURNAL">馆刊</a>
+                        </li>
+                        <li class="luxbar-item">
+                            <a href="frontend/pg/m/research/museum-research?researchTypeCode=WENBO">上海文博</a>
+                        </li>
+                        <li class="luxbar-item">
+                            <a href="frontend/pg/m/research/museum-research?researchTypeCode=CATALOG">图录</a>
+                        </li>
+                    </ul>
+                    <a class="site-link arrow" onclick="javascript:luxbarMenuClick(this);">
+                        <span class="iconfont icon-angle-down"></span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="luxbar-backdrop"></div>
+
+
+<script>
+    new Headroom(document.querySelector('.luxbar'), {}).init();
+
+    const luxbarMenuClick = function(target) {
+        const parent = $(target).parent();
+        const arrow = parent.find('.arrow');
+        arrow.toggleClass('arrow-down');
+        arrow.siblings('ul').toggleClass('expanded');
+    };
+
+    Fancybox.bind('[data-fancybox="full-text-search-box"]', {
+        mainClass: 'site-dialog-container-transparent',
+        compact: false,
+        closeButton: false,
+        l10n: Fancybox.l10n.zh_CN,
+        on: {
+            reveal: function() {
+                document.querySelector('#full-text-search-box input[name="full-text-search-text"]').value = '';
+            }
+        }
+    });
+    const fullTextSearchOnClick = function() {
+        const value = document.querySelector('#full-text-search-box input[name="full-text-search-text"]').value;
+        location.href = 'frontend/pg/m/infomation/full-text-search?searchText=' + value;
+    };
+    const fullTextSearchOnClickEn = function() {
+        const value = document.querySelector('#full-text-search-box input[name="full-text-search-text"]').value;
+        location.href = 'frontend/pg/m/en/infomation/full-text-search?searchText=' + value;
+    };
+
+    tippy('#language-button', {
+        theme: 'm-lang',
+        appendTo: document.body,
+        content: '<ul class="site-list"><li><a href="frontend/pg/m/index" class="site-link">中文</a></li><li><a href="frontend/pg/m/en/index" class="site-link">English</a></li></ul>',
+        allowHTML: true,
+        interactive: true,
+        trigger: 'click',
+        offset: [0, 30]
+    });
+</script>
+    <img src="upload/202207/48e2600f-8f25-4d64-9a1a-bb16af337b7f.jpg" style="display: block; width: 100%;">
+    <div class="site-article site-m-article">
+        <div class="title">
+            宅兹中国：河南夏商周三代文明展
+        </div>
+        <p>
+            <span style="font-weight: 600;">展期：</span>2022-07-30 - 2022-11-10
+            <br><span style="font-weight: 600;">展览地点：</span>上海博物馆人民广场馆第一展览厅
+            
+            
+            
+            
+            
+        </p>
+        
+            <div class="subtitle">简介</div>
+            <p style="text-indent: 2em;">河南省位于中国的中部平原，古代视其为&ldquo;天下之中&rdquo;。这里是中华文明最重要的发祥地之一，夏商周三代的都城皆建立于此。西周青铜器何尊的铭文讲到周成王营建成周（今洛阳），并提及&ldquo;宅兹中国&rdquo;。这是&ldquo;中国&rdquo;一词最早出现的记载，隐含着当时的天地意识和国家观念。引此作为今次展览的标题，意欲反映河南在三代文明持续演进中的突出地位，及其对于中华文明探源及阐述&ldquo;何以中国&rdquo;的重大意义。</p>
+        
+        
+            <div class="subtitle">热点详解</div>
+            <p style="text-indent: 2em;" align="left">上海博物馆与河南文博机构长期保持着友好合作关系。<span>2021</span>年春，河南省文物局田凯局长到访上海，在上海市领导的见证下我们双方启动了本次展览的筹划，再续豫沪情谊。此后虽屡受疫情等因素影响，经双方团队精诚合作，迎难而上终克成功。承蒙海内外声誉卓著的河南博物院全力支持，河南省文物考古研究院等二十家文博单位共同倾情演绎，中国社会科学院考古研究所慷慨襄助与指导，本展得以比较系统、深入地展现先秦中原文明的神采和特质，华夏文化早期&ldquo;多元一体&rdquo;格局的形成及趋势。<span></span></p>
+<p style="text-indent: 2em;" align="left">上海市文化和旅游局（上海市文物局）方世忠局长、褚晓波副局长高度重视&ldquo;何以中国&rdquo;文物考古大展系列，强调博物馆要助力解答中华文明起源、形成、发展的基本图景、内在机制以及各区域文明演进路径等重大问题。作为奋斗在改革开放前沿和国际文化大都市的上海博物馆人，理应担当历史使命，为推进文博考古事业高质量发展，深化中华文明研究，增强历史自觉、文化自信，贡献上海力量。</p>
+        
+        
+            <div class="subtitle">背景介绍</div>
+            <p style="text-indent: 2em;">河南是夏商周的核心区，又是中国现代考古学的起源地，我们选此作为&ldquo;何以中国&rdquo;系列的开篇，真诚期待与全国各地的同行加强交流，携手创作，谋十年之计，举协同之力，打造新时代新征程上这一彰显考古学&ldquo;中国气派&rdquo;的展览盛事，同时也熔铸&ldquo;大博物馆计划&rdquo;的风采与气质。</p>
+        
+        
+            <div class="subtitle">展品</div>
+            <div id="wall1" class="site-wall">
+                
+                    <div class="site-brick">
+                        <a href="frontend/pg/m/article/id/CI00010961" target="_blank" class="site-link">
+                            <img src="upload/202207/421b99ca-6c73-4897-aacb-e11f6d3ca2ff.jpg" class="pic">
+                        </a>
+                        <div class="name">
+                            网格纹鼎
+                        </div>
+                    </div>
+                
+                    <div class="site-brick">
+                        <a href="frontend/pg/m/article/id/CI00010963" target="_blank" class="site-link">
+                            <img src="upload/202207/08ca4d1f-cc3e-4353-b187-ca5b10a86082.jpg" class="pic">
+                        </a>
+                        <div class="name">
+                            镶嵌金银团花纹带流鼎
+                        </div>
+                    </div>
+                
+                    <div class="site-brick">
+                        <a href="frontend/pg/m/article/id/CI00010965" target="_blank" class="site-link">
+                            <img src="upload/202207/7b99070f-cf1a-4b90-9287-0ece6b49e8ff.jpg" class="pic">
+                        </a>
+                        <div class="name">
+                            猪首形陶器盖
+                        </div>
+                    </div>
+                
+                    <div class="site-brick">
+                        <a href="frontend/pg/m/article/id/CI00010967" target="_blank" class="site-link">
+                            <img src="upload/202207/c4671ade-d271-481b-9422-409e0fc4f978.jpg" class="pic">
+                        </a>
+                        <div class="name">
+                            镶嵌绿松石兽面纹牌饰
+                        </div>
+                    </div>
+                
+                    <div class="site-brick">
+                        <a href="frontend/pg/m/article/id/CI00010969" target="_blank" class="site-link">
+                            <img src="upload/202207/9ec66147-c846-4b5c-98dc-c82315fc86ed.jpg" class="pic">
+                        </a>
+                        <div class="name">
+                            兽面纹方鼎
+                        </div>
+                    </div>
+                
+                    <div class="site-brick">
+                        <a href="frontend/pg/m/article/id/CI00010971" target="_blank" class="site-link">
+                            <img src="upload/202207/c2135dcd-87d3-4d04-ae1c-dbfa3a8d1cff.jpg" class="pic">
+                        </a>
+                        <div class="name">
+                            青釉瓷尊
+                        </div>
+                    </div>
+                
+                    <div class="site-brick">
+                        <a href="frontend/pg/m/article/id/CI00010973" target="_blank" class="site-link">
+                            <img src="upload/202207/3ca3bdf5-2896-4a64-aab9-63bb4263f33a.jpg" class="pic">
+                        </a>
+                        <div class="name">
+                            兽面纹建筑构件
+                        </div>
+                    </div>
+                
+                    <div class="site-brick">
+                        <a href="frontend/pg/m/article/id/CI00010975" target="_blank" class="site-link">
+                            <img src="upload/202207/13917f36-ae51-4239-8a95-4e963e4e654a.jpg" class="pic">
+                        </a>
+                        <div class="name">
+                            刻辞卜甲
+                        </div>
+                    </div>
+                
+                    <div class="site-brick">
+                        <a href="frontend/pg/m/article/id/CI00010977" target="_blank" class="site-link">
+                            <img src="upload/202207/5228e27b-e25f-47b1-a508-527356f9a096.jpg" class="pic">
+                        </a>
+                        <div class="name">
+                            司母辛觥
+                        </div>
+                    </div>
+                
+                    <div class="site-brick">
+                        <a href="frontend/pg/m/article/id/CI00010979" target="_blank" class="site-link">
+                            <img src="upload/202207/31fe8ca5-8cdc-4950-9fca-d57bb2cbd14c.jpg" class="pic">
+                        </a>
+                        <div class="name">
+                            妇好鸮尊
+                        </div>
+                    </div>
+                
+                    <div class="site-brick">
+                        <a href="frontend/pg/m/article/id/CI00010981" target="_blank" class="site-link">
+                            <img src="upload/202207/10de1375-e331-4978-8f26-cee61a616a0c.jpg" class="pic">
+                        </a>
+                        <div class="name">
+                            司母辛方鼎
+                        </div>
+                    </div>
+                
+                    <div class="site-brick">
+                        <a href="frontend/pg/m/article/id/CI00010983" target="_blank" class="site-link">
+                            <img src="upload/202207/d069bfb9-891d-470b-b126-10cf5572c148.jpg" class="pic">
+                        </a>
+                        <div class="name">
+                            亚长方斝
+                        </div>
+                    </div>
+                
+                    <div class="site-brick">
+                        <a href="frontend/pg/m/article/id/CI00010985" target="_blank" class="site-link">
+                            <img src="upload/202207/c59b1b8f-7d74-4892-b508-eb9053ca0fd4.jpg" class="pic">
+                        </a>
+                        <div class="name">
+                            亚址鼎
+                        </div>
+                    </div>
+                
+                    <div class="site-brick">
+                        <a href="frontend/pg/m/article/id/CI00010987" target="_blank" class="site-link">
+                            <img src="upload/202207/782684d3-580a-453c-82af-7029e355a98d.jpg" class="pic">
+                        </a>
+                        <div class="name">
+                            白陶象尊
+                        </div>
+                    </div>
+                
+                    <div class="site-brick">
+                        <a href="frontend/pg/m/article/id/CI00010990" target="_blank" class="site-link">
+                            <img src="upload/202207/05e9e8b2-07bd-4d1f-8a9a-d914e96b5eda.jpg" class="pic">
+                        </a>
+                        <div class="name">
+                            鸟形玉铲
+                        </div>
+                    </div>
+                
+                    <div class="site-brick">
+                        <a href="frontend/pg/m/article/id/CI00010992" target="_blank" class="site-link">
+                            <img src="upload/202207/9b739fd4-4f69-4b2d-b300-1e759e9f8199.jpg" class="pic">
+                        </a>
+                        <div class="name">
+                            跽坐人形玉佩
+                        </div>
+                    </div>
+                
+                    <div class="site-brick">
+                        <a href="frontend/pg/m/article/id/CI00010994" target="_blank" class="site-link">
+                            <img src="upload/202207/e2af88ce-af49-4c0d-aa8e-704e665e100d.jpg" class="pic">
+                        </a>
+                        <div class="name">
+                            凤首人身形玉佩
+                        </div>
+                    </div>
+                
+                    <div class="site-brick">
+                        <a href="frontend/pg/m/article/id/CI00010996" target="_blank" class="site-link">
+                            <img src="upload/202207/67809c51-ab71-4916-bf45-c329fcf8a0c9.jpg" class="pic">
+                        </a>
+                        <div class="name">
+                            齐侯盂
+                        </div>
+                    </div>
+                
+                    <div class="site-brick">
+                        <a href="frontend/pg/m/article/id/CI00010998" target="_blank" class="site-link">
+                            <img src="upload/202207/67637f19-fdc0-4801-bddc-3197c2da0b3e.jpg" class="pic">
+                        </a>
+                        <div class="name">
+                            龙凤纹玉戈
+                        </div>
+                    </div>
+                
+                    <div class="site-brick">
+                        <a href="frontend/pg/m/article/id/CI00011000" target="_blank" class="site-link">
+                            <img src="upload/202207/8ede67eb-b404-4827-8813-96462538a954.jpg" class="pic">
+                        </a>
+                        <div class="name">
+                            玉人
+                        </div>
+                    </div>
+                
+                    <div class="site-brick">
+                        <a href="frontend/pg/m/article/id/CI00011002" target="_blank" class="site-link">
+                            <img src="upload/202207/f3fc6183-b65f-4493-864b-aec92ebbe3b3.jpg" class="pic">
+                        </a>
+                        <div class="name">
+                            金腰带饰
+                        </div>
+                    </div>
+                
+                    <div class="site-brick">
+                        <a href="frontend/pg/m/article/id/CI00011004" target="_blank" class="site-link">
+                            <img src="upload/202207/ebf03a74-bf00-4326-a4a8-e30c800eb1a3.jpg" class="pic">
+                        </a>
+                        <div class="name">
+                            四联璜玉组佩
+                        </div>
+                    </div>
+                
+                    <div class="site-brick">
+                        <a href="frontend/pg/m/article/id/CI00011006" target="_blank" class="site-link">
+                            <img src="upload/202207/0843b48f-486a-41e5-9a8d-9fd23f634abc.jpg" class="pic">
+                        </a>
+                        <div class="name">
+                            镶嵌绿松石云纹方豆
+                        </div>
+                    </div>
+                
+                    <div class="site-brick">
+                        <a href="frontend/pg/m/article/id/CI00011008" target="_blank" class="site-link">
+                            <img src="upload/202207/940a51ac-fab4-419c-a4f0-4c63ec1ab658.jpg" class="pic">
+                        </a>
+                        <div class="name">
+                            镶嵌金银玉饰带钩
+                        </div>
+                    </div>
+                
+                    <div class="site-brick">
+                        <a href="frontend/pg/m/article/id/CI00011010" target="_blank" class="site-link">
+                            <img src="upload/202207/1b73a346-fa58-4e4b-93f7-39cc04854a42.jpg" class="pic">
+                        </a>
+                        <div class="name">
+                            王子午鼎
+                        </div>
+                    </div>
+                
+                    <div class="site-brick">
+                        <a href="frontend/pg/m/article/id/CI00011012" target="_blank" class="site-link">
+                            <img src="upload/202207/bffd81ff-c35e-4be8-a729-045a10bdbec0.jpg" class="pic">
+                        </a>
+                        <div class="name">
+                            镶嵌绿松石神兽
+                        </div>
+                    </div>
+                
+                    <div class="site-brick">
+                        <a href="frontend/pg/m/article/id/CI00011014" target="_blank" class="site-link">
+                            <img src="upload/202207/944f6458-fa91-41a2-9cd3-7094f04bd506.jpg" class="pic">
+                        </a>
+                        <div class="name">
+                            牺尊
+                        </div>
+                    </div>
+                
+                    <div class="site-brick">
+                        <a href="frontend/pg/m/article/id/CI00000346" target="_blank" class="site-link">
+                            <img src="upload/202401/01f487b5-d482-4318-b50c-67db26717a9f.jpg" class="pic">
+                        </a>
+                        <div class="name">
+                            商鞅方升
+                        </div>
+                    </div>
+                
+                <div class="site-wall-sizer"></div>
+                <div class="site-wall-gutter-sizer"></div>
+            </div>
+            <script>
+                const masonry1 = new Masonry('#wall1', {
+                    itemSelector: '#wall1 .site-brick',
+                    columnWidth: '#wall1 .site-wall-sizer',
+                    gutter: '#wall1 .site-wall-gutter-sizer',
+                    percentPosition: true
+                });
+                imagesLoaded('#wall1').on('progress', function() {
+                    masonry1.layout();
+                });
+            </script>
+        
+        
+            <div class="subtitle">相关资源</div>
+            <div class="resource">
+                <div id="swiper1" class="swiper">
+                    <div class="swiper-wrapper">
+                        
+                            <div class="swiper-slide">
+                                <a href="frontend/pg/m/article/id/DP00000427" target="_blank" class="site-link">
+                                    <img src="upload/202312/072f6708-8941-47c6-b63e-be67cbfb001d.jpg" class="pic">
+                                </a>
+                                <div class="name">
+                                    【手册】
+                                    宅兹中国：河南夏商周三代文明展（成人版）
+                                </div>
+                            </div>
+                        
+                            <div class="swiper-slide">
+                                <a href="frontend/pg/m/article/id/DP00000428" target="_blank" class="site-link">
+                                    <img src="upload/202312/cb8ecb32-bbb5-4e5d-a944-c185dbbf22cd.jpg" class="pic">
+                                </a>
+                                <div class="name">
+                                    【手册】
+                                    宅兹中国：河南夏商周三代文明展（儿童展厅探索版）
+                                </div>
+                            </div>
+                        
+                    </div>
+                </div>
+            </div>
+            <script>
+                new Swiper('#swiper1', {
+                    allowTouchMove: true,
+                    slidesPerView: 'auto',
+                    spaceBetween: 20
+                });
+            </script>
+        
+        
+            <ul class="site-list relation-list">
+                <li>相关信息</li>
+                
+                    <li>
+                        【新闻动态】
+                        <a href="frontend/pg/m/article/id/I00004528" target="_blank" class="site-link">
+                            上海博物馆“何以中国”文物考古大展系列首展
+                        </a>
+                        
+                            <span class="issue-date">
+                                [2022-07-29]
+                            </span>
+                        
+                    </li>
+                
+                    <li>
+                        【海报】
+                        <a href="frontend/pg/m/article/id/DP00000448" target="_blank" class="site-link">
+                            宅兹中国：河南夏商周三代文明展海报
+                        </a>
+                        
+                    </li>
+                
+            </ul>
+        
+    </div>
+    
+
+<div class="site-bottom site-m-bottom">
+    <div style="margin-bottom: 20px; text-align: center;">
+        <img src="site2/svg/logo2.svg" style="width: 25%; height: auto;" onload="SVGInject(this);">
+    </div>
+    <div class="share-list" style="margin-bottom: 20px; text-align: center;">
+        <a id="social-button1" href="javascript:void(0);" aria-label="微信" class="site-link hint--rounded hint--bottom-right social-button">
+            <span class="iconfont icon-wechat"></span>
+        </a>
+        <a href="https://weibo.com/u/6584156654" target="_blank" aria-label="微博" class="site-link hint--rounded hint--bottom-right social-button">
+            <span class="iconfont icon-weibo"></span>
+        </a>
+        <a href="https://www.xiaohongshu.com/user/profile/6159a5f0000000000201b661" target="_blank" aria-label="小红书" class="site-link hint--rounded hint--bottom-right social-button">
+            <span class="iconfont icon-xiaohongshu"></span>
+        </a>
+        <a href="https://space.bilibili.com/586852858" target="_blank" aria-label="哔哩哔哩" class="site-link hint--rounded hint--bottom-right social-button">
+            <span class="iconfont icon-bilibili"></span>
+        </a>
+        <a href="https://www.douyin.com/user/MS4wLjABAAAAvgW-hMLuZNKCgJaueieZXzqQrEeaAace1q-NmJlZ_oE" target="_blank" aria-label="抖音" class="site-link hint--rounded hint--bottom-right social-button">
+            <span class="iconfont icon-douyin"></span>
+        </a>
+        <a href="https://www.facebook.com/shanghaimuseum" target="_blank" aria-label="facebook" class="site-link hint--rounded hint--bottom-right social-button">
+            <span class="iconfont icon-facebook"></span>
+        </a>
+        <a href="https://twitter.com/ShanghaiMuseum" target="_blank" aria-label="Twitter" class="site-link hint--rounded hint--bottom-right social-button">
+            <span class="iconfont icon-new-twitter"></span>
+        </a>
+        <a href="https://www.instagram.com/theshanghaimuseum" target="_blank" aria-label="Instagram" class="site-link hint--rounded hint--bottom-right social-button">
+            <span class="iconfont icon-instagram"></span>
+        </a>
+        <a href="https://www.youtube.com/@theshanghaimuseum" target="_blank" aria-label="YouTube" class="site-link hint--rounded hint--bottom-right social-button">
+            <span class="iconfont icon-youtube"></span>
+        </a>
+    </div>
+    
+    <div style="line-height: 2; font-size: 12px; text-align: center;">
+        <a href="http://bszs.conac.cn/sitename?method=show&id=07B72AA371EE1206E053022819AC3D0C" target="_blank" class="site-link">
+            <img src="site/img/blue.png" style="height: 30px; vertical-align: middle;">
+        </a>
+        <a href="http://wza.isc.org.cn/rzpt/bsgl/dt/20250124/3824.html" target="_blank" class="site-link" title="适老化标识">
+            <img src="site2/img/a11y-logo-1.png" style="height: 25px; vertical-align: middle;" alt="适老化标识">
+        </a>
+        Copyright &copy; 2015 ShanghaiMuseum.net<br>
+        上海博物馆 版权所有<br>
+        <a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=31010102006901" target="_blank" class="site-link">
+            <img src="https://www.dpm.org.cn/static/themes/image/ico.png" style="height: 20px; vertical-align: middle;">
+        </a>
+        沪公网安备31010102006901号<br>
+        <a href="https://beian.miit.gov.cn" target="_blank" class="site-link">沪ICP备10003390号-4</a>
+    </div>
+    
+</div>
+<script src="site2/lib/mailchimp/mc-validate.js" type="text/javascript"></script>
+<script type="text/javascript">(function($) {window.fnames = new Array(); window.ftypes = new Array();fnames[0]='EMAIL';ftypes[0]='email';}(jQuery));var $mcj = jQuery.noConflict(true);</script>
+<script>
+    tippy('#social-button1', {
+        theme: 'qrcode',
+        appendTo: document.body,
+        content: '<img src="site2/img/wechat-qrcode.png" style="display: block; width: 200px;">',
+        allowHTML: true,
+        interactive: true,
+        trigger: 'click'
+    });
+</script>
+<script src="//jhelper.shanghai.gov.cn/publicJS/242006901.js"></script>
+<script src="site2/js/aria.js"></script>
+
+
+
+    <script>
+        if (aria.status()) {
+            adjustForMobileAria();
+        }
+    </script>
+
+</body>
+</html>

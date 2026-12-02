@@ -1,0 +1,205 @@
+[0] 来源快照与哈希
+  OK   hanshu_yiwenzhi            wiki.txt
+  OK   hanshu_yiwenzhi            txt
+  OK   zhuangzi_tianxia           wiki.txt
+  OK   zhuangzi_tianxia           txt
+  OK   zhuangzi_xiaoyaoyou        wiki.txt
+  OK   zhuangzi_xiaoyaoyou        txt
+  OK   zhuangzi_qiwulun           wiki.txt
+  OK   zhuangzi_qiwulun           txt
+  OK   zhuangzi_yangshengzhu      wiki.txt
+  OK   zhuangzi_yangshengzhu      txt
+  OK   zhuangzi_dazongshi         wiki.txt
+  OK   zhuangzi_dazongshi         txt
+  OK   zhuangzi_yingdiwang        wiki.txt
+  OK   zhuangzi_yingdiwang        txt
+  OK   huainanzi_yuandao          wiki.txt
+  OK   huainanzi_yuandao          txt
+  OK   huainanzi_yaolue           wiki.txt
+  OK   huainanzi_yaolue           txt
+  OK   daodejing                  wiki.txt
+  OK   daodejing                  txt
+  SKIP daodejing                  已隔离：rejected_index
+  OK   shiji_laozi                wiki.txt
+  OK   shiji_laozi                txt
+  OK   lushi_chunqiu              wiki.txt
+  OK   lushi_chunqiu              txt
+  SKIP lushi_chunqiu              已隔离：rejected_index
+  OK   erya                       wiki.txt
+  OK   erya                       txt
+  OK   shuowen                    wiki.txt
+  OK   shuowen                    txt
+  SKIP shuowen                    已隔离：rejected_index
+  OK   laozi_boshu                wiki.txt
+  OK   laozi_boshu                txt
+  SKIP laozi_boshu                已隔离：rejected_no_transcription
+  OK   laozi_boshu_jia            wiki.txt
+  OK   laozi_boshu_jia            txt
+  SKIP laozi_boshu_jia            已隔离：rejected_no_transcription
+  OK   laozi_boshu_yi             wiki.txt
+  OK   laozi_boshu_yi             txt
+  SKIP laozi_boshu_yi             已隔离：rejected_no_transcription
+  OK   daodejing_wangbi           wiki.txt
+  OK   daodejing_wangbi           txt
+  OK   lushi_buer                 wiki.txt
+  OK   lushi_buer                 txt
+  OK   shuowen_02                 wiki.txt
+  OK   shuowen_02                 txt
+  OK   shuowen_07                 wiki.txt
+  OK   shuowen_07                 txt
+  OK   lushi_dangran              wiki.txt
+  OK   lushi_dangran              txt
+  OK   laozi_huijiao              wiki.txt
+  OK   laozi_huijiao              txt
+  SKIP laozi_huijiao              已隔离：rejected_cleaning_damage
+  OK   daozang_daode_zhenjing_juan1 txt
+  OK   daozang_yishu              txt
+  OK   hongmingji_mouzi_daojiao   txt
+  OK   hongmingji_mouzi_xian      txt
+  OK   guanghongmingji_daoxue     txt
+  OK   guanghongmingji_daojia_pin txt
+  OK   cuhk_dao_forms             txt
+  OK   cuhk_dao_forms             raw HTML
+  OK   cuhk_dao_gloss             txt
+  OK   cuhk_dao_gloss             raw HTML
+  OK   cuhk_jia_forms             txt
+  OK   cuhk_jia_forms             raw HTML
+  OK   cuhk_jia_gloss             txt
+  OK   cuhk_jia_gloss             raw HTML
+  OK   mengzi_jinxin              txt
+  OK   mengzi_tengwen             txt
+  OK   xunzi_feishierzi           txt
+  OK   xunzi_xushu                txt
+  OK   zhuangzi_keqi              txt
+  OK   tongdian_zengziwen         txt
+  OK   shiji_lishu                wiki.txt
+  OK   shiji_lishu                txt
+  OK   shiji_caoxhi               wiki.txt
+  OK   shiji_caoxhi               txt
+  OK   shiji_mengzi_xunqing       wiki.txt
+  OK   shiji_mengzi_xunqing       txt
+  OK   shiji_zixu                 wiki.txt
+  OK   shiji_zixu                 txt
+  OK   fudan_mawangdui_2024       txt
+  OK   fudan_mawangdui_2024       raw HTML
+  OK   wuhan_guodian_jizi         txt
+  OK   wuhan_guodian_jizi         raw HTML
+  OK   chaoxing_boshu_old         txt
+  OK   chaoxing_boshu_old         raw HTML
+  SKIP chaoxing_boshu_old         已隔离：isolated_third_party_old_transcription
+  OK   chinakongzi_guodian_lecture txt
+  OK   chinakongzi_guodian_lecture raw HTML
+  OK   sep_religious_daoism_2023  txt
+  OK   sep_religious_daoism_2023  raw HTML
+  OK   pku_sanjiao_workshop_2018  txt
+  OK   pku_sanjiao_workshop_2018  raw HTML
+  OK   nopss_daoist_xinxing_2024  txt
+  OK   nopss_daoist_xinxing_2024  raw HTML
+  OK   scu_zhan_shichuang_2016    txt
+  OK   scu_zhan_shichuang_2016    raw HTML
+  OK   zheng_yi_tianshi_jiaojie   wiki.txt
+  OK   zheng_yi_tianshi_jiaojie   txt
+  OK   laojun_yinsong_jie         wiki.txt
+  OK   laojun_yinsong_jie         txt
+  OK   guanghongmingji_zhanglu    txt
+  OK   hongmingji_wudoumi         txt
+  OK   hongmingji_minghao_note    txt
+  可直引来源 48；隔离来源 8
+  可直引层级 {"A": 2, "B": 21, "C": 16, "D": 9}
+
+[1] 逐条回源（89 条）
+  OK   q001 [zhuangzi_tianxia] 古之所謂道術者，果惡乎在？曰：无乎不在。
+  OK   q002 [zhuangzi_tianxia] 以天爲宗，以德爲本，以道爲門，兆於變化，謂之聖人。
+  OK   q003 [zhuangzi_tianxia] 天下大亂，賢聖不明，道德不一，天下多得一察焉以自好
+  OK   q004 [zhuangzi_tianxia] 古之道術有在於是者，關尹、老耼聞其風而悅之。
+  OK   q005 [zhuangzi_tianxia] 建之以常无有，主之以太一。
+  OK   q006 [zhuangzi_tianxia] 古之道術有在於是者，莊周聞其風而悅之。
+  OK   q007 [hanshu_yiwenzhi] 道家者流，蓋出於史官，歷記成敗存亡禍福古今之道，然後知秉要執本，清虛以自
+  OK   q008 [hanshu_yiwenzhi] 右道三十七家，九百九十三篇。
+  OK   q009 [hanshu_yiwenzhi] 及放者為之，則欲絕去禮學，兼棄仁義，曰獨任清虛可以為治。
+  OK   q010 [shiji_laozi] 老子者，楚苦縣厲鄉曲仁里人也，姓李氏，名耳，字耼，周守藏室之史也。
+  OK   q011 [shiji_laozi] 老子修道德，其學以自隱無名為務。
+  OK   q012 [shiji_laozi] 或曰：老萊子亦楚人也，著書十五篇，言道家之用，與孔子同時云。
+  OK   q013 [shiji_laozi] 世之學老子者則絀儒學，儒學亦絀老子。「道不同不相為謀」，豈謂是邪？李耳無
+  OK   q014 [shiji_laozi] 申子之學本於黃老而主刑名。
+  OK   q015 [lushi_buer] 老耽貴柔，孔子貴仁，墨翟貴廉，關尹貴清，子列子貴虛，陳駢貴齊，陽生貴己，
+  OK   q016 [erya] 梏、梗、較、頲、庭、道，直也。
+  OK   q017 [erya] 路、旅，途也。路、塲、猷、行，道也。
+  OK   q018 [shuowen_02] 所行道也。
+  OK   q019 [shuowen_02] 一達謂之道。
+  OK   q020 [shuowen_07] 家：居也。从宀，豭省聲。
+  OK   q021 [daodejing_wangbi] 道可道，非常道，名可名，非常名；
+  OK   q022 [daodejing_wangbi] 無名，天地之始，有名，萬物之母。
+  OK   q023 [daodejing_wangbi] 悠兮其貴言，功成事遂，百姓皆謂：我自然。
+  OK   q024 [zhuangzi_qiwulun] 彼是莫得其偶，謂之道樞。
+  OK   q025 [zhuangzi_qiwulun] 天地與我並生，（而）萬物與我爲一。
+  OK   q026 [huainanzi_yuandao] 夫道者，覆天載地，廓四方，柝八極，高不可際，深不可測，包裹天地，稟授無形
+  OK   q027 [huainanzi_yuandao] 所謂無為者，不先物為也；所謂無不為者，因物之所為。所謂無治者，不易自然也
+  OK   q028 [lushi_dangran] 孔子學於老聃、孟蘇夔、靖叔。
+  OK   q029 [daozang_daode_zhenjing_juan1] 道可道非常道名可名非常名無名天地之始有名萬物之母
+  OK   q030 [daozang_yishu] 夫道者至虚至寂甚真甚妙而虚無不通寂無不應
+  OK   q031 [hongmingji_mouzi_daojiao] 孔子以五經為道教。可拱而誦履而行。
+  OK   q032 [hongmingji_mouzi_xian] 問曰道家云。堯舜周孔七十二弟子。皆不死而仙。
+  OK   q033 [guanghongmingji_daoxue] 改子為經始立道學。勅令朝野悉諷誦之。
+  OK   q034 [guanghongmingji_daojia_pin] 問。敬尋道家。厥品有三。一者老子無為。二者神仙餌服。三者符錄禁厭。
+  OK   q035 [cuhk_dao_forms] 金文：字例 4/18；本快照列圖 4
+  OK   q036 [cuhk_jia_forms] 甲骨：字例 1/3；本快照列圖 1
+  OK   q037 [cuhk_dao_gloss] 從「行」從「止」從「首」，「首」是聲符。
+  OK   q038 [cuhk_jia_gloss] 甲金文從「宀」從「豕」，或從「豭」，「豭」是聲符，象公豬之形，意會家居之
+  OK   q039 [cuhk_jia_gloss] 甲骨文表示宗廟，又表示家族。金文表示王家、朝廷
+  OK   q040 [cuhk_dao_gloss] 金文表示道路，散盤：「封于原道，封于周道。」
+  OK   q041 [cuhk_dao_forms] 甲骨：字例 未標示；本快照列圖 0
+  OK   q042 [cuhk_dao_forms] 簡帛文字：字例 20/20；本快照列圖 20
+  OK   q043 [cuhk_jia_forms] 金文：字例 9/71；本快照列圖 9
+  OK   q044 [cuhk_jia_forms] 簡帛文字：字例 26/26；本快照列圖 26
+  OK   q045 [shiji_zixu] 道家無為，又曰無不為，其實易行，其辭難知。其術以虛無為本，以因循為用。
+  OK   q046 [shiji_lishu] 孝文好道家之學，以為繁禮飾貌，無益於治，躬化謂何耳，故罷去之。
+  OK   q047 [shiji_caoxhi] 聞膠西有蓋公，善治黃老言，使人厚幣請之。既見蓋公，蓋公為言治道貴清靜而民
+  OK   q048 [shiji_caoxhi] 其治要用黃老術，故相齊九年，齊國安集，大稱賢相。
+  OK   q049 [shiji_mengzi_xunqing] 慎到，趙人。田駢、接子，齊人。環淵，楚人。皆學黃老道德之術，因發明序其指
+  OK   q050 [shiji_mengzi_xunqing] 於是齊王嘉之，自如淳于髡以下，皆命曰列大夫，為開第康莊之衢，高門大屋，尊
+  OK   q051 [shiji_mengzi_xunqing] 齊尚修列大夫之缺，而荀卿三為祭酒焉。
+  OK   q052 [mengzi_jinxin] 孟子曰楊子取爲我拔一毛而利天下不爲也
+  OK   q053 [mengzi_tengwen] 孟子曰逃墨必歸於楊逃楊必歸於儒歸斯受之而巳矣
+  OK   q054 [tongdian_zengziwen] 昔者吾從老𥅆助葬於巷黨
+  OK   q055 [zhuangzi_keqi] 此江海之士避世之人閒暇者之所好也
+  OK   q056 [zhuangzi_keqi] 吹呴呼吸吐故納新熊經鳥申為夀而已矣此道引之士養形之人彭祖夀考者之所好也
+  OK   q057 [daodejing_wangbi] 道常無為而無不為
+  OK   q058 [hanshu_yiwenzhi] 右房中八家，百八十六卷。
+  OK   q059 [hanshu_yiwenzhi] 右神僊十家，二百五卷。
+  OK   q060 [hanshu_yiwenzhi] 神僊者，所以保性命之真，而游求於其外者也。
+  OK   q061 [zheng_yi_tianshi_jiaojie] 諸職自今以後，不得妄自署置為職也。
+  OK   q062 [zheng_yi_tianshi_jiaojie] 教謝二十四治、五氣中氣、領神四部行氣、左右監神、治頭祭酒、別治主者、男女
+  OK   q063 [zheng_yi_tianshi_jiaojie] 道以無為上，人過積，但坐有為，貪利百端。
+  OK   q064 [laojun_yinsong_jie] 道尊德貴，惟賢是授，若子胤不肖，豈有繼承先業？
+  OK   q065 [laojun_yinsong_jie] 鐵券首云父死子係何？是近世生官王者之法制耳。
+  OK   q066 [laojun_yinsong_jie] 齋法：素飯菜一日，食米三升，斷房室、五辛、生菜，諸肉盡斷。
+  OK   q067 [laojun_yinsong_jie] 老君曰：三會日，道民就師治。
+  OK   q068 [laojun_yinsong_jie] 吾本授二十四治，上應二十八宿，下應陰陽二十四氣，授精進祭酒，化領民戶。
+  OK   q069 [laojun_yinsong_jie] 道民奉戶師，如生民事官等，言則稱道民。
+  OK   q070 [laojun_yinsong_jie] 其投道門之民，欲為弟子者，當觀望情性，與約誠相應者三年
+  OK   q071 [sep_religious_daoism_2023] The successive Daozang [Daoist Canon
+  OK   q072 [sep_religious_daoism_2023] there cannot be “teaching” without “
+  OK   q073 [sep_religious_daoism_2023] Omitting these views would be someth
+  OK   q074 [sep_religious_daoism_2023] This may result in creating distinct
+  OK   q075 [sep_religious_daoism_2023] in 142 CE, according to the traditio
+  OK   q076 [pku_sanjiao_workshop_2018] 以“三洞”结构为代表的“经教道教”诞生于刘宋时期，是一些日本学者，以及部
+  OK   q077 [pku_sanjiao_workshop_2018] 王皓月副研究员强调在我们的研究中不应该把今人一个实体化的“道教”理解强加
+  OK   q078 [nopss_daoist_xinxing_2024] 因为道家黄老学是老庄哲学与道教教义学之间的过渡与桥梁，而黄老学进一步发展
+  OK   q079 [scu_zhan_shichuang_2016] 三是制度道教。这是在古典道教基础上形成的具有宗教礼仪和组织系统的道教。
+  OK   q080 [guanghongmingji_zhanglu] 從受道者出米五斗。
+  OK   q081 [guanghongmingji_zhanglu] 來學者初名鬼卒。受道者用金帛之物。號為祭酒。各領部眾。眾多者名治頭。有病
+  OK   q082 [hongmingji_wudoumi] 夫五㪷米教出自天師。
+  OK   q083 [hongmingji_wudoumi] 又塗炭齋者。事起張魯。
+  OK   q084 [hongmingji_minghao_note] 此是張魯自稱美也。
+  OK   q085 [hongmingji_minghao_note] 又法師都講侍經者是陸修靜傍佛依世制此名也。
+  OK   q086 [hongmingji_minghao_note] 又道士蟻賊制酒米賊此是世人之所目也。
+  OK   q087 [wuhan_guodian_jizi] 絕智棄辯，民利百倍；絕巧棄利，盜賊無有；絕偽棄慮，民復孝慈。
+  OK   q088 [wuhan_guodian_jizi] 絕智棄辯，民利百倍；絕巧棄利，盜賊無有；絕偽棄慮，民復季子。
+  OK   q089 [chinakongzi_guodian_lecture] 绝智弃辩，民利百倍；绝巧弃利，盗贼亡有；绝伪弃诈，民复孝慈
+
+DOC C:\DA_Practice\huayan_collection\docs\宗派研究\道家溯源.md | 75,171 chars
+[2] 引文见于正文
+  OK   89 条引文均见于正文
+
+ALL CHECKS PASSED

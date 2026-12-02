@@ -2400,8 +2400,8 @@ LIN_DEEPLINK_JS_TMPL = '''<script>
   function skip(node){
     var p = node.parentElement;
     while(p && p !== document.body){
-      var tag = p.tagName;
-      if(tag==='A'||tag==='CODE'||tag==='PRE'||tag==='BLOCKQUOTE') return true;
+      var tag = p.tagName.toUpperCase();
+      if(tag==='A'||tag==='CODE'||tag==='PRE'||tag==='BLOCKQUOTE'||tag==='SVG') return true;
       var cls = p.getAttribute ? (p.getAttribute('class')||'') : '';
       if(/\\b(q|quote|cite-card|lic)\\b/.test(cls)) return true;
       p = p.parentElement;

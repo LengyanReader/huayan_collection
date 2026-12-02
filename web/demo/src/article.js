@@ -236,7 +236,9 @@ function renderArticle(){
       var el=document.getElementById(location.hash.slice(1));
       if (el) {
         revealArticleTarget(el);
-        el.scrollIntoView({behavior:'smooth',block:'start'});
+        var sticky = document.getElementById('page-top');
+        var gap = sticky ? sticky.getBoundingClientRect().height + 8 : 0;
+        window.scrollTo({ top: Math.max(0, el.getBoundingClientRect().top + window.scrollY - gap), behavior: 'auto' });
       }
     },80);
   }

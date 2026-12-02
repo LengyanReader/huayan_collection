@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>道家溯源 · 响应式验收框</title>
+<style>
+html,body{margin:0;padding:0;background:#d9d5cc}
+iframe{display:block;border:0;background:#fff}
+</style>
+</head>
+<body>
+<iframe id="article-viewport" title="道家溯源响应式验收视口"></iframe>
+<script>
+const params = new URLSearchParams(location.search);
+const width = Number(params.get('w') || 375);
+const height = Number(params.get('h') || 812);
+const frame = document.getElementById('article-viewport');
+frame.style.width = width + 'px';
+frame.style.height = height + 'px';
+frame.src = '/web/demo/articles/daojia-origins.html';
+window.viewportSize = {width, height};
+</script>
+</body>
+</html>

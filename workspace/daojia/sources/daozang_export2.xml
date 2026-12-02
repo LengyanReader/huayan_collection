@@ -1,0 +1,560 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="zh">
+  <siteinfo>
+    <sitename>Wikisource</sitename>
+    <dbname>zhwikisource</dbname>
+    <base>https://zh.wikisource.org/wiki/Wikisource:%E9%A6%96%E9%A1%B5</base>
+    <generator>MediaWiki 1.48.0-wmf.6</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Media</namespace>
+      <namespace key="-1" case="first-letter">Special</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Talk</namespace>
+      <namespace key="2" case="first-letter">User</namespace>
+      <namespace key="3" case="first-letter">User talk</namespace>
+      <namespace key="4" case="first-letter">Wikisource</namespace>
+      <namespace key="5" case="first-letter">Wikisource talk</namespace>
+      <namespace key="6" case="first-letter">File</namespace>
+      <namespace key="7" case="first-letter">File talk</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">MediaWiki talk</namespace>
+      <namespace key="10" case="first-letter">Template</namespace>
+      <namespace key="11" case="first-letter">Template talk</namespace>
+      <namespace key="12" case="first-letter">Help</namespace>
+      <namespace key="13" case="first-letter">Help talk</namespace>
+      <namespace key="14" case="first-letter">Category</namespace>
+      <namespace key="15" case="first-letter">Category talk</namespace>
+      <namespace key="100" case="first-letter">Portal</namespace>
+      <namespace key="101" case="first-letter">Portal talk</namespace>
+      <namespace key="102" case="first-letter">Author</namespace>
+      <namespace key="103" case="first-letter">Author talk</namespace>
+      <namespace key="104" case="first-letter">Page</namespace>
+      <namespace key="105" case="first-letter">Page talk</namespace>
+      <namespace key="106" case="first-letter">Index</namespace>
+      <namespace key="107" case="first-letter">Index talk</namespace>
+      <namespace key="108" case="first-letter">Transwiki</namespace>
+      <namespace key="109" case="first-letter">Transwiki talk</namespace>
+      <namespace key="114" case="first-letter">Translation</namespace>
+      <namespace key="115" case="first-letter">Translation talk</namespace>
+      <namespace key="710" case="first-letter">TimedText</namespace>
+      <namespace key="711" case="first-letter">TimedText talk</namespace>
+      <namespace key="828" case="first-letter">Module</namespace>
+      <namespace key="829" case="first-letter">Module talk</namespace>
+      <namespace key="1728" case="first-letter">Event</namespace>
+      <namespace key="1729" case="first-letter">Event talk</namespace>
+      <namespace key="2600" case="first-letter">Topic</namespace>
+    </namespaces>
+  </siteinfo>
+  <page>
+    <title>道藏目錄詳註 (四庫全書本)/卷1</title>
+    <ns>0</ns>
+    <id>261083</id>
+    <revision>
+      <id>11433221</id>
+      <parentid>11135977</parentid>
+      <timestamp>2026-10-22T21:58:07Z</timestamp>
+      <contributor>
+        <username>PacmanD</username>
+        <id>20553</id>
+      </contributor>
+      <minor/>
+      <comment>PacmanD移动页面[[道藏目録詳註 (四庫全書本)/卷1]]至[[道藏目錄詳註 (四庫全書本)/卷1]]：标题有错别字：改為規範正體字</comment>
+      <origin>11135977</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="429" sha1="fz573waa37yuuq0aeh2pjb02im234yv" xml:space="preserve">{{SKQS header
+|title=道藏目録詳註
+|section=卷一
+|prev=凡例
+|prev_link=凡例
+|next=卷二
+|next_link=卷2
+|type=子
+}}
+{{transclude pages
+|文淵閣四庫全書_1061冊.djvu
+|635
+|659
+|fromsection=葉2521a
+|tosection=葉2616b
+|bysection=yes
+|sectionbreak=yes
+|sectionlabel=yes
+}}
+{{SKQS footer
+|title=道藏目録詳註
+|section=卷一
+|prev=凡例
+|prev_link=凡例
+|next=卷二
+|next_link=卷2
+|type=子
+}}
+{{PD-old}}</text>
+      <sha1>fz573waa37yuuq0aeh2pjb02im234yv</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>道藏目錄詳註 (四庫全書本)/凡例</title>
+    <ns>0</ns>
+    <id>8865120</id>
+    <revision>
+      <id>11433199</id>
+      <parentid>11135981</parentid>
+      <timestamp>2026-10-22T21:57:55Z</timestamp>
+      <contributor>
+        <username>PacmanD</username>
+        <id>20553</id>
+      </contributor>
+      <minor/>
+      <comment>PacmanD移动页面[[道藏目録詳註 (四庫全書本)/凡例]]至[[道藏目錄詳註 (四庫全書本)/凡例]]：标题有错别字：改為規範正體字</comment>
+      <origin>11135981</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="429" sha1="48qc0eh18u3fy0dt90uzstldb39m2w4" xml:space="preserve">{{SKQS header
+|title=道藏目録詳註
+|section=凡例
+|prev=提要
+|prev_link=提要
+|next=卷一
+|next_link=卷1
+|type=子
+}}
+{{transclude pages
+|文淵閣四庫全書_1061冊.djvu
+|634
+|635
+|fromsection=葉2517a
+|tosection=葉2520b
+|bysection=yes
+|sectionbreak=yes
+|sectionlabel=yes
+}}
+{{SKQS footer
+|title=道藏目録詳註
+|section=凡例
+|prev=提要
+|prev_link=提要
+|next=卷一
+|next_link=卷1
+|type=子
+}}
+{{PD-old}}</text>
+      <sha1>48qc0eh18u3fy0dt90uzstldb39m2w4</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>道藏目錄詳註 (四庫全書本)/提要</title>
+    <ns>0</ns>
+    <id>8865117</id>
+    <revision>
+      <id>11433170</id>
+      <parentid>11135857</parentid>
+      <timestamp>2026-10-22T21:57:41Z</timestamp>
+      <contributor>
+        <username>PacmanD</username>
+        <id>20553</id>
+      </contributor>
+      <minor/>
+      <comment>PacmanD移动页面[[道藏目録詳註 (四庫全書本)/提要]]至[[道藏目錄詳註 (四庫全書本)/提要]]：标题有错别字：改為規範正體字</comment>
+      <origin>11135857</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="371" sha1="p3pir6f738nn1zsv12dzh4h3hppr97y" xml:space="preserve">{{SKQS header
+|title=道藏目録詳註
+|section=提要
+|next=凡例
+|next_link=凡例
+|type=子
+}}
+{{transclude pages
+|文淵閣四庫全書_1061冊.djvu
+|632
+|634
+|fromsection=葉2509a
+|tosection=葉2516a
+|bysection=yes
+|sectionbreak=yes
+|sectionlabel=yes
+}}
+{{SKQS footer
+|title=道藏目録詳註
+|section=提要
+|next=凡例
+|next_link=凡例
+|type=子
+}}
+{{PD-old}}</text>
+      <sha1>p3pir6f738nn1zsv12dzh4h3hppr97y</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>正統道藏/道教宗源</title>
+    <ns>0</ns>
+    <id>329276</id>
+    <revision>
+      <id>860538</id>
+      <parentid>822135</parentid>
+      <timestamp>2017-04-30T15:42:27Z</timestamp>
+      <contributor>
+        <username>Midleading</username>
+        <id>47637</id>
+      </contributor>
+      <origin>860538</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="2677" sha1="arxm1tqtzy3se8qlo6m0vdhjly7qb6u" xml:space="preserve">{{Header|title=道教宗源|author=|section=|times=|previous=|next=|type=|from=正統道藏|notes=本文附於正統道藏中道藏闕經目録之後}}
+
+道教宗源
+
+原夫道家由肈，起自無先，垂跡應感，生乎妙一，從乎妙一，分為三元，又從三元，變成三氣，又從三氣，變生三才。三才既滋，萬物斯備。其三元者，第一混洞太無元，第二赤混太無元，第三冥寂玄通元。從混洞太無元化生天寶君，從赤混太無元化生靈寶君，從冥寂玄通元化生神寶君。大洞之跡，别出為化，主治在三清境。其三清者，玉清、上清、太清是也。亦名三天。其三天者，清微天、禹餘天、大赤天是也。天寶君治在玉清境清微天，其氣始青。靈寶君治在上清境禹餘天，其氣元黄。神寶君治在太清境大赤天，其氣玄白。故《[[洞玄靈寶自然九天生神章經|九天生神章經]]》云，此三號雖殊，本同一也。此三君各為教主，即三洞之尊神也。其三洞者，洞真、洞玄、洞神是也。天寶君說經十二部，為洞真教主。靈寶君說經十二部，為洞玄教主。神寶君說經十二部，為洞神教主。故三洞合成三十六部尊經。第一洞真為大乘，第二洞玄為中乘，第三洞神為小乘。從三洞而又分四輔，曰太玄、太平、太清、正一也。太玄輔洞真，太平輔洞玄，太清輔洞神，正一通貫洞輔，總成七部。又從三洞汎開，各分十二類者，第一本文，第二神符，第三玉訣，第四靈圖，第五譜録，第六戒律，第七威儀，第八方法，第九衆術，第十記傳，第十一讚頌，第十二表奏。其本文者，乃經之異稱，生法之本。既生之後，即須扶養，故次以神符八會，雲篆三元玉字。若不諳練，豈能致益，故須玉訣釋其理事也。衆生暗鈍，直聞聲教，不能悟解，故立圖像，助以表明。聖功既顯，若不祖宗物情，容言假偽，故須其譜録也。此之五條，生物義定，將欲輔成，必須鑒戒，惡法文弊，宜前防止，故有戒律。既捨俗入道，出家簉於師寶，須善容儀，故次明威儀也。既前乃防惡，宿罪未除，故須修齋軌儀，悔己生惡也。儀容既善，宿根已净，須進學方術，理期登真。要假道術之妙，顯乎竹帛，論聖習學，以次相從也。學功既著，故次以記傳。始自生物，終乎行成，皆可嘉稱，故次以讚頌。又前言諸教，多是長行散說，今論讚頌，既是句偈結辭。既切功滿德成，故須表申靈府，如齋訖言功之例，故終以表奏也。</text>
+      <sha1>arxm1tqtzy3se8qlo6m0vdhjly7qb6u</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>重刊道藏輯要</title>
+    <ns>0</ns>
+    <id>254081</id>
+    <revision>
+      <id>13015076</id>
+      <parentid>2100079</parentid>
+      <timestamp>2026-11-18T05:30:53Z</timestamp>
+      <contributor>
+        <username>PacmanD</username>
+        <id>20553</id>
+      </contributor>
+      <comment>第一部應為[[靈寶無量度人上品妙經]]（共61卷），其第一卷為 [[元始无量度人上品妙經]]</comment>
+      <origin>13015076</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="14408" sha1="jtjqyy2y4yjiwhy0f3zuukfsnkefry1" xml:space="preserve">==角集 亢集==
+*《[[靈寶無量度人上品妙經]]》　61卷
+*《[[太上洞玄靈寶无量度人上品妙經註]]》　3卷（元陳致虚） 
+*《[[元始无量度人上品經法]]》　5卷（陳椿榮集注） 
+==氐集==
+*《[[元始天尊説无上内祕眞藏經]]》 
+*《[[元始説先天道徳經註解]]》（宋李嘉謀） 
+*《[[元始大洞玉經合]]》　4卷附太微帝君三部八景囘元經 
+*《[[太上玉清無極總眞文昌大洞仙經註疏]]》　3卷及附
+*《[[大乘妙林經]]》 
+*《[[太上昇玄説消災護命妙經註]]》
+*《[[元始天尊説生天得道經]]》 
+*《[[元始天尊説得道了身經]]》 
+*《[[元始上帝毘盧遮耶説大洞救劫尊經]]》 
+*《[[元始天尊説藥王救八十一難眞經]]》 
+*《[[元始消災梓潼本願眞經]]》 
+*《[[元始天尊說東嶽化物濟生拔罪保命妙經]]》　
+*《[[元始天尊説碧霞元君護國庇民普濟保生妙經]]》 
+*《[[太上大道玉清經]]》 
+*《[[太上中道妙法蓮華經]]》 
+==房集==
+*《[[洞玄靈寶自然九天生神章經解義]]》　4卷（宋董思靖） 
+*《[[洞玄靈寶自然九天生神玉章經解]]》　3卷（宋王希巣） 
+*《[[洞玄靈寶自然九天生神章經注]]》　3卷附音釋（元華陽復） 
+*《[[太上洞玄靈寶天尊説救苦妙經]]》（呂某註） 
+*《[[洞玄靈寶八仙王教誡經]]》 
+*《[[太上洞玄靈寶國王行道經]]》 
+*《[[太上金匱玉鏡修眞指玄妙經]]》 
+*《[[太上洞玄靈寶福日妙經]]》 
+*《[[太上靈寶天尊説禳災度厄經]]》 
+*《[[太上神咒延壽妙經]]》 
+*《[[太上洞淵説請雨龍王經]]》 
+*《[[太上洞玄寶元上經一名源一妙訣]]》 又名自然經
+*《[[太上洞玄靈寶淨供妙經]]》 
+*《[[太上靈寶洪福滅罪像名經]]》 
+*《[[太上洞淵三昧帝心光明正印太極紫微伏魔制鬼拯救惡道集福吉祥神咒]]》 
+*《[[洞玄靈寶定觀經註]]》 
+*《[[太上洞玄靈寶開演祕密藏經]]》 
+*《[[洞玄靈寶諸天世界造化經]]》 
+*《[[太上洞玄靈寶十號功徳因緣妙經]]》 
+*《[[太上洞玄靈寶眞文要解上經]]》 
+*《[[太上洞玄靈寶業報因緣經]]》 
+*《[[太上洞玄靈寶出家因緣經]]》 
+*《[[太上洞玄靈寶法燭經]]》 
+*《[[太上靈寶智慧觀身經]]》 
+*《[[太一救苦護身妙經]]》
+
+==心集==
+*《[[太上玄元道徳經]]》（唐呂巖闡義） 
+*《[[太上道徳眞經四子古道集解]]》（金寇才侃）
+*《[[太上道徳寶章翼]]》　2卷（明程以寧） 
+*《[[太上道徳眞經章句訓頌]]》（元張嗣成） 
+*《[[太上道徳眞經集注附釋文、雜説]]》（宋彭耜） 
+*《[[道徳經釋辭]]》　2卷附道徳經旨意總論（明王一清） 
+*《[[道徳眞經註]]》　4卷附釋音（元呉澄） 
+==尾集==
+*《[[太上老君說常清靜經李道純註|太上老君説常清靜經註]]》（元李道純） 
+*《[[太上道徳大天尊説道元一炁經]]》 
+*《[[太清中黄眞經一日胎藏論]]》（中黄眞人註） 
+*《[[太上赤文洞古經註 (長筌子)|太上赤文洞古經註]]》（長筌子） 
+*《[[太上大通經註]]》（元李道純） 
+*《[[太上老君内日用妙經]]》及《[[太上老君外日用妙經|外日用妙經]]》 
+*《[[老子説五厨經註]]》（唐尹愔） 
+*《[[太上老君内觀經]]》 
+*《[[太上老君説了心經]]》 
+*《[[太上内丹守一眞定經]]》 
+*《[[太上説轉輪五道宿命因緣經]]》 
+*《[[太上老君内丹經]]》 
+*《[[太上妙始經]]》 
+*《[[太上浩元經]]》 
+*《[[太上無極大道自然眞一五稱符經]]》 
+*《[[枕中經]]》 
+*《[[太清元道眞經附別録]]》 
+*《[[太上老君太素經]]》 
+*《[[太上黄庭内景玉經]]》　3卷 
+*《[[黄庭内景經|黄庭内景經]]及[[黄庭外景經|外景經]]》（清蒋國祚注） 
+*《[[黃庭內景玉經註 (梁丘子)|太上黄庭内景玉經]]附外景經》（梁邱子註） 
+*《[[太上黄庭中景經]]》（李千乘注） 
+*《[[太上洞眞賢門經]]》 
+*《[[太上感應篇箋注]]》附持誦儀則（清惠棟註） 
+*《[[猶龍傳]]》（宋賈善翔） 
+*《[[西昇經]]》（宋徽宗注） 
+*《[[太上老君年譜要略]]》 
+*《[[太上混元聖紀]]》　9卷
+
+==箕集==
+*《[[高上玉皇本行集經]]》　3卷及附 
+*《[[高上玉皇本行集經]]》　3卷 
+*《[[高上玉皇本行集經註解]]》　3卷附諸義攷目（明周玄貞編） 
+*《[[太上洞玄靈寶紫微金格高上玉皇本行集經闡微]]》　3卷 
+*《[[高上玉皇心印妙經]]》 
+*《[[終南八祖説心印妙經解]]》 
+*《[[高上玉皇心印經]]》（蜀抱眞子註） 
+*《[[玉皇心印經]]》 
+*《[[胎息經註]]》（幻眞先生註） 
+*《[[玉皇宥罪錫福寶懺]]》（辛漢臣） 
+*《[[玉皇十七慈光燈儀]]》 
+==斗集==
+*《[[先天斗帝勅演無上玄功靈妙眞經]]》（唐呂巖疏解） 
+*《[[九皇斗姥戒殺延生眞經]]》 
+*《[[太上玄靈北斗本命延生眞經]]》 
+*《[[太上説南斗六司延壽度人妙經]]》 
+*《[[太上説東斗主算護命妙經]]》 
+*《[[太上説西斗記名護身妙經]]》 
+*《[[太上説中斗大魁保命妙經]]》 
+*《[[太上玄靈北斗本命延生眞經註解]]》（玄元眞人） 
+*《[[九皇新經註解]]》　3卷（唐呂巖） 
+*《[[金碧古文龍虎上經]]》（明彭好古解） 
+*《[[浮黎鼻祖金華祕訣]]》（呉葛玄註） 
+*《[[玄宗正旨]]》 
+*《[[唱道眞言]]》　5卷（鶴臞子） 
+*《[[黄帝陰符經十眞集解]]》　3卷 
+*《[[黄帝陰符經註(張果)|黄帝陰符經]]》（唐張果，明高時明訂） 
+*《[[黄帝陰符經註(沈亞夫)|黄帝陰符經]]》（宋沈亞夫註） 
+*《[[黄帝陰符經]]》（蒼崖氏註） 
+*《[[黄帝陰符經]]》（元陽子頌） 
+*《[[陰符玄解]]》　3卷（清范宜賓） 
+*《[[洞眞太上太霄琅書]]》 
+*《[[高上神霄玉清眞王紫書大法]]》 
+*《[[玉樞寶經]]》（唐呂巖讚解） 
+*《[[洞眞太上三元流珠經]]》 
+*《[[長生胎元神用經]]》（郎肇註） 
+*《[[洞眞西王母寶神起居經]]》 
+*《[[洞眞上清青要紫書金根衆經]]》 
+*《[[七元眞人説神眞靈符經]]》 
+*《[[太上紫微中天七元眞經]]》 
+*《[[中天紫微星眞寶懺]]》 
+*《[[五百靈官爵位姓氏總録]]》
+
+==牛集==
+*《[[南華眞經]]》（晉郭象注　唐成玄英疏） 
+*《[[南華眞經]]》（明程以寧注） 
+==女集==
+*《[[文始眞經]]》（宋陳顯微注） 
+*《[[冲虚至徳眞經]]》
+*《[[通玄眞經]]》（唐徐靈府注） 
+*《[[洞靈眞經]]》（唐王士元撰　何燦注） 
+*《[[太極葛仙公傳]]》（明譚嗣先） 
+==虚集==
+*《[[參同契闡幽|參同契]]》（漢魏伯陽撰　清朱元育注） 
+*《[[參同契]]》　3卷（漢魏伯陽撰　元陳致虚注） 
+*《[[參同契]]》　3卷（漢魏伯陽撰　宋陳顯微注） 
+*《[[入藥鏡]]》（崔希範撰　元王道淵等注） 
+*《[[淮南鴻烈解]]》（漢高誘注） 
+*《[[抱朴子]]内篇及外篇》（晉葛洪） 
+*《[[肘後備急方|葛仙翁肘後備急方]]》　卷1至4（晉葛洪）
+
+==危集==
+*《[[靈寶畢法]]》（唐錘離權撰　呂巖傳） 
+*《[[鍾呂傳道集]]》 
+*《[[銅符鐵券]]》（晉許遜受） 
+*《[[石函記]]》（晉許遜） 
+*《[[太上靈寶淨明宗教録]]》（宋胡之致、胡士信編校）
+*《[[道元正印經]]》
+*《[[四規明鑑經]]》
+*《[[中黄八柱經]]》
+*《[[洞神上品經]]》
+*《[[眞詮]]》 
+*《[[化書新聲|化書]]》（南唐譚峭撰　明王一清註） 
+*《[[葛仙翁太極冲玄至道心傳]]》（金董守志） 
+*《[[素書]]》 
+*《[[劉子]]》（北齊劉晝） 
+*《[[玄眞子]]》（唐張志和） 
+*《[[天隱子]]》（唐司馬承禎）
+
+==室集==
+*《[[十六品經附孚佑帝君寶誥]]》（唐呂巖）八品經，五品經，三品經　3卷 
+*《[[金華宗旨闡幽問答|金華宗旨附闡幽問答]]》（唐呂巖） 
+*《[[同參經]]》　3卷（唐呂巖） 
+*《[[五經合編]]》（唐呂巖）：心經，先天一氣度人妙經，延生證聖眞經，金玉寶經，醒心眞經 
+*《[[呂帝文集及詩集]]》　2卷（唐呂巖）
+
+==壁集==
+*《[[易説附圖解]]》（唐呂巖） 
+*《[[語録大觀]]》 附孚佑帝君正教編（唐呂巖） 
+*《[[三寶心鐙]]》（唐呂巖） 
+*《[[微言摘要]]》（唐呂巖） 
+*《[[呂帝聖蹟紀要]]》 
+*《[[天仙金丹心法]]》　2卷（唐韓湘編）
+
+==奎集==
+*《[[至眞歌]]》（宋劉操） 
+*《[[玉清金笥青華祕文金寶内錬丹法]]》（宋張伯瑞） 
+*《[[悟眞篇]]》　3卷附拾遺（宋張伯端撰　薛式、陸墅、元陳致虚註） 
+*《[[悟眞篇直指詳説]]》（宋翁葆光） 
+*《[[金丹四百字]]》附《[[石橋歌]]》（宋張伯端撰　明彭好古註） 
+*《[[悟眞篇闡幽]]》　3卷（宋張伯端撰　清朱元育解） 
+*《[[還源篇]]》（宋石泰） 
+*《[[還丹復命篇]]》（宋薛式） 
+*《[[泥丸集]]》（宋陳楠）
+
+==婁集==
+*《[[瓊琯眞人集]]》　6卷（宋白玉蟾） 
+*《[[海瓊白眞人語録]]》（宋白玉蟾撰　謝顯道編） 
+==胃集==
+*《[[重陽全眞集]]》　3卷（金王哲） 
+*《[[重陽教化集]]》（金王哲） 
+*《[[重陽分梨十化集|分梨十化集]]》（金王哲） 
+*《[[重陽立教十五論|立教十五論]]》（金王哲） 
+*《[[磻溪集]]》（元丘處機） 
+*《[[長春眞人西遊記]]》（元李志常） 
+*《[[仙樂集]]》（金劉處玄） 
+*《[[無爲清靜長生眞人至眞語録]]》（金劉處玄） 
+*《[[水雲集]]》（金譚處端） 
+*《[[洞玄金玉集]]》　2卷（金馬鈺） 
+*《[[漸悟集]]》（金馬鈺） 
+*《[[丹陽神光燦]]》（金馬鈺） 
+*《[[丹陽眞人語録]]》（金馬鈺撰 　王頤中編）　
+*《[[孫不二元君法語]]》（金孫不二） 
+*《[[孫不二元君傳述丹道祕書]]》　3卷：玉清胎元内養眞經，玉清无上内景眞經，大道守一寶章一名玄珠心經 
+*《[[太古集]]》（金郝大通） 
+*《[[雲光集]]》（金王處一） 
+*《[[葆光集]]》（金尹志平） 
+*《[[金液還丹印證圖詩]]》（宋龍眉子撰　涵蟾子注）
+
+==昴集==
+*《[[金丹大要]]》　3卷（元陳致虚） 
+*《[[金丹大成]]》（元蕭廷芝） 
+*《[[規中指南]]》（元陳冲素） 
+*《[[太玄寶典]]》 
+*《[[坐忘論]]》（唐司馬承禎） 
+*《[[悟玄篇]]》（余洞眞） 
+*《[[太虚心淵篇]]》 
+*《[[丹房奥論]]》（宋程了一） 
+*《[[道法心傳]]》（元王惟一） 
+*《[[橐籥子]]》
+*《[[陰丹内篇]]》 
+*《[[明眞破妄章頌]]》（宋張繼先） 
+*《[[雲山集]]》　2卷（元姫志眞） 
+*《[[草堂集]]》（金王丹桂） 
+*《[[自然集]]》（金馬鈺） 
+*《[[鳴眞集]]》（金玄虚子） 
+*《[[西雲集]]》（元洞明子） 
+*《[[中和集]]》（元李道純撰　蔡志頤編） 
+*《[[晉眞人語録]]》（金晉眞人） 
+*《[[虚靜沖和先生徐神翁語録]]》（宋徐守信撰　苗希頤編　朱翌、朱宋卿重編） 
+*《[[盤山棲雲王眞人語録]]》（元王志謹撰論志煥編） 
+*《[[清和眞人北遊語録]]》（金尹志平撰　段志竪編）
+
+==畢集==
+*《[[仙佛合宗語録]]》　6卷附伍眞人修仙歌（明伍希徳撰　伍守虚校注） 
+*《[[天仙正理直論増註]]》（明伍希徳、伍守虚） 
+*《[[金丹要訣]]》（明伍希徳） 
+*《[[伍眞人丹道九篇]]》（明伍希徳） 
+==觜集==
+*《[[眞誥]]》　3卷（梁陶弘景） 
+*《[[道樞]]》（宋曾慥編） 
+*《[[洞玄靈寶眞靈位業圖]]》（梁陶弘景撰　唐閭丘方遠校） 
+*《[[鳴鶴餘音]]》（元彭致中編） 
+*《[[養眞集]]》　2卷（清王士端注） 
+==參集 井集==
+*《[[雲笈七籖]]》　3卷（宋張君房） 
+==鬼集==
+*《[[玉詮]]》　5卷 
+*《[[眞詮]]》　3卷（清彭定求校） 
+==柳集==
+*《[[懺法大觀]]》　6卷（清張持眞編）
+==星集==
+*《[[漢丞相諸葛忠武侯集]]》　21卷（蜀漢諸葛亮撰　明諸葛義基編） 
+*《[[太極圖説]]》（宋周敦頤撰　朱嘉注） 
+*《[[通書]]》（宋周敦頤撰　朱嘉注） 
+*《[[皇極經世書]]》（宋邵雍撰　某集説） 
+*《[[撃壤集]]》（宋邵雍） 
+==張集==
+*《[[清微宏範道門功課]]》（柳守元） 
+*《[[太上老君戒經]]》 
+*《[[太上洞眞智慧上品大誡]]》 
+*《[[三洞衆戒文]]》　2卷（唐張萬福編） 
+*《[[太微靈書紫文仙忌眞記上經]]》 
+*《[[虚皇天尊初眞十戒文]]》 
+*《[[太上九眞妙戒金籙度命拔罪妙經]]》 
+*《[[太上十二上品飛天法輪勸戒妙經]]》 
+*《[[太極眞人説二十四門戒經]]》 
+*《[[全眞清規]]》（陸道和編） 
+*《[[三洞修道儀]]》（宋孫夷中編） 
+*《[[十戒功過格]]》一名行覈（唐呂巖） 
+*《[[警世功過格]]》（唐呂巖） 
+*《[[要修科儀戒律鈔]]》　4卷（朱法滿） 
+*《[[太上濟度章赦]]》　3卷 
+*《[[无上黄籙大齋立成儀]]》（宋蒋叔輿編） 
+*《[[紫皇錬度玄科]]》 
+*《[[神功妙濟眞君禮文]]》 
+*《[[三壇圓滿天仙大戒畧説]]》（柳守元） 
+*《[[初眞戒律]]》（清王常月） 
+*《[[中極上清洞眞智慧觀身大戒經]]》
+
+==翼集==
+*《[[上清三尊譜録]]》 
+*《[[終南山祖庭仙眞内傳]]》（元李道謙） 
+*《[[終南山説經臺歴代眞仙碑記]]》（元朱象先） 
+*《[[四川青羊宮碑銘]]》（唐樂朋龜） 
+*《[[玄元十子圖]]》（元趙孟頫） 
+*《[[甘水仙源録]]》　10卷（元李道謙編） 
+*《[[三洞羣仙録]]》（宋陳葆光） 
+*《[[太華蓋山三仙眞君解寃滅罪度人心經]]》 
+*《[[華蓋山浮邱王郭三眞君事實]]》（宋沈庭瑞） 
+*《[[漢天師世家]]》　9卷 
+*《[[三十代天師虚靖眞君語録]]》（明張宇初編）
+*《[[金蓮正宗記]]》（元秦志安） 
+*《[[金蓮正宗仙源像傳]]》（元劉志玄、謝西蟾） 
+*《[[七眞年譜]]》（元李道謙） 
+*《[[洞天福地嶽涜名山記]]》（前蜀杜光庭） 
+*《[[南岳總勝集]]》（宋陳田夫） 
+*《[[梅仙觀記]]》 
+*《[[西山羣仙會眞記]]》（唐施肩吾撰　李竦編） 
+==軫集==
+*《[[天下名山記]]》（清呉秋士編　汪立名校）</text>
+      <sha1>jtjqyy2y4yjiwhy0f3zuukfsnkefry1</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>道藏輯要</title>
+    <ns>0</ns>
+    <id>765296</id>
+    <redirect title="重刊道藏輯要" />
+    <revision>
+      <id>1329655</id>
+      <timestamp>2017-12-08T01:40:13Z</timestamp>
+      <contributor>
+        <username>Midleading</username>
+        <id>47637</id>
+      </contributor>
+      <comment>重定向页面至[[重刊道藏輯要]]</comment>
+      <origin>1329655</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="32" sha1="qus2c8zz2y2juoo361x2bclnnffglhs" xml:space="preserve">#REDIRECT [[重刊道藏輯要]]</text>
+      <sha1>qus2c8zz2y2juoo361x2bclnnffglhs</sha1>
+    </revision>
+  </page>
+</mediawiki>

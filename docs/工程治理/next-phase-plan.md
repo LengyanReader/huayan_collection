@@ -4487,3 +4487,12 @@ T0／T1 双向比勘，**新增 S20–S25 六条实证**，所得**不立单一�
 - **真实 DOM**：390px 与 1440px 同源 iframe 视口无横向溢出、18 幅 SVG、228 个锚点全部可解析、26 个 EN 块可整页显隐（26→0→26）、22 个章节折叠、控制台错误 0。
 - **门禁备注**：`verify_demo.py` 余下 3 项报错（haiyun draft／t1 bikan）经复验源自他批未提交的 `data/research/t1_bikan_evidence.yaml`「C14→X14」改名；还原 HEAD 版本后 `verify_t1_bikan.py` 返回 ALL CHECKS PASSED，与本文无关。
 - **后续**：周公与道家两篇待收尾后统一重建 `articles/index.html`、`tabs/gap.html` 并提交。本地 commit，无 push／发布。
+
+### L.557（独立文章）· 2026-12-02 · 周公、道家两篇入站与索引重建
+
+- **完成范围**：`docs/宗派研究/周公：历史人物、周初政治与礼乐典范的形成.md` 与 `docs/宗派研究/道家溯源.md` 连同来源工作区入库；两篇此前已完成正文、EN 与 SVG，仅欠注册收尾。
+- **引文**：`workspace/zhougong/verify_quotes.py` 70 条直引逐字回源并见于正文；`workspace/daojia/verify_quotes.py` 89 条同样全过。
+- **注册与索引**：`zhougong`（「儒学与经学」order 2）、`daojia-origins`（「道家与道教」order 1）沿用既有登记（`updated_at` 2026-11-30）；`articles/index.html`、`tabs/gap.html` 与首页在四篇齐备后统一重建，侧栏四个入口全部指向已入库页面。
+- **门禁**：`verify_demo.py` 中 zhougong（136,636 B）、daojia-origins（130,842 B）、ruxue-overview、daozang-tongkao 四页全项通过；余下 3 项报错仍源自他批未提交的 `t1_bikan_evidence.yaml` C14→X14 改名（还原 HEAD 即 ALL CHECKS PASSED）。
+- **提交说明**：web 层同时带入模板级修正（`details.fold` 样式、`#page-top` 底色、锚点滚动避让页头、SVG 不参与检索高亮）及其构建产物。
+- **状态**：本地 commit，无 push／发布。华严 L.539 工作流文件仍留在工作区未提交。

@@ -35,6 +35,7 @@ body {
 }
 
 /* ── Header ── */
+#page-top { background: var(--bg); }
 #header {
   background: linear-gradient(135deg, #e8e0d2, #efe6d8);
   padding: 10px 20px;

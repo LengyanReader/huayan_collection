@@ -1,0 +1,446 @@
+quotes:
+  - id: q001
+    key: zhuangzi_tianxia
+    text: 古之所謂道術者，果惡乎在？曰：无乎不在。
+    note: 莊子·天下
+    evidence_tier: B
+  - id: q002
+    key: zhuangzi_tianxia
+    text: 以天爲宗，以德爲本，以道爲門，兆於變化，謂之聖人。
+    note: 莊子·天下
+    evidence_tier: B
+  - id: q003
+    key: zhuangzi_tianxia
+    text: 天下大亂，賢聖不明，道德不一，天下多得一察焉以自好
+    note: 莊子·天下
+    evidence_tier: B
+  - id: q004
+    key: zhuangzi_tianxia
+    text: 古之道術有在於是者，關尹、老耼聞其風而悅之。
+    note: 莊子·天下
+    evidence_tier: B
+  - id: q005
+    key: zhuangzi_tianxia
+    text: 建之以常无有，主之以太一。
+    note: 莊子·天下
+    evidence_tier: B
+  - id: q006
+    key: zhuangzi_tianxia
+    text: 古之道術有在於是者，莊周聞其風而悅之。
+    note: 莊子·天下
+    evidence_tier: B
+  - id: q007
+    key: hanshu_yiwenzhi
+    text: 道家者流，蓋出於史官，歷記成敗存亡禍福古今之道，然後知秉要執本，清虛以自守，卑弱以自持，此君人南面之術也。
+    note: 漢書·藝文志·諸子略
+    evidence_tier: B
+  - id: q008
+    key: hanshu_yiwenzhi
+    text: 右道三十七家，九百九十三篇。
+    note: 漢書·藝文志·諸子略
+    evidence_tier: B
+  - id: q009
+    key: hanshu_yiwenzhi
+    text: 及放者為之，則欲絕去禮學，兼棄仁義，曰獨任清虛可以為治。
+    note: 漢書·藝文志·諸子略
+    evidence_tier: B
+  - id: q010
+    key: shiji_laozi
+    text: 老子者，楚苦縣厲鄉曲仁里人也，姓李氏，名耳，字耼，周守藏室之史也。
+    note: 史記·老子韓非列傳
+    evidence_tier: B
+  - id: q011
+    key: shiji_laozi
+    text: 老子修道德，其學以自隱無名為務。
+    note: 史記·老子韓非列傳
+    evidence_tier: B
+  - id: q012
+    key: shiji_laozi
+    text: 或曰：老萊子亦楚人也，著書十五篇，言道家之用，與孔子同時云。
+    note: 史記·老子韓非列傳
+    evidence_tier: B
+  - id: q013
+    key: shiji_laozi
+    text: 世之學老子者則絀儒學，儒學亦絀老子。「道不同不相為謀」，豈謂是邪？李耳無為自化，清靜自正。
+    note: 史記·老子韓非列傳
+    evidence_tier: B
+  - id: q014
+    key: shiji_laozi
+    text: 申子之學本於黃老而主刑名。
+    note: 史記·老子韓非列傳
+    evidence_tier: B
+  - id: q015
+    key: lushi_buer
+    text: 老耽貴柔，孔子貴仁，墨翟貴廉，關尹貴清，子列子貴虛，陳駢貴齊，陽生貴己，孫臏貴勢，王廖貴先，兒良貴後。
+    note: 呂氏春秋·不二
+    evidence_tier: B
+  - id: q016
+    key: erya
+    text: 梏、梗、較、頲、庭、道，直也。
+    note: 爾雅·釋詁
+    evidence_tier: C
+  - id: q017
+    key: erya
+    text: 路、旅，途也。路、塲、猷、行，道也。
+    note: 爾雅·釋宮
+    evidence_tier: C
+  - id: q018
+    key: shuowen_02
+    text: 所行道也。
+    note: 說文解字·辵部「道」
+    evidence_tier: C
+  - id: q019
+    key: shuowen_02
+    text: 一達謂之道。
+    note: 說文解字·辵部「道」
+    evidence_tier: C
+  - id: q020
+    key: shuowen_07
+    text: 家：居也。从宀，豭省聲。
+    note: 說文解字·宀部「家」
+    evidence_tier: C
+  - id: q021
+    key: daodejing_wangbi
+    text: 道可道，非常道，名可名，非常名；
+    note: 道德經·第一章（王弼本數字代本）
+    evidence_tier: B
+  - id: q022
+    key: daodejing_wangbi
+    text: 無名，天地之始，有名，萬物之母。
+    note: 道德經·第一章（王弼本數字代本）
+    evidence_tier: B
+  - id: q023
+    key: daodejing_wangbi
+    text: 悠兮其貴言，功成事遂，百姓皆謂：我自然。
+    note: 道德經·第十七章（王弼本數字代本）
+    evidence_tier: B
+  - id: q024
+    key: zhuangzi_qiwulun
+    text: 彼是莫得其偶，謂之道樞。
+    note: 莊子·齊物論
+    evidence_tier: B
+  - id: q025
+    key: zhuangzi_qiwulun
+    text: 天地與我並生，（而）萬物與我爲一。
+    note: 莊子·齊物論
+    evidence_tier: B
+  - id: q026
+    key: huainanzi_yuandao
+    text: 夫道者，覆天載地，廓四方，柝八極，高不可際，深不可測，包裹天地，稟授無形。
+    note: 淮南子·原道訓
+    evidence_tier: B
+  - id: q027
+    key: huainanzi_yuandao
+    text: 所謂無為者，不先物為也；所謂無不為者，因物之所為。所謂無治者，不易自然也；所謂無不治者，因物之相然也。
+    note: 淮南子·原道訓
+    evidence_tier: B
+  - id: q028
+    key: lushi_dangran
+    text: 孔子學於老聃、孟蘇夔、靖叔。
+    note: 呂氏春秋·當染（維基文庫注本數字代本）
+    evidence_tier: B
+  - id: q029
+    key: daozang_daode_zhenjing_juan1
+    text: 道可道非常道名可名非常名無名天地之始有名萬物之母
+    note: 道德真經卷上·體道章第一（正統道藏三家本）
+    evidence_tier: C
+  - id: q030
+    key: daozang_yishu
+    text: 夫道者至虚至寂甚真甚妙而虚無不通寂無不應
+    note: 道教義樞序（正統道藏三家本）
+    evidence_tier: C
+  - id: q031
+    key: hongmingji_mouzi_daojiao
+    text: 孔子以五經為道教。可拱而誦履而行。
+    note: 弘明集卷一·牟子理惑論，T52, no. 2102, p. 0002a19–20
+    evidence_tier: C
+  - id: q032
+    key: hongmingji_mouzi_xian
+    text: 問曰道家云。堯舜周孔七十二弟子。皆不死而仙。
+    note: 弘明集卷一·牟子理惑論，T52, no. 2102, p. 0006c29–0007a02
+    evidence_tier: C
+  - id: q033
+    key: guanghongmingji_daoxue
+    text: 改子為經始立道學。勅令朝野悉諷誦之。
+    note: 廣弘明集，T52, no. 2103, p. 0100a11–12（后世佛教回溯叙述）
+    evidence_tier: C
+  - id: q034
+    key: guanghongmingji_daojia_pin
+    text: 問。敬尋道家。厥品有三。一者老子無為。二者神仙餌服。三者符錄禁厭。
+    note: 廣弘明集，T52, no. 2103, p. 0141a04–08（佛教论辩中的分类）
+    evidence_tier: C
+  - id: q035
+    key: cuhk_dao_forms
+    text: 金文：字例 4/18；本快照列圖 4
+    note: 香港中文大學《漢語多功能字庫》「道」條數字字例目錄；非出土原件
+    evidence_tier: A
+  - id: q036
+    key: cuhk_jia_forms
+    text: 甲骨：字例 1/3；本快照列圖 1
+    note: 香港中文大學《漢語多功能字庫》「家」條數字字例目錄；分式為頁面展示數/庫存數
+    evidence_tier: A
+  - id: q037
+    key: cuhk_dao_gloss
+    text: 從「行」從「止」從「首」，「首」是聲符。
+    note: 香港中文大學《漢語多功能字庫》「道」條形義通解；現代字源解釋
+    evidence_tier: D
+  - id: q038
+    key: cuhk_jia_gloss
+    text: 甲金文從「宀」從「豕」，或從「豭」，「豭」是聲符，象公豬之形，意會家居之中圈養牲畜。
+    note: 香港中文大學《漢語多功能字庫》「家」條形義通解；現代字源解釋
+    evidence_tier: D
+  - id: q039
+    key: cuhk_jia_gloss
+    text: 甲骨文表示宗廟，又表示家族。金文表示王家、朝廷
+    note: 香港中文大學《漢語多功能字庫》「家」條形義通解；現代字義解釋，非出土銘文直錄
+    evidence_tier: D
+  - id: q040
+    key: cuhk_dao_gloss
+    text: 金文表示道路，散盤：「封于原道，封于周道。」
+    note: 香港中文大學《漢語多功能字庫》「道」條形義通解；現代釋讀，非出土銘文直錄
+    evidence_tier: D
+  - id: q041
+    key: cuhk_dao_forms
+    text: 甲骨：字例 未標示；本快照列圖 0
+    note: 香港中文大學《漢語多功能字庫》「道」條數字字例目錄；只說明本頁欄位，不能推出甲骨文無「道」字
+    evidence_tier: A
+  - id: q042
+    key: cuhk_dao_forms
+    text: 簡帛文字：字例 20/20；本快照列圖 20
+    note: 香港中文大學《漢語多功能字庫》「道」條數字字例目錄；非出土原件
+    evidence_tier: A
+  - id: q043
+    key: cuhk_jia_forms
+    text: 金文：字例 9/71；本快照列圖 9
+    note: 香港中文大學《漢語多功能字庫》「家」條數字字例目錄；分式為頁面展示數/庫存數
+    evidence_tier: A
+  - id: q044
+    key: cuhk_jia_forms
+    text: 簡帛文字：字例 26/26；本快照列圖 26
+    note: 香港中文大學《漢語多功能字庫》「家」條數字字例目錄；非出土原件
+    evidence_tier: A
+  - id: q045
+    key: shiji_zixu
+    text: 道家無為，又曰無不為，其實易行，其辭難知。其術以虛無為本，以因循為用。
+    note: 史記·太史公自序·論六家要旨
+    evidence_tier: B
+  - id: q046
+    key: shiji_lishu
+    text: 孝文好道家之學，以為繁禮飾貌，無益於治，躬化謂何耳，故罷去之。
+    note: 史記·禮書
+    evidence_tier: B
+  - id: q047
+    key: shiji_caoxhi
+    text: 聞膠西有蓋公，善治黃老言，使人厚幣請之。既見蓋公，蓋公為言治道貴清靜而民自定，推此類具言之。
+    note: 史記·曹相國世家
+    evidence_tier: B
+  - id: q048
+    key: shiji_caoxhi
+    text: 其治要用黃老術，故相齊九年，齊國安集，大稱賢相。
+    note: 史記·曹相國世家
+    evidence_tier: B
+  - id: q049
+    key: shiji_mengzi_xunqing
+    text: 慎到，趙人。田駢、接子，齊人。環淵，楚人。皆學黃老道德之術，因發明序其指意。
+    note: 史記·孟子荀卿列傳
+    evidence_tier: B
+  - id: q050
+    key: shiji_mengzi_xunqing
+    text: 於是齊王嘉之，自如淳于髡以下，皆命曰列大夫，為開第康莊之衢，高門大屋，尊寵之。
+    note: 史記·孟子荀卿列傳
+    evidence_tier: B
+  - id: q051
+    key: shiji_mengzi_xunqing
+    text: 齊尚修列大夫之缺，而荀卿三為祭酒焉。
+    note: 史記·孟子荀卿列傳；此祭酒為齊國學術禮遇，不可逕同於後世教團職名
+    evidence_tier: B
+  - id: q052
+    key: mengzi_jinxin
+    text: 孟子曰楊子取爲我拔一毛而利天下不爲也
+    note: 孟子·盡心上；SBCK 電子整理正文
+    evidence_tier: B
+  - id: q053
+    key: mengzi_tengwen
+    text: 孟子曰逃墨必歸於楊逃楊必歸於儒歸斯受之而巳矣
+    note: 孟子·滕文公下；SBCK 電子整理正文
+    evidence_tier: B
+  - id: q054
+    key: tongdian_zengziwen
+    text: 昔者吾從老𥅆助葬於巷黨
+    note: 通典·卷八十六轉引禮記·曾子問；非同期禮書原件
+    evidence_tier: C
+  - id: q055
+    key: zhuangzi_keqi
+    text: 此江海之士避世之人閒暇者之所好也
+    note: 莊子·刻意；郭象注本正文
+    evidence_tier: B
+  - id: q056
+    key: zhuangzi_keqi
+    text: 吹呴呼吸吐故納新熊經鳥申為夀而已矣此道引之士養形之人彭祖夀考者之所好也
+    note: 莊子·刻意；郭象注本正文
+    evidence_tier: B
+  - id: q057
+    key: daodejing_wangbi
+    text: 道常無為而無不為
+    note: 道德經·第三十七章（王弼本數字代本）
+    evidence_tier: B
+  - id: q058
+    key: hanshu_yiwenzhi
+    text: 右房中八家，百八十六卷。
+    note: 漢書·藝文志·方技略；房中另列方技，不列道家
+    evidence_tier: B
+  - id: q059
+    key: hanshu_yiwenzhi
+    text: 右神僊十家，二百五卷。
+    note: 漢書·藝文志·方技略；神僊另列方技，不列道家
+    evidence_tier: B
+  - id: q060
+    key: hanshu_yiwenzhi
+    text: 神僊者，所以保性命之真，而游求於其外者也。
+    note: 漢書·藝文志·方技略
+    evidence_tier: B
+  - id: q061
+    key: zheng_yi_tianshi_jiaojie
+    text: '諸職自今以後，不得妄自署置為職也。'
+    note: 正一法服天師教戒科經；後世宗教文本對職官授受的規範，不是漢末現場檔案
+    evidence_tier: C
+  - id: q062
+    key: zheng_yi_tianshi_jiaojie
+    text: '教謝二十四治、五氣中氣、領神四部行氣、左右監神、治頭祭酒、別治主者、男女老壯散治民：'
+    note: 正一法服天師教戒科經；顯示治、祭酒、民戶等制度詞彙，成書層次待校
+    evidence_tier: C
+  - id: q063
+    key: zheng_yi_tianshi_jiaojie
+    text: '道以無為上，人過積，但坐有為，貪利百端。'
+    note: 正一法服天師教戒科經；「無為」被納入戒律與功德論，不能視為先秦文本原貌
+    evidence_tier: C
+  - id: q064
+    key: laojun_yinsong_jie
+    text: '道尊德貴，惟賢是授，若子胤不肖，豈有繼承先業？'
+    note: 老君音誦誡經；反對父死子係、主張以賢授職，屬托名老君的宗教改革論述
+    evidence_tier: C
+  - id: q065
+    key: laojun_yinsong_jie
+    text: '鐵券首云父死子係何？是近世生官王者之法制耳。'
+    note: 老君音誦誡經；以生官法制批評職位世襲
+    evidence_tier: C
+  - id: q066
+    key: laojun_yinsong_jie
+    text: '齋法：素飯菜一日，食米三升，斷房室、五辛、生菜，諸肉盡斷。'
+    note: 老君音誦誡經；飲食、潔淨與齋期的具體規範
+    evidence_tier: C
+  - id: q067
+    key: laojun_yinsong_jie
+    text: '老君曰：三會日，道民就師治。'
+    note: 老君音誦誡經；三會與師治構成的定期聚會制度
+    evidence_tier: C
+  - id: q068
+    key: laojun_yinsong_jie
+    text: '吾本授二十四治，上應二十八宿，下應陰陽二十四氣，授精進祭酒，化領民戶。'
+    note: 老君音誦誡經；宇宙論、治數與祭酒化民的結合
+    evidence_tier: C
+  - id: q069
+    key: laojun_yinsong_jie
+    text: '道民奉戶師，如生民事官等，言則稱道民。'
+    note: 老君音誦誡經；以官民關係比擬道民與戶師關係
+    evidence_tier: C
+  - id: q070
+    key: laojun_yinsong_jie
+    text: '其投道門之民，欲為弟子者，當觀望情性，與約誠相應者三年'
+    note: 老君音誦誡經；入道後三年觀察與授誡，屬後世制度敘述
+    evidence_tier: C
+  - id: q071
+    key: sep_religious_daoism_2023
+    text: 'The successive Daozang [Daoist Canons] never made this distinction.'
+    note: SEP 引 Kristofer Schipper；指道藏未按現代道家／道教二分編排
+    evidence_tier: D
+  - id: q072
+    key: sep_religious_daoism_2023
+    text: 'there cannot be “teaching” without “lineage”, and vice versa.'
+    note: SEP；daojiao 與 daojia 的教學／傳承關係
+    evidence_tier: D
+  - id: q073
+    key: sep_religious_daoism_2023
+    text: 'Omitting these views would be something like writing a survey of Christianity that intentionally neglects to consider the thought and works of the theologians.'
+    note: SEP；批評把《道德經》思想排除於宗教史之外
+    evidence_tier: D
+  - id: q074
+    key: sep_religious_daoism_2023
+    text: 'This may result in creating distinctions and boundaries that do not exist within the tradition itself.'
+    note: SEP；批評現代哲學／宗教分類造成的邊界
+    evidence_tier: D
+  - id: q075
+    key: sep_religious_daoism_2023
+    text: 'in 142 CE, according to the traditional date'
+    note: SEP；142 年是天師道傳統紀年，不是無條件史實
+    evidence_tier: D
+  - id: q076
+    key: pku_sanjiao_workshop_2018
+    text: '以“三洞”结构为代表的“经教道教”诞生于刘宋时期，是一些日本学者，以及部分中国道教研究者的看法。'
+    note: 北京大學工作坊報道；學術觀點轉述，不是原典或會議論文全文
+    evidence_tier: D
+  - id: q077
+    key: pku_sanjiao_workshop_2018
+    text: '王皓月副研究员强调在我们的研究中不应该把今人一个实体化的“道教”理解强加到古代。'
+    note: 北京大學工作坊報道中的討論意見
+    evidence_tier: D
+  - id: q078
+    key: nopss_daoist_xinxing_2024
+    text: '因为道家黄老学是老庄哲学与道教教义学之间的过渡与桥梁，而黄老学进一步发展的实践智慧和生命—精神哲学又是道教信仰与思想的较为直接的渊源。'
+    note: 國家社科基金成果摘要；鄭開主持專著觀點的官方摘要介紹，非專著全文
+    evidence_tier: D
+  - id: q079
+    key: scu_zhan_shichuang_2016
+    text: '三是制度道教。这是在古典道教基础上形成的具有宗教礼仪和组织系统的道教。'
+    note: 詹石窗受訪時提出的寬口徑分期；不是本文必須接受的定論
+    evidence_tier: D
+  - id: q080
+    key: guanghongmingji_zhanglu
+    text: '從受道者出米五斗。'
+    note: 廣弘明集·破邪論轉引魏志；C 層外部論辯
+    evidence_tier: C
+  - id: q081
+    key: guanghongmingji_zhanglu
+    text: '來學者初名鬼卒。受道者用金帛之物。號為祭酒。各領部眾。眾多者名治頭。有病者令首過。'
+    note: 廣弘明集·破邪論轉引魏志；職名、部眾與首過的 C 層轉引，原書歸屬待核
+    evidence_tier: C
+  - id: q082
+    key: hongmingji_wudoumi
+    text: '夫五㪷米教出自天師。'
+    note: 弘明集·滅惑論；CBETA XML 作「㪷」，clean.txt 作「㪵」，各依底本
+    evidence_tier: C
+  - id: q083
+    key: hongmingji_wudoumi
+    text: '又塗炭齋者。事起張魯。'
+    note: 弘明集·滅惑論正文；佛教外部論辯，非道教自述
+    evidence_tier: C
+  - id: q084
+    key: hongmingji_minghao_note
+    text: '此是張魯自稱美也。'
+    note: 弘明集·滅惑論 inline note；注文對天師／係師／嗣師名號的分類
+    evidence_tier: C
+  - id: q085
+    key: hongmingji_minghao_note
+    text: '又法師都講侍經者是陸修靜傍佛依世制此名也。'
+    note: 弘明集·滅惑論 inline note；論戰者對劉宋職名來源的解說
+    evidence_tier: C
+  - id: q086
+    key: hongmingji_minghao_note
+    text: '又道士蟻賊制酒米賊此是世人之所目也。'
+    note: 弘明集·滅惑論 inline note；「蟻賊」「米賊」為敵意／外部稱謂，不可當中性自名
+    evidence_tier: C
+  - id: q087
+    key: wuhan_guodian_jizi
+    text: '絕智棄辯，民利百倍；絕巧棄利，盜賊無有；絕偽棄慮，民復孝慈。'
+    note: 武漢大學文章轉述整理者釋文；D 層，不是簡帛原件直錄
+    evidence_tier: D
+  - id: q088
+    key: wuhan_guodian_jizi
+    text: '絕智棄辯，民利百倍；絕巧棄利，盜賊無有；絕偽棄慮，民復季子。'
+    note: 武漢大學文章轉述裘錫圭審訂釋文；D 層，與整理者釋文並存
+    evidence_tier: D
+  - id: q089
+    key: chinakongzi_guodian_lecture
+    text: '绝智弃辩，民利百倍；绝巧弃利，盗贼亡有；绝伪弃诈，民复孝慈'
+    note: 辛紅娟公開演講；D 層講稿文字，與專門釋讀文章的「慮／詐」「孝慈／季子」不同，不能冒充簡本定論
+    evidence_tier: D

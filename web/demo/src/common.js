@@ -1214,7 +1214,7 @@ function _agNames() {
 
 function _agSkip(el) {
   for (var n = el; n && n.nodeType === 1; n = n.parentNode) {
-    if (n.tagName === 'SCRIPT' || n.tagName === 'STYLE' || n.tagName === 'TEXTAREA') return true;
+    if (n.tagName.toUpperCase() === 'SCRIPT' || n.tagName.toUpperCase() === 'STYLE' || n.tagName.toUpperCase() === 'TEXTAREA' || n.tagName.toUpperCase() === 'SVG') return true;
     if (n.classList && (n.classList.contains('term-ref') || n.classList.contains('term-modal'))) return true;
   }
   return false;
@@ -2190,6 +2190,7 @@ window._reveal = function (el) {
     var owner = body.previousElementSibling;
     if (owner && owner.classList && owner.classList.contains('secfold')) {
       owner.classList.remove('is-folded');
+      owner.setAttribute('aria-expanded', 'true');
     }
     p = body.parentElement;
   }
@@ -2345,10 +2346,12 @@ window._installPageBar = function (opts) {
   var mount = o.mountSel ? document.querySelector(o.mountSel) : document.getElementById('article-full');
   if (!mount) return false;
   var nSec = document.querySelectorAll('#article-full h2.secfold, #article-full h3.secfold, #article-full h4.secfold, #article-full h5.secfold').length;
-  var nDet = document.querySelectorAll('details').length;
+  var nVisual = Array.from(document.querySelectorAll('#article-root figure, #article-root svg')).filter(function (el) {
+    return el.tagName.toLowerCase() === 'figure' || !el.closest('figure');
+  }).length;
   var bar = document.createElement('div');
   bar.className = 'secfold-bar pagefold-bar';
-  bar.innerHTML = '<span style="opacity:.85">🗂 全页折叠 · 章节 ' + nSec + ' 节 · 图表 ' + nDet + ' 处</span>'
+  bar.innerHTML = '<span style="opacity:.85">🗂 全页折叠 · 章节 ' + nSec + ' 节 · 图表 ' + nVisual + ' 处</span>'
     + '<button type="button" class="sf-btn" data-pf="fold">全部折叠</button>'
     + '<button type="button" class="sf-btn" data-pf="open">全部展开</button>'
     + '<span style="opacity:.6">此一对统管全页（章节＋表格＋图像）· 各标题 ▾ 仍可单节收展</span>';

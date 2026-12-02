@@ -1,0 +1,871 @@
+{
+  "hanshu_yiwenzhi": {
+    "title": "漢書/卷030",
+    "url": "https://zh.wikisource.org/wiki/%E6%BC%A2%E6%9B%B8/%E5%8D%B7030",
+    "revid": null,
+    "page_id": "19656",
+    "fetched_at": "2026-11-28T07:03:08+08:00",
+    "copied_at": "2026-11-29",
+    "copied_from": "workspace/ruxue/sources/hanshu_yiwenzhi.{wiki.txt,txt}",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "chars": 12937,
+    "sha256": {
+      "wiki.txt": "11a3016cb4a21721f7a715fb380161a8323750d5830291163a930f117cd8a849",
+      "txt": "4779e07dc712ebbabc25b74caf3fbd8b83fcc1bc9f10bec9cde79ffd286da3c8"
+    }
+  },
+  "zhuangzi_tianxia": {
+    "title": "莊子/天下",
+    "url": "https://zh.wikisource.org/wiki/%E8%8E%8A%E5%AD%90/%E5%A4%A9%E4%B8%8B",
+    "revid": "12018",
+    "page_id": null,
+    "fetched_at": "2026-11-29T09:43:15+08:00",
+    "copied_at": "2026-11-29",
+    "copied_from": "workspace/ruxue/sources/zhuangzi_tianxia.{wiki.txt,txt}",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "chars": 3388,
+    "sha256": {
+      "wiki.txt": "288e30069718573790c425c4f78c497185a9b552d60e32e358d154a6cdc1377a",
+      "txt": "e43c37cf015ad31428c802ad111c4f6977e188bdf57d013e4c94319f046ae703"
+    }
+  },
+  "zhuangzi_xiaoyaoyou": {
+    "title": "莊子/逍遙遊",
+    "url": "https://zh.wikisource.org/wiki/%E8%8E%8A%E5%AD%90/%E9%80%8D%E9%81%99%E9%81%8A",
+    "revid": "12969977",
+    "page_id": "11562",
+    "fetched_at": "2026-11-29T15:27:32+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "chars": 1791,
+    "sha256": {
+      "wiki.txt": "e25bae1015150947fe1f65db24d9c59c8964f9aec5cc678dfbca651ca95ae54b",
+      "txt": "1005a367a3a993ae80705d1577811c1c4e5e9e26beffdb6d52c29f1b74859bf2"
+    }
+  },
+  "zhuangzi_qiwulun": {
+    "title": "莊子/齊物論",
+    "url": "https://zh.wikisource.org/wiki/%E8%8E%8A%E5%AD%90/%E9%BD%8A%E7%89%A9%E8%AB%96",
+    "revid": "11117685",
+    "page_id": "11563",
+    "fetched_at": "2026-11-29T15:27:32+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "chars": 3658,
+    "sha256": {
+      "wiki.txt": "5795cdeb59c0e464e0b55c53ce4fc0163dbcfe09f2452b6c40ed4846f3a497fa",
+      "txt": "c8ae907d9c1796215432069950a406e87a7375a994d6b80ee31fed2eed7ba700"
+    }
+  },
+  "zhuangzi_yangshengzhu": {
+    "title": "莊子/養生主",
+    "url": "https://zh.wikisource.org/wiki/%E8%8E%8A%E5%AD%90/%E9%A4%8A%E7%94%9F%E4%B8%BB",
+    "revid": "11117686",
+    "page_id": "11564",
+    "fetched_at": "2026-11-29T15:27:32+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "chars": 724,
+    "sha256": {
+      "wiki.txt": "a97025eac01db33d88a57e108a47c6d95e7c03bad8c989e875ca265dc548db00",
+      "txt": "e58861d4e2386e9b76e4865e8d27cf5c98808d772eb346ee6374b2d4e3367a55"
+    }
+  },
+  "zhuangzi_dazongshi": {
+    "title": "莊子/大宗師",
+    "url": "https://zh.wikisource.org/wiki/%E8%8E%8A%E5%AD%90/%E5%A4%A7%E5%AE%97%E5%B8%AB",
+    "revid": "11117689",
+    "page_id": "11568",
+    "fetched_at": "2026-11-29T15:27:32+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "chars": 3753,
+    "sha256": {
+      "wiki.txt": "356807d16e6e81e418f9250bbf25ac953e4e35c8827bffb030136d99575987e6",
+      "txt": "eb15b1008704c2be35c17010d5051c8f728663e356ebb52e9cfd31d9f6a891fd"
+    }
+  },
+  "zhuangzi_yingdiwang": {
+    "title": "莊子/應帝王",
+    "url": "https://zh.wikisource.org/wiki/%E8%8E%8A%E5%AD%90/%E6%87%89%E5%B8%9D%E7%8E%8B",
+    "revid": "11117690",
+    "page_id": "11566",
+    "fetched_at": "2026-11-29T15:27:32+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "chars": 1356,
+    "sha256": {
+      "wiki.txt": "08acd88c68c6778edd5f255bac68eafc1b3100eb328a891c4a78f426f383494d",
+      "txt": "c17b4a7ad3155c1ef9a78e4339add5433da296145e43b1f55610572e4b1a91a9"
+    }
+  },
+  "huainanzi_yuandao": {
+    "title": "淮南子/原道訓",
+    "url": "https://zh.wikisource.org/wiki/%E6%B7%AE%E5%8D%97%E5%AD%90/%E5%8E%9F%E9%81%93%E8%A8%93",
+    "revid": "2630005",
+    "page_id": "36884",
+    "fetched_at": "2026-11-29T15:27:32+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "chars": 7129,
+    "sha256": {
+      "wiki.txt": "4fa869abb7de4b745e0ad750093a38819904a34db56abc49bbf8717140331c06",
+      "txt": "2afa7b5a3f8f6a12c6f650643536f55053774d3da612c99a97bcd27a9c9cfea9"
+    }
+  },
+  "huainanzi_yaolue": {
+    "title": "淮南子/要略",
+    "url": "https://zh.wikisource.org/wiki/%E6%B7%AE%E5%8D%97%E5%AD%90/%E8%A6%81%E7%95%A5",
+    "revid": "9458285",
+    "page_id": "51594",
+    "fetched_at": "2026-11-29T15:27:35+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "chars": 4170,
+    "sha256": {
+      "wiki.txt": "368589cb9d3d816000855b7c8bac253e7f88f4e3ad73d9395ac804f29036d3dd",
+      "txt": "4083f9d14f6788b708bbde772578433f789f9022633f2c0048c8c89915bbf9f0"
+    }
+  },
+  "daodejing": {
+    "title": "道德經",
+    "url": "https://zh.wikisource.org/wiki/%E9%81%93%E5%BE%B7%E7%B6%93",
+    "revid": "12315599",
+    "page_id": "53670",
+    "fetched_at": "2026-11-29T15:28:19+08:00",
+    "source_type": "wikisource_version_index",
+    "evidence_tier": "D",
+    "usable_for_quotes": false,
+    "content_status": "rejected_index",
+    "edition_note": "僅為版本索引，非《道德經》正文；不可直引。",
+    "chars": 870,
+    "sha256": {
+      "wiki.txt": "b301c8f4b95902c13b8b98b61d7df8e076171a7f48d8c51317785d623f018dcb",
+      "txt": "556f4f51a4b1ef92eb8b67a7610fbed382fedcb7223fb772eb822c812fefe7cf"
+    }
+  },
+  "shiji_laozi": {
+    "title": "史記 (維基文庫點校本)/卷063",
+    "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B7063",
+    "revid": "13509255",
+    "page_id": "170425",
+    "fetched_at": "2026-11-29T15:28:19+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "chars": 1584,
+    "sha256": {
+      "wiki.txt": "230e4bc33238879ee704c64aa4599a69c628c9f4b1fcd25f4502bc234e19f7e1",
+      "txt": "92c1fb9b06e6c0b5bfdbeb89ccf08c69948b1f029ff42de0ac161ea4e0ef06de"
+    }
+  },
+  "lushi_chunqiu": {
+    "title": "呂氏春秋",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%82%E6%B0%8F%E6%98%A5%E7%A7%8B",
+    "revid": "2246331",
+    "page_id": "35754",
+    "fetched_at": "2026-11-29T15:29:18+08:00",
+    "source_type": "wikisource_contents_index",
+    "evidence_tier": "D",
+    "usable_for_quotes": false,
+    "content_status": "rejected_index",
+    "edition_note": "僅為卷次目錄索引，非《呂氏春秋》正文；不可直引。",
+    "chars": 706,
+    "sha256": {
+      "wiki.txt": "29519c904cf9ea369fc9b8a1c82dc09a83b2b6626496d812ae4e8210fa7f08b1",
+      "txt": "c15ab21098d62e083e09e92dc0395719256cb7715e4397bb4f46444bd62d5c0f"
+    }
+  },
+  "erya": {
+    "title": "爾雅",
+    "url": "https://zh.wikisource.org/wiki/%E7%88%BE%E9%9B%85",
+    "revid": "9736004",
+    "page_id": "9616",
+    "fetched_at": "2026-11-29T15:29:18+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "C",
+    "edition_note": "維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "chars": 17916,
+    "sha256": {
+      "wiki.txt": "3364ac48a85a3c966c57f4130607ea36d0e8fc0ea0046f1bcbb17d3d3f6586b3",
+      "txt": "c2d56654aa1cec78cd613b2f02f7a1e16bdc3049c156246cd7ad0c740037dfde"
+    }
+  },
+  "shuowen": {
+    "title": "說文解字",
+    "url": "https://zh.wikisource.org/wiki/%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97",
+    "revid": "8738930",
+    "page_id": "52680",
+    "fetched_at": "2026-11-29T15:29:18+08:00",
+    "source_type": "wikisource_contents_index",
+    "evidence_tier": "D",
+    "usable_for_quotes": false,
+    "content_status": "rejected_index",
+    "edition_note": "僅為卷次目錄索引，非《說文解字》正文；不可直引。",
+    "chars": 903,
+    "sha256": {
+      "wiki.txt": "b58579a0fe8a42115ee54250967bd42cda39ff8322cc1028601f50a16213a927",
+      "txt": "fed7fc4c2d154bab20f940b7889854108487932f329c825978be4cb02fcb144e"
+    }
+  },
+  "laozi_boshu": {
+    "title": "老子 (帛書本)",
+    "url": "https://zh.wikisource.org/wiki/%E8%80%81%E5%AD%90_%28%E5%B8%9B%E6%9B%B8%E6%9C%AC%29",
+    "revid": "12759501",
+    "page_id": "7009",
+    "fetched_at": "2026-11-29T15:29:18+08:00",
+    "source_type": "wikisource_metadata_page",
+    "evidence_tier": "D",
+    "usable_for_quotes": false,
+    "content_status": "rejected_no_transcription",
+    "edition_note": "頁面未提供可用釋文，僅有版本或章題信息；不可直引。",
+    "chars": 146,
+    "sha256": {
+      "wiki.txt": "23def52b25b831bb98d80348357d56bb94d32fc87038f6bcec8c5fa68e15de66",
+      "txt": "391d2b64b191d3b3063b07a9d8f1e78e70c765441d74da84cfbfed09b1581579"
+    }
+  },
+  "laozi_boshu_jia": {
+    "title": "老子 (帛書甲本)",
+    "url": "https://zh.wikisource.org/wiki/%E8%80%81%E5%AD%90_%28%E5%B8%9B%E6%9B%B8%E7%94%B2%E6%9C%AC%29",
+    "revid": "11135289",
+    "page_id": "8864920",
+    "fetched_at": "2026-11-29T15:29:18+08:00",
+    "source_type": "wikisource_transcription_incomplete",
+    "evidence_tier": "D",
+    "usable_for_quotes": false,
+    "content_status": "rejected_no_transcription",
+    "edition_note": "清洗後主要為章題，未取得可用帛書釋文；不可直引。",
+    "chars": 1375,
+    "sha256": {
+      "wiki.txt": "fa0688d32984a8326c3f9dda2853fdec17e54f16c424f966b233bb46b2b1c73c",
+      "txt": "610d67ad459683eedfa1cbc59fa6d254e0b8a360042d55e626337ef46e39af5b"
+    }
+  },
+  "laozi_boshu_yi": {
+    "title": "老子 (帛書乙本)",
+    "url": "https://zh.wikisource.org/wiki/%E8%80%81%E5%AD%90_%28%E5%B8%9B%E6%9B%B8%E4%B9%99%E6%9C%AC%29",
+    "revid": "11135282",
+    "page_id": "8864910",
+    "fetched_at": "2026-11-29T15:29:18+08:00",
+    "source_type": "wikisource_transcription_incomplete",
+    "evidence_tier": "D",
+    "usable_for_quotes": false,
+    "content_status": "rejected_no_transcription",
+    "edition_note": "清洗後主要為章題，未取得可用帛書釋文；不可直引。",
+    "chars": 1376,
+    "sha256": {
+      "wiki.txt": "bfbc4d87cd3ebdeb6d2ae3764ceec953d064c16fc15f5babd8d2898f2034915b",
+      "txt": "49b4294e0d0c3afe21df576737d5a39152ec752ed2686c42d9033f67e731551c"
+    }
+  },
+  "daodejing_wangbi": {
+    "title": "道德經 (王弼本)",
+    "url": "https://zh.wikisource.org/wiki/%E9%81%93%E5%BE%B7%E7%B6%93_%28%E7%8E%8B%E5%BC%BC%E6%9C%AC%29",
+    "revid": "12824403",
+    "page_id": "52296",
+    "fetched_at": "2026-11-29T15:29:18+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "chars": 10477,
+    "sha256": {
+      "wiki.txt": "24d7b5a1582dca8052e368d838afaa63b264697c95083ec21e37343c4f34d23c",
+      "txt": "8a0bcefb5fc134d9e67c7d69d45b2dd9053ab54ef62f0dbd825036c2f421aea9"
+    }
+  },
+  "lushi_buer": {
+    "title": "呂氏春秋/卷十七",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%82%E6%B0%8F%E6%98%A5%E7%A7%8B/%E5%8D%B7%E5%8D%81%E4%B8%83",
+    "revid": "392580",
+    "page_id": "136849",
+    "fetched_at": "2026-11-29T15:30:53+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "chars": 7154,
+    "sha256": {
+      "wiki.txt": "c1213ee90e6a11e2442e676c0a6489b3ba6eea883baf6e5963375a5f16341706",
+      "txt": "c1213ee90e6a11e2442e676c0a6489b3ba6eea883baf6e5963375a5f16341706"
+    }
+  },
+  "shuowen_02": {
+    "title": "說文解字/02",
+    "url": "https://zh.wikisource.org/wiki/%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97/02",
+    "revid": "1559144",
+    "page_id": "52684",
+    "fetched_at": "2026-11-29T15:30:53+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "C",
+    "edition_note": "維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "chars": 15798,
+    "sha256": {
+      "wiki.txt": "b35ffa46a14dc3d219b7e68a8e9bb653d83ccff73b340c7d982df99b74038b25",
+      "txt": "19d783bbd10946449ba0e022f34f1d75cad9aadcb78324dd9ecaf850d52c0282"
+    }
+  },
+  "shuowen_07": {
+    "title": "說文解字/07",
+    "url": "https://zh.wikisource.org/wiki/%E8%AA%AA%E6%96%87%E8%A7%A3%E5%AD%97/07",
+    "revid": "1870775",
+    "page_id": "99574",
+    "fetched_at": "2026-11-29T15:30:53+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "C",
+    "edition_note": "維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "chars": 18081,
+    "sha256": {
+      "wiki.txt": "c7bb4d70948c2957c48ae1b53307033bdc1741c83b2d4b19054374fa43817737",
+      "txt": "b56783406a3a3685c8f0bff1b7b50429eef1dc6ed675a4abbdc06c6e774a8dca"
+    }
+  },
+  "lushi_dangran": {
+    "title": "呂氏春秋注/仲春紀",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%82%E6%B0%8F%E6%98%A5%E7%A7%8B%E6%B3%A8/%E4%BB%B2%E6%98%A5%E7%B4%80",
+    "revid": "2178553",
+    "page_id": "56367",
+    "fetched_at": "2026-11-29T15:32:33+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "chars": 3571,
+    "sha256": {
+      "wiki.txt": "eb364d68910826f881387fde1e112410b161ce35809c2235aac40fbd8ececcd3",
+      "txt": "423b097b991bf121b087133f554afb8d672c2cd3b63a501d5ece2823524633d2"
+    }
+  },
+  "laozi_huijiao": {
+    "title": "老子 (匯校版)",
+    "url": "https://zh.wikisource.org/wiki/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "revid": "11135349",
+    "page_id": "11517",
+    "fetched_at": "2026-11-29T15:32:33+08:00",
+    "source_type": "wikisource_transcription_incomplete",
+    "evidence_tier": "D",
+    "usable_for_quotes": false,
+    "content_status": "rejected_cleaning_damage",
+    "edition_note": "嵌套模板清洗致異體字大量缺損，文本殘缺；不可直引。",
+    "chars": 7484,
+    "sha256": {
+      "wiki.txt": "814d82cca84f0edd3c662e0569bc866c1b807947c72a7f6519c2a56403776989",
+      "txt": "5653edf1ff2ab3f1864de2017f18b7607c8d325c63e9984f71430ac4ec827e12"
+    }
+  },
+  "daozang_daode_zhenjing_juan1": {
+    "title": "道德真經卷上",
+    "local_path": "data/references/daojia_laozi/KR5c0045_001.txt",
+    "copied_at": "2026-11-29",
+    "source_type": "local_daozang_transcription",
+    "evidence_tier": "C",
+    "usable_for_quotes": true,
+    "edition_note": "正統道藏三家本（1988）洞神部本文類《道德真經》卷上；属后世宗教 canon 文本，不可倒推为先秦原貌。",
+    "chars": 4097,
+    "sha256": {
+      "txt": "548c0dee3c6853a70d1f1b00246605677919cf16c083f31d9f7dd2b25890a187"
+    }
+  },
+  "daozang_yishu": {
+    "title": "道教義樞序",
+    "local_path": "data/references/daozang/KR5e0031_000.txt",
+    "copied_at": "2026-11-29",
+    "source_type": "local_daozang_transcription",
+    "evidence_tier": "C",
+    "usable_for_quotes": true,
+    "edition_note": "正統道藏三家本（1988）孟安排《道教義樞》序；作为后世制度宗教自我表述，不回推先秦道家。",
+    "chars": 2207,
+    "sha256": {
+      "txt": "eb6594e16b1dc387515fbecf13d3ffb4ace1c5fb477b0c93283ed62c538c9fdf"
+    }
+  },
+  "hongmingji_mouzi_daojiao": {
+    "title": "弘明集卷一・牟子理惑論（「道教」用语段）",
+    "local_path": "workspace/daojia/sources/hongmingji_mouzi_daojiao.txt",
+    "parent_local_path": "data/references/cbeta/T52n2102.xml",
+    "locator": "T52, no. 2102, p. 0002a19–28",
+    "copied_at": "2026-11-29",
+    "source_type": "local_cbeta_tei_excerpt",
+    "evidence_tier": "C",
+    "usable_for_quotes": true,
+    "edition_note": "CBETA TEI 本地 XML 程序抽取；显示早期佛教论辩中「道教」可泛指教化，非专名定证。",
+    "chars": 237,
+    "sha256": {
+      "txt": "5381a242ca0e52aa735e14c6256e76f2683128f941e0c854f050d7464b35b2fb"
+    }
+  },
+  "hongmingji_mouzi_xian": {
+    "title": "弘明集卷一・牟子理惑論（「道家」与神仙段）",
+    "local_path": "workspace/daojia/sources/hongmingji_mouzi_xian.txt",
+    "parent_local_path": "data/references/cbeta/T52n2102.xml",
+    "locator": "T52, no. 2102, p. 0006c29–0007a03 起",
+    "copied_at": "2026-11-29",
+    "source_type": "local_cbeta_tei_excerpt",
+    "evidence_tier": "C",
+    "usable_for_quotes": true,
+    "edition_note": "CBETA TEI 本地 XML 程序抽取；属佛教方面的问答与反驳，只证明当时外部话语中的「道家」联想。",
+    "chars": 735,
+    "sha256": {
+      "txt": "e1903d069ef3c06a87d783f54e5a6c3b30b9bf9457989adad394664894798ce4"
+    }
+  },
+  "guanghongmingji_daoxue": {
+    "title": "廣弘明集・「道學」用语段",
+    "local_path": "workspace/daojia/sources/guanghongmingji_daoxue.txt",
+    "parent_local_path": "data/references/cbeta/T52n2103.xml",
+    "locator": "T52, no. 2103, p. 0100a10–12",
+    "copied_at": "2026-11-29",
+    "source_type": "local_cbeta_tei_excerpt",
+    "evidence_tier": "C",
+    "usable_for_quotes": true,
+    "edition_note": "CBETA TEI 本地 XML 程序抽取；后世佛教回溯叙述，不当作漢代政令的独立证明。",
+    "chars": 87,
+    "sha256": {
+      "txt": "89025654f84d19aacc1e7eca0156af0cfc5706d758c445a3c38f551019af87dd"
+    }
+  },
+  "guanghongmingji_daojia_pin": {
+    "title": "廣弘明集・「道家」三品段",
+    "local_path": "workspace/daojia/sources/guanghongmingji_daojia_pin.txt",
+    "parent_local_path": "data/references/cbeta/T52n2103.xml",
+    "locator": "T52, no. 2103, p. 0141a04–08",
+    "copied_at": "2026-11-29",
+    "source_type": "local_cbeta_tei_excerpt",
+    "evidence_tier": "C",
+    "usable_for_quotes": true,
+    "edition_note": "CBETA TEI 本地 XML 程序抽取；佛教论辩中的三分法，只作外部分类证据。",
+    "chars": 142,
+    "sha256": {
+      "txt": "ed93ab65cc88c8e37d54f16b90af5e5688acd5146dfe65000d7e5281afa1b08d"
+    }
+  },
+  "cuhk_dao_forms": {
+    "title": "漢語多功能字庫「道」",
+    "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E9%81%93",
+    "fetched_at": "2026-11-29T16:07:28+08:00",
+    "raw_local_path": "sources/cuhk_dao.raw.html",
+    "raw_sha256": "0ed7936b9614baf0e2179d590eb82b7a9f8af805f38944b3ea012366f6e219b3",
+    "source_type": "cuhk_ancient_character_database",
+    "edition_note": "香港中文大學權威字庫數字頁；字形字例與現代形義通解分層保存，不視為出土原件。",
+    "local_path": "sources/cuhk_dao_forms.txt",
+    "evidence_tier": "A",
+    "usable_for_quotes": true,
+    "chars": 637,
+    "sha256": {
+      "txt": "230a6386e9c0746fee9ecc7c2bc2ad43be9be5d93f2ac8d268b34da799aa9e8c"
+    }
+  },
+  "cuhk_dao_gloss": {
+    "title": "漢語多功能字庫「道」",
+    "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E9%81%93",
+    "fetched_at": "2026-11-29T16:07:28+08:00",
+    "raw_local_path": "sources/cuhk_dao.raw.html",
+    "raw_sha256": "0ed7936b9614baf0e2179d590eb82b7a9f8af805f38944b3ea012366f6e219b3",
+    "source_type": "cuhk_ancient_character_database",
+    "edition_note": "香港中文大學權威字庫數字頁；字形字例與現代形義通解分層保存，不視為出土原件。",
+    "local_path": "sources/cuhk_dao_gloss.txt",
+    "evidence_tier": "D",
+    "usable_for_quotes": true,
+    "chars": 1076,
+    "sha256": {
+      "txt": "22b4e08a5986f2b80f8cce10742cd19fb4e0a033d52c44b6247e9be736ff5bcb"
+    }
+  },
+  "cuhk_jia_forms": {
+    "title": "漢語多功能字庫「家」",
+    "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%AE%B6",
+    "fetched_at": "2026-11-29T16:07:28+08:00",
+    "raw_local_path": "sources/cuhk_jia.raw.html",
+    "raw_sha256": "3ad297f203f1c1a2e26019b3aabbaa704b5d7ecd006a675c69b74a2cf5165651",
+    "source_type": "cuhk_ancient_character_database",
+    "edition_note": "香港中文大學權威字庫數字頁；字形字例與現代形義通解分層保存，不視為出土原件。",
+    "local_path": "sources/cuhk_jia_forms.txt",
+    "evidence_tier": "A",
+    "usable_for_quotes": true,
+    "chars": 988,
+    "sha256": {
+      "txt": "53a6c6c47de743e6f4627dbf48b2038a5615616ed4a903404e512045afe62cd6"
+    }
+  },
+  "cuhk_jia_gloss": {
+    "title": "漢語多功能字庫「家」",
+    "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%AE%B6",
+    "fetched_at": "2026-11-29T16:07:28+08:00",
+    "raw_local_path": "sources/cuhk_jia.raw.html",
+    "raw_sha256": "3ad297f203f1c1a2e26019b3aabbaa704b5d7ecd006a675c69b74a2cf5165651",
+    "source_type": "cuhk_ancient_character_database",
+    "edition_note": "香港中文大學權威字庫數字頁；字形字例與現代形義通解分層保存，不視為出土原件。",
+    "local_path": "sources/cuhk_jia_gloss.txt",
+    "evidence_tier": "D",
+    "usable_for_quotes": true,
+    "chars": 556,
+    "sha256": {
+      "txt": "d41043d04203ab89167777bdb77348ad3f3e46a611db8eee4673e333618a0273"
+    }
+  },
+  "mengzi_jinxin": {
+    "title": "孟子/盡心上",
+    "local_path": "data/references/rujia_mengzi/KR1h0002_013.txt",
+    "copied_at": "2026-11-29",
+    "copied_from": "data/references/rujia_mengzi/KR1h0002_013.txt",
+    "source_type": "local_edition_transcription",
+    "evidence_tier": "B",
+    "edition_note": "SBCK 電子整理；正文與趙岐注同存，直引僅取正文。 非校勘底本。",
+    "usable_for_quotes": true,
+    "chars": 10220,
+    "sha256": {
+      "txt": "f2fb240245d012fa9956140b1f178596262c39f3f78cfffada9e77a3002e9bc5"
+    }
+  },
+  "mengzi_tengwen": {
+    "title": "孟子/滕文公下",
+    "local_path": "data/references/rujia_mengzi/KR1h0002_014.txt",
+    "copied_at": "2026-11-29",
+    "copied_from": "data/references/rujia_mengzi/KR1h0002_014.txt",
+    "source_type": "local_edition_transcription",
+    "evidence_tier": "B",
+    "edition_note": "SBCK 電子整理；正文與趙岐注同存，直引僅取正文。 非校勘底本。",
+    "usable_for_quotes": true,
+    "chars": 10850,
+    "sha256": {
+      "txt": "3e18c6c6917ffd8717afe6cb7ceeafb2d66a8e7fd32a9c1a722f03b2a3c282af"
+    }
+  },
+  "xunzi_feishierzi": {
+    "title": "荀子/非十二子",
+    "local_path": "data/references/zhuzi_xunzi/KR3a0002_003.txt",
+    "copied_at": "2026-11-29",
+    "copied_from": "data/references/zhuzi_xunzi/KR3a0002_003.txt",
+    "source_type": "local_edition_transcription",
+    "evidence_tier": "B",
+    "edition_note": "SBCK 電子整理；正文與楊倞注同存，注文另按 C 層處理。 非校勘底本。",
+    "usable_for_quotes": true,
+    "chars": 14617,
+    "sha256": {
+      "txt": "738fe92cdae77e09dabb87281abc28a903d374af4c2f0da88bad6c2d52c51868"
+    }
+  },
+  "xunzi_xushu": {
+    "title": "荀子/卷第二十校書序",
+    "local_path": "data/references/zhuzi_xunzi/KR3a0002_020.txt",
+    "copied_at": "2026-11-29",
+    "copied_from": "data/references/zhuzi_xunzi/KR3a0002_020.txt",
+    "source_type": "local_edition_transcription",
+    "evidence_tier": "C",
+    "edition_note": "SBCK 電子整理；所取劉向校書序屬後世序傳。 非校勘底本。",
+    "usable_for_quotes": true,
+    "chars": 15778,
+    "sha256": {
+      "txt": "d9edd74dc0c9b7c630e4600bafffb6e92b0ec2a8f14a409fb5f6da921b510df0"
+    }
+  },
+  "zhuangzi_keqi": {
+    "title": "莊子/刻意",
+    "local_path": "data/references/daojia_zhuangzi/KR5c0138_006.txt",
+    "copied_at": "2026-11-29",
+    "copied_from": "data/references/daojia_zhuangzi/KR5c0138_006.txt",
+    "source_type": "local_edition_transcription",
+    "evidence_tier": "B",
+    "edition_note": "文淵閣《四庫全書》郭象注本電子整理；正文與郭象注同存，直引僅取正文。 非校勘底本。",
+    "usable_for_quotes": true,
+    "chars": 14641,
+    "sha256": {
+      "txt": "ad498d6e537f31ce5bbb46f4e0a439ae1cbd4a152d85a3e2af6799f85ec10cb4"
+    }
+  },
+  "tongdian_zengziwen": {
+    "title": "通典/卷八十六",
+    "local_path": "data/references/shiji/tongdian/KR2m0001_091.txt",
+    "copied_at": "2026-11-29",
+    "copied_from": "data/references/shiji/tongdian/KR2m0001_091.txt",
+    "source_type": "local_edition_transcription",
+    "evidence_tier": "C",
+    "edition_note": "文淵閣《四庫全書》電子整理；《曾子問》文字由《通典》轉引，非同期禮書原件。 非校勘底本。",
+    "usable_for_quotes": true,
+    "chars": 18917,
+    "sha256": {
+      "txt": "9920928ae89e7fac224099c45bd5055c5ae37576381f455d8d3175554a1d93fc"
+    }
+  },
+  "shiji_lishu": {
+    "title": "史記 (維基文庫點校本)/卷023",
+    "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B7023",
+    "revid": "13508911",
+    "page_id": "7557",
+    "fetched_at": "2026-11-29T16:35:19+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "chars": 3013,
+    "sha256": {
+      "wiki.txt": "013fb65189d02b29148e432019d6d8d6cb33a9e6413df446c2a5d919c483c54e",
+      "txt": "58971724fdc04eb9307818423b2d0f8eae76f1dccdd4902a2754f2ffdb39305f"
+    }
+  },
+  "shiji_caoxhi": {
+    "title": "史記 (維基文庫點校本)/卷054",
+    "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B7054",
+    "revid": "13509181",
+    "page_id": "9466",
+    "fetched_at": "2026-11-29T16:35:19+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "chars": 2510,
+    "sha256": {
+      "wiki.txt": "277276e41e942bdde1f958988cc20ce4b648a353b6bf4cc48abaf6964373abad",
+      "txt": "3d894c8dfa51a3dd5ee36598fc629c00873c38e1a1fa3b9d817333eeea45088c"
+    }
+  },
+  "shiji_mengzi_xunqing": {
+    "title": "史記 (維基文庫點校本)/卷074",
+    "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B7074",
+    "revid": "13509376",
+    "page_id": "170522",
+    "fetched_at": "2026-11-29T16:35:19+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "chars": 1813,
+    "sha256": {
+      "wiki.txt": "5a83de5f3d47ab7ddc74eac63d8e45176fecfb5878959d8b55e7894796c2a964",
+      "txt": "a4f9922893de771bd47c8347ab5705373558de28fa3142e830780192195a90cd"
+    }
+  },
+  "shiji_zixu": {
+    "title": "史記 (維基文庫點校本)/卷130",
+    "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B7130",
+    "revid": "13509856",
+    "page_id": "170533",
+    "fetched_at": "2026-11-29T16:35:19+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "chars": 9740,
+    "sha256": {
+      "wiki.txt": "4eaf247eb05cca2b24d5d0ee6e3aaabeef42c7ef18d75654304059199fc52141",
+      "txt": "ba3416a9bba1d2ff0b4d4a6bcdab14e0622f8395cab71670ac568117ed5d4957"
+    }
+  },
+  "fudan_mawangdui_2024": {
+    "title": "復旦大學：《長沙馬王堆漢墓簡帛集成》（修訂本）出版",
+    "url": "https://wmzx.fudan.edu.cn/81/91/c20566a688529/page.htm",
+    "fetched_at": "2026-11-30T08:05:08+08:00",
+    "raw_local_path": "sources/fudan_mawangdui_2024.raw.html",
+    "raw_sha256": "439e6bb504b4c9bae56d306a77eff1bfd8a01ebf09b01a19d01ce8f132daeec5",
+    "source_type": "official_publication_notice",
+    "evidence_tier": "D",
+    "edition_note": "復旦大學出土文獻與古文字研究中心官方出版說明；只支持整理本出版、結構與修訂信息，不提供《老子》全文或原圖版。",
+    "local_path": "sources/fudan_mawangdui_2024.txt",
+    "usable_for_quotes": true,
+    "chars": 3685,
+    "sha256": {
+      "txt": "4da9e43779a4da07e0da523fa9b2bcec0e69915fc6a76de14fcf628437bddc55"
+    },
+    "published_at": "2024-08-18"
+  },
+  "wuhan_guodian_jizi": {
+    "title": "郭店楚墓竹簡《老子·甲》「季子」釋讀",
+    "url": "https://m.bsm.org.cn/?chujian/7596.html",
+    "fetched_at": "2026-11-30T08:05:11+08:00",
+    "raw_local_path": "sources/wuhan_guodian_jizi.raw.html",
+    "raw_sha256": "39621f1765890c70d8e5d5283c20db6ae0c9073d7990e8f5458663e106a3c899",
+    "source_type": "academic_article",
+    "evidence_tier": "D",
+    "edition_note": "武漢大學簡帛研究中心現代研究文章；所引簡文是整理者及裘錫圭審訂釋讀，不等於已直接核验原簡或完整權威釋本。",
+    "local_path": "sources/wuhan_guodian_jizi.txt",
+    "usable_for_quotes": true,
+    "chars": 16618,
+    "sha256": {
+      "txt": "10712924492b387a6027a24f56c5ee4ae7464c23415019c82c20182c395b5f36"
+    },
+    "published_at": "2017-08-04",
+    "author": "黃芮玟"
+  },
+  "chaoxing_boshu_old": {
+    "title": "附錄一：帛書老子甲乙本釋文",
+    "url": "http://share1.chaoxing.com/share/mobile/mooc/tocard/81894820?courseId=81892128&name=%E9%99%84%E5%BD%95%E4%B8%80%EF%BC%9A%E5%B8%9B%E4%B9%A6%E8%80%81%E5%AD%90%E7%94%B2%E4%B9%99%E6%9C%AC%E9%87%8A%E6%96%87&code=null&appId=0",
+    "fetched_at": "2026-11-30T08:05:11+08:00",
+    "raw_local_path": "sources/chaoxing_boshu_old.raw.html",
+    "raw_sha256": "340ed059c9a45465b2dc253a39e1fcc4aa47309c65396a742b763ab48e10ae38",
+    "source_type": "third_party_transcription",
+    "evidence_tier": "D",
+    "edition_note": "第三方託管的馬王堆漢墓帛書整理小組舊釋文數字轉錄；頁面自稱分段、標點及個別文字與原書稍有不同。非原圖版、非 2024 修訂本，未與權威出版物對校前禁止直引。",
+    "local_path": "sources/chaoxing_boshu_old.txt",
+    "usable_for_quotes": false,
+    "chars": 17517,
+    "sha256": {
+      "txt": "bb4981f0bfd4fa33f62f0942cc82076eddaef5801b6649599c3534dc0edc2e0f"
+    },
+    "content_status": "isolated_third_party_old_transcription"
+  },
+  "chinakongzi_guodian_lecture": {
+    "title": "湖北郭店竹簡《老子》的國際價值",
+    "url": "https://www.chinakongzi.org/content/4267_588427.html",
+    "fetched_at": "2026-11-30T08:05:14+08:00",
+    "raw_local_path": "sources/chinakongzi_guodian_lecture.raw.html",
+    "raw_sha256": "b67f36bd7461bfe20f660bd4a594eb0f4318a41c26ac844db767ea547bdd08d5",
+    "source_type": "public_lecture",
+    "evidence_tier": "D",
+    "edition_note": "孔子網轉載辛紅娟在湖北省圖書館長江講壇的公開演講；只作現代研究與傳播史材料，所引簡文須回原始整理本核驗。",
+    "local_path": "sources/chinakongzi_guodian_lecture.txt",
+    "usable_for_quotes": true,
+    "chars": 7735,
+    "sha256": {
+      "txt": "488c6b794f123140c3dbb47d15a302071055619beafae45fa440ea29d7512a27"
+    },
+    "published_at": "2026-06-22",
+    "author": "辛紅娟"
+  },
+  "sep_religious_daoism_2023": {
+    "title": "Religious Daoism — Stanford Encyclopedia of Philosophy, Fall 2023 Edition",
+    "url": "https://plato.stanford.edu/archives/fall2023/entries/daoism-religion/",
+    "fetched_at": "2026-11-30T08:23:05+08:00",
+    "raw_local_path": "sources/sep_religious_daoism_2023.raw.html",
+    "raw_sha256": "581c039a4ac69b485823c0145ae3277565e57a3e63221c81d91c542a6b22abe4",
+    "source_type": "academic_encyclopedia_article",
+    "evidence_tier": "D",
+    "edition_note": "SEP 固定存檔；首刊 2016-08-19，實質修訂 2020-08-31，Fall 2023 版。現代學術綜述，所引原典另按本體年代與性質分層；不以本文代替原典。",
+    "local_path": "sources/sep_religious_daoism_2023.txt",
+    "usable_for_quotes": true,
+    "chars": 125941,
+    "sha256": {
+      "txt": "886b44c2631b34114d9e6d37791cca2c4c661e98f2ed66aa9b26ba13fa18cfa1"
+    },
+    "published_at": "2016-08-19",
+    "author": "Fabrizio Pregadio"
+  },
+  "pku_sanjiao_workshop_2018": {
+    "title": "何以為教：儒釋道三教在南北朝時期的確立及互動",
+    "url": "https://phil.pku.edu.cn/xwgg/xzxw/xzdt/69Religiousstudies491385.htm",
+    "fetched_at": "2026-11-30T08:23:23+08:00",
+    "raw_local_path": "sources/pku_sanjiao_workshop_2018.raw.html",
+    "raw_sha256": "e5492dbcaa59f01a565792d73b0ac9b9355deb10953ebd4669332df438259196",
+    "source_type": "workshop_report",
+    "evidence_tier": "D",
+    "edition_note": "北京大學工作坊報道，工作坊日期 2018-09-15；所介紹學者觀點須保留歸屬，不是會議論文全文，也不取代原典。",
+    "local_path": "sources/pku_sanjiao_workshop_2018.txt",
+    "usable_for_quotes": true,
+    "chars": 4411,
+    "sha256": {
+      "txt": "e261f66e27ea81c234b19581de04dd932addd5b2b37b8508a35bef482169a7f6"
+    },
+    "published_at": "2018-09-18"
+  },
+  "nopss_daoist_xinxing_2024": {
+    "title": "道教心性學研究",
+    "url": "http://www.nopss.gov.cn/n1/2024/0704/c373410-40271024.html",
+    "fetched_at": "2026-11-30T08:23:23+08:00",
+    "raw_local_path": "sources/nopss_daoist_xinxing_2024.raw.html",
+    "raw_sha256": "ef1faffe29f431ae6cf175abb21386d536d5c183ce518cc28afc5fa5ce75ecae",
+    "source_type": "official_project_summary",
+    "evidence_tier": "D",
+    "edition_note": "國家社科基金成果摘要，介紹鄭開主持專著的主要觀點；不是專著全文，也不是先秦或南北朝原典。",
+    "local_path": "sources/nopss_daoist_xinxing_2024.txt",
+    "usable_for_quotes": true,
+    "chars": 3797,
+    "sha256": {
+      "txt": "25414a730d1651d1e9f9339bbf72264fdebd19ef92896688cef2bc7704252568"
+    },
+    "published_at": "2024-07-04"
+  },
+  "scu_zhan_shichuang_2016": {
+    "title": "尊道貴德 濟世利人——訪四川大學老子研究院院長詹石窗",
+    "url": "https://news.scu.edu.cn/info/1146/20055.htm",
+    "fetched_at": "2026-11-30T08:23:46+08:00",
+    "raw_local_path": "sources/scu_zhan_shichuang_2016.raw.html",
+    "raw_sha256": "63497948d020cf8c334258780690aef2a23384b8508760ad47792ad41cc4f75b",
+    "source_type": "interview",
+    "evidence_tier": "D",
+    "edition_note": "中新網訪談、四川大學新聞網轉載；只代表受訪者提出的分期與研究立場，不把其理論框架當作已證史實。",
+    "local_path": "sources/scu_zhan_shichuang_2016.txt",
+    "usable_for_quotes": true,
+    "chars": 6548,
+    "sha256": {
+      "txt": "5960cf4e32c3af952b8d07b77a34f8d47f10a464c04c0a34069894a0ff6e507f"
+    },
+    "published_at": "2016-04-14",
+    "author": "詹石窗"
+  },
+  "zheng_yi_tianshi_jiaojie": {
+    "title": "正一法文天師教戒科經",
+    "url": "https://zh.wikisource.org/wiki/%E6%AD%A3%E4%B8%80%E6%B3%95%E6%96%87%E5%A4%A9%E5%B8%AB%E6%95%99%E6%88%92%E7%A7%91%E7%B6%93",
+    "revid": "2351782",
+    "page_id": "1145178",
+    "fetched_at": "2026-11-30T08:24:04+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "C",
+    "edition_note": "維基文庫數字代本，非校勘底本。題名在快照中作《正一法服天師教戒科經》，經名又作《正一法服天師教戒矜經》，卷末作《正一法文天師教戒科經》，法文／法服與科／矜異寫並存。自稱早期天師道《正一法文》殘本之一，撰者不詳；後世結集層次、成書年代及數字轉錄均待校勘，不可逕作張魯同時期檔案。",
+    "chars": 8931,
+    "sha256": {
+      "wiki.txt": "fd95cbece712eec1c2379abefc03a84020eb6adca8c67aa46ed028f3b617d65e",
+      "txt": "08ee78c03ee33761785d2fe418f4936f1e902b4668ea4c845808cb150499aa34"
+    }
+  },
+  "laojun_yinsong_jie": {
+    "title": "老君音誦戒經",
+    "url": "https://zh.wikisource.org/wiki/%E8%80%81%E5%90%9B%E9%9F%B3%E8%AA%A6%E6%88%92%E7%B6%93",
+    "revid": "2097212",
+    "page_id": "1089204",
+    "fetched_at": "2026-11-30T08:24:04+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "C",
+    "edition_note": "維基文庫數字代本，非校勘底本。題名條作《老君音誦誡經》，別名《雲中音誦新秤之誡》，與頁名「戒經」不同。文本自述北魏神端二年（415）寇謙之託太上老君降授、原二十卷而殘存一卷；此為宗教傳統自述，不是神靈降授或各條戒律通行年代的同期實證。",
+    "chars": 8573,
+    "sha256": {
+      "wiki.txt": "135b361b8e519ed3ea1d1f37af18471bc40197d8fc6e1f6a14f5860da6840464",
+      "txt": "6f8f653f065730316b6fd44abf44b8bde07508beddb07ca1de7e05499da8b0e7"
+    }
+  },
+  "guanghongmingji_zhanglu": {
+    "title": "廣弘明集·卷十一·破邪論所引張魯段（正文節錄）",
+    "fetched_at": "2026-11-30T08:35:00+08:00",
+    "local_path": "workspace/daojia/sources/guanghongmingji_zhanglu.txt",
+    "source_xml_path": "data/references/cbeta/T52n2103.xml",
+    "source_xml_lines": "9469-9485",
+    "source_type": "local_cbeta_paragraph_excerpt",
+    "evidence_tier": "C",
+    "edition_note": "由本地 CBETA XML 指定 <p xml:id=\"pT52p0167a1701\"> 剝離結構標籤而得，只取正文，不改字。此段為唐代法琳《破邪論》轉引「魏志」，不是道教自述；其原書歸屬、裴注層次及漢末制度細節待核。",
+    "chars": 369,
+    "sha256": {
+      "txt": "f7254dabe416915fcde63e47212a75778b46ad398de0baad6a9b2d9297f25003"
+    }
+  },
+  "hongmingji_wudoumi": {
+    "title": "弘明集·卷八·滅惑論「五㪷米教／塗炭齋」段（正文節錄）",
+    "fetched_at": "2026-11-30T08:35:00+08:00",
+    "local_path": "workspace/daojia/sources/hongmingji_wudoumi.txt",
+    "source_xml_path": "data/references/cbeta/T52n2102.xml",
+    "source_xml_lines": "5589-5595",
+    "source_type": "local_cbeta_paragraph_excerpt",
+    "evidence_tier": "C",
+    "edition_note": "由本地 CBETA XML 指定 <p xml:id=\"pT52p0049a0801\"> 剝離結構標籤而得，只取正文，不改字；CBETA 此處「㪷」字形與 clean.txt 的「㪵」不同，各依底本。屬劉勰《滅惑論》的佛教外部論辯，不作漢末信眾自名或同期制度實錄。",
+    "chars": 224,
+    "sha256": {
+      "txt": "d99b77b8a6e48b0498b1db294022ecc803028b3c71291082186bef86e5f57a95"
+    }
+  },
+  "hongmingji_minghao_note": {
+    "title": "弘明集·卷八·滅惑論「祭酒／鬼卒」名號 inline note（注文節錄）",
+    "fetched_at": "2026-11-30T08:35:00+08:00",
+    "local_path": "workspace/daojia/sources/hongmingji_minghao_note.txt",
+    "source_xml_path": "data/references/cbeta/T52n2102.xml",
+    "source_xml_lines": "5598-5604",
+    "source_type": "local_cbeta_inline_note_excerpt",
+    "evidence_tier": "C",
+    "edition_note": "只提取 <p xml:id=\"pT52p0049a1601\"> 內 <note place=\"inline\">，與前後正文分開保存，不改字。注文本身是論戰者對名號來源的分類，兼有貶斥語，不能當作各群體自述或中立制度史。",
+    "chars": 326,
+    "sha256": {
+      "txt": "9a28255dceba612a3fb0ab5f00b95e103ad5ce227db7f536c28f03fd20e8b5c8"
+    }
+  }
+}

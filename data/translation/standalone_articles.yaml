@@ -2,6 +2,54 @@ sources:
 - topic_studies
 - huayan_masters
 others:
+- id: zhougong
+  group: 儒学与经学
+  family: ruxue
+  order_in_group: 2
+  title: 周公：历史人物、周初政治与礼乐典范的形成
+  title_en: 'The Duke of Zhou: Historical Person, Early Zhou Politics, and the Formation of a Ritual Ideal'
+  title_sub: 史料层累 · 摄政东征 · 营洛还政 · 德民官刑 · 礼乐典范
+  doc: docs/宗派研究/周公：历史人物、周初政治与礼乐典范的形成.md
+  back:
+    tab: gap
+    label: 文献页 · 儒学与经学
+  updated_at: '2026-11-30'
+- id: daojia-origins
+  group: 道家与道教
+  family: daojia
+  order_in_group: 1
+  title: 道家溯源
+  title_en: 'Daojia and Daojiao: Intellectual Resources, Catalogue Categories, and Institutional Religion'
+  title_sub: 名相考辨 · 出土文献 · 目录分类 · 制度宗教 · 形成指标
+  doc: docs/宗派研究/道家溯源.md
+  back:
+    tab: gap
+    label: 文献页 · 道家与道教
+  updated_at: '2026-11-30'
+- id: ruxue-overview
+  group: 儒学与经学
+  family: ruxue
+  order_in_group: 1
+  title: 儒学综述
+  title_en: 'Confucianism: Classics, Lineages, Institutions, and East Asian Worlds'
+  title_sub: 经典与经学 · 思想谱系 · 制度社会 · 东亚与世界
+  doc: docs/宗派研究/儒学综述.md
+  back:
+    tab: gap
+    label: 文献页 · 儒学与经学
+  updated_at: '2026-11-29'
+- id: ruxue-overview
+  group: 儒学与经学
+  family: ruxue
+  order_in_group: 1
+  title: 儒学综述
+  title_en: 'Confucianism: Classics, Lineages, Institutions, and East Asian Worlds'
+  title_sub: 经典与经学 · 思想谱系 · 制度社会 · 东亚与世界
+  doc: docs/宗派研究/儒学综述.md
+  back:
+    tab: gap
+    label: 文献页 · 儒学与经学
+  updated_at: '2026-11-29'
 - id: ruxue-overview
   group: 儒学与经学
   family: ruxue
@@ -1004,6 +1052,8 @@ others:
 group_order:
 - key: 儒学与经学
   summary: 经典与经学 · 思想谱系 · 制度社会 · 东亚与世界
+- key: 道家与道教
+  summary: 名相考辨 · 出土文献 · 目录分类 · 制度宗教 · 形成指标
 - key: 道教与道藏
   icon: ☯
   summary: 辨名 · 编纂史 · 三洞四辅 · 实测分布 · 版本与藏外

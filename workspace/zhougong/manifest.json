@@ -1,0 +1,986 @@
+{
+  "shangshu_jinteng": {
+    "title": "尚書/金縢",
+    "url": "https://zh.wikisource.org/wiki/%E5%B0%9A%E6%9B%B8/%E9%87%91%E7%B8%A2",
+    "revid": "10641677",
+    "page_id": "7055",
+    "fetched_at": "2026-11-30T12:44:59+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "傳世今文《尚書》篇目；涉及武王疾病、周公祈禱與成王啟匱的敘事，敘事層次另議。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。 本頁混合傳世本與清華簡轉錄，已拆分，不作直引來源。",
+    "usable_for_quotes": false,
+    "chars": 1305,
+    "sha256": {
+      "wiki.txt": "66992126bf69c7f702060bb4cf43cdff5d7061dcb95b70488303fbdcf1ea8fa1",
+      "txt": "dd4649fdfa429f1100d1b8f84100a37efe71af696bf09dd8f6cf988fb22cfaa4"
+    }
+  },
+  "shangshu_dagao": {
+    "title": "尚書/大誥",
+    "url": "https://zh.wikisource.org/wiki/%E5%B0%9A%E6%9B%B8/%E5%A4%A7%E8%AA%A5",
+    "revid": "10641702",
+    "page_id": "7056",
+    "fetched_at": "2026-11-30T12:44:59+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "傳世今文《尚書》篇目；涉及周公東征前訓誥，發言與敘事主體須依原文分辨。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "usable_for_quotes": true,
+    "chars": 928,
+    "sha256": {
+      "wiki.txt": "cefae7568acafa77dc48ccdd0829bc0399f60cb28958addff1bb7472eabaa9ee",
+      "txt": "cbf7fdc68357fe625be204258e48fa51f63faf0376cb91149201ea9737ef7194"
+    }
+  },
+  "shangshu_kanggao": {
+    "title": "尚書/康誥",
+    "url": "https://zh.wikisource.org/wiki/%E5%B0%9A%E6%9B%B8/%E5%BA%B7%E8%AA%A5",
+    "revid": "10641339",
+    "page_id": "7060",
+    "fetched_at": "2026-11-30T12:44:59+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "傳世今文《尚書》篇目；涉及康叔封國與治國訓誥。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "usable_for_quotes": true,
+    "chars": 1332,
+    "sha256": {
+      "wiki.txt": "9de9a9c2540272536bab519a748d73612b71bd33b2faa95e411d442a549ead9e",
+      "txt": "56de191e6ed1a9571c48940ae047b8dfc51d21d3e0f71b25ba3e6b6fd4384ab8"
+    }
+  },
+  "shangshu_jiugao": {
+    "title": "尚書/酒誥",
+    "url": "https://zh.wikisource.org/wiki/%E5%B0%9A%E6%9B%B8/%E9%85%92%E8%AA%A5",
+    "revid": "10613875",
+    "page_id": "7062",
+    "fetched_at": "2026-11-30T12:44:59+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "傳世今文《尚書》篇目；涉及戒酒與職事規範。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "usable_for_quotes": true,
+    "chars": 922,
+    "sha256": {
+      "wiki.txt": "62622385e3033ca42daefc324d07c320bb8312577007baad7fc4e017466dfdc4",
+      "txt": "7d18c704f59b3ed57607d2da673b22b80ada04a4f0ca56146049b3158ee0217e"
+    }
+  },
+  "shangshu_zicai": {
+    "title": "尚書/梓材",
+    "url": "https://zh.wikisource.org/wiki/%E5%B0%9A%E6%9B%B8/%E6%A2%93%E6%9D%90",
+    "revid": "10613429",
+    "page_id": "7064",
+    "fetched_at": "2026-11-30T12:44:59+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "傳世今文《尚書》篇目；成書與說話主體有爭議。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "usable_for_quotes": true,
+    "chars": 347,
+    "sha256": {
+      "wiki.txt": "7987640d0d2bf4e16306fdec90bc9d6195b675b342224b08238de2b9a7e6cec2",
+      "txt": "bd693f70288ee48a5d3461363c8e2fd07310e3114c39620f81c601a2f41375c9"
+    }
+  },
+  "shangshu_shaogao": {
+    "title": "尚書/召誥",
+    "url": "https://zh.wikisource.org/wiki/%E5%B0%9A%E6%9B%B8/%E5%8F%AC%E8%AA%A5",
+    "revid": "2644307",
+    "page_id": "7066",
+    "fetched_at": "2026-11-30T12:44:59+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "傳世今文《尚書》篇目；涉及營洛與召公訓誥。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "usable_for_quotes": true,
+    "chars": 929,
+    "sha256": {
+      "wiki.txt": "a618a73d5eaf2c42886ea305abd17552804a414dca4ffff51ec6c012244f405c",
+      "txt": "4dbd5ba357cf750f2e9e9987f282c08d680ae087728ce7181f6949c478b54156"
+    }
+  },
+  "shangshu_luogao": {
+    "title": "尚書/洛誥",
+    "url": "https://zh.wikisource.org/wiki/%E5%B0%9A%E6%9B%B8/%E6%B4%9B%E8%AA%A5",
+    "revid": "10641245",
+    "page_id": "7068",
+    "fetched_at": "2026-11-30T12:44:59+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "傳世今文《尚書》篇目；涉及周公還政、成王與周公對話。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "usable_for_quotes": true,
+    "chars": 1087,
+    "sha256": {
+      "wiki.txt": "381e6b12891cf19e3db716871878cb3bccbabc0d3f5c083e7d2898613dab8d34",
+      "txt": "669a145159c75f8c355e23998571814f6efb9f688ac62a8bfcef0bd56ab76cc7"
+    }
+  },
+  "shangshu_duoshi": {
+    "title": "尚書/多士",
+    "url": "https://zh.wikisource.org/wiki/%E5%B0%9A%E6%9B%B8/%E5%A4%9A%E5%A3%AB",
+    "revid": "2636577",
+    "page_id": "7069",
+    "fetched_at": "2026-11-30T12:44:59+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "傳世今文《尚書》篇目；涉及殷遺民與成周治理。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "usable_for_quotes": true,
+    "chars": 774,
+    "sha256": {
+      "wiki.txt": "061e69051de0094109eb2e5fc38ac194bd5cde257836a5db5678b77d09f9f858",
+      "txt": "0ea2aca675bb548b101416a449e1bfafb91f495d0b889815ecc83e46aeb58904"
+    }
+  },
+  "shangshu_duofang": {
+    "title": "尚書/多方",
+    "url": "https://zh.wikisource.org/wiki/%E5%B0%9A%E6%9B%B8/%E5%A4%9A%E6%96%B9",
+    "revid": "2636580",
+    "page_id": "7073",
+    "fetched_at": "2026-11-30T12:44:59+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "傳世今文《尚書》篇目；涉及多方治理與天命論述。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "usable_for_quotes": true,
+    "chars": 1055,
+    "sha256": {
+      "wiki.txt": "09237f4f2ad5960549b6599925b053e6fb6ab3fa55ae002bf4b6df4438c3d02e",
+      "txt": "86a9c72862b9bfca303094c2027c39633fa4b48b306c39de41988c905a2d8d8c"
+    }
+  },
+  "shangshu_wuyi": {
+    "title": "尚書/無逸",
+    "url": "https://zh.wikisource.org/wiki/%E5%B0%9A%E6%9B%B8/%E7%84%A1%E9%80%B8",
+    "revid": "10641280",
+    "page_id": "7070",
+    "fetched_at": "2026-11-30T12:44:59+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "傳世今文《尚書》篇目；周公勸戒成王，涉及勤政與憂患意識。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "usable_for_quotes": true,
+    "chars": 838,
+    "sha256": {
+      "wiki.txt": "a5d558f0660c5ff49c3073b31014be15d6b34710505c7a6012eca2bf03c9545b",
+      "txt": "7ff7f4adf790581368593bc242c833c275454f8ebcef4678468c692268751694"
+    }
+  },
+  "shangshu_junshi": {
+    "title": "尚書/君奭",
+    "url": "https://zh.wikisource.org/wiki/%E5%B0%9A%E6%9B%B8/%E5%90%9B%E5%A5%AD",
+    "revid": "10641424",
+    "page_id": "7071",
+    "fetched_at": "2026-11-30T12:45:02+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "傳世今文《尚書》篇目；涉及周公與召公輔政。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "usable_for_quotes": true,
+    "chars": 1080,
+    "sha256": {
+      "wiki.txt": "e730697e71f1d2d9f346e8c90f93d1dbb0e8b9020c74f02c845bacf3e85839d7",
+      "txt": "1a9755cf41e6c4eabcd68459d422aded3e3d9ca9e95d845ea84212271cf1f2fa"
+    }
+  },
+  "shangshu_lizheng": {
+    "title": "尚書/立政",
+    "url": "https://zh.wikisource.org/wiki/%E5%B0%9A%E6%9B%B8/%E7%AB%8B%E6%94%BF",
+    "revid": "10641301",
+    "page_id": "7075",
+    "fetched_at": "2026-11-30T12:45:02+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "傳世今文《尚書》篇目；涉及任官與行政。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "usable_for_quotes": true,
+    "chars": 936,
+    "sha256": {
+      "wiki.txt": "301d14763431defc3126ec9d982dd778337aeba96029556841b061e6730de2d2",
+      "txt": "34c6cab87d404130fec2172929282487faf14d4508008bada648041221b3300b"
+    }
+  },
+  "shangshu_guming": {
+    "title": "尚書/顧命",
+    "url": "https://zh.wikisource.org/wiki/%E5%B0%9A%E6%9B%B8/%E9%A1%A7%E5%91%BD",
+    "revid": "10641316",
+    "page_id": "7085",
+    "fetched_at": "2026-11-30T12:45:02+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "傳世今文《尚書》篇目；提供成王晚年與康王繼承的文本背景。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "usable_for_quotes": true,
+    "chars": 842,
+    "sha256": {
+      "wiki.txt": "19b855372f1b3b2c51d5064bb76c0eb64399f6de196f3278bac94fe5103651c3",
+      "txt": "8b12fee2e70f9c7c9342b6bcb98a2bfe6587e92cf1410a55fc04abb2f4c85960"
+    }
+  },
+  "shijing_pofu": {
+    "title": "詩經/破斧",
+    "url": "https://zh.wikisource.org/wiki/%E8%A9%A9%E7%B6%93/%E7%A0%B4%E6%96%A7",
+    "revid": "8738321",
+    "page_id": "10515",
+    "fetched_at": "2026-11-30T12:45:02+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "傳世《詩經》篇目；毛序稱美周公東征，詩本文與序文分層。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "usable_for_quotes": true,
+    "chars": 196,
+    "sha256": {
+      "wiki.txt": "738810b4406a16baec294230077c297fac338622fd28f018ae5d1e4fecef04e1",
+      "txt": "961a9174f5cfafaefa7278707923deb7e13309566ac7c3f38d5cba3dc5d36522"
+    }
+  },
+  "shijing_dongshan": {
+    "title": "詩經/東山",
+    "url": "https://zh.wikisource.org/wiki/%E8%A9%A9%E7%B6%93/%E6%9D%B1%E5%B1%B1",
+    "revid": "8738320",
+    "page_id": "10514",
+    "fetched_at": "2026-11-30T12:45:02+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "傳世《詩經》篇目；毛序稱周公東征，詩本文與序文分層。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "usable_for_quotes": true,
+    "chars": 443,
+    "sha256": {
+      "wiki.txt": "f311cc73cbf9bf0401094ee9b1f63bcc5f396a593d399d2f6e276aafb580f836",
+      "txt": "f0bbff60268516fb27134a0393b040389965a83a64887a853a2d6cd506d868fd"
+    }
+  },
+  "shijing_bigong": {
+    "title": "詩經/閟宮",
+    "url": "https://zh.wikisource.org/wiki/%E8%A9%A9%E7%B6%93/%E9%96%9F%E5%AE%AE",
+    "revid": "8738464",
+    "page_id": "10832",
+    "fetched_at": "2026-11-30T12:45:02+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "傳世《詩經》篇目；魯國頌詩中的周公形象，屬後世子孫追述。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。 清洗後大量缺字，不作直引來源；後世子孫頌詩功能僅據可靠另源。",
+    "usable_for_quotes": false,
+    "chars": 735,
+    "sha256": {
+      "wiki.txt": "527cfff7c2af83ff48ca6e65d05f6681d55b7b79affd6ac506f862e5f8c97732",
+      "txt": "957fa8df1af6f6899478ae5aa4e11254e8ea01e3d3d40cc9ef8e2061db39bfc5"
+    }
+  },
+  "yizhoushu": {
+    "title": "逸周書",
+    "url": "https://zh.wikisource.org/wiki/%E9%80%B8%E5%91%A8%E6%9B%B8",
+    "revid": "8738155",
+    "page_id": "769492",
+    "fetched_at": "2026-11-30T12:45:02+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "傳世《逸周書》數字代本；各篇年代、編纂與史料層次不一，不假定全部同期。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。 本條僅供目錄核對，不作引文來源。",
+    "usable_for_quotes": false,
+    "chars": 704,
+    "sha256": {
+      "wiki.txt": "d07e2f15288b9be1ad443c5e80a5a6985611a5fb925e45e32c906d3fc82c8ee9",
+      "txt": "320c68b167af69cae0661729b8fd9b7df54e7625ee34fb2e84b7018d28234336"
+    }
+  },
+  "zhouli": {
+    "title": "周禮",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E7%A6%AE",
+    "revid": "2316134",
+    "page_id": "11670",
+    "fetched_at": "2026-11-30T12:45:02+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "傳世禮書數字代本；作者、成書與制度原型均有爭議，不直接等同周公親撰。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。 本條僅供目錄核對，不作引文來源。",
+    "usable_for_quotes": false,
+    "chars": 52,
+    "sha256": {
+      "wiki.txt": "74441a968f98e668120d4217b3e4588dbe8b6845f87b0d2fba11585e0e56e714",
+      "txt": "8d77fb337f5e68ff1baaba9a62e291087326474096633060f8872aa1f390a185"
+    }
+  },
+  "liji_mingtangwei": {
+    "title": "禮記/明堂位",
+    "url": "https://zh.wikisource.org/wiki/%E7%A6%AE%E8%A8%98/%E6%98%8E%E5%A0%82%E4%BD%8D",
+    "revid": "11117411",
+    "page_id": "33208",
+    "fetched_at": "2026-11-30T12:45:02+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "傳世《禮記》篇目；漢代禮書中的周公攝政與明堂敘述，非同期檔案。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "usable_for_quotes": true,
+    "chars": 1264,
+    "sha256": {
+      "wiki.txt": "e3b3f5efc76591acafb0b2bf3b893e8bc6997c525014dd41fd755a5dbebfd19b",
+      "txt": "6ccae6204551059085c0ce6ab514ca21e8ef4addf2b895e138d647940d6a4b92"
+    }
+  },
+  "liji_wangzhi": {
+    "title": "禮記/王制",
+    "url": "https://zh.wikisource.org/wiki/%E7%A6%AE%E8%A8%98/%E7%8E%8B%E5%88%B6",
+    "revid": "11117083",
+    "page_id": "29778",
+    "fetched_at": "2026-11-30T12:45:02+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "傳世《禮記》篇目；制度理想與後世建構須分層。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "usable_for_quotes": true,
+    "chars": 5386,
+    "sha256": {
+      "wiki.txt": "c1ca7aa3d1599a21eaa9164bc55211f76841fd8a109fc0d7823670eba8cf9ae9",
+      "txt": "1a2f7695275e6f3402287722b797b4a7af924781dd5b6160f4a8ebac7e16ed58"
+    }
+  },
+  "liji_liyun": {
+    "title": "禮記/禮運",
+    "url": "https://zh.wikisource.org/wiki/%E7%A6%AE%E8%A8%98/%E7%A6%AE%E9%81%8B",
+    "revid": "13034173",
+    "page_id": "13903",
+    "fetched_at": "2026-11-30T12:45:06+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "傳世《禮記》篇目；大同小康敘述屬後世禮學文本。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "usable_for_quotes": true,
+    "chars": 3505,
+    "sha256": {
+      "wiki.txt": "e0a2112c5f8145a083d147798a4ff07d409442ebd527f8aa27bb1d75c0574779",
+      "txt": "d0b44fc30184d07e465bf31d59e6661fa30dbff4c85bb34e50cf732a98160c10"
+    }
+  },
+  "zuozhuan_wengong": {
+    "title": "春秋左氏傳/文公",
+    "url": "https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3/%E6%96%87%E5%85%AC",
+    "revid": "8993813",
+    "page_id": "9679",
+    "fetched_at": "2026-11-30T12:45:06+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "傳世《左傳》文公諸年；提供春秋時期對周公與禮樂的追溯。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "usable_for_quotes": true,
+    "chars": 15402,
+    "sha256": {
+      "wiki.txt": "bdf5d8f514a0f9908c130a2500dde692480ee348d84ea198130ee38f6ebec230",
+      "txt": "ca529e00d2409ccc28c6d3516220337b960e16f4c29a672d8532d404d02a262a"
+    }
+  },
+  "shiji_zhoubenji": {
+    "title": "史記 (維基文庫點校本)/卷004",
+    "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B7004",
+    "revid": "13508761",
+    "page_id": "170121",
+    "fetched_at": "2026-11-30T12:45:06+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "《史記·周本紀》數字點校本；漢代史家對周初史的整合。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "usable_for_quotes": true,
+    "chars": 10884,
+    "sha256": {
+      "wiki.txt": "b0ffcaac9ecac0599ed9771a9fe4bb83b0592810d66bf4912341466489e23b2e",
+      "txt": "1280efe104387c37811e7d7f468a3352994875ff95ec34399813a38e22909dd2"
+    }
+  },
+  "shiji_luzhougong_shijia": {
+    "title": "史記 (維基文庫點校本)/卷033",
+    "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B7033",
+    "revid": "13539388",
+    "page_id": "9439",
+    "fetched_at": "2026-11-30T12:45:06+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "《史記·魯周公世家》數字點校本；周公生平敘事的主要傳世來源。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "usable_for_quotes": true,
+    "chars": 7487,
+    "sha256": {
+      "wiki.txt": "76a1a218194b81a4b5502205d8eb2340b132c496706f713aae3ef9a3e095f0c0",
+      "txt": "a8013e2905e296488d16bf9b6a9de213b7e31559962d93f58264d08175f5db36"
+    }
+  },
+  "yizhoushu_shifu": {
+    "title": "逸周書/世俘",
+    "url": "https://zh.wikisource.org/wiki/%E9%80%B8%E5%91%A8%E6%9B%B8/%E4%B8%96%E4%BF%98",
+    "revid": "2706527",
+    "page_id": "1155763",
+    "fetched_at": "2026-11-30T12:46:38+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "《逸周書·世俘》數字代本；武王克商與戰後安排，記事性質與年代待辨。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "usable_for_quotes": true,
+    "chars": 1107,
+    "sha256": {
+      "wiki.txt": "8b5abecd70dc23919814891383d7ba2effbcbd8a504a1519ec3f0b2f328c6c39",
+      "txt": "8b5abecd70dc23919814891383d7ba2effbcbd8a504a1519ec3f0b2f328c6c39"
+    }
+  },
+  "zhouli_taiguan": {
+    "title": "周禮/天官冢宰",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E7%A6%AE/%E5%A4%A9%E5%AE%98%E5%86%A2%E5%AE%B0",
+    "revid": "2605877",
+    "page_id": "11671",
+    "fetched_at": "2026-11-30T12:46:38+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "《周禮·天官冢宰》數字代本；職官體系，不直接等同周公親撰。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "usable_for_quotes": true,
+    "chars": 11228,
+    "sha256": {
+      "wiki.txt": "b289f0084d9ba25197a0722a8d6363a412213eafa3e28a9883a0d72c6d85ad58",
+      "txt": "efd4d1d26163ccf6cf63089a578ffa7dfaad6084c6e4985db0481049a34167a7"
+    }
+  },
+  "zhouli_chunguan": {
+    "title": "周禮/春官宗伯",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E7%A6%AE/%E6%98%A5%E5%AE%98%E5%AE%97%E4%BC%AF",
+    "revid": "2619945",
+    "page_id": "11675",
+    "fetched_at": "2026-11-30T12:46:38+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "《周禮·春官宗伯》數字代本；禮樂職官體系，不直接等同周公親撰。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "usable_for_quotes": true,
+    "chars": 13292,
+    "sha256": {
+      "wiki.txt": "9992ee14dfc3ba77053d135d55487e8619e99e11827bfa47047de50bd009b4a8",
+      "txt": "b79f76c3819e8d8a5b47ff25bd98d1b7df99fb8a7b49a1d06f62e849d3f3346b"
+    }
+  },
+  "zhouli_dongguan": {
+    "title": "周禮/冬官考工記",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E7%A6%AE/%E5%86%AC%E5%AE%98%E8%80%83%E5%B7%A5%E8%A8%98",
+    "revid": "2159477",
+    "page_id": "11678",
+    "fetched_at": "2026-11-30T12:46:38+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "《周禮·冬官考工記》數字代本；工藝制度，成書層次另議。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "usable_for_quotes": true,
+    "chars": 8916,
+    "sha256": {
+      "wiki.txt": "b21903d7a9c92bab1a36e80c7d65077b33619daae4fca8d99623703d1c62cf8f",
+      "txt": "060047eaafa0775a286333fca9f9b550d31327754ee26fefa2d3d2c842497337"
+    }
+  },
+  "liji_wenwangshichen": {
+    "title": "禮記/文王世子",
+    "url": "https://zh.wikisource.org/wiki/%E7%A6%AE%E8%A8%98/%E6%96%87%E7%8E%8B%E4%B8%96%E5%AD%90",
+    "revid": "11117086",
+    "page_id": "31478",
+    "fetched_at": "2026-11-30T12:46:38+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "傳世《禮記》篇目；世子教育與成王幼弱背景，篇目層次待辨。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "usable_for_quotes": true,
+    "chars": 2849,
+    "sha256": {
+      "wiki.txt": "6a7a24e34bfbbc83f5e5ae5648053cf15e8165fd150ebb62ff81dcb41b87ab90",
+      "txt": "29dad0453223c42f904528f73aa8512795ac402bee862820b17ede523e381ddf"
+    }
+  },
+  "liji_zengziwen": {
+    "title": "禮記/曾子問",
+    "url": "https://zh.wikisource.org/wiki/%E7%A6%AE%E8%A8%98/%E6%9B%BE%E5%AD%90%E5%95%8F",
+    "revid": "11117085",
+    "page_id": "24543",
+    "fetched_at": "2026-11-30T12:46:42+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "傳世《禮記》篇目；禮制問答中的周公形象，敘事與制度層次待辨。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "usable_for_quotes": true,
+    "chars": 4628,
+    "sha256": {
+      "wiki.txt": "45407b0053da335b692bf64b722edf38f9667d90939fc3455a2cb58e00622bf5",
+      "txt": "ffc327c63553b5353cbf322909842c94ee5aa0edf3d9f310269f4308357d21dd"
+    }
+  },
+  "liji_dachuan": {
+    "title": "禮記/大傳",
+    "url": "https://zh.wikisource.org/wiki/%E7%A6%AE%E8%A8%98/%E5%A4%A7%E5%82%B3",
+    "revid": "11117414",
+    "page_id": "33244",
+    "fetched_at": "2026-11-30T12:46:42+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "傳世《禮記》篇目；宗法與服制敘述，不直接等同周初實錄。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "usable_for_quotes": true,
+    "chars": 980,
+    "sha256": {
+      "wiki.txt": "ea9baab50f2afce16246aa9edf25faedc42e8ba63fd2e2afa54dcc4e3ee57341",
+      "txt": "5de88dec18b002ca4cc4d1f6a153cb344e66487d38d695a0b22a777b9cae3214"
+    }
+  },
+  "liji_jiaotesheng": {
+    "title": "禮記/郊特牲",
+    "url": "https://zh.wikisource.org/wiki/%E7%A6%AE%E8%A8%98/%E9%83%8A%E7%89%B9%E7%89%B2",
+    "revid": "11117408",
+    "page_id": "31621",
+    "fetched_at": "2026-11-30T12:46:42+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "傳世《禮記》篇目；祭禮敘述與後世禮學解釋。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "usable_for_quotes": true,
+    "chars": 3613,
+    "sha256": {
+      "wiki.txt": "94a504ddf0ed990111f04a996f2cdb48869ef381601c93ac33ce0e137c0e4126",
+      "txt": "926046e10b6cd10ec215a236981a3ddb5c5e210cc9dc6ea43b74dc5b91c6f9e3"
+    }
+  },
+  "mengzi_gongsunchou_xia": {
+    "title": "孟子/公孫丑下",
+    "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E5%85%AC%E5%AD%AB%E4%B8%91%E4%B8%8B",
+    "revid": "8750853",
+    "page_id": "11648",
+    "fetched_at": "2026-11-30T12:46:42+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "傳世《孟子》篇目；涉及周公與管叔、舜與象的歷史論述。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "usable_for_quotes": true,
+    "chars": 3401,
+    "sha256": {
+      "wiki.txt": "40ba7a47eee6ac8edc3da97c1bfe289594b2af160a7bb3687f9057948dd74684",
+      "txt": "74779e4ff7cfcf2fa39da2ee4f80b9795ee0222225ca8aeca9d5aa303787db3f"
+    }
+  },
+  "yizhoushu_j4": {
+    "title": "逸周書/卷四",
+    "url": "https://zh.wikisource.org/wiki/%E9%80%B8%E5%91%A8%E6%9B%B8/%E5%8D%B7%E5%9B%9B",
+    "revid": "5977213",
+    "page_id": "170433",
+    "fetched_at": "2026-11-30T12:52:59+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "《逸周書》卷四數字代本；含〈克殷〉〈大聚〉〈世俘〉等篇，記事性質與年代待辨。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "usable_for_quotes": true,
+    "chars": 3742,
+    "sha256": {
+      "wiki.txt": "dfc2726a2ff222b238ceb6ac0b32996fd66c99351d117dbac6869d6f537a683e",
+      "txt": "16e8d14713721525b6f8e8882a059d77197821ce5aee02e7a1072723d0b40c3f"
+    }
+  },
+  "yizhoushu_j5": {
+    "title": "逸周書/卷五",
+    "url": "https://zh.wikisource.org/wiki/%E9%80%B8%E5%91%A8%E6%9B%B8/%E5%8D%B7%E4%BA%94",
+    "revid": "5977215",
+    "page_id": "170434",
+    "fetched_at": "2026-11-30T12:52:59+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "《逸周書》卷五數字代本；含〈度邑〉〈作雒〉〈皇門〉〈大戒〉等篇，史料層次待辨。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "usable_for_quotes": true,
+    "chars": 4179,
+    "sha256": {
+      "wiki.txt": "5ea0aedf87b648e81d2d5d1c9fc2386104fa6b46de7d9c2c94d07bcd38e81f90",
+      "txt": "49dcb3025dd8ffe3b5ebdb94c1ecfb71c0aa1a3f638167aed634fa78a206e826"
+    }
+  },
+  "yizhoushu_j6": {
+    "title": "逸周書/卷六",
+    "url": "https://zh.wikisource.org/wiki/%E9%80%B8%E5%91%A8%E6%9B%B8/%E5%8D%B7%E5%85%AD",
+    "revid": "5977221",
+    "page_id": "170435",
+    "fetched_at": "2026-11-30T12:52:59+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "《逸周書》卷六數字代本；含〈明堂〉〈嘗麥〉〈本典〉等篇，禮制敘述層次待辨。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "usable_for_quotes": true,
+    "chars": 5055,
+    "sha256": {
+      "wiki.txt": "ae8237f0221d9941b134cba740f5ce8289a83cab8330a67406a05ae4955df1dc",
+      "txt": "c933a7fd3ebbe7b69b2d4d80a51af768c2e90207bc05fd2059ef3c40baa1b334"
+    }
+  },
+  "yizhoushu_j7": {
+    "title": "逸周書/卷七",
+    "url": "https://zh.wikisource.org/wiki/%E9%80%B8%E5%91%A8%E6%9B%B8/%E5%8D%B7%E4%B8%83",
+    "revid": "5977224",
+    "page_id": "170436",
+    "fetched_at": "2026-11-30T12:52:59+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "《逸周書》卷七數字代本；含〈官人〉〈王會〉等篇，成篇層次待辨。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "usable_for_quotes": true,
+    "chars": 3663,
+    "sha256": {
+      "wiki.txt": "7b42205accab2e150a134b57fdff1c69236aaab398c495ee682c756840c8488a",
+      "txt": "6dea735c285953144447da1366841a9feb4fb4506a9ac1277c3dee3b8c930940"
+    }
+  },
+  "shangshu_jinteng_received": {
+    "title": "尚書/金縢（傳世本）",
+    "url": "https://zh.wikisource.org/wiki/%E5%B0%9A%E6%9B%B8/%E9%87%91%E7%B8%A2",
+    "revid": "10641677",
+    "page_id": "7055",
+    "fetched_at": "2026-11-30T12:44:59+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "《尚書·金縢》傳世本節錄；敘事層次另議。 由同一維基文庫頁面機械分節；非校勘底本。",
+    "usable_for_quotes": true,
+    "chars": 635,
+    "sha256": {
+      "txt": "85ca264e34658563a295ad227011671cc46f0e56993b126256990daf958bc5b5"
+    },
+    "derived_from": "shangshu_jinteng"
+  },
+  "shangshu_jinteng_tsinghua": {
+    "title": "尚書/金縢（清華簡轉錄）",
+    "url": "https://zh.wikisource.org/wiki/%E5%B0%9A%E6%9B%B8/%E9%87%91%E7%B8%A2",
+    "revid": "10641677",
+    "page_id": "7055",
+    "fetched_at": "2026-11-30T12:44:59+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "A_candidate",
+    "edition_note": "《金縢》頁所附清華簡數字轉錄；未經權威整理本逐字核驗，暫不直引。 由同一維基文庫頁面機械分節；非校勘底本。",
+    "usable_for_quotes": false,
+    "chars": 669,
+    "sha256": {
+      "txt": "fe00b0685f59d3a8f317b979ad890971b7f1c34fd58c411830597479d29fade6"
+    },
+    "derived_from": "shangshu_jinteng"
+  },
+  "xunzi_ruxiao": {
+    "title": "荀子/儒效篇",
+    "url": "https://zh.wikisource.org/wiki/%E8%8D%80%E5%AD%90/%E5%84%92%E6%95%88%E7%AF%87",
+    "revid": "367073",
+    "page_id": "12062",
+    "fetched_at": "2026-11-30T12:58:36+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "傳世《荀子·儒效》數字代本；周公「大儒之效」的戰國後期詮釋。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "usable_for_quotes": true,
+    "chars": 4911,
+    "sha256": {
+      "wiki.txt": "2f8d292c5db6c6fd2da43c1fcacf477d8757fdf953fa3ebd61d234182e5f3fb4",
+      "txt": "b22eb3f6b7e523cf73764a82c3ae3f0cb160d3a5f93c8853626324fe9229f2f9"
+    }
+  },
+  "xunzi_jundao": {
+    "title": "荀子/君道篇",
+    "url": "https://zh.wikisource.org/wiki/%E8%8D%80%E5%AD%90/%E5%90%9B%E9%81%93%E7%AF%87",
+    "revid": "2510441",
+    "page_id": "12066",
+    "fetched_at": "2026-11-30T12:58:36+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "傳世《荀子·君道》數字代本；論君臣與治道。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "usable_for_quotes": true,
+    "chars": 4515,
+    "sha256": {
+      "wiki.txt": "c833fec42e6f2ebde0a435c8dc88627e7ae558e294b3e404b6ff7aba2ef90de1",
+      "txt": "487204c6fb3ec4f9b0a7f8554a28931e35de7a7ce753584e1b4e1adbe38ef7f8"
+    }
+  },
+  "guoyu_zhouyu": {
+    "title": "國語/卷01",
+    "url": "https://zh.wikisource.org/wiki/%E5%9C%8B%E8%AA%9E/%E5%8D%B701",
+    "revid": "1999131",
+    "page_id": "36332",
+    "fetched_at": "2026-11-30T12:58:36+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "傳世《國語·周語上》數字代本；提供春秋時期政治與禮制敘述。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "usable_for_quotes": true,
+    "chars": 5113,
+    "sha256": {
+      "wiki.txt": "81430703b091e79a8cf48da17b3963e4c9ce8aa8d717ae1f14c7290cef387494",
+      "txt": "cfc427dbeb55d8cecf3b674ab3ce24a77198238bec5dcf49452ec62d5deb0dbd"
+    }
+  },
+  "hezun_shanghai_museum": {
+    "title": "宅兹中国：河南夏商周三代文明展",
+    "url": "https://www.shanghaimuseum.net/mu/frontend/pg/m/article/id/E00004145",
+    "author": null,
+    "publisher": "上海博物馆",
+    "published_at": "2022-07-30",
+    "fetched_at": "2026-11-30T13:02:23+08:00",
+    "source_type": "official_web_page",
+    "evidence_tier": "A_museum_excerpt",
+    "edition_note": "收藏机构官方展覽說明；「宅兹中國」按頁面字形，標點不計。",
+    "usable_for_quotes": true,
+    "chars": 1359,
+    "pages": null,
+    "sha256": {
+      "html": "817ab393f0fab0cf00bd5d83c2ee0bb1ce2044fd0bc9c8b5111ee2364b207cc1",
+      "txt": "66f5be8064a55a9e5bfe96aeb83eb0c70570c62fbcd879af09c1e054a370f8c1"
+    }
+  },
+  "dayuding_national_museum": {
+    "title": "守护好、传承好、展示好中华文明优秀成果",
+    "url": "https://www.chnmuseum.cn/zx/gbxw/202207/t20220716_256752.shtml",
+    "author": null,
+    "publisher": "中国国家博物馆",
+    "published_at": "2022-07-16",
+    "fetched_at": "2026-11-30T13:02:26+08:00",
+    "source_type": "official_web_page",
+    "evidence_tier": "A_museum_excerpt",
+    "edition_note": "收藏机构官方說明；大盂鼎內容為概述，不作整段金文逐字引文。",
+    "usable_for_quotes": true,
+    "chars": 5112,
+    "pages": null,
+    "sha256": {
+      "html": "a4ab377ffd35b92c86841f71d231f5a40d19b66fc4b7871ce8c272f4eeb800ce",
+      "txt": "d241b83bd7413bd080542f04ffb045fa42ce4734637633d7b729945fecee7552"
+    }
+  },
+  "shiqiangpan_neac": {
+    "title": "文物TalkShow｜3000多年前的“青铜史书”史墙盘中记录着什么秘密？",
+    "url": "https://www.neac.gov.cn/seac/c103391/202308/1167300.shtml",
+    "author": "郑茜、周玉州",
+    "publisher": "国家民族事务委员会网站转载“道中华”",
+    "published_at": "2023-08-31",
+    "fetched_at": "2026-11-30T13:02:30+08:00",
+    "source_type": "official_web_page",
+    "evidence_tier": "D",
+    "edition_note": "現代文物闡釋；正文自述編自《何以中華》，非金文整理本。",
+    "usable_for_quotes": true,
+    "chars": 4553,
+    "pages": null,
+    "sha256": {
+      "html": "7de5131becba4c269e3c05b6a0eb2bb9d9dadeba1ea2a52be860afb25c0baaaa",
+      "txt": "7ccb977e88c068ea0db49d20d2421ba5f0414d1df4d6675add95f9070206a911"
+    }
+  },
+  "lingfangyi_cass": {
+    "title": "西周昭王末年的青铜方彝",
+    "url": "https://www.cass.cn/xueshuchengguo/xscg_lsyjy/202303/t20230323_5615229.shtml",
+    "author": "刘义峰",
+    "publisher": "中国社会科学院",
+    "published_at": "2023-03-23",
+    "fetched_at": "2026-11-30T13:02:33+08:00",
+    "source_type": "official_web_page",
+    "evidence_tier": "D",
+    "edition_note": "劉義峰對令方彝、祈方彝斷代與「明保」問題的現代研究；屬學術觀點，不作唯一定論。",
+    "usable_for_quotes": true,
+    "chars": 6540,
+    "pages": null,
+    "sha256": {
+      "html": "b0f488e77f8c9a9f09b544ed46d790a4b54c52d8bd642426b7e100ddcdcfb353",
+      "txt": "7619738d24e58689ca59f6df2298caac959369ef69d0a20e735c4d394c22433b"
+    }
+  },
+  "luogao_lingfangyi_nccu": {
+    "title": "《尚书·洛诰》、令方彝“明保”问题再议",
+    "url": "https://bdcl.nccu.edu.tw/uploads/chapter_file/file/6499c77b36737600804fed1b/_%E5%B0%9A%E6%9B%B8_%E6%B4%9B%E8%AA%A5___%E4%BB%A4%E6%96%B9%E5%BD%9D__%E6%98%8E%E4%BF%9D_%E5%95%8F%E9%A1%8C%E5%86%8D%E8%AD%B0.pdf",
+    "author": null,
+    "publisher": "政治大学",
+    "published_at": null,
+    "fetched_at": "2026-11-30T13:02:42+08:00",
+    "source_type": "scholarly_pdf",
+    "evidence_tier": "D",
+    "edition_note": "學術論文 PDF；與劉義峰觀點對讀，不能把單篇結論寫成定論。",
+    "usable_for_quotes": true,
+    "chars": 39750,
+    "pages": 30,
+    "sha256": {
+      "pdf": "e726b8bc8239b0432206d9dd9efb5c0cfa9cc09fd7586a494eeb91ac6cc3f6fe",
+      "txt": "f614ca78b0a4358055d464c7a2e22360f8d51922c27949f82b7e214bf9128ef2"
+    }
+  },
+  "wuyi_pines_kern": {
+    "title": "The Wu-Yi Chapter of the Shangshu",
+    "url": "https://yuri-pines-sinology.com/wp-content/uploads/2017/12/Wu-Yi-final.pdf",
+    "author": null,
+    "publisher": "Yuri Pines / Martin Kern",
+    "published_at": null,
+    "fetched_at": "2026-11-30T13:02:49+08:00",
+    "source_type": "scholarly_pdf",
+    "evidence_tier": "D",
+    "edition_note": "Pines 與 Kern 對《無逸》的英文學術研究；以 PDF 文本快照為準。",
+    "usable_for_quotes": true,
+    "chars": 93851,
+    "pages": 36,
+    "sha256": {
+      "pdf": "464d42c1e0f3e82cbb59a5294037a670ae2e7980e719ebe6740c179c5f63c8aa",
+      "txt": "befda071a43a5939612cc9897b6771d815822afb304ba1a28b6fa9486e02c0a6"
+    }
+  },
+  "wuyi_ihp": {
+    "title": "《尚书·无逸》今古文异同与错简问题",
+    "url": "https://www1.ihp.sinica.edu.tw/storage/w2_file/2840jzRVfUI.pdf",
+    "author": null,
+    "publisher": "中央研究院历史语言研究所",
+    "published_at": null,
+    "fetched_at": "2026-11-30T13:02:57+08:00",
+    "source_type": "scholarly_pdf",
+    "evidence_tier": "D",
+    "edition_note": "學術論文 PDF；用於文本層次、今古文與錯簡爭議。",
+    "usable_for_quotes": true,
+    "chars": 67027,
+    "pages": 70,
+    "sha256": {
+      "pdf": "9f17c5cc0d18c7224fa764fb225a05bed1a0d0ad61838288aa34217e94406507",
+      "txt": "e391de2a4ed978a2c86af3ee580a2ecbf7ecab8e1505ebf25f0637362b0e9ca0"
+    }
+  },
+  "hezun_dongshan": {
+    "title": "“宅兹中国”——何尊新说",
+    "url": "https://wxs.swu.edu.cn/__local/7/F6/60/525AEFDB0F844BB2C3B7E673A9D_84C3ECD1_40E0E3.pdf?e=.pdf",
+    "author": "董珊",
+    "publisher": "西南大学",
+    "published_at": null,
+    "fetched_at": "2026-11-30T13:03:03+08:00",
+    "source_type": "scholarly_pdf",
+    "evidence_tier": "D",
+    "edition_note": "董珊關於何尊與「中國」語境的現代研究；銘文斷代與釋讀須保留分歧。",
+    "usable_for_quotes": true,
+    "chars": 10186,
+    "pages": 12,
+    "sha256": {
+      "pdf": "02e24104ce5bff5102f3aad670e6e37f0a7b1dc0bf63540825d8a5ed72caa314",
+      "txt": "14af8c805c6454adfc77b0704b3023dac631d582f6b52818e19822def7876663"
+    }
+  },
+  "jinyuxiaoniu_jiangyubin": {
+    "title": "令方尊、令方彝所谓“金小牛”再考",
+    "url": "https://www.fdgwz.org.cn/Web/Show/1180",
+    "author": "蒋玉斌",
+    "publisher": "复旦大学出土文献与古文字研究中心",
+    "published_at": null,
+    "fetched_at": "2026-11-30T13:03:07+08:00",
+    "source_type": "official_web_page",
+    "evidence_tier": "D",
+    "edition_note": "蔣玉斌對令方器銘文的現代考釋。",
+    "usable_for_quotes": true,
+    "chars": 13885,
+    "pages": null,
+    "sha256": {
+      "html": "510afd98b761803c688db416afb5d56eea75db752adf655692a2409330f8abc7",
+      "txt": "b538f93a1fe2202533df56610e5a0d119f31eb7cd642e8ed111812a27f81d3ef"
+    }
+  },
+  "tsinghua_jinteng_official": {
+    "title": "惊世“清华简”",
+    "url": "https://www.tsinghua.edu.cn/info/1175/20102.htm",
+    "author": null,
+    "publisher": "清华大学",
+    "published_at": "2016-10-09",
+    "fetched_at": "2026-11-30T13:03:10+08:00",
+    "source_type": "official_web_page",
+    "evidence_tier": "D",
+    "edition_note": "清華大學官方科普說明；非《清華大學藏戰國竹簡》整理本，不用作逐字簡文來源。",
+    "usable_for_quotes": true,
+    "chars": 7553,
+    "pages": null,
+    "sha256": {
+      "html": "b25b63234f927eb6d44ba800aa74836ed502a4db3bb5c8f4a21e7d03bd4ed1e2",
+      "txt": "c2f146b406a9ddd04eab4f8716757a26eae83b47afd323db8d08eb5e52f47bb1"
+    }
+  },
+  "liyue_guochangbao": {
+    "title": "西周制礼作乐与经典的生成",
+    "url": "http://www.nopss.gov.cn/n/2015/0304/c230113-26634284.html",
+    "author": "过常宝",
+    "publisher": "全国哲学社会科学工作办公室",
+    "published_at": "2015-03-04",
+    "fetched_at": "2026-11-30T13:03:10+08:00",
+    "source_type": "official_web_page",
+    "evidence_tier": "D",
+    "edition_note": "現代學術隨筆；「制禮作樂」屬歷史建構與經典生成問題。",
+    "usable_for_quotes": true,
+    "chars": 3056,
+    "pages": null,
+    "sha256": {
+      "html": "6e7b2dcba92b4fa20dc390a527a6215a7e4eec75efc7e9e951b6dfe1e831941d",
+      "txt": "5f33e400ae3b75b3d699020932a0db35263dfa1326415f77c309f3ef6accfd45"
+    }
+  },
+  "liyue_gmw": {
+    "title": "周公“制礼作乐”与“制礼作刑”",
+    "url": "https://news.gmw.cn/2025-02/15/content_37852136.htm",
+    "author": null,
+    "publisher": "光明网",
+    "published_at": "2025-02-15",
+    "fetched_at": "2026-11-30T13:03:13+08:00",
+    "source_type": "official_web_page",
+    "evidence_tier": "D",
+    "edition_note": "現代學術評論；與考古證據分層使用。",
+    "usable_for_quotes": true,
+    "chars": 4440,
+    "pages": null,
+    "sha256": {
+      "html": "52e79770a4953379349a2b6b248b5ddbd96259f3e6f97657f045a8497c27ccdd",
+      "txt": "7db24c9c562501a430f473ad9a5d8c44730ed7fc89c93c1954f8521dbdd1e899"
+    }
+  },
+  "zuozhuan_xuangong": {
+    "title": "春秋左氏傳/宣公",
+    "url": "https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3/%E5%AE%A3%E5%85%AC",
+    "revid": "2676002",
+    "page_id": "9680",
+    "fetched_at": "2026-11-30T13:22:54+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "B",
+    "edition_note": "傳世《左傳》宣公諸年；提供春秋時期追溯周公制禮與刑罰的文本。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。 已核至宣公十八年；本快照不含太史克論禮段，不得據此引用該段。",
+    "usable_for_quotes": true,
+    "chars": 14517,
+    "sha256": {
+      "wiki.txt": "de9f3ee9cf701cc16568023604afead4bbf37ca3aebfe9cad98f037050711bef",
+      "txt": "dca6d0260cef061809b25c70bbe1e1cd9d9488714853fbf55a026653f244aeb6"
+    }
+  },
+  "yuandao": {
+    "title": "原道",
+    "url": "https://zh.wikisource.org/wiki/%E5%8E%9F%E9%81%93",
+    "revid": "2595219",
+    "page_id": "10060",
+    "fetched_at": "2026-11-30T13:22:54+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "C",
+    "edition_note": "韓愈《原道》數字代本；唐代儒學道統敘述，非周初史料。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "usable_for_quotes": true,
+    "chars": 1747,
+    "sha256": {
+      "wiki.txt": "de468f55bb2f944f45be935c9ac53cd256474d7e0c84d495bf611f46085e8a83",
+      "txt": "5d7427d22317ec31313706967a5968cf7afad26617dabbab30b2b17c42c668c8"
+    }
+  },
+  "fengjianlun": {
+    "title": "柳河東全集/卷03",
+    "url": "https://zh.wikisource.org/wiki/%E6%9F%B3%E6%B2%B3%E6%9D%B1%E5%85%A8%E9%9B%86/%E5%8D%B703",
+    "revid": "1614655",
+    "page_id": "88846",
+    "fetched_at": "2026-11-30T13:22:54+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "C",
+    "edition_note": "柳宗元《封建論》所在卷數字代本；唐代制度史論，非周初實錄。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。 本頁僅存《封建論》等篇目，無正文，不作引文來源。",
+    "usable_for_quotes": false,
+    "chars": 95,
+    "sha256": {
+      "wiki.txt": "7aceb48d1c298701f88af5afe9b0467656051018620fd9913fb3be66dd3df90c",
+      "txt": "b34eacde70507cb5fea1b6902c67f68551d3a1b68c31a4be29eb50f1671148c8"
+    }
+  },
+  "chuanxilu_shang": {
+    "title": "傳習錄/卷上",
+    "url": "https://zh.wikisource.org/wiki/%E5%82%B3%E7%BF%92%E9%8C%84/%E5%8D%B7%E4%B8%8A",
+    "revid": "2603592",
+    "page_id": "888115",
+    "fetched_at": "2026-11-30T13:22:54+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "C",
+    "edition_note": "王陽明《傳習錄》卷上數字代本；明代哲學問答中的周公形象。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "usable_for_quotes": true,
+    "chars": 27383,
+    "sha256": {
+      "wiki.txt": "18c034c52b8edad8235527050fa0f172e3898a963425a8f5b097fe46583087c4",
+      "txt": "04a88e435ba4a1a7044987bc170a10e9483a07127f33e827802c737eee1aa588"
+    }
+  },
+  "zhuziyulei_087": {
+    "title": "朱子語類/087",
+    "url": "https://zh.wikisource.org/wiki/%E6%9C%B1%E5%AD%90%E8%AA%9E%E9%A1%9E/087",
+    "revid": "1540011",
+    "page_id": "883944",
+    "fetched_at": "2026-11-30T13:22:54+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "C",
+    "edition_note": "《朱子語類》卷八十七數字代本；宋代經學討論中的周公與禮制。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "usable_for_quotes": true,
+    "chars": 24865,
+    "sha256": {
+      "wiki.txt": "6e6140723c7cf15b85bc5589a88ac98f94f0cf15cae35299c40cedacdb10e3df",
+      "txt": "ea08a310579578ddc2872d118c178cbc843768ea577a7d599cc6a1d88755b311"
+    }
+  },
+  "zhuziyulei_090": {
+    "title": "朱子語類/090",
+    "url": "https://zh.wikisource.org/wiki/%E6%9C%B1%E5%AD%90%E8%AA%9E%E9%A1%9E/090",
+    "revid": "1540445",
+    "page_id": "884378",
+    "fetched_at": "2026-11-30T13:22:54+08:00",
+    "source_type": "wikisource_digital_surrogate",
+    "evidence_tier": "C",
+    "edition_note": "《朱子語類》卷九十數字代本；宋代禮學討論，非周初實錄。 維基文庫數字代本，非校勘底本；引用以本地快照字面為準。",
+    "usable_for_quotes": true,
+    "chars": 20382,
+    "sha256": {
+      "wiki.txt": "57ec84cfcad511f2cc526269daf98c4a9fd382d53a085a62de5af79b0031e162",
+      "txt": "1aa97d160163491fac9674015b3f5d727b9a576ab7251cde6439516b0b662b24"
+    }
+  }
+}

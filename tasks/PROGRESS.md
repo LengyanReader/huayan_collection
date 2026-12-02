@@ -4638,3 +4638,10 @@ done(
 - **注册**：`ruxue-overview`（「儒学与经学」、order 1、updated_at 2026-11-29）、group_order 与 gap 侧栏入口。
 - **门禁说明**：verify_demo 另 3 项报错（haiyun／t1 bikan）复验为他批未提交的 `t1_bikan_evidence.yaml` C14→X14 改名所致，还原 HEAD 即全绿，与本文无关。
 - **状态**：本地 commit；未 push、未发布。周公、道家两篇收尾后统一重建索引页。
+## L.557（独立文章）· 2026-12-02 · 周公与道家两篇入站、站点索引重建
+
+- **入站**：周公（70 条直引回源）与道家溯源（89 条）两篇连同 `workspace/zhougong`、`workspace/daojia` 一并入库；两篇正文、EN 与 SVG 此前已完成，本次只做注册与收尾。
+- **索引重建**：四篇齐备后统一 build，`articles/index.html`、`tabs/gap.html` 与首页同步出现「儒学与经学／道家与道教／道教与道藏」三组；gap 侧栏四个入口均指向已入库页面。
+- **门禁**：四篇独立页在 `verify_demo.py` 中全项通过（zhougong 136,636 B、daojia-origins 130,842 B、ruxue-overview、daozang-tongkao）；余 3 项报错仍为他批未提交 `t1_bikan_evidence.yaml` C14→X14 改名所致。
+- **web 层**：随提交带入 `details.fold` 样式、`#page-top` 底色、锚点滚动避让页头与 SVG 检索豁免等模板修正及构建产物。
+- **状态**：本地 commit；未 push、未发布；华严 L.539 工作流文件仍未提交。

@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>华严宗 · 道家溯源 · 独立文章</title>
+<script>try{var P=JSON.parse(localStorage.getItem('read-prefs')||'{}'),D=document.documentElement;if(P.night)D.classList.add('night');if(P.scale&&P.scale!==1)D.style.setProperty('--read-scale',String(P.scale));if(P.lh&&P.lh!==1.9)D.style.setProperty('--read-lh',String(P.lh));}catch(e){}</script>
+<link rel="stylesheet" href="../css/common.css?v=202612011124">
+</head>
+<body>
+<div id="page-top" style="position:sticky;top:0;z-index:100">
+<header id="header">
+  <a href="../index.html" class="back-link">&larr; Home</a>
+  <h1>道家溯源</h1>
+  <span class="art-updated">📝 最后更新：2026-11-30</span>
+  <button id="share-link" class="share-btn" onclick="copyPageLink();return false" title="复制本页独立地址，点击即可直达">🔗 分享地址</button>
+  <button id="lang-toggle" class="lang-btn" onclick="toggleSiteLang();return false" title="阅读语言：中英对照 ⇄ 仅中文">🌐 中·EN</button>
+  <span style="margin-left:auto;font-size:0.7em;color:var(--text2);text-decoration:none">📄 独立文章页</span>
+</header>
+<div style="background:rgba(196,107,93,0.08);border-bottom:1px solid rgba(196,107,93,0.25);padding:6px 16px;font-size:0.72em;color:var(--red);text-align:center">
+⚠️ 声明：本站内容尚处于初始梳理阶段，在完整性、准确度、详实度、深度等方面均有不足，仅供参考；敬请多提建议，以助完善内容。
+</div>
+<div style="padding:5px 16px;border-bottom:1px solid var(--line);font-size:0.76em;display:flex;gap:16px;align-items:center;background:rgba(94,139,158,0.06);flex-wrap:wrap">
+  <a href="javascript:history.back()" style="color:var(--blue);text-decoration:none;font-weight:600">← 返回上一步</a>
+  <span style="opacity:0.45">|</span>
+  <a href="../tabs/gap.html" style="color:var(--blue);text-decoration:none">返回到：文献页 · 道家与道教 ›</a>
+  <span style="margin-left:auto;opacity:0.75;color:var(--text2)"><a href="../index.html" style="color:var(--text2);text-decoration:none">首页 ›</a></span>
+</div>
+</div>
+<main class="content content-article" id="article-root"></main>
+<div id="share-toast" style="position:fixed;left:50%;bottom:36px;transform:translateX(-50%);background:rgba(31,36,42,0.96);color:#fff;padding:10px 18px;border-radius:8px;font-size:0.82em;display:none;z-index:999;box-shadow:0 4px 16px rgba(0,0,0,0.3)"></div>
+
+<script src="../js/common.js?v=202612011124"></script>
+<script>
+function copyPageLink(){
+  var url = window.location.href;
+  var toast = document.getElementById('share-toast');
+  function done(msg, ok){
+    if(toast){ toast.textContent = msg; toast.style.display='block'; setTimeout(function(){ toast.style.display='none'; }, 2600); }
+    return ok;
+  }
+  function fallback(u){
+    var ta = document.createElement('textarea'); ta.value = u; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); done('✅ 本页独立地址已复制：' + u, true); }
+    catch(e){ done('📋 请手动复制地址：' + u, false); }
+    document.body.removeChild(ta);
+  }
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(url).then(function(){ done('✅ 本页独立地址已复制：' + url, true); },
+      function(){ fallback(url); });
+  } else {
+    fallback(url);
+  }
+}
+</script>
+
+<script>
+(function(){
+  var MAP = {"法显西行": "person_110", "鸠摩罗什": "person_103", "佛驮跋陀罗": "person_006", "杜顺": "person_001", "智俨": "person_002", "法藏": "person_003", "澄观": "person_004", "宗密": "person_005", "实叉难陀": "person_007", "般若": "person_008", "义天": "person_010", "净源": "person_011", "月霞": "person_012", "海云继梦": "person_042", "南亭": "person_015", "成一": "person_016", "贤度": "person_017", "智光": "person_018", "应慈": "person_031", "常惺": "person_013", "支娄迦谶": "person_007b", "审祥": "person_050", "钦因": "person_041", "真禅": "person_044", "慧光": "person_090", "元晓": "person_060", "义湘": "person_061", "慧苑": "person_070", "子璿": "person_091", "均如": "person_062", "续法": "person_080", "良弁": "person_j01", "实忠": "person_j02", "等定": "person_j03", "圣宝": "person_j04", "观贤": "person_j05", "明惠": "person_j06", "凝然": "person_j07", "思元慧三": "person_f01", "成观法师": "person_126", "体化性果": "person_f02", "了中": "person_032", "賢首": "person_003", "康藏法藏": "person_003", "雲華": "person_002", "澄觀": "person_004", "清涼": "person_004", "義天": "person_010", "義湘": "person_061", "元曉": "person_060", "審祥": "person_050", "實叉難陀": "person_007", "佛陀跋陀罗": "person_006", "應慈": "person_031", "續法": "person_080", "淨源": "person_011"};
+  var NAMES = Object.keys(MAP).sort(function(a,b){return b.length-a.length;});
+  var BASE = '../famai/shanhe.html';
+  function skip(node){
+    var p = node.parentElement;
+    while(p && p !== document.body){
+      var tag = p.tagName.toUpperCase();
+      if(tag==='A'||tag==='CODE'||tag==='PRE'||tag==='BLOCKQUOTE'||tag==='SVG') return true;
+      var cls = p.getAttribute ? (p.getAttribute('class')||'') : '';
+      if(/\b(q|quote|cite-card|lic)\b/.test(cls)) return true;
+      p = p.parentElement;
+    }
+    return false;
+  }
+  function linkify(){
+    var root = document.getElementById('article-root');
+    if(!root) return;
+    var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+    var edits = [];
+    var tn;
+    while((tn = walker.nextNode())){
+      if(skip(tn)) continue;
+      var text = tn.textContent;
+      for(var i=0;i<NAMES.length;i++){
+        var nm = NAMES[i], pos = text.indexOf(nm);
+        if(pos < 0) continue;
+        edits.push({node:tn, name:nm, pid:MAP[nm], pos:pos});
+        break;
+      }
+    }
+    for(var j=edits.length-1;j>=0;j--){
+      var e = edits[j];
+      var t = e.node.textContent;
+      var idx = t.indexOf(e.name);
+      if(idx < 0) continue;
+      var before = t.slice(0, idx), after = t.slice(idx + e.name.length);
+      var a = document.createElement('a');
+      a.href = BASE + '?master=' + e.pid;
+      a.className = 'lin-deeplink';
+      a.title = '在山河法脉地图中展开 ' + e.name;
+      a.textContent = e.name;
+      var frag = document.createDocumentFragment();
+      if(before) frag.appendChild(document.createTextNode(before));
+      frag.appendChild(a);
+      if(after) frag.appendChild(document.createTextNode(after));
+      e.node.parentNode.replaceChild(frag, e.node);
+    }
+    if(edits.length) console.log('[lin-deeplink] linked ' + edits.length + ' mentions');
+  }
+  if(document.readyState==='complete') setTimeout(linkify,100);
+  else window.addEventListener('load', function(){ setTimeout(linkify,100); });
+})();
+</script>
+<style>
+.lin-deeplink{color:var(--gold,#b8863c);text-decoration:none;border-bottom:1px dashed var(--gold,#b8863c);cursor:pointer;font-weight:600}
+.lin-deeplink:hover{color:var(--red,#a83a24);border-bottom-color:var(--red,#a83a24)}
+</style>
+
+<script>
+var ARTICLE = {"id": "daojia-origins", "file": "articles/daojia-origins.html", "title": "道家溯源", "title_sub": "名相考辨 · 出土文献 · 目录分类 · 制度宗教 · 形成指标", "title_en": "Daojia and Daojiao: Intellectual Resources, Catalogue Categories, and Institutional Religion", "icon": "📄", "version": "", "meta": "", "doc": "docs/宗派研究/道家溯源.md", "doc_md": "# 道家溯源：思想资源、目录分类与制度宗教\n\n> **内容提要**：道家与道教不是一对从先秦起就边界整齐、相互排斥的实体。本文先把问题拆成三层：先秦两汉的思想资源、汉代史书与目录的分类、后世制度宗教的组织与经典。在此基础上，依次考察“道”“家”的字形和字义，《庄子·天下》的“道术”，老子、庄子、杨朱、黄老与稷下人物，郭店、马王堆、张家山的出土文献，再论及五斗米道、天师道、祭酒职分、戒律斋戒与刘宋“经教道教”。结论不是把两者合并，也不是把它们截然分开，而是说明：思想可以成为宗教经典，宗教也有自己的义学；但思想资源不会自动生成教团，制度形成也不能压成一个诞生日。凡直接引文均逐字回源，存疑标〔待核〕，推断标〔本文判断〕，版本与释读分歧两存。\n\n> **EN corresponding · Content Summary**\n>\n> Daoism and religious Daoism were not two entities with fixed, mutually exclusive boundaries from the pre-Qin period onward. This essay separates three historical layers: the intellectual resources of the pre-Qin and early imperial periods; the classifications of Han historiography and bibliography; and the institutions and canons of later religious Daoism. It then examines the graphs and meanings of *dao* and *jia*, the “arts of the Way” in the *Zhuangzi*, Laozi, Zhuangzi, Yang Zhu, Huang–Lao, and figures associated with Jixia, as well as the constraints supplied by the Guodian, Mawangdui, and Zhangjiashan manuscripts. It proceeds to the Way of the Five Pecks of Rice, the Celestial Masters, ritual offices, precepts, fasting, and the Liu-Song formation of “scriptural-teaching Daoism.” The argument neither merges the two categories nor treats them as absolutely separate. Thought could become scripture, and religious Daoism possessed its own learning; but intellectual resources did not automatically produce communities, and institutional formation cannot be reduced to a single birthday. Direct quotations are checked word for word against local snapshots; uncertainties are marked 〔to be verified〕, synthesis 〔this essay's judgment〕, and textual or interpretive variants are retained side by side.\n\n## 凡例\n\n1. **证据分层**：A 层为同期出土文字、铭文、简帛及其权威整理本；B 层为传世先秦两汉文本；C 层为汉代以后字书、注释、目录、宗教文献与外部论辩；D 层为现代学术重建、字源假说、访谈、工作坊报道与成果摘要。层级表示材料性质，不表示真伪或价值。\n2. **数字代本**：本次直接核查的许多传世文献是数字代本，不是校勘底本。引文照本地快照转录；简繁、异体和 OCR 分歧不静默归一。\n3. **三个年代**：出土文本的释读年代、抄写年代与文本年代分别讨论。战国抄本可以约束文本流传，却不能直接证明作者、学派或教团。\n4. **负面证据**：“未检得”只适用于注明的语料、页面与检索式，不写成“绝无”。\n5. **正文与注文**：注疏、目录、提要、佛教论辩中的 inline note 与正文分开。后世解释不能冒充先秦自述。\n6. **现代观点**：访谈、成果摘要与会议报道用于定位学术争议，不代替学者原论文或专著。\n7. **范围**：本文是道家与道教关系的专题考据，不是完整道教通史，也不代替原典阅读。未竟问题集中在第十四节。\n\n> **EN corresponding · Editorial Notes**\n>\n> 1. **Evidentiary levels.** A denotes contemporaneous excavated writing, inscriptions, manuscripts, and authoritative editions of them; B transmitted pre-Qin and Han texts; C later dictionaries, commentaries, catalogues, religious writings, and external polemic; D modern reconstruction, graphic-etymological hypotheses, interviews, workshop reports, and research abstracts. The levels classify materials, not truth or value.\n> 2. **Digital surrogates.** Many transmitted texts were checked through digital surrogates rather than collated editions. Quotations follow the local snapshots; simplified and traditional forms, variants, and OCR discrepancies are not silently harmonized.\n> 3. **Three dates.** The date of interpretation, copying, and composition must be distinguished. A Warring States copy constrains the circulation of a text but does not directly prove its author, school, or community.\n> 4. **Negative evidence.** “Not found” applies only to the stated corpus, page, and search; it does not mean “never existed.”\n> 5. **Text and note.** Commentary, catalogues, prefaces, and inline notes in Buddhist polemic are separated from main text. Later interpretation cannot pass as pre-Qin self-description.\n> 6. **Modern views.** Interviews, abstracts, and reports locate scholarly controversies; they do not replace the original articles or monographs.\n> 7. **Scope.** This is a source-based study of the relation between Daoist thought and religious Daoism, not a complete history of the religion or a substitute for reading its sources. Open questions are concentrated in section XIV.\n\n## 导论：先把“道家”和“道教”拆成可检验的问题\n\n今天说“道家”，可能指《老子》《庄子》的思想，可能指汉代目录中的一类书，也可能泛指追求清静、养生或自然的生活态度。说“道教”，则可能指天师道、全真道等具体传统，也可能把历代道藏、神仙、方术、内丹和仪式全部包进来。若不在开头说明用法，后面的证据就会错位：一段《老子》被拿来证明教团存在，一份后世戒律又被当作汉末现场记录。\n\n较稳妥的提法不是先问“道家是不是道教”，而是依次问：哪些文本提供了思想资源？谁在什么时代把哪些书归为“道家”？哪些材料显示了社区、职分、仪式和传承？哪些材料又显示经典体系与宗教身份的重组？三层可以互相影响，却不能由其中一层自动推出另一层。本文因此采用“**思想资源—目录分类—制度宗教**”作为分析骨架，同时用“**经典—修行—仪式—组织—职分—传承—认同**”检查宗教维度。〔本文判断〕\n\n“最早”也只能是本次可定位、可回源的用例。香港中文大学字库列有“道”的金文和简帛字例，《史记》《汉书》提供“道家”的汉代分类语境，《弘明集》《广弘明集》和后世道藏则提供“道教”、五斗米道与戒律制度的较晚证据。它们不是同一种材料，也不在同一年份一起出现。\n\n<figure style=\"margin:20px 0 24px\">\n<div class=\"scroll-x\" role=\"region\" aria-label=\"道家与道教证据分层图，窄屏可横向滚动\">\n<svg viewBox=\"0 0 900 440\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;min-width:820px;max-width:960px;height:auto;display:block\" role=\"img\" aria-labelledby=\"dao-evidence-title dao-evidence-desc\">\n<title id=\"dao-evidence-title\">道家与道教研究的四层证据</title>\n<desc id=\"dao-evidence-desc\">四层材料并列：A 出土文字与权威整理本，B 传世先秦两汉文本，C 汉代以后字书、注释、目录、宗教文献与外部论辩，D 现代重建与研究报道。每层列出可核范围和不能自动推出的结论。</desc>\n<text x=\"24\" y=\"32\" font-size=\"20\" font-weight=\"600\" fill=\"currentColor\">材料层不是时间直线：每层只承担它能证明的命题</text>\n<text x=\"24\" y=\"54\" font-size=\"12\" opacity=\"0.65\" fill=\"currentColor\">A／B／C／D 是本篇的证据分级，不是价值排序</text>\n<g font-size=\"14\" fill=\"currentColor\">\n<rect x=\"24\" y=\"76\" width=\"852\" height=\"72\" rx=\"7\" fill=\"rgba(164,116,75,0.08)\" stroke=\"#a4744b\"/>\n<rect x=\"24\" y=\"76\" width=\"118\" height=\"72\" rx=\"7\" fill=\"rgba(164,116,75,0.16)\"/>\n<text x=\"83\" y=\"107\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"600\">A 出土文字</text>\n<text x=\"83\" y=\"130\" text-anchor=\"middle\" font-size=\"12\" opacity=\"0.7\">字例·简帛·整理本</text>\n<text x=\"160\" y=\"101\">可核：字形、词形、抄本与具体语境</text>\n<text x=\"160\" y=\"127\" opacity=\"0.72\">不可直推：作者、学派、教团与后世经典结构</text>\n<rect x=\"24\" y=\"160\" width=\"852\" height=\"72\" rx=\"7\" fill=\"rgba(72,122,132,0.08)\" stroke=\"#487a84\"/>\n<rect x=\"24\" y=\"160\" width=\"118\" height=\"72\" rx=\"7\" fill=\"rgba(72,122,132,0.16)\"/>\n<text x=\"83\" y=\"191\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"600\">B 先秦两汉</text>\n<text x=\"83\" y=\"214\" text-anchor=\"middle\" font-size=\"12\" opacity=\"0.7\">传世文本</text>\n<text x=\"160\" y=\"185\">可核：文本中的观念、人物、分类与政治语言</text>\n<text x=\"160\" y=\"211\" opacity=\"0.72\">不可直推：文本叙事均为同期实录，或作者身份已经确证</text>\n<rect x=\"24\" y=\"244\" width=\"852\" height=\"72\" rx=\"7\" fill=\"rgba(116,104,142,0.08)\" stroke=\"#74688e\"/>\n<rect x=\"24\" y=\"244\" width=\"118\" height=\"72\" rx=\"7\" fill=\"rgba(116,104,142,0.16)\"/>\n<text x=\"83\" y=\"275\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"600\">C 汉以后</text>\n<text x=\"83\" y=\"298\" text-anchor=\"middle\" font-size=\"12\" opacity=\"0.7\">字书·注释·宗教·论辩</text>\n<text x=\"160\" y=\"269\">可核：后世如何解释、分类、立法与论战</text>\n<text x=\"160\" y=\"295\" opacity=\"0.72\">不可直推：先秦已有同名制度，或外部称谓就是群体自名</text>\n<rect x=\"24\" y=\"328\" width=\"852\" height=\"72\" rx=\"7\" fill=\"rgba(100,130,93,0.08)\" stroke=\"#64825d\"/>\n<rect x=\"24\" y=\"328\" width=\"118\" height=\"72\" rx=\"7\" fill=\"rgba(100,130,93,0.16)\"/>\n<text x=\"83\" y=\"359\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"600\">D 现代研究</text>\n<text x=\"83\" y=\"382\" text-anchor=\"middle\" font-size=\"12\" opacity=\"0.7\">假说·综述·访谈·报道</text>\n<text x=\"160\" y=\"353\">可核：学术观点、争议、整理出版与解释模型</text>\n<text x=\"160\" y=\"379\" opacity=\"0.72\">不可直推：观点已成定论，或网页介绍可替代原简与专著</text>\n</g>\n</svg>\n</div>\n<figcaption style=\"font-size:12px;opacity:0.72;margin-top:8px\">图一：证据分层与推论边界。四层不是从低到高的直线；同一来源可同时包含不同层级的材料，例如现代网页介绍的出土简为 A，网页说明为 D。依据：本篇凡例与来源清单 [S1—S32]。<br>EN: Four evidentiary layers and their limits. They are not a ladder from lower to higher. A modern webpage may describe A-level manuscripts while its own account remains D-level evidence. Sources: editorial notes and references [S1–S32].</figcaption>\n</figure>\n\n> **EN corresponding · Introduction: Turning the Question into Testable Problems**\n>\n> To speak of “Daoism” today may mean the thought of the *Laozi* and *Zhuangzi*, a category of books in Han catalogues, or a broad preference for stillness, longevity, and naturalness. “Religious Daoism” may name particular traditions such as the Celestial Masters or Quanzhen, or it may collect the canon, immortality, technical arts, inner alchemy, and ritual under one heading. Unless usage is declared at the outset, evidence will be misplaced: a passage from the *Laozi* will be used to prove that a community existed, and a later precept code will be treated as a field record from the late Han.\n>\n> The better question is not simply whether Daoism is religious Daoism. We must ask which texts supplied intellectual resources; who classified which books as *daojia* and when; which materials show communities, offices, ritual, and transmission; and which show a reorganization of canonical structures and religious identity. The three layers may influence one another, but none follows automatically from another. The essay therefore uses **intellectual resources—catalogue classification—institutional religion** as its historical framework, while examining the religious dimensions of **canon, cultivation, ritual, organization, office, transmission, and identity**. 〔This essay's judgment〕\n>\n> “Earliest” can only mean the earliest locatable and verifiable example in the present corpus. The CUHK character database lists bronze and manuscript examples of *dao*; the *Shiji* and *Hanshu* provide Han contexts for classifying *daojia*; the *Hongmingji*, *Guanghongmingji*, and later Daoist canon provide later evidence for *daojiao*, the Five Pecks of Rice, and precept institutions. These are different kinds of evidence and do not appear together in one year.\n\n## 一、名相总辨：道家、道教、道学、黄老、方术与道术\n\n“道家”至少有三类用法。第一类是现代研究对老子、庄子及相关思想的统称；第二类是《史记》六家与《汉书·艺文志》中的目录和政治评价；第三类才在后世语境中与具体宗教群体发生重叠。把第三类倒投到先秦，或把第一类当成一个从未变化的教团，都会遮蔽问题。\n\n“道教”也有宽窄之别。窄义可以突出有经典传承、仪式、职分与信徒组织的制度宗教；宽义可以包括与这些制度相连的义学、修炼和神圣传统。《牟子理惑论》的“孔子以五經為道教”则又是教化、教导义，不能直接视为制度宗教的专名。一个词的不同用法可以长期并存，不必强行编成从“教化”到“宗教”的单线演变。\n\n“道学”尤其容易混淆。《尔雅·释诂》有“梏、梗、較、頲、庭、道，直也”，这是字义训诂；《广弘明集》所存“改子為經始立道學”是后世佛教回溯叙述；宋明“道学”又另有理学语境。三者不能互相替代，也不能一见“道学”就释为道教义学。\n\n“黄老”在汉代文本中常与清静治术、刑名和学术传承相连，不等于五斗米道或天师道。“方术”是多种方法、技术的统称，既可指治道，也可指占候、医药、养生等，并不专属某一家。“道术”在《庄子·天下》中是一种分裂以前的综合方法，也不是“道教”的缩略写法。判断一个词，必须先看它所在句子、目录位置和说话者，而不能只凭字面相近。〔本文判断〕\n\n<figure style=\"margin:20px 0 24px\">\n<div class=\"scroll-x\" role=\"region\" aria-label=\"道家三种用法与道教分析维度，窄屏可横向滚动\">\n<svg viewBox=\"0 0 920 420\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;min-width:840px;max-width:980px;height:auto;display:block\" role=\"img\" aria-labelledby=\"dao-usage-title dao-usage-desc\">\n<title id=\"dao-usage-title\">道家的三种用法与道教的七项分析维度</title>\n<desc id=\"dao-usage-desc\">左侧列出先秦思想资源、汉代目录分类、现代学术统称三种道家用法；右侧列出经典、修行、仪式、组织、职分、传承、认同七项宗教分析维度。两栏不形成一一对应或线性继承。</desc>\n<text x=\"24\" y=\"32\" font-size=\"20\" font-weight=\"600\" fill=\"currentColor\">名相用法与宗教维度：分开检查，不强行配对</text>\n<text x=\"24\" y=\"54\" font-size=\"12\" opacity=\"0.65\" fill=\"currentColor\">结构示意；不表示三项用法按时间替代，也不表示七项维度同时出现</text>\n<rect x=\"24\" y=\"76\" width=\"420\" height=\"304\" rx=\"8\" fill=\"rgba(72,122,132,0.05)\" stroke=\"#487a84\"/>\n<text x=\"46\" y=\"105\" font-size=\"16\" font-weight=\"600\" fill=\"currentColor\">“道家”的三种用法</text>\n<rect x=\"46\" y=\"124\" width=\"376\" height=\"66\" rx=\"6\" fill=\"rgba(72,122,132,0.09)\"/>\n<text x=\"62\" y=\"149\" font-size=\"14\" font-weight=\"600\" fill=\"currentColor\">思想资源</text>\n<text x=\"62\" y=\"174\" font-size=\"13\" opacity=\"0.75\" fill=\"currentColor\">《老子》《庄子》、道术与治道语言</text>\n<rect x=\"46\" y=\"202\" width=\"376\" height=\"66\" rx=\"6\" fill=\"rgba(72,122,132,0.09)\"/>\n<text x=\"62\" y=\"227\" font-size=\"14\" font-weight=\"600\" fill=\"currentColor\">目录分类</text>\n<text x=\"62\" y=\"252\" font-size=\"13\" opacity=\"0.75\" fill=\"currentColor\">《史记》六家、《汉书》诸子略</text>\n<rect x=\"46\" y=\"280\" width=\"376\" height=\"66\" rx=\"6\" fill=\"rgba(72,122,132,0.09)\"/>\n<text x=\"62\" y=\"305\" font-size=\"14\" font-weight=\"600\" fill=\"currentColor\">现代统称</text>\n<text x=\"62\" y=\"330\" font-size=\"13\" opacity=\"0.75\" fill=\"currentColor\">研究便利下的老子—庄子及相关传统</text>\n<rect x=\"466\" y=\"76\" width=\"430\" height=\"304\" rx=\"8\" fill=\"rgba(116,104,142,0.05)\" stroke=\"#74688e\"/>\n<text x=\"488\" y=\"105\" font-size=\"16\" font-weight=\"600\" fill=\"currentColor\">“道教”的七项分析维度</text>\n<g font-size=\"14\" fill=\"currentColor\">\n<rect x=\"488\" y=\"124\" width=\"188\" height=\"48\" rx=\"5\" fill=\"rgba(116,104,142,0.09)\"/><text x=\"582\" y=\"153\" text-anchor=\"middle\">经典</text>\n<rect x=\"686\" y=\"124\" width=\"188\" height=\"48\" rx=\"5\" fill=\"rgba(116,104,142,0.09)\"/><text x=\"780\" y=\"153\" text-anchor=\"middle\">修行</text>\n<rect x=\"488\" y=\"184\" width=\"188\" height=\"48\" rx=\"5\" fill=\"rgba(116,104,142,0.09)\"/><text x=\"582\" y=\"213\" text-anchor=\"middle\">仪式</text>\n<rect x=\"686\" y=\"184\" width=\"188\" height=\"48\" rx=\"5\" fill=\"rgba(116,104,142,0.09)\"/><text x=\"780\" y=\"213\" text-anchor=\"middle\">组织</text>\n<rect x=\"488\" y=\"244\" width=\"188\" height=\"48\" rx=\"5\" fill=\"rgba(116,104,142,0.09)\"/><text x=\"582\" y=\"273\" text-anchor=\"middle\">职分</text>\n<rect x=\"686\" y=\"244\" width=\"188\" height=\"48\" rx=\"5\" fill=\"rgba(116,104,142,0.09)\"/><text x=\"780\" y=\"273\" text-anchor=\"middle\">传承</text>\n<rect x=\"488\" y=\"304\" width=\"386\" height=\"48\" rx=\"5\" fill=\"rgba(116,104,142,0.09)\"/><text x=\"681\" y=\"333\" text-anchor=\"middle\">宗教认同</text>\n</g>\n</svg>\n</div>\n<figcaption style=\"font-size:12px;opacity:0.72;margin-top:8px\">图二：名相用法与宗教维度。左栏不是三个连续时代，右栏也不是一份同时齐备的制度清单；箭头省略，正是为了避免制造虚假的一一对应。依据：《史记》《汉书》《弘明集》《广弘明集》及现代研究 [S6—S7、S16—S17、S23—S26]。<br>EN: Usages of daojia and analytical dimensions of religious Daoism. The left column is not a sequence of replacing periods, and the right column is not a checklist completed at one moment; no arrows are drawn because no one-to-one relation is claimed.</figcaption>\n</figure>\n\n> **EN corresponding · I. Terms: Daojia, Daojiao, Daoxue, Huang–Lao, Fangshu, and Daoshu**\n>\n> *Daojia* has at least three uses: a modern umbrella for the thought of Laozi, Zhuangzi, and related traditions; a category in the *Shiji*'s six families and the *Hanshu* catalogue, with political and bibliographic functions; and, in later contexts, an expression that overlaps with particular religious communities. Projecting the third use back to the pre-Qin, or treating the first as an unchanged community, obscures the question.\n>\n> *Daojiao* also has broad and narrow senses. The narrow sense foregrounds institutional religion with canonical transmission, ritual, offices, and an organized laity; the broad sense may include the learning, cultivation, and sacred traditions connected with those institutions. “Confucius used the Five Classics as his teaching” in the *Mouzi* instead uses *jiao* in the sense of instruction or edification and cannot by itself be treated as the technical name of institutional religion. Usages may coexist without forming a straight semantic evolution from teaching to religion.\n>\n> *Daoxue* is especially ambiguous. The *Erya* glosses *dao* as “straight”; the *Guanghongmingji* preserves a later Buddhist retrospective account of “establishing daoxue” by turning the masters' writings into classics; Song–Ming *daoxue* belongs to yet another context. These cannot substitute for one another, and the term cannot automatically be read as Daoist doctrinal learning.\n>\n> *Huang–Lao* is often connected in Han texts with quietist government, punishments and names, and scholarly transmission; it is not identical with the Five Pecks of Rice or the Celestial Masters. *Fangshu* collects many methods and techniques, including governance, prognostication, medicine, and longevity practice, and belongs to no single school. *Daoshu* in the *Zhuangzi* names a comprehensive art before its fragmentation, not an abbreviation for religious Daoism. Each term must be read in its sentence, catalogue position, and speaker's context. 〔This essay's judgment〕\n\n## 二、“道”与“家”：字形、字义能推到哪一步\n\n“道”的字形和早期用法不等于“道家”或“道教”的成立。香港中文大学《汉语多功能字库》的“道”条列出金文、简帛字例，同时提供现代形义通解。前者是 A 层数字字例目录，后者是 D 层现代解释；两者都不能替代原器、原简和完整释本。尤其“本快照列图”只是页面展示数量，不是对全部出土材料的统计。\n\n| 登记号 | 字库页面观察，逐字照录 | 可支持的结论 | 不可支持的结论 |\n|---|---|---|---|\n| q035 | 金文：字例 4/18；本快照列圖 4 | 本页列有四件金文字例，库存标为十八 | 已穷尽金文，或四件均与学派有关 |\n| q041 | 甲骨：字例 未標示；本快照列圖 0 | 本页甲骨栏未列字例 | 甲骨文绝无“道”字 |\n| q042 | 簡帛文字：字例 20/20；本快照列圖 20 | 本页列出二十个简帛字例 | 二十例均可直接证明先秦学派 |\n| q036 | 甲骨：字例 1/3；本快照列圖 1 | “家”页列有一个甲骨字例，库存标为三 | 已核原器与全部字例 |\n| q043 | 金文：字例 9/71；本快照列圖 9 | “家”页列出九件金文字例，库存标为七十一 | “九件”等于现存金文总数 |\n| q044 | 簡帛文字：字例 26/26；本快照列圖 26 | “家”页列出二十六个简帛字例 | 字例数量可以换算为学派频率 |\n\n字库对“道”的形义解释作：“從「行」從「止」從「首」，「首」是聲符。”又解释金文用例：“金文表示道路，散盤：「封于原道，封于周道。」”这些说明“道”可以表示道路，并可进入正当秩序的语义场。它们是现代释读，不是出土铭文直录；即使原器字形与道路义能够确认，也不能由此推出“道家”或“道教”。\n\n“家”的字形同样不能直接推出学派。字库解释：“甲金文從「宀」從「豕」，或從「豭」，「豭」是聲符，象公豬之形，意會家居之中圈養牲畜。”又概括：“甲骨文表示宗廟，又表示家族。金文表示王家、朝廷”。从居所、家族到学派名称，需要文本与制度证据，不能由字形一跳完成。\n\n汉代字书提供另一层证据。《尔雅·释诂》说“梏、梗、較、頲、庭、道，直也”；《尔雅·释宫》说“路、旅，途也。路、塲、猷、行，道也”。《说文解字》释“道”为“所行道也”“一達謂之道”，释“家”为“家：居也。从宀，豭省聲”。这些训诂可以说明汉代人如何系联道路、居所与家族义，却是 C 层字书，不是商周现场记录，更不能证明“道家”一词已由这些字义生成。\n\n> **EN corresponding · II. The Graphs Dao and Jia: How Far the Evidence Reaches**\n>\n> The graph and early meanings of *dao* do not establish the existence of *daojia* or *daojiao*. The CUHK database lists bronze and manuscript examples and also supplies a modern graphic-semantic explanation. The former is an A-level digital catalogue of examples; the latter is D-level modern interpretation. Neither replaces the objects, manuscripts, and complete editions. “Examples shown in this snapshot” is a page-display count, not a statistic of all excavated material.\n>\n> The catalogue reports four displayed bronze examples of *dao* out of eighteen in its holdings, no displayed oracle-bone example, and twenty displayed bamboo-and-silk examples. For *jia* it reports one displayed oracle-bone example out of three, nine displayed bronze examples out of seventy-one, and twenty-six displayed bamboo-and-silk examples. These observations establish what the pages display; they do not establish exhaustiveness, school affiliation, or the frequency of philosophical terms.\n>\n> The database explains *dao* as formed from 行, 止, and 首, with 首 as phonetic, and cites the bronze inscription “sealed at the original road, sealed at the road of Zhou.” This supports the road sense and its extension into a semantic field of proper order. The explanation is a modern reading, not a direct transcription of the inscription; even if the object's graph and road sense are confirmed, neither *daojia* nor *daojiao* follows.\n>\n> The graph *jia* likewise does not lead in one step to a school name. The database describes early forms with 宀 and 豕 or 豭 and glosses them through households, ancestral temples, and royal families. Moving from dwelling and kinship to lineage-school requires textual and institutional evidence.\n>\n> Han dictionaries provide a later layer. The *Erya* glosses *dao* as straight and as road; the *Shuowen* defines it through the road travelled and the single thoroughfare, and *jia* through dwelling. These are C-level lexicographic accounts of how Han readers connected road, dwelling, and kinship. They are neither contemporary Shang–Zhou records nor proof that *daojia* arose automatically from these meanings.\n\n## 三、先秦文本：“道术”不是“道教”\n\n《庄子·天下》是讨论先秦诸家关系最重要的文本之一，但它使用的是“道术”与“方术”，不是“道家”作为固定自称。篇首先问：\n\n> 古之所謂道術者，果惡乎在？曰：无乎不在。（q001，《庄子·天下》；B）\n\n继而以“以天爲宗，以德爲本，以道爲門，兆於變化，謂之聖人”说明理想的整体秩序，又感叹“天下大亂，賢聖不明，道德不一，天下多得一察焉以自好”。这两句把诸家争鸣理解为统一道术分裂之后各得一偏，而不是若干教团同时存在。这样的追溯性叙事很有解释力，却不能当作战国制度档案。\n\n篇中两次用同一句式追溯人物：\n\n> 古之道術有在於是者，關尹、老耼聞其風而悅之。（q004，《庄子·天下》；B）  \n> 建之以常无有，主之以太一。（q005，《庄子·天下》；B）  \n> 古之道術有在於是者，莊周聞其風而悅之。（q006，《庄子·天下》；B）\n\n“闻其风而悦之”表达的是思想倾慕与谱系追溯，不等于组织上的入教。《天下》对关尹、老聃、庄周的安排，可以支持先秦文本已经用“道术”组织人物与问题，却不能证明当时存在统一的道家教团，也不能把《天下》的作者、篇次与成书层次一笔抹平。现存《天下》是传世文本，其具体编纂年代与作者仍应单独讨论。〔待核〕\n\n<figure style=\"margin:20px 0 24px\">\n<div class=\"scroll-x\" role=\"region\" aria-label=\"郭店马王堆张家山出土文献约束图，窄屏可横向滚动\">\n<svg viewBox=\"0 0 920 400\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;min-width:840px;max-width:980px;height:auto;display:block\" role=\"img\" aria-labelledby=\"dao-manuscripts-title dao-manuscripts-desc\">\n<title id=\"dao-manuscripts-title\">三组出土文献能约束什么</title>\n<desc id=\"dao-manuscripts-desc\">郭店楚简、马王堆帛书、张家山汉简三列并列。每列区分现有材料能支持的流传、抄本或篇目信息，以及不能直接证明的作者、学派、教团和全书作者问题。</desc>\n<text x=\"24\" y=\"32\" font-size=\"20\" font-weight=\"600\" fill=\"currentColor\">出土文献约束文本流传，不自动解决作者与教团</text>\n<text x=\"24\" y=\"54\" font-size=\"12\" opacity=\"0.65\" fill=\"currentColor\">本次多据整理机构说明（D），原简图版与权威释本尚未逐字直核</text>\n<g font-size=\"13\" fill=\"currentColor\">\n<rect x=\"24\" y=\"76\" width=\"280\" height=\"292\" rx=\"7\" fill=\"rgba(164,116,75,0.06)\" stroke=\"#a4744b\"/>\n<text x=\"164\" y=\"106\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"600\">郭店楚简</text>\n<text x=\"44\" y=\"138\">可约束</text><text x=\"112\" y=\"138\">《老子》节抄本的早期流传</text>\n<text x=\"44\" y=\"168\">可约束</text><text x=\"112\" y=\"168\">战国中期已有抄本的机构说明</text>\n<text x=\"44\" y=\"198\" opacity=\"0.7\">不能直推</text><text x=\"112\" y=\"198\" opacity=\"0.7\">完整《老子》原貌</text>\n<text x=\"44\" y=\"228\" opacity=\"0.7\">不能直推</text><text x=\"112\" y=\"228\" opacity=\"0.7\">作者、学派或教团</text>\n<text x=\"44\" y=\"270\">待核</text><text x=\"112\" y=\"270\">“慮／詐”“孝慈／季子”</text>\n<text x=\"44\" y=\"300\">待核</text><text x=\"112\" y=\"300\">原简与完整权威释本</text>\n<rect x=\"320\" y=\"76\" width=\"280\" height=\"292\" rx=\"7\" fill=\"rgba(72,122,132,0.06)\" stroke=\"#487a84\"/>\n<text x=\"460\" y=\"106\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"600\">马王堆帛书</text>\n<text x=\"340\" y=\"138\">可约束</text><text x=\"408\" y=\"138\">《老子》甲、乙两种写本并存</text>\n<text x=\"340\" y=\"168\">可约束</text><text x=\"408\" y=\"168\">异文与古佚书组合的出版信息</text>\n<text x=\"340\" y=\"198\" opacity=\"0.7\">不能直推</text><text x=\"408\" y=\"198\" opacity=\"0.7\">四篇即《黄帝四经》定论</text>\n<text x=\"340\" y=\"228\" opacity=\"0.7\">不能直推</text><text x=\"408\" y=\"228\" opacity=\"0.7\">作者、篇名与学派归属</text>\n<text x=\"340\" y=\"270\">待核</text><text x=\"408\" y=\"270\">精确下葬年</text>\n<text x=\"340\" y=\"300\">待核</text><text x=\"408\" y=\"300\">甲、乙本与2024修订本对校</text>\n<rect x=\"616\" y=\"76\" width=\"280\" height=\"292\" rx=\"7\" fill=\"rgba(116,104,142,0.06)\" stroke=\"#74688e\"/>\n<text x=\"756\" y=\"106\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"600\">张家山汉简</text>\n<text x=\"636\" y=\"138\">可约束</text><text x=\"704\" y=\"138\">三三六号墓《盗跖》早期抄本</text>\n<text x=\"636\" y=\"168\">可约束</text><text x=\"704\" y=\"168\">《彻谷食气》保存较完整的说明</text>\n<text x=\"636\" y=\"198\" opacity=\"0.7\">不能直推</text><text x=\"704\" y=\"198\" opacity=\"0.7\">《庄子》全书一体作者</text>\n<text x=\"636\" y=\"228\" opacity=\"0.7\">不能直推</text><text x=\"704\" y=\"228\" opacity=\"0.7\">养生技术即制度道教</text>\n<text x=\"636\" y=\"270\">待核</text><text x=\"704\" y=\"270\">原简图版与权威释文</text>\n<text x=\"636\" y=\"300\">待核</text><text x=\"704\" y=\"300\">与其他张家山批次区分</text>\n</g>\n</svg>\n</div>\n<figcaption style=\"font-size:12px;opacity:0.72;margin-top:8px\">图三：三组出土文献的证据约束。郭店、马王堆与张家山各自回答不同问题，不能合并为一条从简本到教团的直线。依据：整理机构说明及现代研究 [S13—S15、S20—S22]。<br>EN: Constraints supplied by three groups of excavated manuscripts. Guodian, Mawangdui, and Zhangjiashan answer different questions and cannot be merged into a straight line from manuscript to religious community.</figcaption>\n</figure>\n\n> **EN corresponding · III. Pre-Qin Texts: Daoshu Is Not Daojiao**\n>\n> The *Zhuangzi*'s “Under Heaven” is one of the most important pre-Qin texts for relations among the masters, but its terms are *daoshu* and *fangshu*, not *daojia* as a fixed self-designation. It asks, “What was called the art of the Way in antiquity? It is nowhere absent,” describes the sage through Heaven, virtue, and the Way, and laments that when the world is in disorder each person grasps only one aspect and prizes it alone. The chapter reads the fragmentation of learning as a division of a formerly comprehensive art, not as the simultaneous existence of several religious communities. The retrospective construction is interpretively powerful but is not an institutional archive of the Warring States.\n>\n> The same formula is applied to Guan Yin, Lao Dan, and Zhuang Zhou: they heard the influence of the ancient art and delighted in it. Such language establishes intellectual admiration and retrospective genealogy, not initiation into an organization. It supports the claim that the chapter organizes figures and problems through *daoshu*; it does not prove a unified Daoist community. The chapter's date, authorship, and compilation remain separate questions. 〔To be verified〕\n\n## 四、老子与《道德经》：文本、作者、经典化\n\n老子首先是先秦文本传统中的人物与思想资源，不是已经可以完整复原的教团创始人。《史记·老子韩非列传》提供汉代传记：\n\n> 老子者，楚苦縣厲鄉曲仁里人也，姓李氏，名耳，字耼，周守藏室之史也。（q010，《史记·老子韩非列传》；B）  \n> 老子修道德，其學以自隱無名為務。（q011，《史记·老子韩非列传》；B）\n\n同传又并列异说：“或曰：老萊子亦楚人也，著書十五篇，言道家之用，與孔子同時云。”“或曰”表明司马迁并没有把老子身份处理为毫无异议的单线。周守藏室之史、孔子问礼、隐逸西去等形象，因此应作为汉代传记所保存的传统来讨论，而不是同期实证。把《老子》全书断为老子一人亲笔，也需要单独的文献学论证，不能由《史记》传记直接完成。\n\n《道德经》第一章在王弼本数字代本中作：\n\n> 道可道，非常道，名可名，非常名；（q021，《道德经》王弼本；B）  \n> 無名，天地之始，有名，萬物之母。（q022，《道德经》王弼本；B）\n\n这两句把“道”从道路义推进到不可被通常命名和言说的层面，又以“无名／有名”安排天地与万物。它们可以支持《老子》的思想资源，却不能单独证明作者、成书年代或宗教组织。第十七章“悠兮其貴言，功成事遂，百姓皆謂：我自然”与第三十七章“道常無為而無不為”则把治道、少干预与百姓自化联系起来。这里的“无为”首先是政治与人生语言，不是后世戒律制度的同义词。\n\n《淮南子·原道训》把“道”推到更宏大的宇宙论：“夫道者，覆天載地，廓四方，柝八極，高不可際，深不可測，包裹天地，稟授無形。”同篇又解释：“所謂無為者，不先物為也；所謂無不為者，因物之所為。所謂無治者，不易自然也；所謂無不治者，因物之相然也。”这不是把“无为”等同于消极不为，而是强调不抢先、不强行，并因循事物自身的条件。此类解释会影响后世宗教伦理，但仍属于汉代思想文本的层次。\n\n> **EN corresponding · IV. Laozi and the Daodejing: Text, Author, Canonization**\n>\n> Laozi is first a figure and a body of intellectual resources in the pre-Qin textual tradition, not a community founder whose organization can be fully reconstructed. The *Shiji* biography calls him a native of Chu, surnamed Li, named Er, styled Dan, and keeper of the archival chamber of Zhou; it also says that he cultivated the Way and virtue and made self-concealment and namelessness his task. The same biography offers alternatives, including Lao Laizi, with the qualifier “some say.” The archivist, ritual teacher to Confucius, and retiring recluse therefore belong to a biographical tradition preserved in the Han, not to contemporary proof. Establishing that one person wrote the entire *Daodejing* requires separate philological argument and does not follow from the biography.\n>\n> The first chapter reads, “The Way that can be spoken of is not the constant Way; the name that can be named is not the constant name,” followed by “the nameless is the beginning of Heaven and Earth; the named is the mother of the myriad things.” These lines move *dao* beyond the road sense toward what cannot be ordinarily named or spoken, while arranging Heaven, Earth, and things through namelessness and naming. They establish intellectual resources, not authorship, date, or organization.\n>\n> Chapter 17 links restrained speech and completed work with the people's sense that things happen naturally; chapter 37 says that the Way constantly does nothing and yet there is nothing it does not do. “Non-action” is here political and existential language, not a synonym for later precept institutions.\n>\n> The *Huainanzi* expands *dao* into a cosmic principle that covers Heaven and Earth and is beyond measurement. It explains non-action as not acting before things and non-interference as not changing what is natural, while accomplishing through things as they are. This is not passive inactivity but a refusal to anticipate or coerce. Such interpretations could shape later religious ethics, yet they remain on the level of Han thought.\n\n## 五、庄子、杨朱与养生：人物形象不能替代制度证据\n\n《庄子·天下》说“古之道術有在於是者，莊周聞其風而悅之”，支持庄周作为先秦思想人物的形象。《史记》关于蒙地、漆园吏和拒仕的记载则属于汉代记传。今本《庄子》各篇是否同出一手、哪些篇章更早，不能由人物传记一笔解决。较为稳妥的读法是把内篇、外篇、杂篇视为需要分别讨论的文本层，而不是把所有句子都当成庄周自述。〔本文判断〕\n\n《齐物论》的“彼是莫得其偶，謂之道樞”与“天地與我並生，（而）萬物與我爲一”展示的是破除固定对立、重新安排人与万物关系的思想。括号中的“而”照数字代本保留。它既不是教团誓词，也不是修行制度，但其中的身体、齐物与境界语言可以成为后世宗教解释的资源。资源可以被继承，不等于继承时没有改写。\n\n杨朱的材料更少，而且主要来自论敌。《孟子·尽心上》说“孟子曰楊子取爲我拔一毛而利天下不爲也”，《滕文公下》又说“孟子曰逃墨必歸於楊逃楊必歸於儒歸斯受之而巳矣”。这些支持杨朱在先秦论争中的“为我”形象，却是孟子的道德与政治概括。现存材料没有杨朱自述或完整著作，不能从“一毛”推出完整哲学，更不能把后世目录归属当作他的自我认同。\n\n《庄子·刻意》同时列出避世与养生两类人物：\n\n> 此江海之士避世之人閒暇者之所好也（q055，《庄子·刻意》；B）  \n> 吹呴呼吸吐故納新熊經鳥申為夀而已矣此道引之士養形之人彭祖夀考者之所好也（q056，《庄子·刻意》；B）\n\n这两句说明，先秦文本已经把避世、呼吸、导引和养形作为可以辨认的生活方式。它们并不专属“道家”，更不能直接证明宗教隐修组织。《通典》卷八十六转引《礼记·曾子问》“昔者吾從老𥅆助葬於巷黨”，则支持礼书叙事中的助葬经验；但本次核到的是 C 层转引，独立《曾子问》版本尚待核对，不能把“助葬”径写成老子创教或某种教团职分。\n\n> **EN corresponding · V. Zhuangzi, Yang Zhu, and Longevity Practice: Images Are Not Institutional Evidence**\n>\n> “Under Heaven” establishes Zhuang Zhou as a pre-Qin thinker associated with the ancient art of the Way. The *Shiji* account of Meng, the lacquer garden office, and refusal to serve belongs to Han biography. Whether all chapters of the present *Zhuangzi* share one author or date cannot be settled from that biography. The safer approach treats the inner, outer, and miscellaneous chapters as textual layers requiring separate analysis rather than as Zhuangzi's direct autobiography. 〔This essay's judgment〕\n>\n> “Qiwulun” calls the pivot of the Way the point at which “this” and “that” have no counterpart, and states that Heaven and Earth arise with me and the myriad things are one with me. The parenthetical “and” is retained from the digital surrogate. These are strategies for dissolving fixed opposition and relocating the human among things, not a community oath or an institutional rule. Yet their bodily, cosmological, and attainmental language could become resources for later religious interpretation. Reception does not imply unchanged transmission.\n>\n> Yang Zhu's evidence is thinner and largely adversarial. Mencius attributes to Yang the refusal to pluck a single hair even to benefit the world, and places Yang between Mo and Ru in a polemical genealogy. These passages establish a pre-Qin image of “for oneself,” but they are Mencius's moral and political summaries. No self-statement or complete work by Yang survives in the materials used here; a whole philosophy cannot be reconstructed from one hair, and later catalogue placement cannot become Yang's self-identification.\n>\n> “Keqi” distinguishes recluses who withdraw to rivers and seas from practitioners who breathe, expel the old and take in the new, and imitate bears and cranes to seek longevity. These are recognizable ways of life, not practices exclusive to Daoism and still less proof of a religious retreat community. The *Tongdian*'s quotation of Lao Dan assisting at a funeral supports a ritual narrative, but the checked source is a later C-level transmission; the independent *Zengzi wen* remains to be collated. “Assisting at a funeral” must not immediately become Laozi's founding act or a religious office.\n\n## 六、黄老、稷下与五类角色：政治招募不是教团\n\n黄老是理解汉代道家的重要环节，但它不是五斗米道的别名。《史记·孟子荀卿列传》说：\n\n> 慎到，趙人。田駢、接子，齊人。環淵，楚人。皆學黃老道德之術，因發明序其指意。（q049，《史记·孟子荀卿列传》；B）\n\n这可以支持慎到、田骈、接子、环渊与黄老道德之术的关联，却不能证明他们组成一个自称“稷下黄老学派”的教团。同传记稷下学者：“於是齊王嘉之，自如淳于髡以下，皆命曰列大夫，為開第康莊之衢，高門大屋，尊寵之。”（q050）显示的是政治招募、待遇与学术活动。又记“齊尚修列大夫之缺，而荀卿三為祭酒焉”（q051），其中“祭酒”是齐国学术礼遇，不能直接等同于东汉教团的祭酒职名。\n\n《吕氏春秋·不二》把老子与诸家并列：\n\n> 老耽貴柔，孔子貴仁，墨翟貴廉，關尹貴清，子列子貴虛，陳駢貴齊，陽生貴己，孫臏貴勢，王廖貴先，兒良貴後。（q015，《吕氏春秋·不二》；B）\n\n这是一种比较各家侧重与人格方向的文本，不是组织谱系。《当染》又说“孔子學於老聃、孟蘇夔、靖叔”，可以提供师承叙事，但同样不能证明教团。对话、师承与政治顾问可以构成思想传播，却不会自动产生入教程序、信徒户籍和定期集会。\n\n汉初黄老治术的材料更具体。《史记·老子韩非列传》说“申子之學本於黃老而主刑名”（q014），表明黄老与刑名可以结合。《曹相国世家》记：“聞膠西有蓋公，善治黃老言，使人厚幣請之。既見蓋公，蓋公為言治道貴清靜而民自定，推此類具言之。”（q047）又称曹参“其治要用黃老術，故相齊九年，齊國安集，大稱賢相”（q048）。《礼书》又记“孝文好道家之學，以為繁禮飾貌，無益於治，躬化謂何耳，故罷去之”（q046）。这些材料显示道家／黄老语言进入汉代政治批评与治理，不是宗教组织形成的直接证据。\n\n<figure style=\"margin:20px 0 24px\">\n<div class=\"scroll-x\" role=\"region\" aria-label=\"汉代目录中道家与方技的分类图，窄屏可横向滚动\">\n<svg viewBox=\"0 0 900 350\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;min-width:820px;max-width:960px;height:auto;display:block\" role=\"img\" aria-labelledby=\"dao-catalogue-title dao-catalogue-desc\">\n<title id=\"dao-catalogue-title\">汉代目录把道家与方技分列</title>\n<desc id=\"dao-catalogue-desc\">《汉书·艺文志》诸子略列道家三十七家，方技略另列房中八家与神仙十家。图示说明目录分类不等于后世道教整体。</desc>\n<text x=\"24\" y=\"32\" font-size=\"20\" font-weight=\"600\" fill=\"currentColor\">目录分类：养生与神仙不自动属于“道家”</text>\n<text x=\"24\" y=\"54\" font-size=\"12\" opacity=\"0.65\" fill=\"currentColor\">据《汉书·艺文志》所见类目与总计，数字依所据数字代本</text>\n<rect x=\"24\" y=\"82\" width=\"548\" height=\"222\" rx=\"8\" fill=\"rgba(72,122,132,0.06)\" stroke=\"#487a84\"/>\n<text x=\"46\" y=\"113\" font-size=\"16\" font-weight=\"600\" fill=\"currentColor\">诸子略 · 道家</text>\n<text x=\"46\" y=\"149\" font-size=\"28\" font-weight=\"600\" fill=\"currentColor\">37 家</text>\n<text x=\"46\" y=\"178\" font-size=\"14\" opacity=\"0.75\" fill=\"currentColor\">993 篇</text>\n<text x=\"46\" y=\"216\" font-size=\"13\" fill=\"currentColor\">“蓋出於史官”是回溯性追溯</text>\n<text x=\"46\" y=\"244\" font-size=\"13\" opacity=\"0.75\" fill=\"currentColor\">目录与政治评价，不等于教团名录</text>\n<rect x=\"592\" y=\"82\" width=\"284\" height=\"102\" rx=\"8\" fill=\"rgba(164,116,75,0.06)\" stroke=\"#a4744b\"/>\n<text x=\"614\" y=\"112\" font-size=\"15\" font-weight=\"600\" fill=\"currentColor\">方技略 · 房中</text>\n<text x=\"614\" y=\"143\" font-size=\"24\" font-weight=\"600\" fill=\"currentColor\">8 家 · 186 卷</text>\n<rect x=\"592\" y=\"202\" width=\"284\" height=\"102\" rx=\"8\" fill=\"rgba(116,104,142,0.06)\" stroke=\"#74688e\"/>\n<text x=\"614\" y=\"232\" font-size=\"15\" font-weight=\"600\" fill=\"currentColor\">方技略 · 神僊</text>\n<text x=\"614\" y=\"263\" font-size=\"24\" font-weight=\"600\" fill=\"currentColor\">10 家 · 205 卷</text>\n</svg>\n</div>\n<figcaption style=\"font-size:12px;opacity:0.72;margin-top:8px\">图四：汉代目录的分类边界。“房中”与“神僊”另列方技略，不能整体打包为道家或后世道教。依据：《汉书·艺文志》[S6；q007—q009、q058—q060]。<br>EN: A boundary in Han cataloguing. “Chamber arts” and “immortals” appear under technical arts, not under the Daoist family; neither category can simply be packaged as the later religion.</figcaption>\n</figure>\n\n> **EN corresponding · VI. Huang–Lao, Jixia, and Five Roles: Political Patronage Is Not a Community**\n>\n> Huang–Lao is important for understanding Han Daoism, but it is not another name for the Five Pecks of Rice. The *Shiji* associates Shen Dao, Tian Pian, Jiezi, and Huan Yuan with the arts of Huang–Lao morality. This supports an intellectual connection, not a self-designated “Jixia Huang–Lao school.” The same biography describes scholars appointed as senior retainers and housed with high gates and broad avenues: political recruitment, patronage, and scholarly activity, not a religious community.\n>\n> Xunzi's three appointments as *jiu* in Qi concern academic distinction. The same word later used for a religious office cannot be projected backward without examining its function in each context.\n>\n> The *Lüshi chunqiu* compares the emphases of Lao Dan, Confucius, Mo Di, Guan Yin, Liezi, and others. This organizes intellectual orientations, not an organizational genealogy. Its account of Confucius learning from Lao Dan likewise supplies a transmission story, not proof of a community. Teaching, counsel, and political advice can spread thought without producing initiation, household registration, or regular assembly.\n>\n> Han materials make Huang–Lao government more concrete. The *Shiji* links Shenzi's learning to Huang–Lao and punishments and names; Cao Shen invited the aged Gai Gong, who urged quietist government in which the people settle themselves; and Cao's administration is described as using Huang–Lao methods. The “Book of Rites” chapter in the *Shiji* reports Emperor Wen's preference for Daoist learning and criticism of elaborate ritual. These show Daoist and Huang–Lao language entering Han political criticism and government, not direct evidence of religious organization.\n\n## 七、出土文献：流传证据、释读争议与未竟边界\n\n郭店楚简的意义在于约束《老子》文本的流传，而不是直接给出作者与教团。湖北省文旅厅与湖北省图书馆的说明指出，郭店有战国中期抄写的《老子》，且三种《老子》属于节抄本。本次核查的是机构网页（D），其中所述竹简材料属于 A；原简图版与完整权威释本尚未逐字直核，不能把网页介绍当作 A 层全文。\n\n同一简文的释读分歧必须保留。武汉大学简帛研究中心文章列出两种文字：\n\n| 材料与登记号 | 释读，逐字照录 | 证据层级与限制 |\n|---|---|---|\n| 武汉大学文章，q087 | 絕智棄辯，民利百倍；絕巧棄利，盜賊無有；絕偽棄慮，民復孝慈。 | D；整理者释读的现代转述 |\n| 武汉大学文章，q088 | 絕智棄辯，民利百倍；絕巧棄利，盜賊無有；絕偽棄慮，民復季子。 | D；裘锡圭审订释读的现代转述 |\n| 辛红娟讲稿，q089 | 绝智弃辩，民利百倍；绝巧弃利，盗贼亡有；绝伪弃诈，民复孝慈 | D；公开演讲文字，不能替代专门释读文章 |\n\n“慮／詐”与“孝慈／季子”不是可以凭语感任择其一的异体。它们涉及字形、语法与思想解释，必须回到原简和权威释本。本文两存而不裁断。郭店简的统计也有不同口径：730枚、804枚总简、730枚有字简等说法不能自行合并，须回原报告。〔待核〕\n\n马王堆三号汉墓帛书中的《老子》甲本、乙本及卷前卷后古佚书，据复旦大学出版说明与全国哲学社会科学工作办公室介绍，为异本与古佚书组合研究提供了新材料。乙本卷前四篇常被讨论为《黄帝四经》问题，但篇名、作者、学派归属与四篇对应关系尚不能由现代称号一次解决。2024 年修订本对《老子甲本》等篇目作了重大调整，旧第三方释文与初版不能与修订本混用；本次没有完成甲、乙本与修订本的逐字对校，相关旧释文已隔离，不作直引。\n\n张家山三三六号墓的材料同样需要分层。武汉大学整理说明称，所出《盗跖》是目前所见该文献最早抄本，《彻谷食气》较马王堆本保存更完整。这分别约束《盗跖》的早期流传和辟谷、食气知识；不能由《盗跖》异文证明《庄子》全书一体作者，也不能由养生技术推出制度道教。本次直接核查的是整理说明，尚未取得原简图版与权威释本的独立逐字快照。\n\n三组材料共同提醒：出土文献可以修正传世文本史，却不能自动填补社会制度史。简本中有“道”，不等于已有道家学派；有养生方法，不等于已有道教戒律；有《盗跖》，不等于《庄子》各篇的作者问题已经解决。〔本文判断〕\n\n> **EN corresponding · VII. Excavated Manuscripts: Circulation, Interpretive Conflict, and Open Limits**\n>\n> The Guodian manuscripts constrain the circulation of the *Laozi*; they do not directly supply its author or a community. Institutional accounts describe Warring States copies and three excerpts of the text. The checked webpages are D-level evidence about A-level manuscripts, and neither the images nor the complete authoritative transcription has been collated word for word here.\n>\n> The reading of one Guodian passage is disputed. The Wuhan University article records “cut off deceit … cut off falsehood and anxiety … restore filial piety and compassion” and another reading ending “restore the son.” A public lecture instead reads “cut off falsehood and deception … restore filial piety and compassion.” The alternatives involve “anxiety/deception” and “filial compassion/son,” not merely orthographic variants. They require the manuscript images and authoritative edition. The statistics of Guodian slips also use different counting units and must not be combined without the original report. 〔To be verified〕\n>\n> The Mawangdui A and B copies of the *Laozi*, together with the lost texts before and after them, provide new evidence for textual variation and manuscript combinations. The four texts before copy B are often discussed in relation to the “Four Classics of the Yellow Emperor,” but their titles, authorship, school affiliation, and exact correspondence cannot be settled by a modern label. A major 2024 revised edition changed the arrangement and readings of several texts, including *Laozi A*; old third-party transcriptions and the first edition cannot be treated as interchangeable with it. No word-for-word collation of A, B, and the revised edition has been completed here.\n>\n> For Zhangjiashan tomb no. 336, the Wuhan University account describes the *Daozhi* as the earliest surviving copy and the *Chegu shiqi* as more complete than the Mawangdui counterpart. These constrain the early circulation of one text and the history of fasting and breath practices. They do not prove single authorship of the *Zhuangzi* or the existence of institutional Daoism. The checked evidence is an editorial account, not an independent word-for-word snapshot of the slips and authoritative transcription.\n>\n> Together, the three groups can revise textual history, but they cannot automatically fill the history of institutions. Finding *dao* in a manuscript does not establish a school; finding longevity techniques does not establish precepts; finding *Daozhi* does not settle the authorship of every *Zhuangzi* chapter. 〔This essay's judgment〕\n\n## 八、汉代分类与政治：目录不是教团名录\n\n《史记·太史公自序》所存司马谈《论六家要旨》说：\n\n> 道家無為，又曰無不為，其實易行，其辭難知。其術以虛無為本，以因循為用。（q045，《史记·太史公自序》；B）\n\n这是汉代对六家之一的评价，重点在虚无、因循与治道，并不包含祭酒、鬼卒、米粮或经典启示。《汉书·艺文志》进一步给出书目分类：\n\n> 道家者流，蓋出於史官，歷記成敗存亡禍福古今之道，然後知秉要執本，清虛以自守，卑弱以自持，此君人南面之術也。（q007，《汉书·艺文志》；B）  \n> 右道三十七家，九百九十三篇。（q008，《汉书·艺文志》；B）  \n> 及放者為之，則欲絕去禮學，兼棄仁義，曰獨任清虛可以為治。（q009，《汉书·艺文志》；B）\n\n“道家者流”已经带有学派与书目类别意味，但“蓋出於史官”仍是回溯性推测。“蓋”字很重要：它提示分类者试图说明这一类书与史官传统的关系，而不是掌握了所有文本的共同作者。班固的批评“獨任清虛可以為治”也是目录与政治评价，不能当作老子原文。\n\n同书把房中与神仙另列方技略：\n\n| 登记号 | 《汉书·艺文志》原文 | 目录位置 | 推论限制 |\n|---|---|---|---|\n| q058 | 右房中八家，百八十六卷。 | 方技略 | 不列道家，不能整体打包为道教 |\n| q059 | 右神僊十家，二百五卷。 | 方技略 | 神仙类不自动等于道家或教团 |\n| q060 | 神僊者，所以保性命之真，而游求於其外者也。 | 方技略小序 | 说明汉代对神仙技术的理解，不证明宗教组织 |\n\n因此，“养生、房中、神仙都属于道家或道教”是一个过于宽泛的现代合并。汉代目录恰恰显示，这些知识可以在不同类目之间流动，却不能由一个类目全部吸收。目录分类也不是后世道教整体的缩略图。\n\n汉代文本还记录了儒道之间的相互批评。《史记·老子韩非列传》说：\n\n> 世之學老子者則絀儒學，儒學亦絀老子。「道不同不相為謀」，豈謂是邪？李耳無為自化，清靜自正。（q013，《史记·老子韩非列传》；B）\n\n这既可以支持儒道对立已经进入汉代论说，也应注意司马迁的结论不是简单的门户隔绝。他在同段仍以“无为自化，清静自正”评价老子。把“道家”理解为一个边界固定、内部一致的教团，会错过这种分类与评价之间的张力。\n\n> **EN corresponding · VIII. Han Classification and Politics: Catalogues Are Not Registers of Communities**\n>\n> Sima Tan's “Essentials of the Six Families” describes the Daoist family as valuing non-action and all-accomplishment, with emptiness as its basis and following things as its use. This is a Han evaluation of one of six intellectual families; it contains no reference to libationers, novices, rice levies, or canonical revelation.\n>\n> The *Hanshu* catalogue calls the Daoist family probably descended from officers who recorded history, praises its grasp of essentials and quiet self-preservation, and describes it as an art for ruling while facing south. The tentative “probably” marks retrospective speculation, not proof that every text shared an author. Its criticism of those who discard ritual and humaneness in favour of pure emptiness is bibliographical and political evaluation, not a quotation from Laozi.\n>\n> The same catalogue places chamber arts and immortality techniques under technical arts: eight families and 186 fascicles for the former, ten families and 205 fascicles for the latter. The statement that immortality techniques preserve the genuine life and seek beyond it explains a Han understanding of technical practice, not an organization. The modern claim that all longevity, sexual, and immortality knowledge belongs to Daoism or religious Daoism therefore erases a catalogue distinction. Han categories are not a miniature map of the later religion.\n>\n> The *Shiji* also records mutual disparagement between followers of Laozi and Ru. It ends not with simple sectarian isolation but with praise of Laozi's self-transforming non-action and quiet self-correction. The fixed, internally uniform community often imagined under the name “Daoism” does not fit this tension between classification and evaluation.\n\n## 九、“道教”的宽窄用法：教化、群体与制度传统\n\n“道教”二字并不能自动证明一个统一宗教实体。早期佛教论辩中的用法尤其复杂。《牟子理惑论》说：\n\n> 孔子以五經為道教。可拱而誦履而行。（q031，《弘明集·牟子理惑论》；C）\n\n这里“道教”是孔子以五经进行教化、教导，不是制度宗教的专名。同篇问答又说：\n\n> 問曰道家云。堯舜周孔七十二弟子。皆不死而仙。（q032，《弘明集·牟子理惑论》；C）\n\n这是佛教方面转述并反驳的“道家”与神仙联想，不能当作先秦道家自述，也不能证明所有弟子都有同一宗教身份。《广弘明集》所存“改子為經始立道學。勅令朝野悉諷誦之”同样属于后世佛教回溯叙述，只能支持外部话语如何理解经典与教化，不能独立证明汉代政令。\n\n《广弘明集》又有更明确的分类：\n\n> 問。敬尋道家。厥品有三。一者老子無為。二者神仙餌服。三者符錄禁厭。（q034，《广弘明集》；C）\n\n这条材料把无为思想、神仙服食和符箓禁厌并置，说明佛教论辩中的“道家”可以是一个很宽的集合。它既显示概念重叠，也提醒我们：外部论战者为了反驳方便而采用的分类，不一定是古代群体自己的分类。\n\n较晚的道藏文本则显示“道教”如何承载经典与宗教自我理解。正统道藏三家本《道德真经》保存“道可道非常道名可名非常名無名天地之始有名萬物之母”，《道教义枢序》则说：\n\n> 道可道非常道名可名非常名無名天地之始有名萬物之母（q029，《道德真经》卷上；C）  \n> 夫道者至虚至寂甚真甚妙而虚無不通寂無不應（q030，《道教义枢序》；C）\n\n前者是《老子》进入后世宗教经典的见证，后者显示“道”如何在宗教义学中被系统重述。这里发生的不是“思想突然变成宗教”，而是文本被置于新的神圣传承、注释体系和修行制度中。文本内容可以延续，经典地位与组织功能却已经改变。〔本文判断〕\n\n因此，本文采用宽狭两种用法：说“**道教传统**”时，可以包括与制度相连的义学、修炼和经典；说“**制度道教**”时，突出社区、职分、仪式、经济和传承。关键是每次说明所用定义，而不是把宽窄两义当成从先秦以来始终一致的两个实体。\n\n> **EN corresponding · IX. Broad and Narrow Uses of Daojiao: Teaching, Community, and Institutional Tradition**\n>\n> The term *daojiao* does not automatically prove a unified religious entity. In early Buddhist polemic its usage is especially variable. “Confucius used the Five Classics as his teaching” employs *jiao* as instruction, not as the technical name of an institutional religion. Another passage reports a “Daoist” claim that Yao, Shun, Zhou, Confucius, and seventy-two disciples became immortals. This is an external Buddhist report and rebuttal, not Daoist self-description or proof that all disciples shared one religious identity.\n>\n> The *Guanghongmingji* also preserves later Buddhist retrospective accounts of turning the masters' writings into classics and establishing *daoxue*. These show how outsiders understood classic transmission and teaching; they do not independently prove a Han edict. A further classification lists Laozi's non-action, immortality and elixir ingestion, and talismanic prohibitions as three grades of “Daoism.” The breadth is instructive, but polemical convenience does not guarantee the categories used by the groups themselves.\n>\n> Later Daoist canon texts show how *daojiao* carries scripture and religious self-understanding. The *Daode zhenjing* preserves the opening of the *Laozi* without punctuation, while the preface to the *Daoyi shu* describes the Way as ultimate void and stillness, truly and subtly inexhaustible. The former witnesses the text's place in a later sacred canon; the latter shows its systematic restatement in religious doctrine. What changes is not merely the words but their canonical status, exegesis, and institutional function. 〔This essay's judgment〕\n>\n> This essay therefore uses both a broad and a narrow sense. “Daoist tradition” may include learning, cultivation, and scripture connected with institutions; “institutional Daoism” foregrounds community, office, ritual, economy, and transmission. The important point is to declare the definition each time rather than treat broad and narrow usages as two unchanging entities extending back to the pre-Qin.\n\n## 十、东汉组织形成：米粮、职分、部众与首过\n\n讨论东汉组织形成，不能只靠“老子被神化”或“养生风气盛行”。更直接的指标是社区、经济义务、职分、信徒身份与纠错程序。现有材料主要来自后世外部转引，而非汉末现场档案，因此只能支持“后世保存了汉末教团组织记忆”，不能把所有细节都写成同期实录。\n\n《正一法文天师教戒科经》的数字代本列出一组职名：\n\n> 諸職自今以後，不得妄自署置為職也。（q061，《正一法文天师教戒科经》；C）  \n> 教謝二十四治、五氣中氣、領神四部行氣、左右監神、治頭祭酒、別治主者、男女老壯散治民：（q062，《正一法文天师教戒科经》；C）  \n> 道以無為上，人過積，但坐有為，貪利百端。（q063，《正一法文天师教戒科经》；C）\n\n这些句子显示“治”“祭酒”“監神”“民”等制度词汇，以及授职必须受约束的原则。它们不是张鲁同时期的现场档案；题名在所见材料中还有“法文／法服”“科／矜”等异写，作者、写作年代与结集层次仍待校勘。它们作为 C 层后世宗教文本，价值在于保存制度语言与规范，而不在于自动证明这些规范在汉末已经全部通行。\n\n唐代法琳《广弘明集·破邪论》在论辩中转引“魏志”，提供更接近汉末组织记忆的片段：\n\n| 登记号 | 外部转引，逐字照录 | 可观察的制度指标 | 限制 |\n|---|---|---|---|\n| q080 | 從受道者出米五斗。 | 入道与米粮义务 | 后世佛教论辩转引，非道教自述 |\n| q081 | 來學者初名鬼卒。受道者用金帛之物。號為祭酒。各領部眾。眾多者名治頭。有病者令首過。 | 入门身份、祭酒、部众、治头、首过 | 原书归属、裴注层次与制度细节待核 |\n| q082 | 夫五㪷米教出自天師。 | 南北朝外部论辩已有特定教团称谓 | “五㪷米教”不是汉末信众统一自名的证明 |\n| q083 | 又塗炭齋者。事起張魯。 | 外部文本把某种斋法与张鲁相连 | 不等于同期仪式档案 |\n| q084 | 此是張魯自稱美也。 | 注文解释“天师／系师／嗣师”等名号来源 | inline note，不是正文，更不是群体自述 |\n| q085 | 又法師都講侍經者是陸修靜傍佛依世制此名也。 | 论战者对刘宋职名来源的归论 | 注者解释，不是陆修静同期自述 |\n| q086 | 又道士蟻賊制酒米賊此是世人之所目也。 | 外部贬称与制度联想 | 贬斥语，不能当中性名称或事实清单 |\n\n尤其需要区分正文与注文。q082—q083 是《弘明集·灭惑论》正文，q084—q086 是同段 inline note。把注文混入正文，会制造不存在的“当事人自述”；把“蟻賊”“米賊”等敌意外部称谓当作教团名称，也会失真。CBETA XML 此处作“㪷”，本地 clean 文本作“㪵”，各依底本，不静默统一。\n\n这些材料共同支持一个有限结论：在汉代末期至其后不久的宗教记忆中，已经出现以米粮、身份、职分、部众、疾病与首过组织的社区。至于各职位的实际权限、入教程序的地区差异、五斗米的具体征收方式，仍需同期或更接近现场的材料。〔待核〕\n\n> **EN corresponding · X. Eastern Han Organization: Rice, Offices, Congregations, and Confession of Faults**\n>\n> The formation of an Eastern Han community cannot be demonstrated merely by the deification of Laozi or the popularity of longevity practices. More direct indicators are community, economic obligation, office, adherent identity, and procedures for correcting faults. The available evidence comes mainly from later external transmission, not field archives from the late Han. It can show that later sources preserved a memory of late-Han organization, but it cannot make every detail a contemporary record.\n>\n> The *Zhengyi fa tianshi jiaojie kejing* lists offices such as the twenty-four jurisdictions, inspectors of spirits, head libationers, and local masters, and forbids unauthorized self-appointment. Its language places non-action within an ethics of moral fault and selfish gain. This is a C-level later religious text, useful for institutional vocabulary and norms, not proof that every office and rule was already operative under Zhang Lu. Title variants and the work's date and layers remain to be collated.\n>\n> Faxian's *Poxie lun*, preserved in the *Guanghongmingji*, quotes a “Wei record” on five pecks of rice from those receiving the Way, novices, libationers, congregations, heads of jurisdictions, and confession of faults. The *Miehuo lun* calls the Five Pecks of Rice a teaching from the Celestial Master and connects a penitential fast with Zhang Lu. These are C-level external reports, not Daoist self-description.\n>\n> Main text and inline note must be separated. The last three quotations belong to a note explaining honorific and office names, including hostile outsiders' labels such as “ant bandits” and “rice bandits.” Treating the note as main text would manufacture a self-description that does not exist, and treating hostile labels as neutral names would distort the evidence.\n>\n> The limited conclusion is that religious memory from the late Han and shortly afterward contains communities organized through rice, status, offices, congregations, illness, and confession of faults. The actual powers of each office, regional differences in initiation, and the precise levy system still require evidence closer to the events. 〔To be verified〕\n\n## 十一、戒律、职分与三会：制度如何把信仰变成日常关系\n\n《老君音诵戒经》提供了一个更晚、但制度语言更密集的样本。它自述北魏神端二年（415）寇谦之托老君降授，批评职位世袭，主张以贤授职：\n\n> 道尊德貴，惟賢是授，若子胤不肖，豈有繼承先業？（q064，《老君音诵戒经》；C）  \n> 鐵券首云父死子係何？是近世生官王者之法制耳。（q065，《老君音诵戒经》；C）\n\n这不是单纯的血缘继承，也不是抽象的“禅让”口号，而是把师承资格、道德能力与职分正当性绑在一起。神灵降授是宗教传统的自我叙述，不是神灵存在或全部戒律在 415 年已经通行的同期实证。它说明宗教改革如何诉诸经典权威来重塑制度。\n\n斋戒与饮食规范同样具体：\n\n> 齋法：素飯菜一日，食米三升，斷房室、五辛、生菜，諸肉盡斷。（q066，《老君音诵戒经》；C）\n\n这句话把洁净、饮食、欲望与斋期结合起来。身体不是教团之外的私人事务，而是宗教纪律的一部分。它也不意味着所有后世道教都采用同一规范；它只是这一宗教文本所呈现的制度样本。\n\n定期集会与户籍关系进一步显示组织的日常性：\n\n> 老君曰：三會日，道民就師治。（q067，《老君音诵戒经》；C）  \n> 吾本授二十四治，上應二十八宿，下應陰陽二十四氣，授精進祭酒，化領民戶。（q068，《老君音诵戒经》；C）  \n> 道民奉戶師，如生民事官等，言則稱道民。（q069，《老君音诵戒经》；C）  \n> 其投道門之民，欲為弟子者，當觀望情性，與約誠相應者三年（q070，《老君音诵戒经》；C）\n\n三会日、师治、二十四治、祭酒与民户，把宇宙论、地方组织、职分和信徒身份连在一起。“道民”与“户师”被比作百姓与官吏，说明宗教关系借用了可组织的社会形式。投道后三年观察，则把入门变成有期限、有资格审查的过程。这些都不是“讲无为”本身能够生成的，必须依赖经典权威、职分体系与社群制度。\n\n> **EN corresponding · XI. Precepts, Offices, and Assemblies: Turning Belief into Everyday Relations**\n>\n> The *Laojun yinsong jiejing* offers a later but institutionally dense sample. Its self-narrative places a revelation through Kou Qianzhi in 415. It criticizes hereditary office and declares that the Way is honoured, virtue valued, and office conferred only on the worthy, since an unfit heir cannot inherit the work. The text contrasts this with the legal institutions of worldly officials. It binds transmission, moral qualification, and legitimate office to one another. The revelation is the tradition's self-account, not independent proof that a deity appeared or that every precept was universally observed in 415.\n>\n> Its fasting rules prescribe vegetarian food, three pecks of rice, abstention from sex, pungent vegetables, raw greens, and meat. The body becomes part of religious discipline rather than a merely private matter. This is a sample of one text's institutional ethic, not a universal rule for all later Daoism.\n>\n> The same text requires adherents to attend their teacher's jurisdiction on assembly days, links twenty-four jurisdictions with constellations and seasonal energies, appoints advanced libationers to transform households, and compares the relation between adherent and household teacher to that between people and officials. A three-year period of observation precedes discipleship. Assembly, territory, office, household, and identity turn religious affiliation into reproducible social relations. None of this follows from “non-action” alone; it requires canonical authority, offices, and community.\n\n## 十二、形成指标：142 年、东汉组织、415 年与刘宋经教\n\n若把道教的形成压成一个“诞生年”，就会把不同问题混在一起。现有材料至少提供四个互不等同的节点。\n\n| 节点 | 材料性质 | 它回答的问题 | 不能直接证明 |\n|---|---|---|---|\n| 142 年 | SEP 所述天师道传统纪年（D） | 宗教传统如何以启示时刻自我定位 | 同期文献已逐字证实张道陵于该年受命 |\n| 东汉组织记忆 | 《广弘明集》《弘明集》外部转引（C） | 米粮、职分、部众、首过等社区制度何时可辨 | 所有细节均为汉末实录，或信众统一自称“道教” |\n| 415 年 | 《老君音诵戒经》宗教自述（C） | 戒律、职分改革与经典权威如何结合 | 神灵降授的历史实证，或全部戒律当年通行 |\n| 刘宋“经教道教” | 北京大学工作坊报道的学术观点（D） | 经典结构、师承与三教身份如何被研究 | 所有学者公认的唯一诞生年，或古人已有同一实体概念 |\n\nSEP 的相关表述特意保留限定：“in 142 CE, according to the traditional date”。这正说明传统纪年与历史实证不是一回事。142 年可以作为天师道自我纪年的重要节点，却不能替代对社区、职分和经济义务的考察。\n\n北京大学工作坊报道则转述了另一种研究路径：\n\n| 登记号 | 现代观点，逐字照录 | 使用方式与限制 |\n|---|---|---|\n| q075 | in 142 CE, according to the traditional date | D；SEP 对传统纪年的限定，不作无条件史实 |\n| q076 | 以“三洞”结构为代表的“经教道教”诞生于刘宋时期，是一些日本学者，以及部分中国道教研究者的看法。 | D；会议报道转述，须回学者原论文与专著 |\n| q077 | 王皓月副研究员强调在我们的研究中不应该把今人一个实体化的“道教”理解强加到古代。 | D；讨论意见，用于提醒概念投射 |\n| q078 | 因为道家黄老学是老庄哲学与道教教义学之间的过渡与桥梁，而黄老学进一步发展的实践智慧和生命—精神哲学又是道教信仰与思想的较为直接的渊源。 | D；国家社科成果摘要中的解释模型，不证明连续组织谱系 |\n| q079 | 三是制度道教。这是在古典道教基础上形成的具有宗教礼仪和组织系统的道教。 | D；詹石窗受访时的宽口径三分，作为一家之说 |\n\n“东汉宗教组织形成”问的是社区、职分与经济／宗教义务何时可辨；“刘宋经教道教成立”问的是经典分类、师承资格与“三教”关系中的宗教身份如何形成。前者不能替代后者，后者也不取消前者的组织史意义。415 年的戒律改革又处于两者之间，却不能被硬塞成一条无争议的直线。SEP 所述天师道共同体在汉末以后流散并向外传播，也说明组织形成之后仍有迁徙、重组与地方化，不是一次性完成。\n\n<figure style=\"margin:20px 0 24px\">\n<div class=\"scroll-x\" role=\"region\" aria-label=\"道教形成的多指标时间图，窄屏可横向滚动\">\n<svg viewBox=\"0 0 920 400\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;min-width:840px;max-width:980px;height:auto;display:block\" role=\"img\" aria-labelledby=\"dao-formation-title dao-formation-desc\">\n<title id=\"dao-formation-title\">道教形成的四个不同指标</title>\n<desc id=\"dao-formation-desc\">142 年传统启示纪年、东汉组织记忆、415 年戒律改革自述、刘宋经教道教研究四个节点并列。没有箭头，表示它们不是单一诞生线上的连续阶段。</desc>\n<text x=\"24\" y=\"32\" font-size=\"20\" font-weight=\"600\" fill=\"currentColor\">四个节点，四种问题：不压成一个“诞生年”</text>\n<text x=\"24\" y=\"54\" font-size=\"12\" opacity=\"0.65\" fill=\"currentColor\">节点只表示现有材料可定位的讨论位置，材料性质与可信度各不相同</text>\n<g font-size=\"13\" fill=\"currentColor\">\n<rect x=\"24\" y=\"82\" width=\"202\" height=\"264\" rx=\"8\" fill=\"rgba(164,116,75,0.06)\" stroke=\"#a4744b\"/>\n<text x=\"125\" y=\"116\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"600\">142</text>\n<text x=\"125\" y=\"141\" text-anchor=\"middle\" font-size=\"13\" opacity=\"0.75\">传统启示纪年 · D</text>\n<text x=\"44\" y=\"180\">回答</text><text x=\"44\" y=\"204\">传统如何自我定位？</text>\n<text x=\"44\" y=\"240\">不证明</text><text x=\"44\" y=\"264\" opacity=\"0.75\">同年组织已完整形成</text>\n<text x=\"44\" y=\"300\">关键词</text><text x=\"44\" y=\"324\">天师道 · 启示</text>\n<rect x=\"246\" y=\"82\" width=\"202\" height=\"264\" rx=\"8\" fill=\"rgba(72,122,132,0.06)\" stroke=\"#487a84\"/>\n<text x=\"347\" y=\"116\" text-anchor=\"middle\" font-size=\"23\" font-weight=\"600\">东汉晚期</text>\n<text x=\"347\" y=\"141\" text-anchor=\"middle\" font-size=\"13\" opacity=\"0.75\">组织记忆 · C</text>\n<text x=\"266\" y=\"180\">回答</text><text x=\"266\" y=\"204\">社区与职分何时可辨？</text>\n<text x=\"266\" y=\"240\">不证明</text><text x=\"266\" y=\"264\" opacity=\"0.75\">所有细节均为同期实录</text>\n<text x=\"266\" y=\"300\">关键词</text><text x=\"266\" y=\"324\">米粮 · 祭酒 · 首过</text>\n<rect x=\"468\" y=\"82\" width=\"202\" height=\"264\" rx=\"8\" fill=\"rgba(116,104,142,0.06)\" stroke=\"#74688e\"/>\n<text x=\"569\" y=\"116\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"600\">415</text>\n<text x=\"569\" y=\"141\" text-anchor=\"middle\" font-size=\"13\" opacity=\"0.75\">戒律改革自述 · C</text>\n<text x=\"488\" y=\"180\">回答</text><text x=\"488\" y=\"204\">权威与制度如何结合？</text>\n<text x=\"488\" y=\"240\">不证明</text><text x=\"488\" y=\"264\" opacity=\"0.75\">神灵降授或戒律普行</text>\n<text x=\"488\" y=\"300\">关键词</text><text x=\"488\" y=\"324\">惟贤 · 斋戒 · 三会</text>\n<rect x=\"690\" y=\"82\" width=\"206\" height=\"264\" rx=\"8\" fill=\"rgba(100,130,93,0.06)\" stroke=\"#64825d\"/>\n<text x=\"793\" y=\"116\" text-anchor=\"middle\" font-size=\"23\" font-weight=\"600\">刘宋</text>\n<text x=\"793\" y=\"141\" text-anchor=\"middle\" font-size=\"13\" opacity=\"0.75\">经教道教研究 · D</text>\n<text x=\"710\" y=\"180\">回答</text><text x=\"710\" y=\"204\">经典与身份如何形成？</text>\n<text x=\"710\" y=\"240\">不证明</text><text x=\"710\" y=\"264\" opacity=\"0.75\">唯一诞生年已成定论</text>\n<text x=\"710\" y=\"300\">关键词</text><text x=\"710\" y=\"324\">三洞 · 师承 · 三教</text>\n</g>\n</svg>\n</div>\n<figcaption style=\"font-size:12px;opacity:0.72;margin-top:8px\">图五：道教形成的多指标时间图。四格之间不画箭头，因为 142 年的传统纪年、东汉组织记忆、415 年的戒律改革与刘宋经典身份不是同一种形成标准。依据：SEP、佛教论辩、宗教文本与北大工作坊报道 [S23—S24、S27—S31]。<br>EN: Four indicators of formation. No arrows connect the cells because a traditional revelation date, a memory of late-Han organization, a precept-reform narrative, and a modern thesis about canonical identity are not the same criterion.</figcaption>\n</figure>\n\n> **EN corresponding · XII. Indicators of Formation: 142, the Eastern Han, 415, and Liu Song**\n>\n> Reducing the formation of religious Daoism to one birthday conflates different questions. Four nodes must remain distinct. The date 142 is the traditional self-dating of the Celestial Masters in a modern scholarly account; the late-Han materials preserve an external memory of organized communities; 415 is the date claimed in a precept-reform revelation narrative; and Liu-Song “scriptural-teaching Daoism” is a modern scholarly interpretation associated in the present corpus with a workshop report.\n>\n> SEP explicitly says “in 142 CE, according to the traditional date.” Traditional self-dating is not the same as contemporary verification. The date is important for understanding how the tradition locates itself, but it cannot replace the study of community, office, and obligation.\n>\n> The Peking University report attributes the Liu-Song thesis to some Japanese and Chinese scholars and records Wang Haoyue's warning against imposing a modern, reified concept of Daoism on the ancients. The national social-science abstract describes Huang–Lao learning as a bridge between Lao–Zhuang thought and Daoist doctrine, while Zhan Shichuang's interview distinguishes original, classical, and institutional Daoism. These are D-level interpretations: useful for mapping positions, not substitutes for the scholars' original books and articles.\n>\n> Eastern Han organization asks when communities, offices, and economic or religious obligations become visible. Liu-Song scriptural-teaching Daoism asks how canonical classification, transmission qualifications, and religious identity within the “three teachings” took shape. The latter does not erase the former, and 415's precept reform cannot be forced into an uncontested straight line between them. Later dispersal and localization also show that formation was not completed in a single act.\n\n## 十三、思想资源如何被继承、选择与制度化\n\n道家与道教的关系，不能只用“影响”二字概括。更具体的问题是：哪些资源被经典化，哪些被伦理化，哪些被身体化，哪些被组织化，哪些又被重新解释或排除。下面七组对应均以现有文本为限，箭头表示分析上的转化机制，不表示已经证成的连续组织谱系。\n\n| 思想资源 | 先秦两汉用法 | 宗教制度化样本 | 转化机制与限制 |\n|---|---|---|---|\n| 《老子》与“道” | 不可常道、无名／有名、无为 | 道藏《道德真经》保存首章无标点经句（q029，C） | **经典化**：同一文本进入神圣传承，不等于原书已有教团 |\n| “无为” | 不先物为、因物自然（q027，B）；清静自正 | “道以無為上，人過積，但坐有為，貪利百端”（q063，C） | **伦理化**：治身与戒律把无为转化为道德判断 |\n| 养生与身体 | 呼吸、吐故纳新、熊经鸟申（q056，B） | 斋食、断房室、五辛与肉类禁断（q066，C） | **纪律化**：跨多家的身体技术被选择、禁限与仪式化 |\n| 师承与职分 | 稷下列大夫、荀卿三为祭酒（q050—q051，B） | 禁止妄署职名，列二十四治与祭酒（q061—q062，C） | **职分化**：同名“祭酒”职能不同，不能直接画等号 |\n| 传承原则 | 诸子归属与目录分类 | 惟贤是授，批评父死子系（q064—q065，C） | **资格化**：师承与道德能力绑定，重塑权威正当性 |\n| 信众组织 | 汉初黄老治术与学者招募 | 三会日、道民就师治、化领民户（q067—q068，C） | **组织化**：定期集会、地域与户籍把认同转为实践 |\n| 义学与宇宙论 | “道”的道路、秩序与万物生成义 | 至虚至寂、虚无不通（q030，C） | **系统化**：宗教义学并非外加物，而是对资源的重新组织 |\n\n<figure style=\"margin:20px 0 24px\">\n<div class=\"scroll-x\" role=\"region\" aria-label=\"思想资源制度化机制图，窄屏可横向滚动\">\n<svg viewBox=\"0 0 920 520\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;min-width:840px;max-width:980px;height:auto;display:block\" role=\"img\" aria-labelledby=\"dao-mechanisms-title dao-mechanisms-desc\">\n<title id=\"dao-mechanisms-title\">思想资源转化为制度实践的七种机制</title>\n<desc id=\"dao-mechanisms-desc\">七行矩阵，左列是老子、无为、身体、师承、传承、信众和宇宙论资源，中列是经典化、伦理化、纪律化、职分化、资格化、组织化、系统化，右列是相应宗教文本。虚线箭头只表示分析机制，不表示历史组织谱系。</desc>\n<defs><marker id=\"dao-mech-arrow\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"currentColor\" opacity=\"0.5\"/></marker></defs>\n<text x=\"24\" y=\"32\" font-size=\"20\" font-weight=\"600\" fill=\"currentColor\">资源 → 机制 → 制度见证</text>\n<text x=\"24\" y=\"54\" font-size=\"12\" opacity=\"0.65\" fill=\"currentColor\">虚线只表示本文的分析转化，不表示未经证明的连续组织谱系</text>\n<g font-size=\"13\" fill=\"currentColor\">\n<text x=\"24\" y=\"86\" font-weight=\"600\">思想资源</text><text x=\"330\" y=\"86\" font-weight=\"600\">转化机制</text><text x=\"548\" y=\"86\" font-weight=\"600\">制度见证</text>\n<rect x=\"24\" y=\"100\" width=\"872\" height=\"50\" rx=\"5\" fill=\"rgba(72,122,132,0.05)\"/><text x=\"42\" y=\"131\">《老子》与“道”</text><text x=\"330\" y=\"131\">经典化</text><path d=\"M440 125 H530\" stroke=\"currentColor\" stroke-dasharray=\"4 4\" marker-end=\"url(#dao-mech-arrow)\"/><text x=\"548\" y=\"131\">道藏《道德真经》</text>\n<rect x=\"24\" y=\"158\" width=\"872\" height=\"50\" rx=\"5\" fill=\"rgba(116,104,142,0.05)\"/><text x=\"42\" y=\"189\">“无为”</text><text x=\"330\" y=\"189\">伦理化</text><path d=\"M440 183 H530\" stroke=\"currentColor\" stroke-dasharray=\"4 4\" marker-end=\"url(#dao-mech-arrow)\"/><text x=\"548\" y=\"189\">戒律与功德论</text>\n<rect x=\"24\" y=\"216\" width=\"872\" height=\"50\" rx=\"5\" fill=\"rgba(164,116,75,0.05)\"/><text x=\"42\" y=\"247\">养生与身体</text><text x=\"330\" y=\"247\">纪律化</text><path d=\"M440 241 H530\" stroke=\"currentColor\" stroke-dasharray=\"4 4\" marker-end=\"url(#dao-mech-arrow)\"/><text x=\"548\" y=\"247\">斋食与禁断</text>\n<rect x=\"24\" y=\"274\" width=\"872\" height=\"50\" rx=\"5\" fill=\"rgba(100,130,93,0.05)\"/><text x=\"42\" y=\"305\">师承与职分</text><text x=\"330\" y=\"305\">职分化</text><path d=\"M440 299 H530\" stroke=\"currentColor\" stroke-dasharray=\"4 4\" marker-end=\"url(#dao-mech-arrow)\"/><text x=\"548\" y=\"305\">二十四治与祭酒</text>\n<rect x=\"24\" y=\"332\" width=\"872\" height=\"50\" rx=\"5\" fill=\"rgba(72,122,132,0.05)\"/><text x=\"42\" y=\"363\">传承原则</text><text x=\"330\" y=\"363\">资格化</text><path d=\"M440 357 H530\" stroke=\"currentColor\" stroke-dasharray=\"4 4\" marker-end=\"url(#dao-mech-arrow)\"/><text x=\"548\" y=\"363\">惟贤是授</text>\n<rect x=\"24\" y=\"390\" width=\"872\" height=\"50\" rx=\"5\" fill=\"rgba(116,104,142,0.05)\"/><text x=\"42\" y=\"421\">信众组织</text><text x=\"330\" y=\"421\">组织化</text><path d=\"M440 415 H530\" stroke=\"currentColor\" stroke-dasharray=\"4 4\" marker-end=\"url(#dao-mech-arrow)\"/><text x=\"548\" y=\"421\">三会、师治与民户</text>\n<rect x=\"24\" y=\"448\" width=\"872\" height=\"50\" rx=\"5\" fill=\"rgba(164,116,75,0.05)\"/><text x=\"42\" y=\"479\">义学与宇宙论</text><text x=\"330\" y=\"479\">系统化</text><path d=\"M440 473 H530\" stroke=\"currentColor\" stroke-dasharray=\"4 4\" marker-end=\"url(#dao-mech-arrow)\"/><text x=\"548\" y=\"479\">《道教义枢序》</text>\n</g>\n</svg>\n</div>\n<figcaption style=\"font-size:12px;opacity:0.72;margin-top:8px\">图六：思想资源的七种制度化机制。每一行只概括正文已经讨论的一组材料；“祭酒”等词的历史延用不等于职能连续。依据：《老子》《庄子》、汉代史书、戒律与道藏 [S2—S3、S6—S7、S27—S28]。<br>EN: Seven mechanisms by which intellectual resources acquired institutional form. Each row summarizes materials discussed above; the historical persistence of a term such as “libationer” does not imply continuity of function.</figcaption>\n</figure>\n\n> **EN corresponding · XIII. How Intellectual Resources Were Inherited, Selected, and Institutionalized**\n>\n> The relation between Daoist thought and religious Daoism cannot be reduced to “influence.” The concrete questions are which resources were canonized, ethicized, embodied, organized, or reinterpreted, and which were excluded. The seven correspondences are limited to the present texts. Their arrows indicate analytical mechanisms, not a proven continuous organizational genealogy.\n>\n> The *Laozi* was canonized in the Daoist canon; non-action was ethicized in precept and moral-fault language; longevity practices were disciplined through fasting and prohibitions; scholarly patronage and offices were transformed into differentiated religious functions; transmission was tied to moral qualification; communities were organized through assemblies, territories, and households; and cosmological language was systematized in religious doctrine.\n>\n> Each transformation changes function without erasing the earlier resource. Yet resemblance is not proof of institutional continuity. The *jiu* of Jixia and the religious libationer share a title, not automatically a job. A body practice in the *Zhuangzi* and a precept code may address similar materials without belonging to one organization. “Huang–Lao as bridge” is therefore a useful modern model, but the word “bridge” must not smuggle in an already proven chain of communities.\n\n## 十四、“哲学／宗教”二分：有效工具与制造边界\n\n现代学术常把老子、庄子归入哲学，把戒律、仪式、组织归入宗教。这一划分便于研究，却不能当成古代传统自带的边界。SEP 引 Kristofer Schipper 指出：\n\n> The successive Daozang [Daoist Canons] never made this distinction.（q071，SEP；D）\n\n这句话不是说历代道藏完全不做任何区分，而是说它们没有按现代“哲学／宗教”二分来编排。把《道德经》的思想排除在宗教史之外，或把道教缩成纯仪式，都会遗漏传统内部被视为根本的冥想、炼丹、义学与经解。\n\nSEP 又强调“教”与“家／家族／传承”的相互依存：\n\n> there cannot be “teaching” without “lineage”, and vice versa.（q072，SEP；D）\n\n这里的关键不是把 *daojiao* 与 *daojia* 简单合并，而是指出教学、传承和身份在宗教传统中彼此构成。若只用“是否相信神灵”或“是否有仪式”来划线，就会漏掉经典解释与师承制度。\n\n该文还提出两个警告：\n\n> Omitting these views would be something like writing a survey of Christianity that intentionally neglects to consider the thought and works of the theologians.（q073，SEP；D）  \n> This may result in creating distinctions and boundaries that do not exist within the tradition itself.（q074，SEP；D）\n\n这两句共同指向一个方法论问题：现代范畴可以帮助提问，也可能把研究对象重新塑造成它本来不是的样子。较稳妥的做法是双管齐下。用“思想资源—目录分类—制度宗教”说明历史层次，用“经典—修行—仪式—组织—职分—传承—认同”说明宗教维度。宽义的“道教传统”可以包含义学与修炼，窄义的“制度道教”突出组织和职分；错误在于把它们当成先秦以来始终一致、彼此排斥的两个实体。\n\n由此可以得出五点结论。第一，“道”的道路、导引与秩序义早于“道家／道教”的连用；“家”的居所、家族义也不能直接推出学派。第二，先秦提供思想资源，汉代史书与目录提供可定位的分类语境。第三，东汉晚期的组织记忆与刘宋的经典体系是不同指标，不能压成一个诞生年份。第四，道教继承老子、庄子与黄老资源，同时通过经典化、戒律、职分、仪式和传承加以选择与重组；继承不等于同一。第五，哲学／宗教二分是现代分析工具，不是古代自带、边界整齐的实体划分。〔本文判断〕\n\n> **EN corresponding · XIV. The Philosophy–Religion Distinction: Useful Tool and Manufactured Boundary**\n>\n> Modern scholarship often assigns Laozi and Zhuangzi to philosophy and precepts, ritual, and organization to religion. This is convenient but cannot be treated as a boundary the tradition itself supplied. SEP quotes Kristofer Schipper: “The successive Daozang [Daoist Canons] never made this distinction.” This does not mean the canons drew no distinctions at all; it means they were not arranged according to the modern philosophy–religion binary. Excluding the thought of the *Daodejing* from religious history, or reducing Daoism to ritual alone, omits meditation, alchemy, doctrine, and scriptural interpretation that the tradition itself regards as fundamental.\n>\n> SEP also states that “there cannot be ‘teaching’ without ‘lineage’, and vice versa.” The point is not to merge *daojiao* and *daojia* by fiat, but to show that teaching, transmission, and identity mutually constitute the religious tradition. A test based only on belief in spirits or the presence of ritual misses classical learning and teacher-lineage.\n>\n> Omitting these views would resemble a survey of Christianity that deliberately neglects its theologians, while imposing the division may create boundaries absent within the tradition. The better method uses both axes: “intellectual resources—catalogue classification—institutional religion” for historical layers, and “canon—cultivation—ritual—organization—office—transmission—identity” for religious dimensions. A broad Daoist tradition may include learning and cultivation; a narrow institutional Daoism foregrounds organization and office. The mistake is to treat these as two mutually exclusive entities unchanged since the pre-Qin.\n>\n> Five conclusions follow. The road, guidance, and order senses of *dao*, and the dwelling and kinship senses of *jia*, precede the compounds *daojia* and *daojiao*; a school does not follow directly from the graphs. Pre-Qin texts supply resources, while Han historiography and catalogues supply locatable classifications. Late-Han organizational memory and Liu-Song canonical formation are different indicators. Religious Daoism inherits resources from Laozi, Zhuangzi, and Huang–Lao while selecting and reorganizing them through canon, precepts, offices, ritual, and transmission; inheritance is not identity. Finally, the philosophy–religion distinction is a modern analytical tool, not a ready-made ancient partition. 〔This essay's judgment〕\n\n## 十五、未竟问题与阅读路径\n\n本文的“完备”不是宣称穷尽全部道教史，而是把可以确立的层次、可以定位的材料和不能越过的问题同时交代清楚。以下缺口必须保留，不能用现代综述或推测补成事实。\n\n1. **“道家”更早用例**：本次 B 层“道家”七次、“道教”零次，只限二十一个 B 层快照。需扩大出土与传世全文检索，并排除注文、目录和提要；不能据此宣布先秦绝无“道家”。术语复算见 [S32]。\n2. **郭店原简与释本**：730 枚、804 枚总简、730 枚有字简等统计口径须回原报告；“慮／詐”“孝慈／季子”须核原简与权威释本。\n3. **马王堆对校**：精确下葬年、四篇与《黄帝四经》的对应，以及甲、乙本与 2024 修订本的逐字对校均未完成。\n4. **张家山原始整理本**：三三六号墓的原简图版与权威释文尚未取得独立快照，目前只据整理说明。\n5. **字例交叉核验**：“道”“家”具体出土字例的原件图像、释读与器物定名尚未逐一核验；字库清单不能替代原器。\n6. **《曾子问》版本**：目前仅据《通典》转引，独立礼书版本待核。\n7. **张鲁段原书归属**：是否出自裴注《典略》、“大賢良師／大賢郎師”等异文不在本文裁定。\n8. **戒律文本层次**：《正一法文天师教戒科经》《老君音诵戒经》的作者、年代、结集层次、题名异写与校勘本核异仍待完成。\n9. **现代学说原文**：刘宋“经教道教”、宽窄道教定义与黄老过渡说，当前主要依据 SEP、成果摘要和会议报道；正式立论仍须回学者原论文与专著。\n10. **传世本校勘**：《史记》等数字代本尚未完成与校勘本的逐字核异；《庄子》郭象注、四库提要与正文须继续分层。\n\n阅读可按三条路线进入。**文本路线**先读《老子》第一、十七、三十七章，《庄子·天下》《齐物论》《刻意》，再读《史记·太史公自序》《老子韩非列传》与《汉书·艺文志》，观察“道术”如何被“道家”分类。**制度路线**从《广弘明集·破邪论》、《弘明集·灭惑论》进入米粮、祭酒、首过与五斗米称谓，再读两部戒律文本，比较外部记忆与宗教自述。**方法论路线**先读 SEP “Religious Daoism”，再读北大工作坊报道、国家社科成果摘要与詹石窗访谈，最后回到各学者原论文，检查现代“哲学／宗教”二分如何塑造问题。三条路线互不替代，却可以互相校正。\n\n> **EN corresponding · XV. Open Questions and Reading Routes**\n>\n> The completeness claimed here is not an exhaustive history of Daoism. It is a clear separation of established layers, locatable materials, and questions that cannot be crossed without further evidence.\n>\n> Ten gaps remain: earlier uses of *daojia* beyond the present corpus; Guodian slip counts and disputed readings; Mawangdui collation and burial dating; the authoritative Zhangjiashan edition; object-level verification of character examples; the independent *Zengzi wen*; the source and variants of the Zhang Lu passage; the layers and textual history of the two precept works; the original scholarship behind modern accounts of Liu-Song formation and Huang–Lao transition; and full collation of transmitted texts such as the *Shiji*. None should be filled by modern summary or speculation alone.\n>\n> Three reading routes are possible. The **textual route** begins with chapters 1, 17, and 37 of the *Laozi* and the *Zhuangzi* chapters “Under Heaven,” “Qiwulun,” and “Keqi,” then moves to the *Shiji* and *Hanshu* to observe the passage from “art of the Way” to “Daoist family.” The **institutional route** begins with the Buddhist polemics on rice, libationers, confession, and the Five Pecks of Rice, then compares the two precept texts as external memory and religious self-account. The **methodological route** begins with SEP, then the Peking University report, the national social-science abstract, and Zhan Shichuang's interview, before returning to the original scholarship and testing how the philosophy–religion binary shapes the questions. The routes correct rather than replace one another.\n\n## 十六、参考来源与版本说明\n\n**查阅日期**：本地底本与第一批网页快照主要查阅于 **2026-11-29**；宗教文献、CBETA 段落与现代分期材料补查于 **2026-11-30**。逐项时间、SHA-256、隔离状态与来源定位见 `workspace/daojia/manifest.json`；89 条直引逐条登记见 `workspace/daojia/quotes.yaml`。直接引文以本地快照字面为准，数字代本不等于校勘底本。\n\n**S1—S19**\n\n- **S1** 香港中文大学《汉语多功能字库》“道”：<https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E9%81%93>（访问 2026-11-29；字例目录 A，现代形义通解 D）。另核“家”：<https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%AE%B6>。\n- **S2a—S2b** `data/references/daojia_laozi/KR5c0045_001.txt`、`KR5c0045_002.txt`（正统道藏三家本 1988 年电子整理；C，后世道藏见证；文本传统可归先秦，载体不冒充 B 层原书）。\n- **S3a—S3d** `data/references/daojia_zhuangzi/KR5c0138_010.txt`（《天下》）、`KR5c0138_002.txt`（《养生主》）、`KR5c0138_006.txt`（《刻意》）、`KR5c0138_000.txt`（书前四库目录；郭象注本，正文 B，目录 C，注文须剥离）。《齐物论》另据 `workspace/daojia/sources/zhuangzi_qiwulun.txt`。\n- **S4a—S4b** `data/references/rujia_mengzi/KR1h0002_013.txt`、`KR1h0002_014.txt`（SBCK 电子整理；正文 B，赵岐注 C）。\n- **S5a—S5b** `data/references/zhuzi_xunzi/KR3a0002_003.txt`、`KR3a0002_020.txt`（SBCK 电子整理；正文 B，杨倞注与刘向序 C）。\n- **S6** `workspace/ruxue/sources/hanshu_yiwenzhi.txt`（《汉书·艺文志》；B，维基文库数字代本）。\n- **S7** `workspace/daojia/sources/shiji_laozi.txt`（《史记·老子韩非列传》；B，维基文库点校本数字代本）。\n- **S8** `data/references/shiji/tongdian/KR2m0001_091.txt`（《通典》卷八十六转引《曾子问》；C，四库电子整理，原刻待校）。\n- **S9** 袁青，《〈史记〉六家与黄老问题》，中山大学哲学系（珠海）：<https://phil-zh.sysu.edu.cn/zh-hans/article/1828>（访问 2026-11-29；D，所引《史记》归 B）。\n- **S10** 三亚学院《〈史记·礼书〉纪要》：<https://makesi.sanyau.edu.cn/2026/0419/c494a413317/page.htm>（访问 2026-11-29；D，非校勘本；本篇直引改据本地《史记》快照）。\n- **S11** 王叔岷《史记斠证》卷五十四《曹相国世家》，刊本页五六〇：<https://www1.ihp.sinica.edu.tw/storage/w2_file/3839XnWkGnV.pdf>（原书 B，现代校勘 D）。\n- **S12a—S12b** 王叔岷《史记斠证》卷七十四《孟子荀卿列传》，刊本页一八七—一九〇；卷六十三《老子韩非列传》，刊本页二三—三一：<https://www1.ihp.sinica.edu.tw/storage/w2_file/3774EYiYpCg.pdf>、<https://www1.ihp.sinica.edu.tw/storage/w2_file/3797sEKrHhW.pdf>（原书 B，现代校勘 D；扫描本核页图像）。\n- **S13a—S13c** 湖北省文旅厅郭店楚简：<https://wlt.hubei.gov.cn/bmdt/xydt/202112/t20211225_3931579.shtml>；复旦大学《郭店楚墓竹书》出版说明：<https://www.fdgwz.org.cn/Web/Show/1768>；湖北省图书馆郭店一号墓：<https://www.library.hb.cn/zx/mtcz/202606/t20260622_20134.shtml>（访问 2026-11-29；网页 D，所述郭店简 A，本次未直核原简与完整释本）。\n- **S14a—S14b** 复旦大学《〈长沙马王堆汉墓简帛集成〉（修订本）出版》：<https://wmzx.fudan.edu.cn/81/91/c20566a688529/page.htm>；全国哲学社会科学工作办公室《老子甲本卷后古佚书》《老子乙本卷前古佚书》：<http://www.nopss.gov.cn/n/2015/0723/c362491-27350283.html>（访问 2026-11-29；D，只支持整理出版与结构信息）。\n- **S15a—S15b** 武汉大学简帛研究中心《张家山汉墓竹简〔三三六号墓〕》：<https://m.bsm.org.cn/?xiaox/8920.html>；南京大学高研院《张家山汉简〈盗跖〉》：<https://ias.nju.edu.cn/16/79/c52996a726649/page.htm>（访问 2026-11-29；网页 D，所述张家山简 A，本次未直核原简与完整释本）。\n- **S16** `data/references/cbeta_txt/T52n2103_clean.txt`（《广弘明集》卷十一《破邪论》，第五二二—五二三行；C，佛教论辩转引）。\n- **S17** `data/references/cbeta_txt/T52n2102_clean.txt`（《弘明集》卷八《灭惑论》，第二八六—二八七行；C，佛教论辩）。\n- **S18** 限定检索目录：`data/references/daojia_laozi`、`daojia_zhuangzi`、`rujia`、`rujia_lunyu`、`rujia_mengzi`、`zhuzi_xunzi`、`zhuzi_huainanzi`；重点排除高诱序、注。检索观察不属证据层，所涉目录与注文另归 C。\n- **S19** 石计生《道家身体、社会理论与行动类型——道家社会学论衡（二）》，《社会理论学报》23 卷 2 期（2020）：<http://www.shehui.pku.edu.cn/upload/editor/file/20230303/20230303141209_6075.pdf>（刊本页二五五—二五六；D，所引《史记》《汉书》归 B）。\n\n**S20—S32**\n\n- **S20** 黄芮玟，《郭店楚墓竹简〈老子·甲〉“季子”释读》，武汉大学简帛研究中心：<https://m.bsm.org.cn/?chujian/7596.html>（页面日期 2017-08-04；访问 2026-11-30；D，未直接核原简与完整权威释本）。\n- **S21** 辛红娟，《湖北郭店竹简〈老子〉的国际价值》，孔子网转载：<https://www.chinakongzi.org/content/4267_588427.html>（页面日期 2026-06-22；访问 2026-11-30；D，公开讲稿）。\n- **S22** `workspace/daojia/sources/fudan_mawangdui_2024.txt`（复旦大学 2024 修订本出版说明，2026-11-30 本地快照；D，含 SHA-256；与 S14a 同一网页，非另一独立来源）。\n- **S23** Fabrizio Pregadio, “Religious Daoism,” *Stanford Encyclopedia of Philosophy*, Fall 2023 Edition：<https://plato.stanford.edu/archives/fall2023/entries/daoism-religion/>（首刊 2016-08-19，实质修订 2020-08-31；访问 2026-11-30；D，固定存档的现代学术综述）。\n- **S24** 北京大学佛教研究中心《何以为教：儒释道三教在南北朝时期的确立及互动》：<https://phil.pku.edu.cn/xwgg/xzxw/xzdt/69Religiousstudies491385.htm>（工作坊 2018-09-15，页面 2018-09-18；访问 2026-11-30；D，会议报道，不是论文全文）。\n- **S25** 国家社科基金《道教心性学研究》成果摘要：<http://www.nopss.gov.cn/n1/2024/0704/c373410-40271024.html>（页面日期 2024-07-04；访问 2026-11-30；D，介绍郑开主持专书，页面未标示作者，不称郑开亲自撰写网页）。\n- **S26** 《尊道贵德 济世利人——访四川大学老子研究院院长詹石窗》，四川大学新闻网转载：<https://news.scu.edu.cn/info/1146/20055.htm>（页面日期 2016-04-14；访问 2026-11-30；D；manifest 的 author 指受访者詹石窗，不是访谈执笔人）。\n- **S27a** `data/references/daojia_laozi/KR5c0045_001.txt`（《道德真经》卷上；C，后世道藏见证）。**S27b** `data/references/daozang/KR5e0031_000.txt`（孟安排《道教义枢序》；C）。**S27c** 《正一法文天师教戒科经》：<https://zh.wikisource.org/wiki/%E6%AD%A3%E4%B8%80%E6%B3%95%E6%96%87%E5%A4%A9%E5%B8%AB%E6%95%99%E6%88%92%E7%A7%91%E7%B6%93>（本地快照 `workspace/daojia/sources/zheng_yi_tianshi_jiaojie.txt`；C，数字代本，题名异写与结集层次待校）。\n- **S28** 《老君音诵戒经》：<https://zh.wikisource.org/wiki/%E8%80%81%E5%90%9B%E9%9F%B3%E8%AA%A6%E6%88%92%E7%B6%93>（本地快照 `workspace/daojia/sources/laojun_yinsong_jie.txt`；C，数字代本；题名条作“誡”，别称《雲中音誦新秤之誡》）。\n- **S29** `workspace/daojia/sources/guanghongmingji_zhanglu.txt`（由本地 `data/references/cbeta/T52n2103.xml` 的 `pT52p0167a1701` 程序提取正文；C，q080—q081；唐代法琳外部转引）。\n- **S30** `workspace/daojia/sources/hongmingji_wudoumi.txt`（由本地 `data/references/cbeta/T52n2102.xml` 的 `pT52p0049a0801` 程序提取正文；C，q082—q083；XML 作“㪷”，clean 文本作“㪵”，各依底本）。\n- **S31** `workspace/daojia/sources/hongmingji_minghao_note.txt`（只提取 `pT52p0049a1601` 内 inline note；C，q084—q086；注文与正文分开，含贬斥语）。\n- **S32** `workspace/daojia/term-audit.md`、`term-audit.json`、`term_audit.py`（2026-11-30；四十八个未隔离快照的术语复算，检索观察不属证据层。B 层“道家”七次、“道教”零次、“道術”十二次、“方術”一次、“黃老”六次，仅限本次语料）。\n\n> **EN corresponding · XVI. References and Version Notes**\n>\n> Local base texts and the first batch of webpages were consulted on 29 November 2026; religious texts, CBETA excerpts, and modern studies of formation were added on 30 November 2026. Item-level dates, SHA-256 digests, isolation status, and source locations are recorded in `workspace/daojia/manifest.json`; all eighty-nine direct quotations are registered in `workspace/daojia/quotes.yaml`. Quotations follow local snapshots, and digital surrogates are not treated as collated editions.\n>\n> Sources S1–S19 include the CUHK character database, local Daoist canon and Zhuangzi/Mencius/Xunzi transcriptions, Han bibliographic and historical texts, modern collation and institutional accounts of Guodian, Mawangdui, and Zhangjiashan, and the CBETA polemical texts. Sources S20–S32 add modern studies of Guodian readings, the 2024 Mawangdui revised edition, SEP, the Peking University workshop report, the national social-science abstract, Zhan Shichuang's interview, two precept texts, separately extracted CBETA main text and inline notes, and the reproducible terminology audit.\n>\n> A-level manuscript descriptions, B-level transmitted texts, C-level later dictionaries, religious writings, and polemic, and D-level modern scholarship remain distinct throughout. The list records what was actually consulted; it does not imply that unresolved manuscript editions or modern monographs have already been collated.\n", "data_source": "", "data_pool": "practice", "back": {"tab": "gap", "label": "文献页 · 道家与道教"}, "updated_at": "2026-11-30"};
+</script>
+<script>
+// ═══ 独立文章页渲染器 (articles/<id>.html) ═══
+// ARTICLE 已由 build.py 内嵌；依赖 common.js 中的 _mdFullToHTML/_mdInline/_mdDocEmbed。
+function renderArticle(){
+  var a=(typeof ARTICLE!=='undefined')?ARTICLE:null;
+  var root=document.getElementById('article-root');
+  if(!root){return;}
+  if(!a){root.innerHTML='<p style=font-size:0.85em;color:var(--red)>文章数据缺失（ARTICLE 未定义）。</p>';return;}
+
+  var embed=(typeof _mdDocEmbed==='function')?_mdDocEmbed(a.doc_md||''):{html:'',toc:[]};
+  var h='';
+
+  // ── 面包屑 ──
+  h+='<div style="font-size:0.74em;color:var(--text2);margin-bottom:12px;">';
+  h+='<a href="../index.html" style="color:var(--blue);text-decoration:none">主页</a> › ';
+  h+='<a href="index.html" style="color:var(--blue);text-decoration:none">独立文章目录</a>';
+  if(a.back && a.back.tab){
+    h+=' › <a href="../tabs/'+a.back.tab+'.html" style="color:var(--blue);text-decoration:none">'+a.back.label+'</a>';
+  }
+  h+='</div>';
+
+  // ── 页头横幅 ──
+  h+='<div style="background:linear-gradient(120deg,rgba(184,134,60,0.12),rgba(94,139,158,0.08));border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin-bottom:16px;">';
+  h+='  <div style="font-size:0.76em;color:var(--text2);letter-spacing:0.5px">📄 独立文章页</div>';
+  h+='  <h2 data-skip-toc="1" style="color:var(--gold);margin:6px 0 4px">'+(a.icon?a.icon+' ':'')+a.title+'</h2>';
+  if(a.title_sub)h+='  <div style="font-size:0.85em;color:var(--text2)">'+a.title_sub+'</div>';
+  if(a.title_en)h+='  <div class="en-line" style="font-size:0.8em;color:var(--text2);font-style:italic">'+a.title_en+'</div>';
+  if(a.version)h+='  <div style="font-size:0.78em;color:var(--text2);margin-top:6px">'+a.version+'</div>';
+  if(a.back && a.back.tab){
+    h+='  <a href="../tabs/'+a.back.tab+'.html" style="font-size:0.75em;color:var(--blue);margin-top:10px;display:inline-block">← 返回 '+a.back.label+'</a>';
+  }
+  h+='</div>';
+
+  // ── 导览 ──
+  if(a.meta){
+    h+='<div class="section" style="border-left:4px solid var(--gold)" data-chrome="1"><h2>📌 导览</h2>';
+    h+='<p style="font-size:0.8em;line-height:1.9;white-space:pre-line">'+_mdInline(a.meta)+'</p></div>';
+  }
+
+  // ── 自动目录 ──
+  if(embed.toc.length){
+    h+='<div class="section" data-chrome="1"><h2>🧭 本文目录</h2>';
+    h+='<div style="column-width:250px;column-gap:26px;font-size:0.8em;line-height:1.75">';
+    embed.toc.forEach(function(t){
+      var pad=(t.lv>2?'padding-left:'+((t.lv-2)*16)+'px;':'');
+      h+='<div style="'+pad+'"><a href="#'+t.id+'" style="color:'+(t.lv===2?'var(--gold)':'var(--text2)')+';text-decoration:none">'+t.text+'</a></div>';
+    });
+    h+='</div></div>';
+  }
+
+  // ── 会众全景流程图（MiaoyanFlow；简明结构流程图；置于目录之后、全文之前）──
+  if((typeof renderMiaoyanFlow==='function')&&(typeof ARTICLE_ASSEMBLY!=='undefined')&&ARTICLE_ASSEMBLY&&(ARTICLE_ASSEMBLY.classes||[]).length){
+    h+='<div class="section" data-chrome="1" id="article-flow" style="border-left:4px solid var(--gold)"></div>';
+  }
+
+  // ── 全文 ──
+  h+='<div class="section" style="border-left:4px solid var(--gold)" id="article-full">';
+  h+='<h2 data-skip-toc="1" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px"><span>📄 '+a.title+' · 全文</span>';
+  h+='<span style="display:flex;gap:6px;flex-wrap:wrap">';
+  // 名相会处知识图谱：仅当 build.py 内嵌了 ARTICLE_GRAPH（即 SQLite 中有本文名相表）时出现
+  if((typeof ARTICLE_GRAPH!=='undefined')&&ARTICLE_GRAPH&&(ARTICLE_GRAPH.terms||[]).length){
+    var _n=(ARTICLE_GRAPH.terms||[]).length,_e=(ARTICLE_GRAPH.links||[]).length;
+    h+='<button class="f-nav-btn" onclick="openGraphPanel()" title="查看本文名相节点、边与信度分级">🕸 名相会处（'+_n+' 节点／'+_e+' 边）</button>';
+  }
+  // 会众名号数据剖面：仅当 build.py 内嵌了 ARTICLE_EDA（SQLite 中有本文 EDA 表）时出现
+  if((typeof ARTICLE_EDA!=='undefined')&&ARTICLE_EDA&&ARTICLE_EDA.payload){
+    var _m=ARTICLE_EDA.metrics||{};
+    h+='<button class="f-nav-btn" onclick="edaGo()" title="查看会众名号的词素切分、语义域、群组剖面与共现网络">🔬 会众名号剖面（'+(_m.tokens_total||0)+' 词素位／'+(_m.distinct_tokens||0)+' 词素）</button>';
+  }
+  // 数据科学层：仅当 build.py 内嵌 ARTICLE_BI（本文有 miaoyan_bi.yaml 分析）时出现
+  if((typeof ARTICLE_BI!=='undefined')&&ARTICLE_BI&&(typeof renderArticleBI==='function')){
+    var _b=(ARTICLE_BI.scorecard&&ARTICLE_BI.scorecard.items)||[];
+    h+='<button class="f-nav-btn" onclick="biGo()" title="跳至数据科学分析层：漏斗、语义域、交叉表、相似度、聚类、PCA、网络与稳健性">📊 数据科学（'+_b.length+' 项）</button>';
+  }
+  // 数据科学层（四视角）：仅当 build.py 内嵌 ARTICLE_DS（本文有 *_studies.yaml）时出现
+  if((typeof ARTICLE_DS!=='undefined')&&ARTICLE_DS&&ARTICLE_DS.linguistic){
+    h+='<button class="f-nav-btn" onclick="dsGo()" title="跳至数据科学层：语言统计·代数组合·拓扑·几何（同调·谱几何）四视角">📐 数据科学（四视角）</button>';
+  }
+  // 连环画 · 分镜信息图：仅当 build.py 内嵌 MIAOYAN_NARR / MIAOYAN_SB 任一时出现
+  // （静态版面 + 维度信息图，取代原两套 Canvas 播放器）
+  if((typeof renderStoryComic==='function')&&
+     (((typeof MIAOYAN_NARR!=='undefined')&&MIAOYAN_NARR&&(MIAOYAN_NARR.beats||[]).length)||
+      ((typeof MIAOYAN_SB!=='undefined')&&MIAOYAN_SB&&(MIAOYAN_SB.acts||[]).length))){
+    var _parts=[];
+    if((typeof MIAOYAN_SB!=='undefined')&&MIAOYAN_SB&&(MIAOYAN_SB.acts||[]).length){
+      var _sbn=0;(MIAOYAN_SB.acts||[]).forEach(function(x){_sbn+=((x.shots)||[]).length;});
+      _parts.push(MIAOYAN_SB.acts.length+' 幕 '+_sbn+' 镜');
+    }
+    if((typeof MIAOYAN_NARR!=='undefined')&&MIAOYAN_NARR&&(MIAOYAN_NARR.beats||[]).length){
+      _parts.push(MIAOYAN_NARR.beats.length+' 拍');
+    }
+    h+='<button class="f-nav-btn" onclick="comicGo()" title="跳至连环画式分镜总览与各维度信息图（静态·可检索可打印）">🎞 连环画·信息图（'+_parts.join(' · ')+'）</button>';
+  }
+  // 会众全景流程：仅当 build.py 内嵌了 ARTICLE_ASSEMBLY 且已加载 renderMiaoyanFlow 时出现
+  if((typeof renderMiaoyanFlow==='function')&&(typeof ARTICLE_ASSEMBLY!=='undefined')&&ARTICLE_ASSEMBLY&&(ARTICLE_ASSEMBLY.classes||[]).length){
+    var _afc=(ARTICLE_ASSEMBLY.classes||[]),_afn=0;_afc.forEach(function(c){_afn+=(c.members||[]).length;});
+    h+='<button class="f-nav-btn" onclick="flowGo()" title="跳至会众全景流程图：依经文列次四十类五环之结构流程图">🗺️ 全景流程（'+_afc.length+' 类／'+_afn+' 名）</button>';
+  }
+  h+='<button id="article-en-toggle" class="f-nav-btn" onclick="toggleArticleEN()" title="在「含英文批注」与「仅中文正文」之间切换显示">🌐 英文批注：显示</button>';
+  h+='</span></h2>';
+  h+=embed.html;
+  h+='</div>';
+
+  // ── 会众名号数据剖面（EDA；仅当 build.py 内嵌 ARTICLE_EDA 时出现，由 common.js renderArticleEDA 填充）──
+  // 交互面板一律纳入默认折叠壳（panel-fold），点开方显；内容渲染入壳内 #article-eda-inner。
+  if((typeof ARTICLE_EDA!=='undefined')&&ARTICLE_EDA&&ARTICLE_EDA.payload){
+    h+='<div class="section" data-chrome="1" id="article-eda" style="border-left:4px solid var(--gold);padding:0">';
+    h+=(typeof _foldShellHtml==='function')?_foldShellHtml('article-eda-inner','🔬 会众名号 · 数据剖面（交互）'):'';
+    h+='</div>';
+  }
+
+  // ── 相关艺术品 · 文物 · 壁画 · 考古（renderArticleArtifacts 自带 <details> 折叠，无需再包）──
+  if((typeof ARTICLE_ARTIFACTS!=='undefined')&&ARTICLE_ARTIFACTS&&(ARTICLE_ARTIFACTS.items||[]).length){
+    h+='<div class="section" data-chrome="1" id="article-artifacts" style="border-left:4px solid var(--gold)"></div>';
+  }
+
+  // ── 数据科学层（miaoyan_bi.yaml 解释层；置于页脚之前）──
+  // 面板自带 h2，恒展开会成附录十一后之独立一节；今包进折叠壳，内容渲染入 #bi-report-inner。
+  if(typeof renderArticleBI==='function'){
+    try{
+      var _biHtml=renderArticleBI();
+      if(_biHtml){
+        h+='<div class="section" data-chrome="1" style="border-left:4px solid var(--gold);padding:0">';
+        h+=(typeof _foldShellHtml==='function')?_foldShellHtml('bi-report-inner','📊 数据科学（解释·交互）'):_biHtml;
+        h+='</div>';
+      }
+    }catch(e){}
+  }
+
+  // ── 数据科学层（四视角）面板：仅当内嵌 ARTICLE_DS 时出现（内容渲染入壳内 #ds-inner）──
+  if((typeof ARTICLE_DS!=='undefined')&&ARTICLE_DS&&ARTICLE_DS.linguistic){
+    h+='<div class="section" data-chrome="1" id="article-ds" style="border-left:4px solid var(--gold);padding:0">';
+    h+=(typeof _foldShellHtml==='function')?_foldShellHtml('ds-inner','📐 数据科学 · 四视角（语言统计·代数组合·拓扑·几何（同调·谱））'):'';
+    h+='</div>';
+  }
+
+  // ── 连环画式分镜总览 + 维度信息图（story_comic.js；静态零 Canvas）──
+  // 仅当内嵌 MIAOYAN_NARR 或 MIAOYAN_SB 时出现；内容渲染入壳内 #story-comic-inner。
+  if((typeof renderStoryComic==='function')&&
+     (((typeof MIAOYAN_NARR!=='undefined')&&MIAOYAN_NARR&&(MIAOYAN_NARR.beats||[]).length)||
+      ((typeof MIAOYAN_SB!=='undefined')&&MIAOYAN_SB&&(MIAOYAN_SB.acts||[]).length))){
+    h+='<div class="section" data-chrome="1" id="story-comic" style="border-left:4px solid var(--gold);padding:0">';
+    h+=(typeof _foldShellHtml==='function')?_foldShellHtml('story-comic-inner','🎞 连环画 · 分镜信息图'):'';
+    h+='</div>';
+  }
+
+  // ── 页脚 ──
+  h+='<div style="margin-top:18px;padding-top:10px;border-top:1px solid var(--line);font-size:0.74em;color:var(--text2)">';
+  h+='<a href="index.html" style="color:var(--blue);text-decoration:none">📚 返回独立文章目录</a>';
+  if(a.back && a.back.tab){
+    h+=' · <a href="../tabs/'+a.back.tab+'.html" style="color:var(--blue);text-decoration:none">'+a.back.label+'</a>';
+  }
+  h+='</div>';
+
+  root.innerHTML=h;
+
+  function revealArticleTarget(el) {
+    if (window._reveal) window._reveal(el);
+    if (el.classList && el.classList.contains('secfold')) {
+      el.classList.remove('is-folded');
+      el.setAttribute('aria-expanded', 'true');
+    }
+    return el;
+  }
+
+  // 目录和文内引用须先展开折叠祖先，再避开顶部 sticky 页头。
+  root.addEventListener('click', function (e) {
+    if (e.defaultPrevented || e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    var a = e.target.closest ? e.target.closest('a[href^="#"]') : null;
+    if (!a) return;
+    var el = document.getElementById(a.getAttribute('href').slice(1));
+    if (!el) return;
+    e.preventDefault();
+    revealArticleTarget(el);
+    var sticky = document.getElementById('page-top');
+    var gap = sticky ? sticky.getBoundingClientRect().height + 8 : 0;
+    window.scrollTo({ top: Math.max(0, el.getBoundingClientRect().top + window.scrollY - gap), behavior: 'smooth' });
+    if (history.replaceState) history.replaceState(null, '', '#' + el.id);
+  });
+
+  // ── 命中文档名相（自动扫描＋显式标记）──
+  if(typeof _markTermRefs==='function' && document.getElementById('article-full')){
+    _markTermRefs('#article-full');
+  }
+  // ── 正文配图收为缩略图，点击看原图 ──
+  if(typeof initDocImages==='function' && document.getElementById('article-full')){
+    initDocImages('#article-full');
+  }
+  // ── 相关艺术品/文物/壁画/考古（默认折叠）──
+  if(typeof renderArticleArtifacts==='function' && document.getElementById('article-artifacts')){
+    renderArticleArtifacts('#article-artifacts');
+  }
+  // ── 会众名号数据剖面（EDA）：渲染入折叠壳内 ──
+  if(typeof renderArticleEDA==='function' && document.getElementById('article-eda-inner')){
+    renderArticleEDA('#article-eda-inner');
+  }
+  // ── 数据科学层（BI）：渲染入折叠壳内 #bi-report-inner（此前只发空壳，面板恒为空，2026-10-08 修复）──
+  if(typeof renderArticleBI==='function' && document.getElementById('bi-report-inner')){
+    try{ document.getElementById('bi-report-inner').innerHTML=renderArticleBI(); }catch(e){ console.warn('bi', e); }
+  }
+  // ── 数据科学层（四视角）：渲染入折叠壳内 #ds-inner ──
+  if(typeof renderDataScience==='function' && document.getElementById('ds-inner')){
+    try{ renderDataScience('#ds-inner'); }catch(e){ console.warn('ds', e); }
+  }
+
+  // ── 会众全景流程图（MiaoyanFlow；简明结构流程图）──
+  if(typeof renderMiaoyanFlow==='function' && document.getElementById('article-flow')){
+    try{ renderMiaoyanFlow('#article-flow'); }catch(e){ console.warn('flow', e); }
+  }
+
+  // ── 连环画 · 分镜信息图（静态）：渲染入折叠壳内 #story-comic-inner ──
+  if(typeof renderStoryComic==='function' && document.getElementById('story-comic-inner')){
+    try{ renderStoryComic('#story-comic-inner'); }catch(e){ console.warn('story-comic', e); }
+  }
+
+  // ── 阅读模式：识别「英文/术语批注」块，支持仅中文正文切换 ──
+  _initArticleENMode();
+
+  // ── 章节级折叠：h2/h3/h4/h5 分级折叠（默认全部折叠；标题 ▾ 号点击可单独收展）──
+  // 依站点设置：正文（含附录）所有标题层次默认折叠。
+  // 惟 EDA/数据科学/连环画·信息图 三面板已各自纳入 <details class="panel-fold"> 折叠壳，
+  // 若再施 _foldDoc 便会「壳折叠＋内层节折叠」双重套叠，点开壳仍见其内复折——故此处不再对
+  // 该三者施折叠；仅正文 #article-full 与页首会众流程 #article-flow 仍按 h2–h5 分级折叠。
+  // 各节工具栏一概不生成（noBar），改由页首「一套」页面级控件统管全页折叠/展开。
+  if(typeof _foldDoc==='function'){
+    try{ _foldDoc('#article-full', {noBar:true}); }catch(e){}
+    try{ _foldDoc('#article-flow .miaoyan-flow', {label:'会众全景流程', noBar:true}); }catch(e){}
+  }
+  // ── 页面级统一控件：整页仅此一对「全部折叠／全部展开」，兼管章节折叠与 <details>（表·图）──
+  if(typeof _installPageBar==='function'){
+    try{ _installPageBar({mountSel:'#article-full', rootSel:'#article-root'}); }catch(e){}
+  }
+
+  // ── 支持 #锚点 直达（目录跳转用真实 id 锚点；先展开折叠祖先节）──
+  if(location.hash){
+    setTimeout(function(){
+      var el=document.getElementById(location.hash.slice(1));
+      if (el) {
+        revealArticleTarget(el);
+        var sticky = document.getElementById('page-top');
+        var gap = sticky ? sticky.getBoundingClientRect().height + 8 : 0;
+        window.scrollTo({ top: Math.max(0, el.getBoundingClientRect().top + window.scrollY - gap), behavior: 'auto' });
+      }
+    },80);
+  }
+  // ── Mermaid 图表渲染（已禁用，使用 HTML/CSS 可视化） ──
+}
+
+if(document.readyState!=='loading'){renderArticle();}
+else{document.addEventListener('DOMContentLoaded',renderArticle);}
+
+// 会众名号数据剖面：自页头按钮跳至该节。三面板（EDA/数据科学/叙事）现默认折叠，
+// 故须经 _scrollReveal 先展开其折叠壳再滚动，否则滚至一处空白折叠条。
+function edaGo(){
+  if(typeof _scrollReveal==='function' && _scrollReveal('article-eda')) return;
+  var el=document.getElementById('article-eda'); if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
+}
+function biGo(){ // scroll to data-science layer
+  if(typeof _scrollReveal==='function' && _scrollReveal('bi-report')){ if(history.replaceState) history.replaceState(null,'','#bi-report'); return; }
+  var el=document.getElementById('bi-report');
+  if(!el)return;
+  el.scrollIntoView({behavior:'smooth',block:'start'});
+  if(history.replaceState) history.replaceState(null,'','#bi-report');
+}
+
+function comicGo(){ // scroll to storyboard-strip + information graphics panel
+  if(typeof _scrollReveal==='function' && _scrollReveal('story-comic')){ if(history.replaceState) history.replaceState(null,'','#story-comic'); return; }
+  var el=document.getElementById('story-comic');
+  if(!el)return;
+  el.scrollIntoView({behavior:'smooth',block:'start'});
+  if(history.replaceState) history.replaceState(null,'','#story-comic');
+}
+
+function flowGo(){ // scroll to assembly panorama flow diagram
+  var el=document.getElementById('article-flow');
+  if(!el)return;
+  el.scrollIntoView({behavior:'smooth',block:'start'});
+  if(history.replaceState) history.replaceState(null,'','#article-flow');
+}
+
+function dsGo(){ // scroll to data-science (four lenses) panel
+  if(typeof _scrollReveal==='function' && _scrollReveal('article-ds')){ if(history.replaceState) history.replaceState(null,'','#article-ds'); return; }
+  var el=document.getElementById('article-ds');
+  if(!el)return;
+  el.scrollIntoView({behavior:'smooth',block:'start'});
+  if(history.replaceState) history.replaceState(null,'','#article-ds');
+}
+
+// ═══ 多语对读阅读模式：折叠/展开英文批注块 ═══
+// 批注块特征：以「英译对读 / 节级英译要义 / 术语格义 / 主题对读注 / 卷末批注」开头的 blockquote 视作「外文批注」，
+// 可一键切换「仅中文正文」阅读；页头「源文本/对读体例」等研究说明块不受影响。
+function _initArticleENMode(){
+  var s=document.getElementById('article-en-style');
+  if(!s){
+    s=document.createElement('style');
+    s.id='article-en-style';
+    s.textContent='#article-full.en-hidden blockquote.en-block{display:none}';
+    document.head.appendChild(s);
+  }
+  var full=document.getElementById('article-full');
+  if(full&&!full.dataset.enMarked){
+    full.dataset.enMarked='1';
+    full.querySelectorAll('blockquote').forEach(function(bq){
+      var txt=(bq.textContent||'').replace(/\s+/g,' ').trim();
+      if(/^(英译对读|EN对应|EN\s*corresponding|EN\s*note|EN\s*register|EN\s*block|🔑|术语格义|主题对读注|卷末批注)/i.test(txt)) bq.classList.add('en-block');
+    });
+  }
+  _applyArticleENMode();
+}
+function toggleArticleEN(){
+  var cur=(sessionStorage.getItem('article_en_hide')||'')==='1';
+  sessionStorage.setItem('article_en_hide', cur?'0':'1');
+  localStorage.removeItem('article_en_hide');
+  _applyArticleENMode();
+  var block=document.getElementById('article-full');
+  if(block){
+    block.scrollIntoView({behavior:'smooth',block:'start'});
+    setTimeout(function(){window.scrollBy(0,-140);},200);
+  }
+}
+function _applyArticleENMode(){
+  var full=document.getElementById('article-full');
+  var btn=document.getElementById('article-en-toggle');
+  var hide=(sessionStorage.getItem('article_en_hide')||'')==='1';
+  if(full) full.classList.toggle('en-hidden', hide);
+  if(btn) btn.textContent=hide?'🌐 英文批注：展开':'🌐 英文批注：显示';
+}/* ============================================================================
+ * renderArticleBI —— 世主妙严品数据科学层渲染
+ *
+ * 守「严禁假信息」四条：
+ *  1. 一切数字与文字皆来自注入的 ARTICLE_BI（源自 data/translation/miaoyan_bi.yaml），
+ *     前端零硬编码数值；无数据即不渲染该节，绝不补空猜测。
+ *  2. 方法（method）、口径（note）、限制（caveat）与网络截断（truncation）原样呈现，
+ *     不得省略改写——省了限制，结论就会被误读为「经文事实」。
+ *  3. 三层不得混同：经文事实(assembly) → 编辑析构(EDA) → 解释判断(数据科学层)。
+ *     故本层各节标题皆标 [数据科学]，且 scorecard 刻意不给综合总分。
+ *  4. 图表仅绘制既有矩阵，不外推、不插值、不跨轴比较（归一后尤忌）。
+ * ==========================================================================*/
+function renderArticleBI(){
+  var bi = (typeof ARTICLE_BI !== 'undefined') ? ARTICLE_BI : null;
+  if(!bi) return '';
+
+  /* ---------- 小工具 ---------- */
+  function esc(t){return String(t==null?'':t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+  function md(t){return esc(t).replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>');}
+  function zhEn(zh,en){var s='';if(zh)s+='<div>'+md(zh)+'</div>';if(en)s+='<div class="en-line" style="color:var(--text2)">📖 '+md(en)+'</div>';return s;}
+  function num(v,d){
+    if(v===null||v===undefined||v==='')return '—';
+    var x=Number(v); if(!isFinite(x))return '—';
+    if(Math.abs(x)>=10000)return x.toFixed(0).replace(/\B(?=(\d{3})+(?!\d))/g,',');
+    if(Number.isInteger(x))return String(x);
+    return x.toFixed(d===undefined?4:d).replace(/0+$/,'').replace(/\.$/,'');
+  }
+  function pct(v,d){return (v===null||v===undefined)?'—':(num(v*100,d===undefined?2:d)+'%');}
+  function tbl(head,rows){
+    var s='<table class="bi-tbl">';
+    if(head)s+='<tr>'+head.map(function(x){return '<th>'+esc(x)+'</th>';}).join('')+'</tr>';
+    rows.forEach(function(r){s+='<tr>'+r.map(function(c){return '<td>'+(c==null?'':c)+'</td>';}).join('')+'</tr>';});
+    return s+'</table>';
+  }
+  function kv(k,v){return tbl(null,[[esc(k),'<span style="text-align:right;font-family:var(--mono,monospace)">'+v+'</span>']]);}
+  function note(zh,en){return '<div class="bi-note">'+zhEn(zh,en)+'</div>';}
+  function caveat(zh,en){
+    if(!zh&&!en)return '';
+    return '<div class="bi-caveat">⚠️ '+zhEn(zh,en)+'</div>';
+  }
+  /* 分节：折叠门，首节默认展开 */
+  var secState={};
+  function sec(id,icon,title,titleEn,body,openByDefault){
+    var open = secState[id]!==undefined ? secState[id] : !!openByDefault;
+    return '<div class="wu-door'+(open?' open':'')+'" id="'+id+'" onclick="this.classList.toggle(\'open\')">'
+      +'<span class="arrow">▶</span><span class="ttl">'+icon+' '+esc(title)+'</span>'
+      +(titleEn?'<div class="en-line" style="font-size:0.62em;color:var(--text2);margin-left:18px;margin-bottom:4px">📖 '+esc(titleEn)+'</div>':'')
+      +'<div class="body">'+body+'</div></div>';
+  }
+
+  var h='';
+  h+='<section id="bi-report">';
+  h+='<h2>📊 数据科学</h2>';
+  h+='<div class="en-line" style="font-size:0.66em;color:var(--text2);margin:-6px 0 10px">📖 Data Science</div>';
+
+  /* ---------- 0. 分层声明与总则 ---------- */
+  var head='';
+  if(bi.disclaimer&&(bi.disclaimer.zh||bi.disclaimer.en)) head+=note(bi.disclaimer.zh,bi.disclaimer.en);
+  var m=bi.method||{};
+  if(m.pipeline_zh)    head+='<div class="bi-li"><b>三层分源</b>：'+zhEn(m.pipeline_zh,m.pipeline_en)+'</div>';
+  if(m.determinism_zh) head+='<div class="bi-li"><b>可复现</b>：'+zhEn(m.determinism_zh,m.determinism_en)+'</div>';
+  if(m.deps_zh)        head+='<div class="bi-li"><b>零新增依赖</b>：'+zhEn(m.deps_zh,m.deps_en)+'</div>';
+  if(m.integrity_zh)   head+='<div class="bi-li"><b>不改动 EDA</b>：'+zhEn(m.integrity_zh,m.integrity_en)+'</div>';
+  h+=sec('bi-method','🔬','读法总则（分层 · 可复现 · 不改动上游）','How to Read This Report (Layers · Reproducibility)',head,true);
+
+  /* ---------- 1. 网络截断声明（置于一切中心性结论之前）---------- */
+  var nw=bi.network||{};
+  var tr=nw.truncation;
+  if(tr){
+    var tb='';
+    tb+='<div class="bi-caveat bi-caveat-warn">🔻 '+zhEn(tr.zh,tr.en)+'</div>';
+    tb+=tbl(['共现对之计量','数值'],[
+      ['全部相邻共现对',num(tr.n_all_pairs)],
+      ['实际入网之边（权重最高前 N）',num(tr.n_used_edges)],
+      ['被截断之对',num(tr.n_dropped_pairs)],
+      ['截断比例',pct(tr.dropped_pct,2)]
+    ]);
+    if(tr.pair_counting_zh) tb+=note(tr.pair_counting_zh,tr.pair_counting_en);
+    h+=sec('bi-truncation','🔻','网络截断声明（中心性之适用范围）','Network Truncation: Scope of Centrality Claims',tb,true);
+  }
+
+  /* ---------- 2. 记分卡 ---------- */
+  var sc=bi.scorecard;
+  if(sc&&sc.items&&sc.items.length){
+    var b='';
+    b+=note(sc.note,sc.note_en);
+    b+='<div class="bi-kpis">';
+    sc.items.forEach(function(it){
+      b+='<div class="bi-kpi"><div class="bi-kpi-v">'+esc(it.display!==undefined?it.display:num(it.value))+'</div>'
+        +'<div class="bi-kpi-k">'+esc(it.zh)+'</div>'
+        +(it.definition?'<div class="bi-kpi-d">'+esc(it.definition)+'</div>':'')
+        +(it.en?'<div class="en-line bi-kpi-d">📖 '+esc(it.en)+'</div>':'')+'</div>';
+    });
+    b+='</div>';
+    h+=sec('bi-scorecard','🪧','记分卡（分项列示 · 刻意不给综合总分）','Scorecard (Components Only — No Composite Score)',b,true);
+  }
+
+  /* ---------- 3. 漏斗（两轨不可连读）---------- */
+  var fn=bi.funnel;
+  if(fn){
+    var b=note(fn.note,fn.note_en);
+    function track(title,zh,en){
+      var s='<h4>'+esc(zh)+(en?'<span class="en-line" style="font-size:0.7em;color:var(--text2)"> 📖 '+esc(en)+'</span>':'')+'</h4>';
+      var st=zh&&zh.stages||[];
+      var mx=0; st.forEach(function(x){if(Number(x.n)>mx)mx=Number(x.n);});
+      st.forEach(function(x){
+        var w=mx?Number(x.n)/mx*100:0;
+        s+='<div class="bi-stage"><div class="bi-stage-h">'
+          +'<span class="bi-stage-zh">'+esc(x.zh)+'</span>'
+          +'<span class="bi-stage-n">'+num(x.n)+'　<span style="color:var(--text2)">'+pct(x.pct_of_track,1)+'</span></span></div>'
+          +'<div class="bi-bar"><span style="width:'+w.toFixed(1)+'%"></span></div>'
+          +(x.definition?'<div class="bi-stage-d">'+esc(x.definition)+(x.en?'<div class="en-line">📖 '+esc(x.en)+'</div>':'')+'</div>':'')
+          +'</div>';
+      });
+      return s;
+    }
+    if(fn.track_names)  b+=track('names',fn.track_names.zh,fn.track_names.en);
+    if(fn.track_tokens) b+=track('tokens',fn.track_tokens.zh,fn.track_tokens.en);
+    if(fn.conversion){
+      b+='<table class="bi-tbl" style="margin-top:8px"><tr><th>换算</th><th>值</th></tr>'
+        +'<tr><td>每名平均析为几位词素</td><td style="text-align:right">'+num(fn.conversion.tokens_per_name,4)+'</td></tr>'
+        +'<tr><td>无核名（记 ∅）</td><td style="text-align:right">'+num(fn.conversion.no_core)+'</td></tr></table>';
+    }
+    var g=fn.grades||{};
+    if(Object.keys(g).length){
+      var grows=[];
+      ['high','medium','low'].forEach(function(k){
+        var x=g[k]; if(!x)return;
+        grows.push([esc(k),num(x.n),pct(x.pct,2),esc(x.zh)+(x.duty?'<div style="font-size:0.85em;color:var(--text2)">'+esc(x.duty)+'</div>':'')
+          +(x.en?'<div class="en-line" style="font-size:0.9em;color:var(--text2)">📖 '+esc(x.en)+(x.duty_en?' · '+esc(x.duty_en):'')+'</div>':'')]);
+      });
+      b+=tbl(['判读等级','词素位','占比','说明 · 义务'],grows);
+    }
+    if(fn.reconciliation){
+      b+=note(fn.reconciliation.zh,fn.reconciliation.en);
+      b+=caveat(fn.reconciliation.caveat_zh,fn.reconciliation.caveat_en);
+    }
+    h+=sec('bi-funnel','📉','转换漏斗（一名析为多位 · 属扩张非流失）','Conversion Funnel (Expansion, Not Attrition)',b,false);
+  }
+
+  /* ---------- 4. 语义域景观 ---------- */
+  var dl=bi.domain_landscape;
+  if(dl&&dl.rows&&dl.rows.length){
+    var b=note(dl.note,dl.note_en);
+    var mx=0; dl.rows.forEach(function(r){if(Number(r.n)>mx)mx=Number(r.n);});
+    var rows=dl.rows.map(function(r){
+      var w=mx?Number(r.n)/mx*100:0;
+      return [ '<span style="display:inline-block;width:9px;height:9px;border-radius:2px;background:'+esc(r.color||'var(--gold)')+';margin-right:5px"></span>'+esc(r.zh||r.key),
+        String(r.rank),num(r.n),pct(r.pct,2),pct(r.cum_pct,2),
+        '<div class="bi-bar" style="min-width:70px"><span style="width:'+w.toFixed(1)+'%;background:'+esc(r.color||'var(--gold)')+'"></span></div>' ];
+    });
+    b+=tbl(['语义域','#','词素位','占比','累计','分布'],rows);
+    var c=dl.concentration||{};
+    if(c.hhi!==undefined){
+      b+=tbl(['集中度量','值','读法'],[
+        ['HHI（Σp²）',num(c.hhi,6),c.hhi_note+(c.hhi_note_en?'<div class="en-line" style="font-size:0.9em;color:var(--text2)">📖 '+esc(c.hhi_note_en)+'</div>':'')],
+        ['归一化熵',num(c.normalized_entropy,4),'0＝全聚于一项，1＝完全均布'],
+        ['有效域数 e^H',num(c.effective_domains,3),c.effective_note+(c.effective_note_en?'<div class="en-line" style="font-size:0.9em;color:var(--text2)">📖 '+esc(c.effective_note_en)+'</div>':'')]
+      ]);
+    }
+    h+=sec('bi-domain','🧭','语义域景观（构词层面貌 · 非教义权重）','Semantic-Domain Landscape (Morphemic Surface, Not Doctrinal Weight)',b,false);
+  }
+
+  /* ---------- 5. 群组 × 域 交叉表 ---------- */
+  var ct=bi.crosstab;
+  if(ct&&ct.matrix&&ct.groups&&ct.domains){
+    var b=note(ct.note,ct.note_en);
+    /* 行为语义域(17)，列为群组(5) */
+    var G=ct.groups,D=ct.domains;
+    var CW=Math.max(52,Math.min(74,Math.floor(820/Math.max(1,G.length))));
+    var LW=Math.max(92,Math.min(150,Math.floor(260/Math.max(1,D.length))*3));
+    var W=LW+G.length*CW+16, H=D.length*19+40;
+    var mx=0; ct.matrix.forEach(function(r){r.forEach(function(v){if(Number(v)>mx)mx=Number(v);});});
+    var svg='<svg viewBox="0 0 '+W+' '+H+'" style="width:100%;min-width:'+Math.min(W,900)+'px;height:auto" role="img" aria-label="group by domain heatmap">';
+    svg+='<text x="4" y="12" font-size="10" fill="currentColor">域 ＼ 群</text>';
+    G.forEach(function(g,j){
+      var cx=LW+j*CW+CW/2;
+      svg+='<text x="'+cx+'" y="12" font-size="9.5" fill="currentColor" text-anchor="end" transform="rotate(-42 '+cx+' 12)">'+esc(g.zh)+'</text>';
+    });
+    D.forEach(function(dm,i){
+      var y=22+i*19;
+      svg+='<text x="'+(LW-6)+'" y="'+(y+12)+'" font-size="9.5" text-anchor="end" fill="currentColor">'+esc(dm.zh||dm.key)+'</text>';
+      for(var j=0;j<G.length;j++){
+        var v=Number(ct.matrix[i][j]||0), t=mx?v/mx:0;
+        svg+='<rect x="'+(LW+j*CW)+'" y="'+y+'" width="'+(CW-2)+'" height="17" fill="var(--gold)" opacity="'+(0.05+0.62*t).toFixed(3)+'"><title>'+esc(dm.zh)+' / '+esc(G[j].zh)+': '+v+'</title></rect>';
+        if(v>0) svg+='<text x="'+(LW+j*CW+CW/2-1)+'" y="'+(y+12)+'" font-size="9" text-anchor="middle" fill="'+(t>0.55?'#1a1410':'currentColor')+'">'+v+'</text>';
+      }
+    });
+    svg+='</svg>';
+    b+='<div style="overflow-x:auto">'+svg+'</div>';
+    if(ct.chi2!==undefined){
+      b+=tbl(['统计量','值'],[
+        ['χ²',num(ct.chi2,4)],
+        ['自由度 df',num(ct.df)],
+        ['Cramér’s V',num(ct.cramers_v,4)],
+        ['p 值',esc(ct.p_approx_txt||num(ct.p_approx))+(ct.p_approx_txt_en?'<div class="en-line" style="font-size:0.9em;color:var(--text2)">📖 '+esc(ct.p_approx_txt_en)+'</div>':'')],
+        ['Wilson–Hilferty z',num(ct.p_wh_z,4)]
+      ]);
+    }
+    if(ct.df_note_zh)    b+=note(ct.df_note_zh,ct.df_note_en);
+    if(ct.v_strength_zh) b+=note(ct.v_strength_zh,ct.v_strength_en);
+    if(ct.p_note)        b+=note(ct.p_note,ct.p_note_en);
+    function liftTable(title,arr,color){
+      if(!arr||!arr.length)return '';
+      var s='<h4>'+esc(title)+'</h4>';
+      s+=tbl(['语义域','群组','观测','期望','lift'],arr.slice(0,12).map(function(r){
+        var hi=Number(r.lift)>1;
+        return [esc(r.domain_zh),esc(r.group_zh),num(r.obs),num(r.exp,2),
+          '<b style="color:'+(hi?'var(--gold)':'var(--text2)')+'">'+num(r.lift,3)+'</b>'];
+      }));
+      return s;
+    }
+    b+=liftTable('偏好此域之组合（lift > 1）· 前 12',ct.top_over);
+    b+=liftTable('回避此域之组合（lift < 1）· 前 12',ct.top_under);
+    h+=sec('bi-crosstab','🧮','群组 × 语义域 交叉表与独立性检验','Group × Domain Crosstab & Test of Independence',b,false);
+  }
+
+  /* ---------- 6. 相似度 ---------- */
+  var sm=bi.similarity;
+  if(sm){
+    var b=note((sm.space_zh||'')+'<br>'+(sm.caveat_zh||''),'');
+    if(sm.space_en) b+='<div class="en-line" style="color:var(--text2);font-size:0.9em">📖 '+esc(sm.space_en)+(sm.caveat_en?'<br>'+esc(sm.caveat_en):'')+'</div>';
+    if(sm.matrix&&sm.names&&sm.names.length){
+      var N=Math.min(sm.names.length,30);
+      var SZ=Math.max(360,Math.min(600,N*17));
+      var cell=SZ/N, LW2=Math.max(70,Math.min(130,SZ*0.22));
+      var W2=LW2+SZ+8, H2=22+SZ+8;
+      var mx3=0; for(var i=0;i<N;i++)for(var j=0;j<N;j++){var vv=Number(sm.matrix[i][j]||0);if(vv>mx3)mx3=vv;}
+      var svg2='<svg viewBox="0 0 '+W2+' '+H2+'" style="width:100%;max-width:780px;height:auto" role="img" aria-label="similarity heatmap">';
+      for(var i=0;i<N;i++)for(var j=0;j<N;j++){
+        var v=Number(sm.matrix[i][j]||0), t=mx3?v/mx3:0;
+        svg2+='<rect x="'+(LW2+j*cell)+'" y="'+(22+i*cell)+'" width="'+Math.max(1,cell-1)+'" height="'+Math.max(1,cell-1)+'" fill="var(--gold)" opacity="'+(0.05+0.6*t).toFixed(3)+'"><title>'+esc(sm.names[i])+' ↔ '+esc(sm.names[j])+': '+num(v,4)+'</title></rect>';
+      }
+      for(var i=0;i<N;i++){
+        svg2+='<text x="'+(LW2-4)+'" y="'+(28+i*cell)+'" font-size="8.5" text-anchor="end" fill="currentColor">'+esc(sm.names[i])+'</text>';
+        svg2+='<text x="'+(LW2+i*cell+2)+'" y="17" font-size="8.5" fill="currentColor" transform="rotate(-60 '+(LW2+i*cell+2)+' 17)">'+esc(sm.names[i])+'</text>';
+      }
+      svg2+='</svg>';
+      b+='<div style="overflow-x:auto">'+svg2+'</div>';
+      b+='<div style="font-size:0.74em;color:var(--text2);margin-top:4px">'+N+' / '+sm.names.length+' 类（按相似度矩阵前 '+N+' 类绘制；完整 40×40 见 YAML）</div>';
+    }
+    if(sm.within_mean!==undefined){
+      b+=tbl(['平均相似度','值','n'],[
+        ['同群组内',num(sm.within_mean,4),num(sm.within_n)],
+        ['跨群组',num(sm.across_mean,4),num(sm.across_n)]
+      ]);
+    }
+    if(sm.verdict_zh) b+=note(sm.verdict_zh,sm.verdict_en);
+    var cf=sm.confound;
+    if(cf){
+      if(cf.adj_same_template_mean!==undefined){
+        b+=tbl(['去混淆（同为类尾同字者 vs 不同）','值'],[
+          ['相邻且同类尾',num(cf.adj_same_template_mean,4)],
+          ['相邻但类尾不同',num(cf.adj_diff_template_mean,4)],
+          ['差（同−异）',num(cf.same_minus_diff,4)]
+        ]);
+      }
+      if(cf.tail_of_class) b+=note('类尾（模板代理）为：'+(cf.tail_of_class||[]).slice(0,12).map(function(t){return esc(t.cat)+'→'+esc(t.tail);}).join('、')+' …（共 '+(cf.tail_of_class||[]).length+' 类）','');
+    }
+    h+=sec('bi-sim','🔗','类间相似度（构词层语汇 · 非词义向量）','Inter-Class Similarity (Lexical Composition, Not Semantic Embedding)',b,false);
+  }
+
+  /* ---------- 7. 聚类 ---------- */
+  var cl=bi.clustering;
+  if(cl){
+    var b='';
+    b+=caveat(cl.caveat_zh,cl.caveat_en);
+    if(cl.method_zh) b+=note(cl.method_zh,cl.method_en);
+    if(cl.stability_method_zh) b+=note(cl.stability_method_zh,cl.stability_method_en);
+    b+=tbl(['选定项','值'],[
+      ['最佳簇数 k',num(cl.best_k)],
+      ['平均轮廓系数',num(cl.best_silhouette,4)],
+      ['扫描区间','k = '+(cl.k_range||[]).join(' … ')],
+      ['共形相关系数',num(cl.cophenetic_corr,4)]
+    ]);
+    if(cl.k_boundary_note_zh) b+=note(cl.k_boundary_note_zh,cl.k_boundary_note_en);
+    if(cl.weak_structure_zh)   b+=note(cl.weak_structure_zh,cl.weak_structure_en);
+    if(cl.cophenetic_note_zh)  b+=note(cl.cophenetic_note_zh,cl.cophenetic_note_en);
+    /* k–轮廓曲线 */
+    if(cl.curve&&cl.curve.length){
+      var W4=560,H4=200,P4=38;
+      var xs=cl.curve.map(function(c){return Number(c.k);});
+      var ys=cl.curve.map(function(c){return Number(c.silhouette);});
+      var x0=Math.min.apply(null,xs),x1=Math.max.apply(null,xs);
+      var y0=Math.min.apply(null,ys),y1=Math.max.apply(null,ys);
+      var sx=function(v){return P4+(x1===x0?0:(v-x0)/(x1-x0)*(W4-2*P4));};
+      var sy=function(v){return H4-P4-(y1===y0?0:(v-y0)/(y1-y0)*(H4-2*P4));};
+      var pts=cl.curve.map(function(c){return sx(Number(c.k)).toFixed(1)+','+sy(Number(c.silhouette)).toFixed(1);}).join(' ');
+      var svg4='<svg viewBox="0 0 '+W4+' '+H4+'" style="width:100%;max-width:600px;height:auto" role="img" aria-label="silhouette curve">';
+      svg4+='<line x1="'+P4+'" y1="'+(H4-P4)+'" x2="'+(W4-P4)+'" y2="'+(H4-P4)+'" stroke="currentColor" opacity="0.35"/>';
+      svg4+='<polyline points="'+pts+'" fill="none" stroke="var(--gold)" stroke-width="1.6"/>';
+      cl.curve.forEach(function(c){
+        var bk=Number(c.k)===Number(cl.best_k);
+        svg4+='<circle cx="'+sx(Number(c.k)).toFixed(1)+'" cy="'+sy(Number(c.silhouette)).toFixed(1)+'" r="'+(bk?4.5:2.4)+'" fill="'+(bk?'var(--gold)':'currentColor')+'" opacity="'+(bk?1:0.6)+'"><title>k='+c.k+': '+num(c.silhouette,4)+'</title></circle>';
+        svg4+='<text x="'+sx(Number(c.k)).toFixed(1)+'" y="'+(H4-P4+12)+'" font-size="8.5" text-anchor="middle" fill="currentColor">'+c.k+'</text>';
+      });
+      svg4+='<text x="4" y="12" font-size="9.5" fill="currentColor">轮廓系数</text><text x="'+(W4-4)+'" y="'+(H4-6)+'" font-size="9.5" text-anchor="end" fill="currentColor">k</text>';
+      svg4+='</svg>';
+      b+='<div style="overflow-x:auto">'+svg4+'</div>';
+    }
+    /* 簇成员 */
+    if(cl.clusters&&cl.clusters.length){
+      var rows=cl.clusters.map(function(c,ci){
+        var mem=c.members||[];
+        var gmap={}; mem.forEach(function(m){gmap[m.group_zh||m.group]=(gmap[m.group_zh||m.group]||0)+1;});
+        var memTxt=mem.map(function(m){return esc(m.cat);}).join('、');
+        return ['C'+(ci+1),String(mem.length),
+          mem.length?esc(Object.keys(gmap).map(function(k){return k+'×'+gmap[k];}).join('　')):'—',
+          '<span style="font-size:0.86em">'+memTxt+'</span>'];
+      });
+      b+=tbl(['簇','规模','群组构成','成员类'],rows);
+    }
+    h+=sec('bi-cluster','🌿','聚类结构（探索性切分 · 非经文自有类别）','Cluster Structure (Exploratory Partition, Not Sutra-given)',b,false);
+  }
+
+  /* ---------- 8. PCA ---------- */
+  var pc=bi.pca;
+  if(pc){
+    var b=caveat(pc.caveat_zh,pc.caveat_en);
+    if(pc.method_zh) b+=note(pc.method_zh,pc.method_en);
+    if(pc.explained&&pc.explained.length){
+      var W5=560,H5=170,P5=36;
+      var mx5=0; pc.explained.forEach(function(e){if(Number(e.pct)>mx5)mx5=Number(e.pct);});
+      var svg5='<svg viewBox="0 0 '+W5+' '+H5+'" style="width:100%;max-width:600px;height:auto" role="img" aria-label="explained variance">';
+      var bw=W5/(pc.explained.length*1.7);
+      pc.explained.forEach(function(e,i){
+        var v=Number(e.pct), hgt=mx5?v/mx5*(H5-2*P5):0;
+        var x=P5+i*bw*1.7,y=H5-P5-hgt;
+        svg5+='<rect x="'+x.toFixed(1)+'" y="'+y.toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+hgt.toFixed(1)+'" fill="var(--gold)" opacity="0.75"><title>PC'+e.pc+': '+pct(v,2)+'</title></rect>';
+        svg5+='<text x="'+(x+bw/2).toFixed(1)+'" y="'+(y-4).toFixed(1)+'" font-size="9" text-anchor="middle" fill="currentColor">'+pct(v,1)+'</text>';
+        svg5+='<text x="'+(x+bw/2).toFixed(1)+'" y="'+(H5-P5+12)+'" font-size="9" text-anchor="middle" fill="currentColor">PC'+e.pc+'</text>';
+      });
+      svg5+='<line x1="'+P5+'" y1="'+(H5-P5)+'" x2="'+(W5-P5)+'" y2="'+(H5-P5)+'" stroke="currentColor" opacity="0.35"/>';
+      svg5+='</svg>';
+      b+='<div style="overflow-x:auto">'+svg5+'</div>';
+    }
+    if(pc.points&&pc.points.length){
+      var xs=pc.points.map(function(p){return Number(p.x);});
+      var ys=pc.points.map(function(p){return Number(p.y);});
+      var xa=Math.min.apply(null,xs),xb=Math.max.apply(null,xs);
+      var ya=Math.min.apply(null,ys),yb=Math.max.apply(null,ys);
+      var W6=640,H6=440,P6=46;
+      var sx=function(v){return P6+(xb===xa?0:(v-xa)/(xb-xa)*(W6-2*P6));};
+      var sy=function(v){return H6-P6-(yb===ya?0:(v-ya)/(yb-ya)*(H6-2*P6));};
+      var gc=pc.group_centroids||{};
+      var gcol={}; var pal=['#b8863c','#5e8b9e','#8b5e8b','#6b8b3c','#a05e3c'];
+      Object.keys(gc||{}).forEach(function(g,i){gcol[g]=pal[i%pal.length];});
+      var svg6='<svg viewBox="0 0 '+W6+' '+H6+'" style="width:100%;max-width:660px;height:auto" role="img" aria-label="PCA scatter">';
+      svg6+='<line x1="'+P6+'" y1="'+(H6-P6)+'" x2="'+(W6-P6)+'" y2="'+(H6-P6)+'" stroke="currentColor" opacity="0.35"/>';
+      svg6+='<line x1="'+P6+'" y1="'+P6+'" x2="'+P6+'" y2="'+(H6-P6)+'" stroke="currentColor" opacity="0.35"/>';
+      svg6+='<line x1="'+P6+'" y1="'+(sy(0).toFixed(1))+'" x2="'+(W6-P6)+'" y2="'+(sy(0).toFixed(1))+'" stroke="currentColor" opacity="0.16" stroke-dasharray="3 3"/>';
+      svg6+='<line x1="'+sx(0).toFixed(1)+'" y1="'+P6+'" x2="'+sx(0).toFixed(1)+'" y2="'+(H6-P6)+'" stroke="currentColor" opacity="0.16" stroke-dasharray="3 3"/>';
+      pc.points.forEach(function(p){
+        var cx=sx(Number(p.x)),cy=sy(Number(p.y));
+        var r=Math.max(3,Math.min(9,Math.sqrt(Number(p.n_named||1))*1.5));
+        svg6+='<circle cx="'+cx.toFixed(1)+'" cy="'+cy.toFixed(1)+'" r="'+r.toFixed(1)+'" fill="'+(gcol[p.group]||'var(--gold)')+'" opacity="0.8"><title>'+esc(p.cat)+' ('+esc(p.group_zh)+'): n_named='+num(p.n_named)+'</title></circle>';
+      });
+      Object.keys(gc||{}).forEach(function(g){
+        var c0=gc[g]; if(!c0)return;
+        var cx=sx(Number(c0.x!==undefined?c0.x:c0.cx)),cy=sy(Number(c0.y!==undefined?c0.y:c0.cy));
+        svg6+='<path d="M'+(cx-6)+','+cy+'L'+(cx+6)+','+cy+'M'+cx+','+(cy-6)+'L'+cx+','+(cy+6)+'" stroke="'+(gcol[g]||'currentColor')+'" stroke-width="1.8"/>';
+      });
+      svg6+='<text x="'+(W6/2)+'" y="'+(H6-8)+'" font-size="10" text-anchor="middle" fill="currentColor">PC1</text>';
+      svg6+='<text x="12" y="'+(H6/2)+'" font-size="10" text-anchor="middle" fill="currentColor" transform="rotate(-90 12 '+(H6/2)+')">PC2</text>';
+      svg6+='</svg>';
+      b+='<div style="overflow-x:auto">'+svg6+'</div>';
+      var leg='<div class="bi-legend">';
+      Object.keys(gc||{}).forEach(function(g){
+        leg+='<span class="bi-lg"><i style="background:'+(gcol[g]||'var(--gold)')+'"></i>'+esc((gc[g]&&(gc[g].zh||gc[g].group_zh))||g)+'</span>';
+      });
+      b+=leg+'</div>';
+      b+='<div style="font-size:0.74em;color:var(--text2)">气泡大小＝该类名号数；十字＝群组重心（40 类逐类实点，未作任何外推）</div>';
+    }
+    h+=sec('bi-pca','📐','主成分分析（降维观察 · 投影有损）','PCA (Dimension Reduction; Projection Is Lossy)',b,false);
+  }
+
+  /* ---------- 9. 帕累托 ---------- */
+  var pa=bi.pareto;
+  if(pa&&pa.series&&pa.series.length){
+    var b=note(pa.note_zh,pa.note_en);
+    var rows=pa.series.map(function(s){
+      return [esc(s.label)+(s.label_en?'<div class="en-line" style="font-size:0.9em;color:var(--text2)">📖 '+esc(s.label_en)+'</div>':''),
+        num(s.total),num(s.n_items),num(s.k80),pct(s.k80_pct_items,2)];
+    });
+    b+=tbl(['量度','总频次','项数','k80','k80 占项数比'],rows);
+    /* 首项累计曲线（取第一组之 points） */
+    var s0=pa.series[0];
+    if(s0&&s0.points&&s0.points.length){
+      var pts=s0.points.slice(0,40);
+      var W7=600,H7=220,P7=40;
+      var xs7=pts.map(function(p){return Number(p.rank);});
+      var ys7=pts.map(function(p){return Number(p.cum_pct);});
+      var x7a=Math.min.apply(null,xs7),x7b=Math.max.apply(null,xs7);
+      var y7a=Math.min.apply(null,ys7),y7b=Math.max.apply(null,ys7);
+      var sx7=function(v){return P7+(x7b===x7a?0:(v-x7a)/(x7b-x7a)*(W7-2*P7));};
+      var sy7=function(v){return H7-P7-(y7b===y7a?0:(v-y7a)/(y7b-y7a)*(H7-2*P7));};
+      var svg7='<svg viewBox="0 0 '+W7+' '+H7+'" style="width:100%;max-width:640px;height:auto" role="img" aria-label="cumulative curve">';
+      /* 80% 参考线 */
+      var y80=sy7(0.8);
+      svg7+='<line x1="'+P7+'" y1="'+y80.toFixed(1)+'" x2="'+(W7-P7)+'" y2="'+y80.toFixed(1)+'" stroke="var(--red)" stroke-width="1" stroke-dasharray="4 3" opacity="0.8"/>';
+      svg7+='<text x="'+(W7-P7)+'" y="'+(y80-4).toFixed(1)+'" font-size="9" text-anchor="end" fill="var(--red)">80% 线</text>';
+      svg7+='<line x1="'+P7+'" y1="'+(H7-P7)+'" x2="'+(W7-P7)+'" y2="'+(H7-P7)+'" stroke="currentColor" opacity="0.35"/>';
+      svg7+='<polyline points="'+pts.map(function(p){return sx7(Number(p.rank)).toFixed(1)+','+sy7(Number(p.cum_pct)).toFixed(1);}).join(' ')+'" fill="none" stroke="var(--gold)" stroke-width="1.8"/>';
+      pts.forEach(function(p){
+        svg7+='<circle cx="'+sx7(Number(p.rank)).toFixed(1)+'" cy="'+sy7(Number(p.cum_pct)).toFixed(1)+'" r="2.2" fill="var(--gold)"><title>#'+p.rank+' '+esc(p.key)+' n='+num(p.n)+' 累计 '+pct(p.cum_pct,2)+'</title></circle>';
+      });
+      svg7+='<text x="4" y="12" font-size="9.5" fill="currentColor">'+esc(s0.label)+' · 累计占比（前 '+pts.length+' 项）</text>';
+      svg7+='<text x="'+(W7/2)+'" y="'+(H7-6)+'" font-size="9.5" text-anchor="middle" fill="currentColor">位次 rank</text>';
+      svg7+='</svg>';
+      b+='<div style="overflow-x:auto">'+svg7+'</div>';
+    }
+    h+=sec('bi-pareto','📊','帕累托与集中度（语汇集中于少数词素）','Pareto & Concentration',b,false);
+  }
+
+  /* ---------- 10. 网络中心性（必置于截断声明之后）---------- */
+  if(nw&&(nw.n_nodes!==undefined)){
+    var b=note(nw.note_zh,nw.note_en);
+    b+=caveat('本页以下中心性数值仅为**强共现子图**上之中心性，'+num(tr?tr.n_used_edges:0)+' 边（自全部 '+num(tr?tr.n_all_pairs:0)+' 对截断而来），**非全网之中心性**。','All centrality figures below are computed on the strong-co-occurrence subgraph, not on the full network.');
+    b+=tbl(['网络规模','值'],[
+      ['节点数（不同词素）',num(nw.n_nodes)],
+      ['入网边数',num(nw.n_edges)],
+      ['活跃节点（入网者）',num(nw.n_active)],
+      ['孤立节点（零共现）',num(nw.isolated)]
+    ]);
+    if(nw.isolated_note_zh) b+=note(nw.isolated_note_zh,nw.isolated_note_en);
+    if(nw.top_pagerank&&nw.top_pagerank.length){
+      b+='<h4>PageRank（前 12）</h4>';
+      b+=tbl(['词素','语义域','出现次数','PageRank','度'],[
+        nw.top_pagerank.slice(0,12).map(function(r){
+          return [esc(r.zh||r.id),esc(r.domain||''),num(r.n),num(r.pagerank,6),num(r.degree)];
+        })
+      ]);
+    }
+    if(nw.top_betweenness&&nw.top_betweenness.length){
+      b+='<h4>介数中心性（前 10）</h4>';
+      b+=tbl(['词素','语义域','介数'],[
+        nw.top_betweenness.slice(0,10).map(function(r){
+          return [esc(r.zh||r.id),esc(r.domain||''),num(r.betweenness!==undefined?r.betweenness:r.value,6)];
+        })
+      ]);
+    }
+    if(nw.communities&&nw.communities.length){
+      b+='<h4>社群（'+(nw.communities||[]).length+' 个 · 覆盖 '+pct(nw.community_coverage,1)+'）</h4>';
+      b+=tbl(['社群','规模','代表词素（前 8）'],[
+        nw.communities.slice(0,12).map(function(c,i){
+          var mem=c.members||[];
+          return ['G'+(i+1),num(c.size!==undefined?c.size:mem.length),
+            '<span style="font-size:0.86em">'+mem.slice(0,8).map(function(m){return esc(m.zh||m.id);}).join('、')+'</span>'];
+        })
+      ]);
+    }
+    if(nw.method_zh) b+=note(nw.method_zh,nw.method_en);
+    h+=sec('bi-network','🕸️','词素共现网络中心性（限强共现子图）','Morpheme Co-occurrence Centrality (Strong Subgraph Only)',b,false);
+  }
+
+  /* ---------- 11. 序位置换检验 ---------- */
+  var od=bi.ordinal;
+  if(od){
+    var b=note(od.note_zh,od.note_en);
+    if(od.method_zh) b+=note(od.method_zh,od.method_en);
+    b+=tbl(['观测量','值'],[
+      ['相邻类平均相似度（观测）',num(od.adjacent_mean,4)],
+      ['零分布均值（随机置换）',num(od.null_mean,4)],
+      ['零分布标准差',num(od.null_sd,4)],
+      ['z 值',num(od.z,4)],
+      ['p 值（正态近似）',od.p===0?'< 1e-9':num(od.p,6)],
+      ['全部两两平均相似度',num(od.all_pairs_mean,4)],
+      ['同群组相邻对',num(od.same_group_adjacent,4)],
+      ['跨群组相邻对',num(od.cross_group_adjacent,4)]
+    ]);
+    var cf2=od.confound;
+    if(cf2&&cf2.adj_same_template_mean!==undefined){
+      b+=tbl(['去混淆（模板代理＝类尾）','值'],[
+        ['相邻且同类尾',num(cf2.adj_same_template_mean,4)],
+        ['相邻但类尾不同',num(cf2.adj_diff_template_mean,4)],
+        ['差（同−异）',num(cf2.same_minus_diff,4)]
+      ]);
+      b+=caveat('模板标签为**类首名末字之代理**（如「主城神」「主地神」皆以「神」为类尾），系分析层之代理变量，非经文所定之语义类。','Template labels are a proxy derived from the last character of each class name, not a sutra-given semantic class.');
+    }
+    if(od.segments&&od.segments.length){
+      b+=tbl(['分段','类次范围','类数','段内相邻平均相似度'],[
+        od.segments.map(function(s){
+          return [esc(s.zh||s.group),(s.from_idx!==undefined?(s.from_idx+'–'+s.to_idx):'—'),num(s.n_classes),num(s.mean_sim_internal,4)];
+        })
+      ]);
+    }
+    if(od.conclusion_zh) b+='<div class="bi-find">'+zhEn(od.conclusion_zh,od.conclusion_en)+'</div>';
+    h+=sec('bi-ordinal','🔢','序位结构检验（类次编排含语义梯度？）','Ordinal Structure Test: Is Sutra Order Semantic?',b,false);
+  }
+
+  /* ---------- 12. 质量与稳健性 ---------- */
+  var q=bi.quality;
+  if(q){
+    var b=note(q.note_zh,q.note_en);
+    if(q.grade_policy_zh) b+='<div class="bi-caveat">'+zhEn(q.grade_policy_zh,q.grade_policy_en)+'</div>';
+    if(q.robustness&&q.robustness.length){
+      var rows=q.robustness.map(function(r){
+        return [esc(r.id||''),'<b>'+md(r.claim_zh||r.zh||'')+'</b>'+(r.claim_en?'<div class="en-line" style="font-size:0.9em;color:var(--text2)">📖 '+esc(r.claim_en||r.en)+'</div>':'')
+          ,md(r.finding_zh||r.result_zh||r.result||'')+(r.finding_en||r.result_en?'<div class="en-line" style="font-size:0.9em;color:var(--text2)">📖 '+esc(r.finding_en||r.result_en)+'</div>':'')];
+      });
+      b+=tbl(['#','稳健性检验','结果'],rows);
+    }
+    if(q.worst_classes&&q.worst_classes.length){
+      b+='<h4>判读存疑率最高之群</h4>';
+      b+=tbl(['群组','判读存疑率'],[
+        q.worst_classes.slice(0,8).map(function(r){
+          return [esc(r.zh||r.key||r.group_zh),pct(r.rate!==undefined?r.rate:r.pct,2)];
+        })
+      ]);
+    }
+    if(q.outliers&&q.outliers.length){
+      b+='<h4>离群类（语汇面貌与他类皆不相近）</h4>';
+      b+=tbl(['类','群组','与他类平均相似度'],[
+        q.outliers.map(function(r){return [esc(r.cat),esc(r.group_zh),num(r.mean_sim,4)];})
+      ]);
+      if(q.outlier_note_zh) b+=note(q.outlier_note_zh,q.outlier_note_en);
+    }
+    h+=sec('bi-quality','✅','数据质量与稳健性（度量分析自身之可信度）','Data Quality & Robustness (Reliability of This Analysis)',b,false);
+  }
+
+  /* ---------- 13. 结论摘要 ---------- */
+  var ex=bi.executive;
+  if(ex&&ex.findings&&ex.findings.length){
+    var b=note(ex.note_zh,ex.note_en);
+    b+='<ol class="bi-findings">';
+    ex.findings.forEach(function(f){
+      b+='<li>'+(f.id?'<b>'+esc(f.id)+'</b>　':'')+md(f.zh||f.text_zh||'')
+        +(f.en||f.text_en?'<div class="en-line" style="color:var(--text2);font-size:0.94em">📖 '+md(f.en||f.text_en)+'</div>':'')
+        +(f.evidence?'<div style="font-size:0.78em;color:var(--text2);margin-top:2px">🔎 证据：'+esc(f.evidence)+'</div>':'')+'</li>';
+    });
+    b+='</ol>';
+    h+=sec('bi-exec','📌','分析结论（解释层 · 非经文）','Findings (Interpretive Layer, Not Sutra Text)',b,false);
+  }
+
+  h+='</section>';
+  return h;
+}
+
+</script>
+<script src="../js/reading_pos.js?v=202612011124"></script>
+
+</body>
+</html>
