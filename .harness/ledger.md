@@ -1485,4 +1485,4 @@ L.194 · P14《须弥顶上偈赞品》充实批 成篇（2026-10-26）：附品
 - **重建**：以 `git show HEAD:data/translation/standalone_articles.yaml` 暫換後執行 `build.py`，完後還原工作區版本，避開 L.539 登記表修訂污染；重建 `articles/kongzi.html`、`articles/index.html`、`tabs/gap.html`。
 - **授權邊界**：本地 commit；push 未授權。
 
-
+- **獨立文章·L.559《孟子》成篇入站**（2026-12-04）：`workspace/mengzi/` 32 快照；116 條引文全由切片生成並逐字回源（verify_quotes 五段 PASS）；正文 16 節＋8 圖＋18 段 EN、29,198 CJK；附錄 A 年表／B 引文索引 116 列／C 未竟書目／D 從祀名單；分章實測 260 章（滕文公上第三章標目脫漏，已說明）。`standalone_articles.yaml` 增 `mengzi`（ruxue／4）、`navigation.yaml` 增子目；主頁 `index.html` 新增 `entry-bar` 直達 `articles/index.html`，390px 0 溢出、console 無 error。待核：字號、師承、生卒、伐燕、元豐封爵年、洪武罷配享、節文條數。push 未授權。

@@ -4599,4 +4599,13 @@ T0／T1 双向比勘，**新增 S20–S25 六条实证**，所得**不立单一�
 - **重建**：以 `git show HEAD:data/translation/standalone_articles.yaml` 暫換後執行 `build.py`，完後還原工作區版本，避開 L.539 登記表修訂污染；重建 `articles/kongzi.html`、`articles/index.html`、`tabs/gap.html`。
 - **授權邊界**：本地 commit；push 未授權。
 
+### L.559（獨立文章）· 2026-12-04 · 《孟子》篇成篇與入站
 
+- **成篇**：`docs/宗派研究/孟子：性善、仁政與士的尊嚴.md`，16 節＋附錄 A（年表）／B（引文篇章索引 116 列）／C（未竟書目）／D（弟子從祀名單）＋參考來源表；29,198 CJK、8 幅自繪 SVG、23 表、逐節 EN 18 段。
+- **來源**：`workspace/mengzi/` 32 快照，《孟子》十四篇白文＋趙岐題辭與注疏抽樣＋史漢隋唐至明清禮志＋朱熹序說＋論衡／原道／戴震＋列女傳＋鄒縣廟碑＋荀韓；`manifest.json` 記 `revid`、`fetched_at` 2026-12-03、SHA-256、`evidence_tier`。
+- **引文**：116 條（q001–q116）全由快照切片生成；`verify_quotes.py` 五段 ALL CHECKS PASSED；分章核對修正 5 條 note 後重跑。
+- **分章**：實測 260 章；《滕文公上》第三章標目脫漏（標目 1、2、4、5）；趙岐 261 章與代本 260 章之差列附錄 B，不作「誰錯」之斷。
+- **入站**：`standalone_articles.yaml` 增 `mengzi`（儒學與經學、`ruxue`、`order_in_group: 4`）；`navigation.yaml` 增子目；重建 `articles/mengzi.html`／`articles/index.html`／`tabs/gap.html`。建站以 `git show HEAD:` 暫換登記表，避開 L.539 工作區修訂。
+- **主頁入口**：`web/demo/index.html` 新增 `.entry-bar` 獨立文章總目入口；390px 量測 0 溢出、console 無 error。
+- **待核**：字子車／子輿、受業子思兩說、生卒年、伐燕年代、宋封鄒國公確年、洪武罷配享年數、《孟子節文》刪除條數。
+- **授權邊界**：本地 commit；push 未授權。

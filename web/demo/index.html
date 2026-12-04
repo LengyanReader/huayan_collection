@@ -28,6 +28,13 @@ main{max-width:1000px;width:100%;padding:32px 20px 48px}
 .card p{font-size:0.82em;line-height:1.7;color:var(--text2)}
 .card .tag-row{margin-top:10px;display:flex;gap:6px;flex-wrap:wrap}
 .card .tag{display:inline-block;padding:2px 8px;border-radius:10px;font-size:0.7em;font-weight:600;background:rgba(184,134,60,0.1);color:var(--gold)}
+.entry-bar{display:flex;align-items:center;gap:14px;width:100%;margin:0 0 28px;padding:16px 20px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:12px;text-decoration:none;color:var(--text);transition:all 0.3s}
+.entry-bar:hover{border-color:var(--gold);box-shadow:0 8px 28px rgba(60,40,20,0.12);transform:translateY(-2px)}
+.entry-bar .eb-icon{font-size:1.7em;flex:none}
+.entry-bar .eb-body{flex:1;min-width:0}
+.entry-bar .eb-title{color:var(--gold);font-size:1.02em;font-weight:700}
+.entry-bar .eb-sub{display:block;font-size:0.78em;color:var(--text2);margin-top:3px;line-height:1.6}
+.entry-bar .eb-arrow{color:var(--gold);font-size:1.4em;flex:none}
 footer{text-align:center;padding:20px;color:var(--text2);font-size:0.72em;border-top:1px solid var(--line);width:100%}
 footer a{color:var(--blue)}
 </style>
@@ -52,6 +59,14 @@ footer a{color:var(--blue)}
     <div class="stat"><div class="num">6</div><div class="lbl">Modules · 板块</div></div>
     <div class="stat"><div class="num">73</div><div class="lbl">Civilizations · 文明</div></div>
   </div>
+  <a href="articles/index.html" class="entry-bar">
+    <span class="eb-icon">📚</span>
+    <span class="eb-body">
+      <span class="eb-title">独立文章 · 全文总目录</span>
+      <span class="eb-sub">儒学与经学 · 宗派与判教 · 道教与道藏 · 修学与禅门 · 跨学科对读 —— 按分类进入每一篇完整文章（含〈孟子：性善、仁政與士的尊嚴〉新篇）</span>
+    </span>
+    <span class="eb-arrow">→</span>
+  </a>
   <div class="grid">
     <a href="famai/index.html" class="card">
       <span class="icon">🌊</span>

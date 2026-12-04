@@ -4795,4 +4795,14 @@ done(
 - **重建**：以 `git show HEAD:data/translation/standalone_articles.yaml` 暫換後執行 `build.py`，完後還原工作區版本，避開 L.539 登記表修訂污染；重建 `articles/kongzi.html`、`articles/index.html`、`tabs/gap.html`。
 - **授權邊界**：本地 commit；push 未授權。
 
+## L.559（獨立文章）· 2026-12-04 · 《孟子》篇交付記錄
 
+- **成篇**：`docs/宗派研究/孟子：性善、仁政與士的尊嚴.md`，凡例＋閱讀路徑＋導論＋十五節＋結論，附錄 A–D 與參考來源；29,198 CJK、8 圖、23 表、18 段 EN。
+- **引文**：116 條（q001–q116），`workspace/mengzi/mkquotes.py` 由快照切片生成；`verify_quotes.py` 五段 ALL CHECKS PASSED（manifest 雜湊／切片自測／分章計數／逐條回源／正文使用）。
+- **分章**：實測 260 章；《滕文公上》第三章標目脫漏，標目作 1、2、4、5；趙岐稱 261 章，差在《梁惠王》篇，兩存並說明。
+- **代本缺陷處理**：《梁惠王上》6 引號錯亂（q003 改取末段）、《公孫丑上》q012／q013 起句殘缺引號（改從句中起切）、《告子上》「萬zh:鍾」模板殘留（q050 避開）；《隋書（四庫）》諱字與 OCR 殘損處只引可判讀片段。
+- **入站**：`standalone_articles.yaml` 增 `mengzi`（`ruxue`、`order_in_group: 4`）；`navigation.yaml` 增子目；重建 `articles/mengzi.html`（219 KB）、`articles/index.html`、`tabs/gap.html`。
+- **主頁入口**：`web/demo/index.html` 加 `entry-bar` 直達 `articles/index.html`；390px 量測首頁、目錄、文章頁皆 0 溢出，console 無 error。
+- **門禁**：`python .harness/check.py .` → OK；`verify_quotes.py` → ALL CHECKS PASSED。
+- **待核**：字號、師承、生卒、伐燕、元豐封爵年、洪武罷配享、節文條數（詳正文與附錄 A）。
+- **授權邊界**：本地 commit；push 未授權。

@@ -183,6 +183,8 @@ navigation:
         action: {type: link, href: ../articles/zhougong.html}
       - label: 孔子：史料、觀念與後世形象
         action: {type: link, href: ../articles/kongzi.html}
+      - label: 孟子：性善、仁政與士的尊嚴
+        action: {type: link, href: ../articles/mengzi.html}
       - label: 道家与道教
         action: {type: link, href: ../articles/daojia-origins.html}
       - label: 道教与道藏
