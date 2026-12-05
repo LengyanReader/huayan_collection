@@ -4609,3 +4609,13 @@ T0／T1 双向比勘，**新增 S20–S25 六条实证**，所得**不立单一�
 - **主頁入口**：`web/demo/index.html` 新增 `.entry-bar` 獨立文章總目入口；390px 量測 0 溢出、console 無 error。
 - **待核**：字子車／子輿、受業子思兩說、生卒年、伐燕年代、宋封鄒國公確年、洪武罷配享年數、《孟子節文》刪除條數。
 - **授權邊界**：本地 commit；push 未授權。
+
+ L.560（獨立文章）· 2026-12-05 · 《老子》篇成篇與入站
+
+- **成篇**：`docs/宗派研究/老子：道、無為與一個被神化的作者.md`，導論＋十四節＋結論＋附錄 A（年表）／B（引文索引 122 列）／C（未竟書目）／D（版本與注家名錄）＋參考來源表；34,996 CJK、7 幅自繪 SVG、11 表、逐節 EN 16 段。
+- **來源**：`workspace/laozi/` 50 快照，含王弼本經注、河上公道／德經經注、郭店簡、帛書校勘版、想爾注、傅奕本、史漢隋唐至元明諸史、御註四種、朱熹韓愈王夫之；`manifest.json` 記 `revid`、`fetched_at` 2026-12-04、SHA-256、`evidence_tier`、`usable_for_quotes`。
+- **引文**：122 條（q001–q122）全由快照切片生成；`verify_quotes.py` 五段 ALL CHECKS PASSED；`assemble.py` 以 `@@qNNN@@` 裝配並自動生成附錄 B。
+- **入站**：`standalone_articles.yaml` 增 `laozi`（道家與道教、`daojia`、`order_in_group: 2`）；`navigation.yaml` 增子目；重建 `articles/laozi.html`／`articles/index.html`／`tabs/gap.html`；建站以 `git show HEAD:` 暫換登記表。
+- **門禁**：`.harness/check.py` OK；三頁 console 無 error；390px 文章頁與目錄頁 0 溢出（gap 頁側欄為既有離屏結構，文檔 scrollWidth 371）。
+- **待核**：生卒籍貫、問禮之年、關名、太史儋與百二十九年、世系八代、北大漢簡分章字數、傅奕本淵源、避諱改字、想爾注與《清靜經》《感應篇》年代。
+- **授權邊界**：本地 commit；push 未授權。

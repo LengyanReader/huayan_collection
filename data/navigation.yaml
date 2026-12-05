@@ -187,6 +187,8 @@ navigation:
         action: {type: link, href: ../articles/mengzi.html}
       - label: 道家与道教
         action: {type: link, href: ../articles/daojia-origins.html}
+      - label: 老子：道、無為與一個被神化的作者
+        action: {type: link, href: ../articles/laozi.html}
       - label: 道教与道藏
         action: {type: link, href: ../articles/daozang-tongkao.html}
 

@@ -1,0 +1,1348 @@
+- id: q001
+  key: laozi_wangbi_jing
+  note: 一章；道不可道
+  quote: '道可道，非常道，名可名，非常名；
+
+    無名，天地之始，有名，萬物之母。
+
+    故常無欲，以觀其妙，
+
+    常有欲，以觀其徼；
+
+    此兩者，同出而異名，同謂之玄。玄之又玄，眾妙之門。'
+  chars: 80
+  sha256: 545910f22a30f5794d03d550c0913a9a852f2f28891a51e5468edeaed8cacc1d
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q002
+  key: laozi_wangbi_jing
+  note: 二章；有無相生
+  quote: 天下皆知美之為美，斯惡已。皆知善之為善，斯不善已。故有無相生，難易相成，長短相較，高下相傾，音聲相和，前後相隨。
+  chars: 56
+  sha256: bae86c05680f58ad36ad0c4b6adb0eed82ba838c3c25b8d94392396059218b49
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q003
+  key: laozi_wangbi_jing
+  note: 二章；無為之事、不言之教
+  quote: '是以聖人處無為之事，
+
+    行不言之教；萬物作焉而不辭，生而不有，為而不恃，
+
+    功成而弗居。
+
+    夫唯弗居，是以不去。'
+  chars: 53
+  sha256: 2d2818ed85daf14120cef87752ab7186d916452a76715042671602e06a161a6f
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q004
+  key: laozi_wangbi_jing
+  note: 三章；不尚賢
+  quote: 不尚賢，使民不爭；不貴難得之貨，使民不為盜；不見可欲，使民心不亂。
+  chars: 33
+  sha256: 07821274a0233195817775d344c8e15ae61afae412b87a46a42248351afaf933
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q005
+  key: laozi_wangbi_jing
+  note: 三章；聖人之治
+  quote: '是以聖人之治，虛其心，實其腹，
+
+    弱其志，強其骨。
+
+    常使民無知無欲。
+
+    使夫智者不敢為也。
+
+    為無為，則無不治。'
+  chars: 53
+  sha256: 2b18390cb6b518fad4737db4dc5fe45d10ef66d6a0a98f538610f2c650d33d66
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q006
+  key: laozi_wangbi_jing
+  note: 五章；天地不仁
+  quote: '天地不仁，以萬物為芻狗；
+
+    聖人不仁，以百姓為芻狗。
+
+    天地之間，其猶橐籥乎？虛而不屈，動而愈出。
+
+    多言數窮，不如守中。'
+  chars: 58
+  sha256: 22065365fb00be516943ccc99f7ed97a67088a8017df92f7659b11b0594504e8
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q007
+  key: laozi_wangbi_jing
+  note: 六章；谷神玄牝
+  quote: 谷神不死，是謂玄牝。玄牝之門，是謂天地根。緜緜若存，用之不勤。
+  chars: 31
+  sha256: acd9dee0ab39dcd0727015774ee13bb64ec8d081fef071be8981ddc5d5e789cd
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q008
+  key: laozi_wangbi_jing
+  note: 七章；後身外身
+  quote: '天長地久。天地所以能長且久者，以其不自生，
+
+    故能長生。是以聖人後其身而身先；外其身而身存。非以其無私邪，故能成其私。'
+  chars: 58
+  sha256: f92c4d80194a6700160eb4ce10503542f823c031365d7169b1a8da6cf81e2107
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q009
+  key: laozi_wangbi_jing
+  note: 八章；上善若水
+  quote: '上善若水。水善利萬物而不爭，處眾人之所惡，
+
+    故幾於道。'
+  chars: 27
+  sha256: 279c0fd56b12c8218a7ca206ba64e7119a9e7024aee495afe0e8fd64dbfb973a
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q010
+  key: laozi_wangbi_jing
+  note: 八章；七善
+  quote: 居善地，心善淵，與善仁，言善信，正善治，事善能，動善時。夫唯不爭，故無尤。
+  chars: 37
+  sha256: f471487db156ff9b54a43068b1395eddee680c6b4dfa998bef60d2f032964ed9
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q011
+  key: laozi_wangbi_jing
+  note: 十一章；有無之用
+  quote: '三十輻共一轂，當其無，有車之用。
+
+    埏埴以為器，當其無，有器之用。鑿戶牖以為室，當其無，有室之用。故有之以為利，無之以為用。'
+  chars: 61
+  sha256: 990d9fa1849a6b1e2e5a7402cbfd6d8009dee6c5404778ba14534e46d6fb6285
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q012
+  key: laozi_wangbi_jing
+  note: 十四章；無狀之狀
+  quote: '視之不見名曰夷，聽之不聞名曰希，搏之不得名曰微。此三者，不可致詰，故混而為一。
+
+    其上不皦，其下不昧。繩繩不可名，復歸於無物。是謂無狀之狀，無物之象，
+
+    是謂惚恍。'
+  chars: 80
+  sha256: 93b3e5cbb38eb218260b9250060acc25a026dcf8c3d36cbe014a95f32b9cab6a
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q013
+  key: laozi_wangbi_jing
+  note: 十六章；歸根復命
+  quote: '致虛極，守靜篤。
+
+    萬物並作，吾以觀復。
+
+    夫物芸芸，各復歸其根。歸根曰靜，是謂復命。復命曰常，
+
+    知常曰明。'
+  chars: 52
+  sha256: 04ee364c01207c97107a5ac10614b6e252cbd8ecbd926cdba902b3d4b20a4ce7
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q014
+  key: laozi_wangbi_jing
+  note: 十七章；四等之治
+  quote: '太上，下知有之，
+
+    其次，親而譽之，
+
+    其次，畏之，
+
+    其次，侮之。
+
+    信不足焉，有不信焉。
+
+    悠兮其貴言，功成事遂，百姓皆謂：我自然。'
+  chars: 63
+  sha256: 87b67674d42cbc22812fefaa50354c4229ed3ac56d048a213e668c5023a73950
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q015
+  key: laozi_wangbi_jing
+  note: 十八章；仁義之起
+  quote: '大道廢，有仁義；
+
+    智慧出，有大偽；
+
+    六親不和，有孝慈；國家昏亂，有忠臣。'
+  chars: 36
+  sha256: 9ab511584d9d90bd9bff5ea3fc73a5c3de265d50cc4e543686cbfdb08f86ec85
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q016
+  key: laozi_wangbi_jing
+  note: 十九章；見素抱樸
+  quote: 絕聖棄智，民利百倍；絕仁棄義，民復孝慈；絕巧棄利，盜賊無有。此三者以為文不足，故令有所屬﹕見素抱樸，少私寡欲。
+  chars: 55
+  sha256: f444ae8002d0060927c62a168b2b79bc74526ecc2fd10dcd66d6c329aadeccab
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q017
+  key: laozi_wangbi_jing
+  note: 二十章；絕學無憂
+  quote: 絕學無憂，唯之與阿，相去幾何？善之與惡，相去若何？人之所畏，不可不畏。
+  chars: 35
+  sha256: 695de5ecdcaa7dfcbe946762cd65d52ce6e76d45b16ee9b64120c43bc08ffa4e
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q018
+  key: laozi_wangbi_jing
+  note: 二十五章；四大、道法自然
+  quote: '有物混成，先天地生。
+
+    寂兮寥兮，獨立而不改，
+
+    周行而不殆，可以為天下母。
+
+    吾不知其名，
+
+    字之曰道，
+
+    強為之名曰大。
+
+    大曰逝，
+
+    逝曰遠，遠曰反。
+
+    故道大，天大，地大，王亦大。
+
+    域中有四大，
+
+    而王居其一焉。
+
+    人法地，地法天，天法道，道法自然。'
+  chars: 119
+  sha256: 26512a77c227e74d24c7bfbf04f7a10237a44a6dbfa7295347b01fc219146bdc
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q019
+  key: laozi_wangbi_jing
+  note: 二十八章；知雄守雌
+  quote: '知其雄，守其雌，為天下谿。為天下谿，常德不離，復歸於嬰兒。
+
+    知其白，守其黑，為天下式。
+
+    為天下式，常德不忒，
+
+    復歸於無極。
+
+    知其榮，守其辱，為天下谷，常德乃足，復歸於樸。'
+  chars: 85
+  sha256: 62bb6cd5ef6f2f88ee19d53c48e8304a8dfa7183e31cf8354f4b6a617174b90a
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q020
+  key: laozi_wangbi_jing
+  note: 三十二章；道常無名
+  quote: '道常無名，樸雖小，天下莫能臣也。侯王若能守之，萬物將自賓。
+
+    天地相合，以降甘露，民莫之令而自均。
+
+    始制有名，名亦既有，夫亦將知止，知止所以不殆。'
+  chars: 72
+  sha256: 918d2586cfdeb7cad253e39a579f85ba1f7c2e2ed8bc822f80b0be19c31a6108
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q021
+  key: laozi_wangbi_jing
+  note: 三十三章；自知自勝
+  quote: '知人者智，自知者明。
+
+    勝人者有力，自勝者強。
+
+    知足者富。
+
+    強行者有志。
+
+    不失其所者久。
+
+    死而不亡者壽。'
+  chars: 51
+  sha256: 4b124d455734dfaea0fd8eec175be2576ae5d41ee68e782c47b8246bc687b496
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q022
+  key: laozi_wangbi_jing
+  note: 三十七章；無為而無不為
+  quote: '道常無為
+
+    而無不為。
+
+    侯王若能守之，萬物將自化。化而欲作，吾將鎮之以無名之樸。
+
+    無名之樸，夫亦將無欲。
+
+    不欲以靜，天下將自定。'
+  chars: 63
+  sha256: aa330a244aa572bf0b83b0d07d88488bc3ca470cca999de83bbb7751740cd041
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q023
+  key: laozi_wangbi_jing
+  note: 三十八章；道德仁義禮之降
+  quote: 上德不德，是以有德；下德不失德，是以無德。上德無為而無以為，下德為之而有以為。上仁為之而無以為，上義為之而有以為。上禮為之而莫之應， 則攘臂而扔之。故失道而後德，失德而後仁，失仁而後義，失義而後禮。夫禮者，忠信之薄，而亂之首。前識者，道之華，而愚之始。是以大丈夫處其厚，不居其薄；處其實，不居其華。故去彼取此。
+  chars: 155
+  sha256: 06ff64f143ade8a14698277dad861e710b12d00d3ddd5b0dd57eaee8a963894c
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q024
+  key: laozi_wangbi_jing
+  note: 四十章；反與弱
+  quote: '反者道之動，
+
+    弱者道之用。
+
+    天下萬物生於有，有生於無。'
+  chars: 27
+  sha256: ef96eb77f1784321431b18be146c269e6f05e0bf8cddaa8fc65ad8fac4bd0a7e
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q025
+  key: laozi_wangbi_jing
+  note: 四十一章；三士聞道
+  quote: '上士聞道，勤而行之；
+
+    中士聞道，若存若亡；下士聞道，大笑之。不笑不足以為道。'
+  chars: 38
+  sha256: 8b574fe54d76a25138cd2f7e36a3bae9ef70323cab51cc3cb491615491a68804
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q026
+  key: laozi_wangbi_jing
+  note: 四十一章；大器晚成諸句
+  quote: '大方無隅，
+
+    大器晚成，
+
+    大音希聲，
+
+    大象無形，
+
+    道隱無名。夫唯道，善貸且成。'
+  chars: 38
+  sha256: 9f9c00ba2ecd110e8301911b0358c231a5c35aabeab98073138c2f933fd10eaf
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q027
+  key: laozi_wangbi_jing
+  note: 四十二章；道生萬物
+  quote: 道生一，一生二，二生三，三生萬物。萬物負陰而抱陽，沖氣以為和。
+  chars: 31
+  sha256: 3b3ff1214d0eabd1fdbb2c6a793429ae26f536c6a48471569fc2f0888bc2ef8a
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q028
+  key: laozi_wangbi_jing
+  note: 四十三章；至柔馳騁至堅
+  quote: '天下之至柔，馳騁天下之至堅。
+
+    無有入無間，吾是以知無為之有益。'
+  chars: 31
+  sha256: 1141ec1d40898b904af9108d5417cf1d7cf2249f5603c38ac79635bba943b224
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q029
+  key: laozi_wangbi_jing
+  note: 四十四章；知足知止
+  quote: '名與身孰親？
+
+    身與貨孰多？
+
+    得與亡孰病？
+
+    是故甚愛必大費，多藏必厚亡，
+
+    知足不辱，知止不殆，可以長久。'
+  chars: 51
+  sha256: 1ce27a3a9d3cb749af8d37e947b893d3982eae3cbe43b9271f5c2aabfc3d3a35
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q030
+  key: laozi_wangbi_jing
+  note: 四十六章；知足之足
+  quote: '天下有道，卻走馬以糞。
+
+    天下無道，戎馬生於郊。
+
+    禍莫大於不知足；咎莫大於欲得。故知足之足，常足矣。'
+  chars: 49
+  sha256: d35c1e41e135a25d86f1b99244adb9974960ba80a8419335d2d5cbf43902eda0
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q031
+  key: laozi_wangbi_jing
+  note: 四十七章；不出戶知天下
+  quote: '不出戶，知天下；不闚牖，見天道。
+
+    其出彌遠，其知彌少。
+
+    是以聖人不行而知，不見而名，
+
+    不為而成。'
+  chars: 48
+  sha256: 785b454e16178176166573d82e2ead8224adba9566098bb842dfef30417a0356
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q032
+  key: laozi_wangbi_jing
+  note: 四十八章；為學與為道
+  quote: '為學日益，
+
+    為道日損。
+
+    損之又損，以至於無為。無為而無不為。'
+  chars: 30
+  sha256: 30d1ead2e9502e0290db76daaaa6c5705b3222eaff4708252008444cafaa96d5
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q033
+  key: laozi_wangbi_jing
+  note: 四十九章；以百姓心為心
+  quote: '聖人無常心，以百姓心為心。
+
+    善者，吾善之；不善者，吾亦善之，
+
+    德善。
+
+    信者，吾信之；不信者，吾亦信之，德信。聖人在天下歙歙，為天下渾其心，
+
+    百姓皆注其耳目,
+
+    聖人皆孩之。'
+  chars: 85
+  sha256: cfb0e3306c45080a8fd88ef75ae848dabb821c1b712581a066685f1f3f85b4a3
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q034
+  key: laozi_wangbi_jing
+  note: 五十章；善攝生
+  quote: '出生入死。
+
+    生之徒，十有三；死之徒，十有三；人之生，動之死地，亦十有三。夫何故？以其生生之厚。蓋聞善攝生者，陸行不遇兕虎，入軍不被甲兵；兕無所投其角，虎無所措其爪，兵無所容其刃。夫何故？以其無死地。'
+  chars: 99
+  sha256: 3abc4cda4fb956e73f5b02ee88eed0c79b65030094582fd843dcfa5aaf5dbee7
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q035
+  key: laozi_wangbi_jing
+  note: 五十一章；道生德畜
+  quote: '道生之，德畜之，物形之，勢成之。
+
+    是以萬物莫不尊道而貴德。
+
+    道之尊，德之貴，夫莫之命而常自然。
+
+    故道生之，德畜之。長之育之，亭之毒之，蓋之覆之。
+
+    生而不有，為而不恃，
+
+    長而不宰。是謂玄德。'
+  chars: 94
+  sha256: 41de0e5f6e57750cde1aa2ff7d520dd1ec2d06ff3a91aa5ad38320240d1ae204
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q036
+  key: laozi_wangbi_jing
+  note: 五十五章；赤子
+  quote: '含德之厚，比於赤子。蜂蠆虺蛇不螫，猛獸不據，攫鳥不搏。
+
+    骨弱筋柔而握固。
+
+    未知牝牡之合而全作，
+
+    精之至也。終日號而不嗄，
+
+    和之至也。'
+  chars: 66
+  sha256: 46fb33877109649f14cb6d0c412b223bc46cf75ff7d337b4baca0ee5cde97a30
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q037
+  key: laozi_wangbi_jing
+  note: 五十六章；玄同
+  quote: '知者不言，
+
+    言者不知。
+
+    塞其兌，閉其門，挫其銳，
+
+    解其分，
+
+    和其光，
+
+    同其塵，
+
+    是謂玄同。故不可得而親，不可得而疏；
+
+    不可得而利，不可得而害；
+
+    不可得而貴，不可得而賤。
+
+    故為天下貴。'
+  chars: 91
+  sha256: ee9cf29a85add6b32d880e719a0d195dfa8b237af04e56fb51d3e7c6d4b2d4d5
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q038
+  key: laozi_wangbi_jing
+  note: 五十七章；四自
+  quote: '以正治國，以奇用兵，以無事取天下。
+
+    吾何以知其然哉？以此。天下多忌諱，而民彌貧；民多利器，國家滋昬；
+
+    人多伎巧，奇物滋起；
+
+    法令滋彰，盜賊多有。
+
+    故聖人云﹕「我無為而民自化，我好靜而民自正，我無事而民自富，我無欲而民自樸。」'
+  chars: 112
+  sha256: 8f6c922b263b9ef4ab02dd45187a0cf228726d6fecdf07a8cfc70cf23353ba50
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q039
+  key: laozi_wangbi_jing
+  note: 五十八章；悶悶察察
+  quote: '其政悶悶，其民淳淳；
+
+    其政察察，其民缺缺。'
+  chars: 21
+  sha256: d23a9de1ba25ec763fea20cf8574b7dc3d155d9e8fb54e194e2f7e2e93e8869a
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q040
+  key: laozi_wangbi_jing
+  note: 五十八章；禍福倚伏
+  quote: 禍兮福之所倚，福兮禍之所伏。孰知其極？其無正。
+  chars: 23
+  sha256: a5c9ca54158b29c887cd92f14c4923aabc2c7d2e3023910caf84f1e7a21d51f9
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q041
+  key: laozi_wangbi_jing
+  note: 五十九章；嗇與重積德
+  quote: '治人事天，莫若嗇。
+
+    夫唯嗇，是謂早服；
+
+    早服謂之重積德；
+
+    重積德則無不克，無不克則莫知其極；
+
+    莫知其極，可以有國；
+
+    有國之母，可以長久；
+
+    是謂深根固柢，長生久視之道。'
+  chars: 83
+  sha256: c06a5edf4b19b558a77bc9ac2507e28647e99c8470265cabb8e3bbc36e5fb825
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q042
+  key: laozi_wangbi_jing
+  note: 六十章；烹小鮮
+  quote: '治大國，若烹小鮮。
+
+    以道莅天下，其鬼不神；
+
+    非其鬼不神，其神不傷人；
+
+    非其神不傷人，聖人亦不傷人。
+
+    夫兩不相傷，故德交歸焉。'
+  chars: 62
+  sha256: c52fd613a8a41fbcd3b100e0cd7a5bc13931a5504b8837cb737e267e6cd06c39
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q043
+  key: laozi_wangbi_jing
+  note: 六十一章；大國下流
+  quote: '大國者下流，
+
+    天下之交。
+
+    天下之牝，
+
+    牝常以靜勝牡，以靜為下。
+
+    故大國以下小國，
+
+    則取小國；
+
+    小國以下大國，則取大國。
+
+    故或下以取，或下而取。
+
+    大國不過欲兼畜人，小國不過欲入事人。夫兩者各得其所欲，大者宜為下。'
+  chars: 105
+  sha256: 2afb3d0edeb475c5806231d6e799cbfeef3803c13324157cee3178881646b652
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q044
+  key: laozi_wangbi_jing
+  note: 六十二章；道為萬物之奧
+  quote: '道者萬物之奧。
+
+    善人之寶，
+
+    不善人之所保。
+
+    美言可以市，尊行可以加人。
+
+    人之不善，何棄之有？
+
+    故立天子，置三公，
+
+    雖有拱璧以先駟馬，不如坐進此道。
+
+    古之所以貴此道者何？不曰以求得，有罪以免邪？故為天下貴。'
+  chars: 102
+  sha256: de38b17aa85afda8dc1e44d068f6faa90b9f0e683b7339682d7b4db2601393a1
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q045
+  key: laozi_wangbi_jing
+  note: 六十三章；圖難於易
+  quote: '為無為，事無事，味無味。
+
+    大小多少，報怨以德。
+
+    圖難於其易，為大於其細；天下難事必作於易，天下大事必作於細。是以聖人終不為大，故能成其大。夫輕諾必寡信，多易必多難。是以聖人猶難之，
+
+    故終無難矣'
+  chars: 96
+  sha256: 9d3e6a60da890e22eeaf36c5f8855edba6dad420593046a0bf2baf8a65d8f6a4
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q046
+  key: laozi_wangbi_jing
+  note: 六十四章；未兆易謀
+  quote: '其安易持，其未兆易謀。
+
+    其脆易泮，其微易散。
+
+    為之於未有，
+
+    治之於未亂。
+
+    合抱之木，生於毫末；九層之臺，起於累土；千里之行，始於足下。'
+  chars: 67
+  sha256: da63142207a05938d740b7dd8c32d91499d08a4083f35c160955931f5a914c65
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q047
+  key: laozi_wangbi_jing
+  note: 六十四章；輔萬物之自然
+  quote: '千里之行，始於足下。為者敗之，執者失之。
+
+    是以聖人無為故無敗，無執故無失。民之從事，常於幾成而敗之。
+
+    慎終如始，則無敗事。是以聖人欲不欲，不貴難得之貨；
+
+    學不學，復眾人之所過。
+
+    以輔萬物之自然，而不敢為。'
+  chars: 102
+  sha256: 85fcbd71a97bc56ee6ee4c98819fbf31b5d6e9ec12e21b214bc6fd326bc20474
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q048
+  key: laozi_wangbi_jing
+  note: 六十六章；江海下百谷
+  quote: 江海所以能為百谷王者，以其善下之，故能為百谷王。是以欲上民，必以言下之。欲先民，必以身後之。是以聖人處上而民不重，處前而民不害。是以天下樂推而不厭，以其不爭，故天下莫能與之爭。
+  chars: 88
+  sha256: 28fe9a3cd1533240e907153433816b5cf788d353ed7c030bc4f13d7287296cc0
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q049
+  key: laozi_wangbi_jing
+  note: 六十七章；三寶
+  quote: '我有三寶，持而保之。一曰慈，二曰儉，三曰不敢為天下先。
+
+    慈故能勇，
+
+    儉故能廣，
+
+    不敢為天下先，故能成器長。
+
+    今舍慈且勇，
+
+    舍儉且廣，舍後且先，死矣！
+
+    夫慈以戰則勝，
+
+    以守則固。天將救之，以慈衛之。'
+  chars: 98
+  sha256: 566e2c4fa95474b78c3067a45f38d6cdf97c03cf042e1c1ef4c42cd64c5dc7e1
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q050
+  key: laozi_wangbi_jing
+  note: 七十章；知我者希
+  quote: '吾言甚易知，甚易行。天下莫能知，莫能行。
+
+    言有宗，事有君。
+
+    夫唯無知，是以不我知。
+
+    知我者希，則我者貴。
+
+    是以聖人被褐懷玉。'
+  chars: 62
+  sha256: ee1f836097b316b51450d417b5d6db951117517068882f814c5425d7b3e68015
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q051
+  key: laozi_wangbi_jing
+  note: 七十四章；代司殺者殺
+  quote: '民不畏死，奈何以死懼之？若使民常畏死，而為奇者，吾得執而殺之，孰敢？
+
+    常有司殺者殺，夫代司殺者殺，是謂代大匠斲。
+
+    夫代大匠斲者，希有不傷其手矣。'
+  chars: 72
+  sha256: 285c95d1a6ea6271aeffa8db6eabb0a0919ec7fd18b6dd2f4cf6737ecabcff24
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q052
+  key: laozi_wangbi_jing
+  note: 七十五章；民饑由上食稅之多
+  quote: 民之饑，以其上食稅之多，是以饑。民之難治，以其上之有為，是以難治。民之輕死，以其上求生之厚，是以輕死。夫唯無以生為者，是賢於貴生。
+  chars: 65
+  sha256: 8642ddf605c9ce24c68efce21d00ced4a1c2f3169a8779fa3d88c1b24b39a5f5
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q053
+  key: laozi_wangbi_jing
+  note: 七十六章；柔弱處上
+  quote: '人之生也柔弱，其死也堅強。
+
+    萬物草木之生也柔脆，其死也枯槁。
+
+    故堅強者死之徒，柔弱者生之徒。
+
+    是以兵強則不勝，
+
+    木強則兵。
+
+    強大處下，
+
+    柔弱處上。'
+  chars: 73
+  sha256: f6702deedaeb898eb131983835dc8d5404fc82d66bcd0c88fa8edd8835a47d13
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q054
+  key: laozi_wangbi_jing
+  note: 七十七章；損有餘補不足
+  quote: '天之道，其猶張弓與？高者抑之，下者舉之；有餘者損之，不足者補之。天之道，損有餘而補不足。
+
+    人之道則不然，
+
+    損不足以奉有餘。
+
+    孰能有餘以奉天下？唯有道者。'
+  chars: 76
+  sha256: af13506cb3456af283a840ecd9785347295c3cc1e7ad4fe9b538e811d8e908e1
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q055
+  key: laozi_wangbi_jing
+  note: 七十八章；水與正言若反
+  quote: '天下莫柔弱於水，而攻堅強者，莫之能勝，其無以易之。
+
+    弱之勝強，柔之勝剛，天下莫不知莫能行。是以聖人云﹕「受國之垢，是謂社稷主；受國不祥，是為天下王。」正言若反。'
+  chars: 80
+  sha256: e7f92300ec33556e86a9fc6604160e1b39d59f09bb663df85c58954ecf37e937
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q056
+  key: laozi_wangbi_jing
+  note: 八十章；小國寡民
+  quote: '小國寡民，
+
+    使有什伯之器而不用，
+
+    使民重死而不遠徙。
+
+    雖有舟輿，無所乘之；雖有甲兵，無所陳之。
+
+    使人復結繩而用之，甘其食，美其服，安其居，樂其俗。鄰國相望，雞犬之聲相聞，民至老死，不相往來。'
+  chars: 95
+  sha256: f8b31b92e36250e82e1e9190bf2024f70f5efcd8d3eaa500131525cfca6767f2
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q057
+  key: laozi_wangbi_jing
+  note: 八十一章；信言不美
+  quote: '信言不美，
+
+    美言不信。
+
+    善者不辯，辯者不善。
+
+    知者不博，
+
+    博者不知。
+
+    聖人不積，
+
+    既以為人己愈有，
+
+    既以與人己愈多。
+
+    天之道，利而不害；
+
+    聖人之道，為而不爭。'
+  chars: 79
+  sha256: 75796ab910eccfb98491d20862859f8c2bd4abc35c7f3f80ed3e77de78278405
+  snapshot_revid: '12824403'
+  evidence_tier: A
+- id: q058
+  key: laozi_boshu_jiaoben
+  note: 帛書德篇第一章（38章）；「泊」「亓」照錄
+  quote: "上德不德 是以有德 下德不失德 是以无德 \n\n上德无為 而无以為也 上仁為之 而无以為也 上義為之 而有以為也 上禮為之 而莫之應也 則攘臂而扔之 \n\n故失道而后德 失德而后仁 失仁而后義 失義而后禮 夫禮者 忠信之泊也 而亂之首也 \n\n前識者 道之華也 而愚之首也 \n\n是以大丈夫居亓厚而不居亓泊 居亓實而不居亓華 故去彼取此"
+  chars: 164
+  sha256: ddcb10335ad980d8c0202f8b65e642ea6843d72d65317ac3ee3bbabd68cadb97
+  snapshot_revid: '12856286'
+  evidence_tier: A
+- id: q059
+  key: laozi_boshu_jiaoben
+  note: 帛書第四章（40章）；作「无」
+  quote: "反也者 道之動也 弱也者 道之用也 \n\n天下之物生於有 有生於无"
+  chars: 32
+  sha256: 672c15088ba75a847e0116a5577594207fbfc0f29c294b0d02af0eb5e080c187
+  snapshot_revid: '12856286'
+  evidence_tier: A
+- id: q060
+  key: laozi_boshu_jiaoben
+  note: 帛書第三章（41章）；「堇」通「勤」
+  quote: 上士聞道 堇而行之 中士聞道 若存若亡 下士聞道 大笑之 弗笑 不足以為道
+  chars: 37
+  sha256: 57cf324090c1b441a00d6e3d25576a9ed17ac7d8bb97b2e8c6bbf0a6e9ac1aa5
+  snapshot_revid: '12856286'
+  evidence_tier: A
+- id: q061
+  key: laozi_boshu_jiaoben
+  note: 帛書第三十章（80章）；作「小邦寡民」
+  quote: "小邦寡民 \n\n使十百人之器毋用 使民重死而遠徙 有車周无所乘之 有甲兵无所陳之 使民復結繩而用之 \n\n甘亓食 美亓服 樂亓俗 安亓居 \n\n鄰邦相望 雞狗之聲相聞 民至老死 不相往來"
+  chars: 90
+  sha256: 68585ea0104627b372c16028241cdf87b3aeea82998ba998d08e730266088f99
+  snapshot_revid: '12856286'
+  evidence_tier: A
+- id: q062
+  key: laozi_boshu_jiaoben
+  note: 帛書第四十五章（1章）；作「非恆道」
+  quote: "道可道也 非恆道也 \n\n名可名也 非恆名也 \n\n无名萬物之始也 \n\n有名萬物之母也 \n\n故恆无欲也 以觀亓眇 恆有欲也 以觀亓所徼 \n\n兩者同出 異名同謂 玄之又玄 眾眇之門"
+  chars: 87
+  sha256: ab6225ead76d897b16e2ad16c1de0261ef59d6dfe21d70249597235d72120532
+  snapshot_revid: '12856286'
+  evidence_tier: A
+- id: q063
+  key: guodian_laozi
+  note: 郭店甲組；○為整理者所加通假／隸定標記
+  quote: 返也者，道○（动）也。溺（弱）也者，道之○（用）也。
+  chars: 26
+  sha256: 6748c9b0213b92b4c23ecabb458a990c3310388181801e9019531520b760ed24
+  snapshot_revid: '1705904'
+  evidence_tier: B
+- id: q064
+  key: guodian_laozi
+  note: 郭店丙組（17章）；「智」通「知」
+  quote: 大上下智（知）又（有）之，其即（次）新（亲）誉之，其既〈即（次）〉○（畏）之，其即（次）○（侮）之。
+  chars: 50
+  sha256: 51068ac4736876ee8627235f1a391dfd1ea1073fa8079ba338e433157ee3b722
+  snapshot_revid: '1705904'
+  evidence_tier: B
+- id: q065
+  key: laozi_heshang_shang_zhu
+  note: 河上公注一章；「常道」為自然生長之道
+  quote: '謂經術政教之道也。
+
+    非自然生長之道也。常道當以無為養神，無事安民，含光藏暉，滅跡匿端，不可稱道。'
+  chars: 48
+  sha256: 8cb02f0cfb5accb09535c81afaca03e387fb0cea447abeab6fecab8a0b293a47
+  snapshot_revid: '2019760'
+  evidence_tier: A
+- id: q066
+  key: laozi_heshang_de_zhu
+  note: 河上公注六十一章；以謙下釋大國
+  quote: '治大國，當如居下流，不逆細微。
+
+    大國，天下士民之所交會。
+
+    牝者，陰類也。柔謙和而不昌也。
+
+    陰道以安靜為謙下。
+
+    能謙下之，則常有之。
+
+    此言國無大小，能持謙畜人，則無過失也。
+
+    下者謂大國以下小國，小國以下大國，更以義相取。
+
+    大國不失下，則兼併小國而牧畜之。
+
+    使為臣僕。
+
+    大國小國各欲得其所，大國又宜為謙下。'
+  chars: 151
+  sha256: a831376f6af19411366d10c7736dd0982cd04f864d8dbfb51595441dbd48ecdb
+  snapshot_revid: '1552800'
+  evidence_tier: A
+- id: q067
+  key: laozi_heshang_de
+  note: 河上公章句第六十章「居位」；經文連注
+  quote: '治大國者若烹小鮮。
+
+    鮮，魚。烹小魚不去腸、不去鱗、不敢撓，恐其糜也。'
+  chars: 34
+  sha256: fbceadf1088a208677814c5468665b2b300a1e394ed4290cc59228f30dea53ee
+  snapshot_revid: '1552800'
+  evidence_tier: A
+- id: q068
+  key: laozi_xianger
+  note: 想爾注十章；一聚形為太上老君
+  quote: 一散形為氣，聚形為太上老君，常治崑崙。
+  chars: 19
+  sha256: 8f26b9127ac616116b9419d85f604912951de157734b52cce1cfba4ea004a7fc
+  snapshot_revid: '2607101'
+  evidence_tier: A
+- id: q069
+  key: laozi_xianger
+  note: 想爾注十章；守誡即守一
+  quote: 今布道誡，教人守誡不違，即為守一矣。
+  chars: 18
+  sha256: 932307da491f3e4ae0f9cfbdc7ca60a4876d7afc5235bd8be75eff8bc8138237
+  snapshot_revid: '2607101'
+  evidence_tier: A
+- id: q070
+  key: hanfei_jielao
+  note: 解老；德者得身
+  quote: 德者，内也；得者，外也。「上德不德」，言其神不淫於外也。神不淫於外則身全，身全之謂德。德者，得身也。凡德者，以無爲集，以無欲成，以不思安，以不用固。爲之欲之，則德無舍；德無舍，則不全。用之思之則不固，不固則無功，無功則生於德。德則無德，不得則有德。故曰：「上德不德，是以有德。」
+  chars: 139
+  sha256: 3a303c7031ca1beaaa1e55b72dc131063ec603afa166b5c452e6a2329bd9b7ad
+  snapshot_revid: '2327679'
+  evidence_tier: A
+- id: q071
+  key: hanfei_jielao
+  note: 解老；道為萬理之所稽
+  quote: 道者，萬物之所然也，萬理之所稽也。
+  chars: 17
+  sha256: 4265ebf7ac3ad7239f84f742c4981de2483904d8c56de15d6983bfcb7bcaa64f
+  snapshot_revid: '2327679'
+  evidence_tier: A
+- id: q072
+  key: hanfei_jielao
+  note: 解老；理為成物之文
+  quote: 理者，成物之文也；道者，萬物之所以成也。故曰：道，理之者也。物有理，不可以相薄；物有理不可以相薄，故理之爲物之制。萬物各異理
+  chars: 62
+  sha256: a9c3e918d08269c182da19734beb2117bf65a42886994a84d735ec7af9c314ab
+  snapshot_revid: '2327679'
+  evidence_tier: A
+- id: q073
+  key: hanfei_yulao
+  note: 喻老；卻走馬以糞
+  quote: 天下有道，無急患，則曰静，遽傳不用。故曰：「却走馬以糞。」天下無道，攻擊不休，相守數年不已，甲胄生蟣虱，鷰雀處帷幄，而兵不歸。故曰：「戎馬生於郊。
+  chars: 73
+  sha256: 79f74da73aae324c45cb68721b94abdbc3f9e93dd09ee5d42fd3909f859d1465
+  snapshot_revid: '2266728'
+  evidence_tier: A
+- id: q074
+  key: huainanzi_daoying
+  note: 道應訓；無窮、無為、無始三答
+  quote: 太淸問於無窮子曰：「子知道乎？」無窮子曰：「吾弗知也。」又問於無爲「吾知道有數。」曰：「其數奈何？」無爲曰：「吾知道之可以弱，可以強；可以柔，可以剛；可以陰，可以陽；可以窈，可以明；可以包裹天地，可以應待無方。此吾所以知道之數也。」太淸又問於無始曰：「向者，吾道於無窮，曰：『吾弗知之。」 又問於無爲，無爲曰：『吾知道。』曰：『子之知道，亦有數乎？』無爲曰：『吾知道有數。』曰：『其數奈何？』無爲曰：『吾知道之可以弱，可以強；可以柔，可以剛；可以陰，可以陽；可以窈，可以明；可以包裹天地，可以應待無方。吾所以知道之數也。』若是，則無爲知與無窮之弗知，孰是孰非？」無始曰：「弗知之深，而知之淺；弗知内，而知之外；弗知精，而知之粗。
+  chars: 314
+  sha256: 18d43f42b040065da7b023d08f459809c01808dfff80b4f11cc793239a5ee746
+  snapshot_revid: '1965494'
+  evidence_tier: A
+- id: q075
+  key: huainanzi_daoying
+  note: 道應訓；道不可聞見言
+  quote: 道不可聞，聞而非也；道不可見，見而非也；道不可言，言而非也。
+  chars: 30
+  sha256: 7b7a11a49702d24602fef802dab7ed1247ca7688ba96258fb0ab7cee6115bac7
+  snapshot_revid: '1965494'
+  evidence_tier: A
+- id: q076
+  key: shiji_laozi
+  note: 史記老子傳；姓名籍貫官職
+  quote: 老子者，楚苦縣厲鄉曲仁里人也，姓李氏，名耳，字耼，周守藏室之史也。
+  chars: 33
+  sha256: b1317b1ddbe45f837544048e7a9d9bb9f9e90089afd4fe4bfd7e7ddeba3ea488
+  snapshot_revid: '13509255'
+  evidence_tier: A
+- id: q077
+  key: shiji_laozi
+  note: 史記老子傳；孔子問禮、猶龍之歎
+  quote: 孔子適周，將問禮於老子。老子曰：「子所言者，其人與骨皆已朽矣，獨其言在耳。且君子得其時則駕，不得其時則蓬累而行。吾聞之，良賈深藏若虛，君子盛德容貌若愚。去子之驕氣與多欲，態色與淫志，是皆無益於子之身。吾所以告子，若是而已。」孔子去，謂弟子曰：「鳥，吾知其能飛；魚，吾知其能游；獸，吾知其能走。走者可以為罔，游者可以為綸，飛者可以為矰。至於龍，吾不能知其乘風雲而上天。吾今日見老子，其猶龍邪！
+  chars: 195
+  sha256: b5200928645646588c5852d3ee29789a783056a480da7c3df69b0641ccd6b8da
+  snapshot_revid: '13509255'
+  evidence_tier: A
+- id: q078
+  key: shiji_laozi
+  note: 史記老子傳；西出關著書
+  quote: 老子修道德，其學以自隱無名為務。居周久之，見周之衰，乃遂去。至關，關令尹喜曰：「子將隱矣，彊為我著書。」於是老子乃著書上下篇，言道德之意五千餘言而去，莫知其所終。
+  chars: 81
+  sha256: 5a699a24d62708367db65163139b61949d63dabc49e8b80b9834e5b443f58879
+  snapshot_revid: '13509255'
+  evidence_tier: A
+- id: q079
+  key: shiji_laozi
+  note: 史記老子傳；老萊子一說
+  quote: 或曰：老萊子亦楚人也，著書十五篇，言道家之用，與孔子同時云。
+  chars: 30
+  sha256: 19decfd26f054e880fea2354d01e65716292ef6e2476662e640b331f8e6567cd
+  snapshot_revid: '13509255'
+  evidence_tier: A
+- id: q080
+  key: shiji_laozi
+  note: 史記老子傳；壽數兩說
+  quote: 蓋老子百有六十餘歲，或言二百餘歲，以其修道而養壽也。
+  chars: 26
+  sha256: 3ea83d35aac18dad0efd579dc911d141206a5c9cafa5a394b698d90018ea62c9
+  snapshot_revid: '13509255'
+  evidence_tier: A
+- id: q081
+  key: shiji_laozi
+  note: 史記老子傳；太史儋一說
+  quote: 自孔子死之後百二十九年，而史記周太史儋見秦獻公曰：「始秦與周合，合五百歲而離，離七十歲而霸王者出焉。」或曰儋即老子，或曰非也，世莫知其然否。
+  chars: 70
+  sha256: 474341cf6107ed3843e78a652e700963097bd66fe400affbbd117b7b50f47b14
+  snapshot_revid: '13509255'
+  evidence_tier: A
+- id: q082
+  key: shiji_laozi
+  note: 史記老子傳；世系
+  quote: 老子之子名宗，宗為魏將，封於段干。宗子注，注子宮，宮玄孫假，假仕於漢孝文帝。而假之子解為膠西王卬太傅，因家于齊焉。
+  chars: 57
+  sha256: d3db72644cea26b96cdd257484480f97b969396141e3f4dbfb9e3fc2d497193f
+  snapshot_revid: '13509255'
+  evidence_tier: A
+- id: q083
+  key: shiji_laozi
+  note: 史記老子傳贊
+  quote: 太史公曰：老子所貴道，虛無，因應變化於無為，故著書辭稱微妙難識。莊子散道德，放論，要亦歸之自然。申子卑卑，施之於名實。韓子引繩墨，切事情，明是非，其極慘礉少恩。皆原於道德之意，而老子深遠矣。
+  chars: 95
+  sha256: 86cb6a3703e6a009a68dfa4d60c5583161e06790181c79d9603053722d6159bf
+  snapshot_revid: '13509255'
+  evidence_tier: A
+- id: q084
+  key: shiji_taishigong
+  note: 太史公自序；論六家要指
+  quote: 道家使人精神專一，動合無形，贍足萬物。其為術也，因陰陽之大順，采儒墨之善，撮名法之要，與時遷移，應物變化，立俗施事，無所不宜，指約而易操，事少而功多。
+  chars: 75
+  sha256: 731c78df8d265fbecba4957eb8ed3f737800e8eb161a4b9c55ce3d2ffab2cae2
+  snapshot_revid: '13509856'
+  evidence_tier: A
+- id: q085
+  key: hanshu_yiwenzhi
+  note: 漢書藝文志；道家出於史官
+  quote: 道家者流，蓋出於史官，歷記成敗存亡禍福古今之道，然後知秉要執本，清虛以自守，卑弱以自持，此君人南面之術也。
+  chars: 53
+  sha256: 85ce147ab10468d10850ca5087b4e415365901482c393477701420489d12b64b
+  snapshot_revid: '7908197'
+  evidence_tier: A
+- id: q086
+  key: hanshu_yiwenzhi
+  note: 漢書藝文志；放者之弊
+  quote: 及放者為之，則欲絕去禮學，兼棄仁義，曰獨任清虛可以為治。
+  chars: 28
+  sha256: 0755dc8e093ac19c5f1c51e196233e712195ddf9ed5b629e05b498056c0cc1b7
+  snapshot_revid: '7908197'
+  evidence_tier: A
+- id: q087
+  key: suishu_jingjizhi_3
+  note: 隋書經籍志；道之界說（四庫本無句讀）
+  quote: 道者蓋爲萬物之奥聖人之至賾也易曰一隂一陽之謂道又曰仁者見之謂之仁智者見之謂之智百姓日用而不知
+  chars: 46
+  sha256: 274907a05a0adf9b9ac1a6d443cbfd897543ff2f0c7c3a0352f37bece4169e81
+  snapshot_revid: '750790'
+  evidence_tier: B
+- id: q088
+  key: suishu_jingjizhi_3
+  note: 隋書經籍志；道家部數卷數
+  quote: 右七十八部合五百二十五卷
+  chars: 12
+  sha256: b0b36978d655c75533db5c27422f804d41ffaa6a0d2f96fb696483cd0e9fe80a
+  snapshot_revid: '750790'
+  evidence_tier: B
+- id: q089
+  key: liji_zengziwen
+  note: 禮記曾子問；孔子引老聃之言
+  quote: 吾聞諸老聃曰：『天子崩，國君薨，則祝取羣廟之主而藏諸祖廟，禮也。卒哭成事，而後主各反其廟。君去其國，大宰取羣廟之主以從，禮也。祫祭於祖，則祝迎四廟之主。主出廟、入廟，必蹕。老聃云。
+  chars: 90
+  sha256: aae54b8d9d208a86c2dbc6daeffe8c2e2e0d6e8ce9541e3e004dd6b9e0c9cc53
+  snapshot_revid: '11117085'
+  evidence_tier: A
+- id: q090
+  key: zhuangzi_tianxia
+  note: 莊子天下；關尹老聃之學
+  quote: 關尹、老耼聞其風而悅之。建之以常无有，主之以太一。以濡弱謙下爲表，以空虛不毀萬物爲實，關尹曰：「在己无居，形物自著。」其動若水，其靜若鏡，其應若響。芴乎若亡，寂乎若清。同焉者和，得焉者失。未嘗先人，而常隨人。老耼曰：「知其雄，守其雌，爲天下谿。知其白，守其辱，爲天下谷。」人皆取先，己獨取後，曰：「受天下之詬。」人皆取實，己獨取虛。无藏也，故有餘，巋然而有餘。其行身也，徐而不費，无爲也而笑巧。人皆求福，己獨曲全，曰：「苟免於咎。」以深爲根，以約爲紀，曰：「堅則毀矣，銳則挫矣。」常寬容於物，不削於人，可謂至極。關尹、老耼乎，古之博大眞人哉！
+  chars: 271
+  sha256: 5e1a14197534cb92ad219b51889c3708863a754a43b602b43e60dc21b84f9354
+  snapshot_revid: '11117721'
+  evidence_tier: A
+- id: q091
+  key: zhuangzi_tianxia
+  note: 莊子天下；引老子二十八章
+  quote: 老耼曰：「知其雄，守其雌，爲天下谿。知其白，守其辱，爲天下谷。」
+  chars: 32
+  sha256: e52c611c5d8f19ffb702d95096900edccf976c927630e38930a9464122e72362
+  snapshot_revid: '11117721'
+  evidence_tier: A
+- id: q092
+  key: xunzi_tianlun
+  note: 荀子天論；批評老子偏於屈
+  quote: 老子有見於詘，無見於信。
+  chars: 12
+  sha256: d20c73e733d06e35f7eef28a412c3ff88c3e08dabc571f73d9daada4e1e364dd
+  snapshot_revid: '1392638'
+  evidence_tier: A
+- id: q093
+  key: laoziming
+  note: 邊韶老子銘；好道者推衍老子
+  quote: 由是世之好道者，觸類而長之，以老子離合於混沌之氣，與三光爲終始。觀天作讖，闕降升斗字星，隨日九變，與時消息。規矩三光，四靈在旁。存想丹田，大一紫房。道成身化，蟬蛻渡世。
+  chars: 84
+  sha256: 666171773274aae814fd7181ae7cf790148882bfa13562d96e13db86002b4a15
+  snapshot_revid: '364807'
+  evidence_tier: A
+- id: q094
+  key: laoziming
+  note: 邊韶老子銘；桓帝夢老子而祀之
+  quote: 延熹八年八月甲子，皇上尚惪弘道，含閎光大，存神養性，意在淩雲。是以潛心黃軒，同符高宗，夢見老子，尊而祀之。
+  chars: 53
+  sha256: f2e9de12e5eb24593866d33a305a8165515ea2d9388287b411239a390b4ffb98
+  snapshot_revid: '364807'
+  evidence_tier: A
+- id: q095
+  key: liexianzhuan_shang
+  note: 列仙傳卷上；四庫本無句讀
+  quote: 老子姓李名耳字伯陽陳人也生於殷時為周柱下史好飬精氣貴接而不施轉為守藏史積八十餘年史記云二百餘年時稱為君子謚曰耼仲尼至周見老子知其聖人乃師之後周徳衰乃乗青牛車去入大秦過西闗闗令尹喜待而迎之知真人也乃强使著書作道徳經上下二卷
+  chars: 110
+  sha256: 133c13972354ed5fd93eb6ecefd28ecab5392dfef49bfde927d4c67400cf78f8
+  snapshot_revid: '768394'
+  evidence_tier: B
+- id: q096
+  key: weishu_shilao
+  note: 魏書釋老志；太上老君授寇謙之
+  quote: 稱太上老君。謂謙之曰：「往辛亥年，嵩岳鎮靈集仙宮主，表天曹，稱自天師張陵去世已來，地上曠誠，修善之人，無所師授。嵩岳道士上谷寇謙之，立身直理，行合自然，才任軌範，首處師位，吾故來觀汝，授汝天師之位，賜汝雲中音誦新科之誡二十卷。
+  chars: 113
+  sha256: f8f7cf028e26f8fd9db466cd845c289a8d65aaa7388266113f69a8bbf32efb76
+  snapshot_revid: '1558876'
+  evidence_tier: A
+- id: q097
+  key: weishu_shilao
+  note: 魏書釋老志；清整道教之旨
+  quote: 汝宣吾新科，清整道教，除去三張偽法，租米錢稅，及男女合氣之術。大道清虛，豈有斯事。專以禮度為首，而加之以服食閉練。
+  chars: 57
+  sha256: ecbe54b986e14d197e70eb177358b79591733b179be22d3c4b7ed44b1bb1e223
+  snapshot_revid: '1558876'
+  evidence_tier: A
+- id: q098
+  key: youlongzhuan
+  note: 猶龍傳；李下左腋降生神話
+  quote: 母氏因逍遙於李下，由左腋而生。
+  chars: 15
+  sha256: 89547d285a0c17901b81a86d0c0a891fe2b3029ee1d4cd332e060f31cc43666c
+  snapshot_revid: '7904943'
+  evidence_tier: B
+- id: q099
+  key: taishang_hunyuan
+  note: 太上混元老子史略；老君歷世降生
+  quote: 龍漢、延康以來，盤古、太極之際，老君降世不一。洪荒之世，載籍叵詳，今存而勿論，姑氏於天皇氏焉。
+  chars: 47
+  sha256: 5e03e0d95d8f623ac633fadbcc627bd78abca625edc450f3e13cfc32834479cb
+  snapshot_revid: '1335227'
+  evidence_tier: B
+- id: q100
+  key: qingjingjing
+  note: 太上老君說常清靜經開篇
+  quote: 老君曰：大道無形，生育天地；大道無情，運行日月；大道無名，長養萬物；吾不知其名，強名曰道。
+  chars: 45
+  sha256: ef8c34f01c6e18f05696703be83c2337f90b226c41652ed4d9ab82d10d1aa095
+  snapshot_revid: '12757155'
+  evidence_tier: A
+- id: q101
+  key: ganyingpian
+  note: 太上感應篇開篇
+  quote: 禍福無門，惟人自召；善惡之報，如影隨形。
+  chars: 20
+  sha256: cea0a0c8d989af20bc3de71e078b0b1ddfe3f9d5806da439a38f47f50bcf33d8
+  snapshot_revid: '2569348'
+  evidence_tier: A
+- id: q102
+  key: tanghuiyao_50
+  note: 唐會要卷五十；「元元」即「玄元」，避諱改字
+  quote: 乾封元年三月二十日。追尊老君為太上元元皇帝。
+  chars: 22
+  sha256: c437dfd3963736dfe8dd11ef8ee546a1286ebd7998e10ecaeecfa20b522a92a4
+  snapshot_revid: '1485278'
+  evidence_tier: A
+- id: q103
+  key: tanghuiyao_50
+  note: 唐會要卷五十；天寶累加尊號
+  quote: 至天寶二年正月十五日。加太上元元皇帝號為大聖祖元元皇帝。八載六月十五日。加號為大聖祖大道元元皇帝。十三載二月七日。加號大聖高上大道金闕元元皇帝。
+  chars: 72
+  sha256: a5bcbabb632baffbb5e7b140a5b185374b00f9d870a5e1f9d8c5a2d50cbd00a2
+  snapshot_revid: '1485278'
+  evidence_tier: A
+- id: q104
+  key: jiutangshu_liyi_4
+  note: 舊唐書禮儀志；置玄元皇帝廟與崇玄學
+  quote: 開元二十九年正月己丑，詔兩京及諸州各置玄元皇帝廟一所，並置崇玄學。其生徒令習《道德經》及《莊子》、《列子》、《文子》等，每年准明經例舉送。
+  chars: 69
+  sha256: 145bbcb38ef3a0b9ef4f5e369a205b819655fd274799b7a1421343f8e70dcc04
+  snapshot_revid: '7904773'
+  evidence_tier: A
+- id: q105
+  key: jiutangshu_xuanzong
+  note: 舊唐書玄宗紀；崇玄學置生徒
+  quote: 二十九年春正月丁丑，制兩京、諸州各置玄元皇帝廟並崇玄學，置生徒，令習《老子》、《莊子》、《列子》、《文子》，每年準明經例考試。
+  chars: 63
+  sha256: 78b4d4cfad40239cb4c003b164bb5c99a8e852e7a576fdead16807f6a574f3c6
+  snapshot_revid: '2307860'
+  evidence_tier: A
+- id: q106
+  key: jiutangshu_liyi_4
+  note: 舊唐書禮儀志；玄元皇帝升入上聖
+  quote: 丙申，詔：《古今人表》，玄元皇帝升入上聖。
+  chars: 21
+  sha256: 22c4052e30556a24b60d345a6bf24508fd175d44c546876fd757d17d092c9980
+  snapshot_revid: '7904773'
+  evidence_tier: A
+- id: q107
+  key: xintangshu_xuanju
+  note: 新唐書選舉志；崇玄學與道舉
+  quote: 二十九年，始置崇玄學，習老子、莊子、文子、列子，亦曰道舉。
+  chars: 29
+  sha256: 49ec31d6d01b0d45169235962692675fabac4e89b2b815199b7438bb7ea37bd1
+  snapshot_revid: '2017555'
+  evidence_tier: A
+- id: q108
+  key: songshi_zhenzong
+  note: 宋史真宗紀；大中祥符六年加號
+  quote: 庚午，加號太上老君混元上德皇帝。
+  chars: 16
+  sha256: 1f3ad3adc3a4b7ffae675a178587ab1ceb25818e0bc44fd23929842ae4754219
+  snapshot_revid: '7908326'
+  evidence_tier: A
+- id: q109
+  key: songshi_zhenzong
+  note: 宋史真宗紀；大中祥符七年上冊寶
+  quote: 戊申，王旦上混元上德皇帝冊寶。
+  chars: 15
+  sha256: 0e31f6d94414f302fc90dcfa2e8cb9282626b42f6626e52773cd5ec4e80c82cd
+  snapshot_revid: '7908326'
+  evidence_tier: A
+- id: q110
+  key: yuanshi_shilao
+  note: 元史釋老傳；全真七子
+  quote: 丘處機，登州棲霞人，自號長春子。兒時，有相者謂其異日當為神仙宗伯。年十九，為全真學于寧海之崑（窬）〔崳〕山，與馬鈺、譚處端、劉處玄、王處一、郝大通、孫不二同師重陽王真人。
+  chars: 85
+  sha256: e3701f545b28b535a193787d742a5d6c2ebdeb364d601ce8fe0f9c2ab7bf5704
+  snapshot_revid: '2190450'
+  evidence_tier: A
+- id: q111
+  key: yuanshi_shilao
+  note: 元史釋老傳；丘處機對太祖
+  quote: 太祖時方西征，日事攻戰，處機每言欲一天下者，必在乎不嗜殺人。及問為治之方，則對以敬天愛民為本。問長生久視之道，則告以清心寡欲為要。
+  chars: 65
+  sha256: 11e468d83bd6b54b18059a336b75454a2bc51d311168219eddef51904612583d
+  snapshot_revid: '2190450'
+  evidence_tier: A
+- id: q112
+  key: mingshi_lizhi_4
+  note: 明史禮志引朱熹；三清與老子
+  quote: 道家以老子為師。硃熹有曰：「玉清元始天尊既非老子法身，上清太上道君又非老子報身，設有二像，又非與老子為一。而老子又自為上清太上老君，蓋仿釋氏而又失之者也。
+  chars: 77
+  sha256: cc968f832e5190bd9aa9d570bbac1d50907c401766496bfb449c655c46a9295a
+  snapshot_revid: '2594663'
+  evidence_tier: A
+- id: q113
+  key: tang_xuanzong_zhu
+  note: 唐玄宗御註道德真經序
+  quote: 昔在元聖，強著玄言，權輿真宗，啟迪來裔。
+  chars: 20
+  sha256: 05ae82b5fb7ee35b96b16c40c21339023d49115044f9fdd723f25c59c119e7cb
+  snapshot_revid: '1520563'
+  evidence_tier: B
+- id: q114
+  key: tang_xuanzong_zhu
+  note: 唐玄宗註一章；道為虛極之妙用
+  quote: 道者，虛極之妙用。名者，物得之所稱。用可於物，故云可道。名生於用，故云可名。應用且無方，則非常於一道。物殊而名異，則非常於一名。是則強名曰道，而道常無名也。
+  chars: 78
+  sha256: 137ff5c00d37fdcf6f1d47e167b9fa77cfb0e84497e53c3d3a21283e58c1e162
+  snapshot_revid: '1520563'
+  evidence_tier: B
+- id: q115
+  key: ming_taizu_zhu
+  note: 明太祖御註一章；以路釋道
+  quote: 道猶路也，凡人律身行事，心無他欲，執此而行之，心即路也，路即心也，能執而不改，非常道也。
+  chars: 44
+  sha256: d1efb3530603ab77af8c0f7d0d03b067ff1e8c0dbbafe101e38972552c6afc9a
+  snapshot_revid: '2073917'
+  evidence_tier: B
+- id: q116
+  key: wangfuzhi_yan
+  note: 王夫之老子衍自序；不滿舊注
+  quote: 昔之注《老子》者，代有殊宗，家傳異說，逮捕王輔嗣、何平叔合之於乾坤易簡，鳩摩羅什、梁武帝濫之於事理因果，則支補牽會，其誣久矣
+  chars: 62
+  sha256: 18233a7de3fd5ca8064b4ddd3ef6fe9d8d398800295c0885dfd8c44ac3c8b05c
+  snapshot_revid: '2633059'
+  evidence_tier: B
+- id: q117
+  key: wangfuzhi_yan
+  note: 王夫之老子衍自序；儒釋皆不可強合
+  quote: 捨其顯釋，而強儒以合道，則誣儒；強道以合釋，則誣道；
+  chars: 26
+  sha256: c8facaa8bd1641e3858b9a375fd0884d6b6cb588475e29593694c530f9a05763
+  snapshot_revid: '2633059'
+  evidence_tier: B
+- id: q118
+  key: hanshan_shang
+  note: 憨山道德經註一章；五千言只演一章
+  quote: 老氏之學，盡在於此。其五千餘言，所敷演者，唯演此一章而已。
+  chars: 29
+  sha256: ffe7ead9aab07a9e773531984d81757c693a2db8b688d6454923d4ac9e657abb
+  snapshot_revid: '2561507'
+  evidence_tier: B
+- id: q119
+  key: zhuzi_yulei_125
+  note: 朱子語類老子門；虛靜無為之評
+  quote: 老子之學，大抵以虛靜無為、沖退自守為事。故其為說，常以懦弱謙下為表，以空虛不毀萬物為實。其為治，雖曰「我無為而民自化」，然不化者則亦不之問也。
+  chars: 71
+  sha256: 980091d99d6b43f2a694b2460da7db0534883ecd6c7399e096b9cc8e45a71e3b
+  snapshot_revid: '1542020'
+  evidence_tier: B
+- id: q120
+  key: zhuzi_yulei_125
+  note: 朱子語類；三清置昊天上帝之上
+  quote: 道家之徒欲倣其所為，遂尊老子為三清：元始天尊，太上道君，太上老君。而昊天上帝反坐其下。悖戾僭逆，莫此為甚！
+  chars: 53
+  sha256: e95a5d25ccffaf1e9962ca7151352890607f61cee82fdbce839202c34bf8f95e
+  snapshot_revid: '1542020'
+  evidence_tier: B
+- id: q121
+  key: hanyu_yuandao
+  note: 韓愈原道；老子小仁義
+  quote: 老子之小仁義，非毀之也，其見者小也。
+  chars: 18
+  sha256: dd3412fe6c24129da0a600772f447c266d01f5828fd35a5754eaf69bcfcc0e5f
+  snapshot_revid: '2595219'
+  evidence_tier: A
+- id: q122
+  key: laozi_wangbi_jing
+  note: 王弼本附晁說之跋；王弼得老子之學
+  quote: 王弼老子道德經二卷，真得老子之學歟，蓋嚴君平指歸之流也。
+  chars: 28
+  sha256: 614eef98c18fdf8186483f979b9d2c0916ea72ce82bb97ce605a29bf5c876da4
+  snapshot_revid: '12824403'
+  evidence_tier: A

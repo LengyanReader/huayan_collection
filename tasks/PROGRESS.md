@@ -4806,3 +4806,16 @@ done(
 - **門禁**：`python .harness/check.py .` → OK；`verify_quotes.py` → ALL CHECKS PASSED。
 - **待核**：字號、師承、生卒、伐燕、元豐封爵年、洪武罷配享、節文條數（詳正文與附錄 A）。
 - **授權邊界**：本地 commit；push 未授權。
+
+---
+
+2026-12-05 · 《老子》篇交付記錄
+
+- **成篇**：`docs/宗派研究/老子：道、無為與一個被神化的作者.md`，凡例＋閱讀路徑＋導論＋十四節＋結論，附錄 A–D 與參考來源；34,996 CJK、7 圖、11 表、16 段 EN。
+- **引文**：122 條（q001–q122），全由 `workspace/laozi/mkquotes.py` 自 50 個代本快照切片，未手打；`verify_quotes.py` 五段 ALL CHECKS PASSED（manifest 完整性／校驗器自測／王弼 81 章與河上公 37+44 章題／逐字回源／正文使用 122 條）；分級 A=107／B=15。
+- **版本**：郭店簡、帛書、王弼本、河上公章句、想爾注、傅奕本並列；避諱改字（邦→國、恆→常、玄→元）與簡本整理符號均照錄並說明，不歸一。
+- **代本隔離**：帛書甲／乙正文被 sectionlabel 吞沒、憨山注 stub、《後漢書·襄楷傳》奏疏正文空、《宋史·禮志八》實為文宣王廟，均設 `usable_for_quotes=false` 並記 `edition_note`。
+- **入站**：`standalone_articles.yaml` 增 `laozi`（道家與道教、`daojia`、`order_in_group: 2`）；`navigation.yaml` 增子目；重建 `articles/laozi.html`（236 KB）／`articles/index.html`／`tabs/gap.html`。建站以 HEAD 登記表暫換，避開他人工作區修訂。
+- **門禁**：`python .harness/check.py .` → OK；文章頁、目錄頁、gap 頁 console 無 error；390px 量測文章頁與目錄頁 0 溢出。
+- **待核**：老子生卒籍貫、孔子問禮之年、關為何關、太史儋與「百二十九年」、世系八代、北大漢簡分章字數、傅奕本淵源、避諱改字推論、想爾注與《清靜經》《感應篇》成書年代（詳正文與附錄 A）。
+- **授權邊界**：本地 commit；push 未授權。

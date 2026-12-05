@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>华严宗 · 老子：道、無為與一個被神化的作者 · 独立文章</title>
+<script>try{var P=JSON.parse(localStorage.getItem('read-prefs')||'{}'),D=document.documentElement;if(P.night)D.classList.add('night');if(P.scale&&P.scale!==1)D.style.setProperty('--read-scale',String(P.scale));if(P.lh&&P.lh!==1.9)D.style.setProperty('--read-lh',String(P.lh));}catch(e){}</script>
+<link rel="stylesheet" href="../css/common.css?v=202612051246">
+</head>
+<body>
+<div id="page-top" style="position:sticky;top:0;z-index:100">
+<header id="header">
+  <a href="../index.html" class="back-link">&larr; Home</a>
+  <h1>老子：道、無為與一個被神化的作者</h1>
+  <span class="art-updated">📝 最后更新：2026-12-05</span>
+  <button id="share-link" class="share-btn" onclick="copyPageLink();return false" title="复制本页独立地址，点击即可直达">🔗 分享地址</button>
+  <button id="lang-toggle" class="lang-btn" onclick="toggleSiteLang();return false" title="阅读语言：中英对照 ⇄ 仅中文">🌐 中·EN</button>
+  <span style="margin-left:auto;font-size:0.7em;color:var(--text2);text-decoration:none">📄 独立文章页</span>
+</header>
+<div style="background:rgba(196,107,93,0.08);border-bottom:1px solid rgba(196,107,93,0.25);padding:6px 16px;font-size:0.72em;color:var(--red);text-align:center">
+⚠️ 声明：本站内容尚处于初始梳理阶段，在完整性、准确度、详实度、深度等方面均有不足，仅供参考；敬请多提建议，以助完善内容。
+</div>
+<div style="padding:5px 16px;border-bottom:1px solid var(--line);font-size:0.76em;display:flex;gap:16px;align-items:center;background:rgba(94,139,158,0.06);flex-wrap:wrap">
+  <a href="javascript:history.back()" style="color:var(--blue);text-decoration:none;font-weight:600">← 返回上一步</a>
+  <span style="opacity:0.45">|</span>
+  <a href="../tabs/gap.html" style="color:var(--blue);text-decoration:none">返回到：文献页 · 道家与道教 ›</a>
+  <span style="margin-left:auto;opacity:0.75;color:var(--text2)"><a href="../index.html" style="color:var(--text2);text-decoration:none">首页 ›</a></span>
+</div>
+</div>
+<main class="content content-article" id="article-root"></main>
+<div id="share-toast" style="position:fixed;left:50%;bottom:36px;transform:translateX(-50%);background:rgba(31,36,42,0.96);color:#fff;padding:10px 18px;border-radius:8px;font-size:0.82em;display:none;z-index:999;box-shadow:0 4px 16px rgba(0,0,0,0.3)"></div>
+
+<script src="../js/common.js?v=202612051246"></script>
+<script>
+function copyPageLink(){
+  var url = window.location.href;
+  var toast = document.getElementById('share-toast');
+  function done(msg, ok){
+    if(toast){ toast.textContent = msg; toast.style.display='block'; setTimeout(function(){ toast.style.display='none'; }, 2600); }
+    return ok;
+  }
+  function fallback(u){
+    var ta = document.createElement('textarea'); ta.value = u; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); done('✅ 本页独立地址已复制：' + u, true); }
+    catch(e){ done('📋 请手动复制地址：' + u, false); }
+    document.body.removeChild(ta);
+  }
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(url).then(function(){ done('✅ 本页独立地址已复制：' + url, true); },
+      function(){ fallback(url); });
+  } else {
+    fallback(url);
+  }
+}
+</script>
+
+<script>
+(function(){
+  var MAP = {"法显西行": "person_110", "鸠摩罗什": "person_103", "佛驮跋陀罗": "person_006", "杜顺": "person_001", "智俨": "person_002", "法藏": "person_003", "澄观": "person_004", "宗密": "person_005", "实叉难陀": "person_007", "般若": "person_008", "义天": "person_010", "净源": "person_011", "月霞": "person_012", "海云继梦": "person_042", "南亭": "person_015", "成一": "person_016", "贤度": "person_017", "智光": "person_018", "应慈": "person_031", "常惺": "person_013", "支娄迦谶": "person_007b", "审祥": "person_050", "钦因": "person_041", "真禅": "person_044", "慧光": "person_090", "元晓": "person_060", "义湘": "person_061", "慧苑": "person_070", "子璿": "person_091", "均如": "person_062", "续法": "person_080", "良弁": "person_j01", "实忠": "person_j02", "等定": "person_j03", "圣宝": "person_j04", "观贤": "person_j05", "明惠": "person_j06", "凝然": "person_j07", "思元慧三": "person_f01", "成观法师": "person_126", "体化性果": "person_f02", "了中": "person_032", "賢首": "person_003", "康藏法藏": "person_003", "雲華": "person_002", "澄觀": "person_004", "清涼": "person_004", "義天": "person_010", "義湘": "person_061", "元曉": "person_060", "審祥": "person_050", "實叉難陀": "person_007", "佛陀跋陀罗": "person_006", "應慈": "person_031", "續法": "person_080", "淨源": "person_011"};
+  var NAMES = Object.keys(MAP).sort(function(a,b){return b.length-a.length;});
+  var BASE = '../famai/shanhe.html';
+  function skip(node){
+    var p = node.parentElement;
+    while(p && p !== document.body){
+      var tag = p.tagName.toUpperCase();
+      if(tag==='A'||tag==='CODE'||tag==='PRE'||tag==='BLOCKQUOTE'||tag==='SVG') return true;
+      var cls = p.getAttribute ? (p.getAttribute('class')||'') : '';
+      if(/\b(q|quote|cite-card|lic)\b/.test(cls)) return true;
+      p = p.parentElement;
+    }
+    return false;
+  }
+  function linkify(){
+    var root = document.getElementById('article-root');
+    if(!root) return;
+    var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+    var edits = [];
+    var tn;
+    while((tn = walker.nextNode())){
+      if(skip(tn)) continue;
+      var text = tn.textContent;
+      for(var i=0;i<NAMES.length;i++){
+        var nm = NAMES[i], pos = text.indexOf(nm);
+        if(pos < 0) continue;
+        edits.push({node:tn, name:nm, pid:MAP[nm], pos:pos});
+        break;
+      }
+    }
+    for(var j=edits.length-1;j>=0;j--){
+      var e = edits[j];
+      var t = e.node.textContent;
+      var idx = t.indexOf(e.name);
+      if(idx < 0) continue;
+      var before = t.slice(0, idx), after = t.slice(idx + e.name.length);
+      var a = document.createElement('a');
+      a.href = BASE + '?master=' + e.pid;
+      a.className = 'lin-deeplink';
+      a.title = '在山河法脉地图中展开 ' + e.name;
+      a.textContent = e.name;
+      var frag = document.createDocumentFragment();
+      if(before) frag.appendChild(document.createTextNode(before));
+      frag.appendChild(a);
+      if(after) frag.appendChild(document.createTextNode(after));
+      e.node.parentNode.replaceChild(frag, e.node);
+    }
+    if(edits.length) console.log('[lin-deeplink] linked ' + edits.length + ' mentions');
+  }
+  if(document.readyState==='complete') setTimeout(linkify,100);
+  else window.addEventListener('load', function(){ setTimeout(linkify,100); });
+})();
+</script>
+<style>
+.lin-deeplink{color:var(--gold,#b8863c);text-decoration:none;border-bottom:1px dashed var(--gold,#b8863c);cursor:pointer;font-weight:600}
+.lin-deeplink:hover{color:var(--red,#a83a24);border-bottom-color:var(--red,#a83a24)}
+</style>
+
+<script>
+var ARTICLE = {"id": "laozi", "file": "articles/laozi.html", "title": "老子：道、無為與一個被神化的作者", "title_sub": "五層老子 · 其人其書 · 道與無為 · 治與柔弱 · 宗教化 · 唐宋封號", "title_en": "Laozi: The Way, Non-Action, and a Deified Author", "icon": "📄", "version": "", "meta": "", "doc": "docs/宗派研究/老子：道、無為與一個被神化的作者.md", "doc_md": "# 老子：道、無為與一個被神化的作者\n\n> **內容提要**：老子是中國思想史上被引用最多、生平最模糊的作者。本文把「老子」拆成五層：史傳中的周守藏室之史；郭店、帛書、北大漢簡與通行本背後的文本疊層；以「道」為核心的一套治術與宇宙論；漢末以降被宗教化、封號化的太上老君；以及歷代注家、帝王與批評者共同塑造的解釋史。文章先辨名相與史料，再討論其人、其書、道與德、無為與治、柔弱與不爭、語言與知識，繼而追蹤戰國秦漢的黃老接受、漢末魏晉的宗教化、唐宋的封號與崇玄、金元明清的全真與批判，最後以王夫之、朱子與韓愈的批評收束。本文的基本判斷是：老子其人不可考，其書非一人一時之作；「道」是功能性的終極說明，不是人格神；「無為」是因順而不妄作，不是消極不動；太上老君是解釋史與制度史的產物，不能回讀為《道德經》的作者自覺。\n\n> **EN corresponding · Content Summary**\n>\n> Laozi is the most quoted and least documented author in Chinese intellectual history. This article separates five layers: the Zhou archive keeper of the historical tradition; the textual strata behind the Guodian, Mawangdui, Peking University and received editions; a body of political technique and cosmology centred on the Way; the deified Lord Lao of late Han and later religion; and the history of interpretation shaped by commentators, emperors and critics. It treats names and sources first, then the person, the book, the Way and its virtue, non-action and government, weakness and non-contention, language and knowledge, before following the Huang-Lao reception in the Warring States and Han, the religious transformation of the late Han and Wei-Jin, Tang canonization and Song honors, the Quanzhen movement and Ming-Qing criticism. Its argument is that the person is unknowable and the book is composite; that the Way is a functional ultimate rather than a personal god; that non-action is responsive non-coercion rather than passivity; and that Lord Lao belongs to the history of explanation and institutions, not to the self-understanding of the Daodejing.\n\n## 凡例\n\n- **材料分四層**：層1＝戰國秦漢簡帛與白文（郭店楚簡、馬王堆帛書、北大漢簡、王弼本、河上公本）；層2＝秦漢史傳與諸子（《史記》《漢書》《韓非子》《淮南子》《莊子》《荀子》）；層3＝漢唐注疏與目錄（河上公章句、老子想爾注、《隋書·經籍志》、《唐會要》、《舊唐書·禮儀志》）；層4＝唐宋以降的宗教、封號與詮釋（《宋史》《元史》《明史》、唐玄宗與明太祖御註、憨山、王夫之、朱熹、韓愈）。**層級不表示可信度排名，只表示能承擔哪一類判斷**。\n- **來源等級**：A＝一手或近一手材料（簡帛與通行白文、史傳、正史、詔令、碑銘）；B＝注疏、後世論述與目錄（河上公、想爾、韓非、淮南、朱熹、王夫之等）；C＝現代研究（本文未讀者只列書目，不加引述）。\n- **引文照錄，字形不歸一**：王弼本作「谷神」，河上公本作「谷神」，帛書作「浴神」一類異文，各照底本；「爲」「説」「衆」等字形一仍代本，不靜默改為「為」「說」「眾」。簡帛整理符號「○（動）」亦照錄，並在引文注中說明。\n- **句讀說明**：《隋書》四庫本、《列仙傳》四庫本無句讀，正文所加標點為本文所加；王弼本代本分章作「==一章==」，河上公本作「==體道==」等章題，引文以文句為準。\n- **版本說明**：王弼本八十一章；河上公本道經三十七章、德經四十四章，合八十一章；帛書甲、乙本德篇在前、道篇在後，章次與通行本不同；郭店楚簡分甲、乙、丙三組，僅存約今本三分之一。本文引通行本時標章次，引帛書與簡本時標組別或帛書章次。\n- **標記**：〔待核〕＝現有材料不足以判定；〔本文判斷〕＝作者依材料所作的推論，非原文所有；〔線索〕＝有指向性而不足以定案的旁證；〔未竟〕＝本文未及處理，留待後續。\n- **範圍**：本文不寫完整道教史，不評價當代宗教政策；東亞流傳、敦煌寫本、域外譯本與現代哲學詮釋未及者，入附錄 C。\n\n## 閱讀路徑\n\n- **A · 三十分鐘速覽**：導論 → 名相 → 其人 → 其書 → 道 → 無為與治 → 結論。此線只取骨架，略過宗教化與注家細節。\n- **B · 思想兩小時**：道 → 德與無為 → 治 → 柔弱與不爭 → 語言與知識 → 戰國秦漢接受。此線按問題推進，不按章次。\n- **C · 宗教與解釋史兩小時**：史料地圖 → 漢末魏晉宗教化 → 唐宋封號與崇玄 → 金元明清 → 附錄 D。此線只問「後世如何讀老子」，不問「老子本來怎麼說」。\n\n## 導論：把「老子」拆成五層\n\n讀《道德經》最容易犯的錯誤，是把「老子曰」當成一位春秋末年的老人對著關令尹喜口述的錄音。我們手裡的「老子」至少經過五次轉手：史官的記載、戰國秦漢的文本編定、漢唐注疏的解釋、唐宋以來的封號與科儀、以及現代哲學與宗教學的重述。每一次轉手都不是造假，但也都不是原樣保存。\n\n因此本文不問「老子究竟是誰」，而問五個可以分別作答的問題：\n\n1. **史料層**：哪些文本能支持哪一類陳述？《史記》能支持「西漢人如此理解老子」，郭店簡能支持「戰國中期已有相近文句」，王弼本能支持「魏晉人的定本如此」，但不能據此選出一個「真正的老子」。\n2. **作者層**：司馬遷已經並列三個候選人——李耳、老萊子、太史儋——並說「世莫知其然否」。本文保留三說，不強斷。\n3. **文本層**：《道德經》八十一章不是一次寫成；郭店簡、帛書、北大漢簡、傅奕本、王弼本、河上公本各有分章與用字差異，決定了我們能引用到什麼程度的「原話」。\n4. **觀念層**：道、德、無為、自然、反、樸各有用法層次，不能壓成一套封閉系統；《道德經》本身多格言、多對反，容許多種系統化。\n5. **形象層**：太上老君、玄元皇帝、混元上德皇帝、三清、全真祖師，屬於宗教史與制度史，不屬於春秋戰國史。\n\n<figure style=\"margin:20px 0 24px\">\n<div class=\"scroll-x\" role=\"region\" aria-label=\"老子研究的五層證據與推論邊界，窄屏可橫向滾動\">\n<svg viewBox=\"0 0 940 400\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;min-width:860px;max-width:980px;height:auto;display:block\" role=\"img\" aria-labelledby=\"lz-evidence-title lz-evidence-desc\">\n<title id=\"lz-evidence-title\">老子研究的五層證據與推論邊界</title>\n<desc id=\"lz-evidence-desc\">五層由下而上：簡帛白文、秦漢史傳與諸子、漢唐注疏與目錄、唐宋宗教與制度、現代詮釋。每層列出能證明與不能直接推出的內容。</desc>\n<text x=\"24\" y=\"30\" font-size=\"19\" font-weight=\"600\" fill=\"currentColor\">層累的老子：每層各答一個問題</text>\n<text x=\"24\" y=\"52\" font-size=\"12\" opacity=\"0.6\" fill=\"currentColor\">由下往上，材料離春秋愈遠；層級不表示可信度排名</text>\n<g font-size=\"13\">\n<rect x=\"24\" y=\"318\" width=\"892\" height=\"54\" rx=\"6\" fill=\"#8a6d3b\" opacity=\"0.10\" stroke=\"#8a6d3b\" stroke-opacity=\"0.4\"/>\n<text x=\"40\" y=\"340\" font-size=\"14\" font-weight=\"600\" fill=\"#8a6d3b\">層1 · 戰國秦漢簡帛與白文</text>\n<text x=\"40\" y=\"359\" fill=\"currentColor\">能證：某時某地已有此章此句、用字與分章差異　｜　不能推：作者身分、成書年代、全書一次寫定</text>\n<rect x=\"24\" y=\"254\" width=\"892\" height=\"54\" rx=\"6\" fill=\"#4a7c59\" opacity=\"0.10\" stroke=\"#4a7c59\" stroke-opacity=\"0.4\"/>\n<text x=\"40\" y=\"276\" font-size=\"14\" font-weight=\"600\" fill=\"#4a7c59\">層2 · 秦漢史傳與諸子</text>\n<text x=\"40\" y=\"295\" fill=\"currentColor\">能證：漢人如何整合生平、韓非如何解老、莊荀如何評論　｜　不能推：春秋現場、孔子問禮的細節</text>\n<rect x=\"24\" y=\"190\" width=\"892\" height=\"54\" rx=\"6\" fill=\"#3f6b8a\" opacity=\"0.10\" stroke=\"#3f6b8a\" stroke-opacity=\"0.4\"/>\n<text x=\"40\" y=\"212\" font-size=\"14\" font-weight=\"600\" fill=\"#3f6b8a\">層3 · 漢唐注疏與目錄</text>\n<text x=\"40\" y=\"231\" fill=\"currentColor\">能證：章句分合、注家所見本、目錄著錄　｜　不能推：原始經文、老子本人的意圖</text>\n<rect x=\"24\" y=\"126\" width=\"892\" height=\"54\" rx=\"6\" fill=\"#8a4a4a\" opacity=\"0.10\" stroke=\"#8a4a4a\" stroke-opacity=\"0.4\"/>\n<text x=\"40\" y=\"148\" font-size=\"14\" font-weight=\"600\" fill=\"#8a4a4a\">層4 · 唐宋宗教與制度</text>\n<text x=\"40\" y=\"167\" fill=\"currentColor\">能證：國家如何封贈、如何設學、如何編藏　｜　不能推：老子的自我認同、道教的本來面貌</text>\n<rect x=\"24\" y=\"62\" width=\"892\" height=\"54\" rx=\"6\" fill=\"#6a5a8a\" opacity=\"0.10\" stroke=\"#6a5a8a\" stroke-opacity=\"0.4\"/>\n<text x=\"40\" y=\"84\" font-size=\"14\" font-weight=\"600\" fill=\"#6a5a8a\">層5 · 現代詮釋</text>\n<text x=\"40\" y=\"103\" fill=\"currentColor\">能證：今人如何哲學化、宗教學化、比較研究　｜　不能推：古代文本的原意、單一正解</text>\n<text x=\"40\" y=\"392\" font-size=\"12\" opacity=\"0.65\" fill=\"currentColor\">來源等級 A／B／C 另行標注：A 為一手或近一手，B 為注疏與後世論述，C 為現代研究（未讀者只列書目）。</text>\n</g>\n</svg>\n</div>\n<figcaption><strong>圖一</strong>　五層證據與推論邊界。每層只回答自己那一類問題；跨層推論須逐條說明，不因材料「更古」或「更近」而自動加分。</figcaption>\n</figure>\n\n〔本文判斷〕五層拆分的目的是讓每一句話找到它能承擔的證據，不是把老子拆成碎片。說「《道德經》經過編定」，不等於說書中沒有戰國早期的材料；說「太上老君是後世神格」，不等於說道教傳統與《道德經》無關。分層是為了避免用封號的可見度，代替文本的複雜性。\n\n> **EN corresponding · Introduction**\n>\n> The \"Laozi said\" of the eighty-one chapters is not a recording of a Spring and Autumn voice. The text passed through scribal and archival transmission, Warring States and Han compilation, Han-Tang commentary, Tang-Song canonization, and modern philosophical and religious reconstruction. None of these transmissions is fraudulent, but none preserves the original unchanged. The article therefore asks five separable questions - what each source can support, who the author may have been, what the textual history allows us to quote, how the key concepts were used, and how the figure of Lord Lao was produced. The layers are analytical, not a ranking of reliability.\n\n## 一、名相：道、德、無為、自然、反、樸\n\n《道德經》全書五千餘言，核心名相不過六七個。但這些詞在先秦都是普通語詞，老子（或老子學派）把它們移到哲學的位置上，既保留日常義，又加上新的用法。若不先辨名相，後面的爭論很容易各說各話。\n\n**道**。字本義是道路。《說文》「道，所行道也」，從辵從首。由道路引申為方法、途徑、言說（「道可道」的後一個「道」即言說）。《道德經》的「道」至少有三層：①**行之道**，人應遵循的方式；②**生之道**，萬物由之而生的根源；③**不可名之道**，超越語言與概念的終極。三層不是三個道，而是同一個詞在不同語境中的功能。第二十五章說「有物混成，先天地生……吾不知其名，字之曰道，強為之名曰大」，明說「道」是勉強給的標籤，不是一個可以被定義的對象。\n\n**德**。德者得也。萬物從道那裡「得」到自己的性與能力，這份所得就是德。因此「道」是共同的來源，「德」是各自的分有。五十一章「道生之，德畜之」把兩者分開：道負責生，德負責畜。德不是道德規範的總稱，而是存在論意義上的「得」，後來才倫理化為德行。\n\n**無為**。不是「什麼都不做」，而是「不妄作」「不強制」「因物之自然而輔之」。它描述的是一種做事方式：不以自己的意願扭曲對象，不以刑賞驅迫百姓。所以「無為」常與「無不為」連用：正因為不妄作，萬物才能各遂其生，結果反而無所不為。\n\n**自然**。不是現代漢語的「大自然」，而是「自己如此」「自然而然」。「道法自然」不是道去效法一個叫自然的東西，而是道以「自己如此」為法；「百姓皆謂我自然」是百姓覺得事情本來就該這樣，不知道有君主在用力。\n\n**反**。有兩義：一是「相反」，二是「返回」。四十章「反者道之動」兼含兩義：道的運動既向對立面轉化（物極必反），又返回本源（歸根復命）。這兩義在《道德經》中同時運作，不能只取一面。\n\n**樸**。未雕之木，喻未被名分、禮制、欲望切割的狀態。「見素抱樸」「復歸於樸」不是回到野蠻，而是減少人為的矯飾，讓事物依其本然運作。\n\n**太上老君**。這是後世的神格，不是《道德經》的範疇。漢末以降，老子被尊為道的化身、太上老君；北魏寇謙之稱太上老君授以天師之位；唐代封為玄元皇帝；宋真宗加號混元上德皇帝。名相表把「太上老君」與前六個詞並列，不是說它們同一層次，而是提醒讀者：同一個「老」字，可以指人、指書、指道、指神。\n\n| 名相 | 字面義 | 《道德經》中的功能 | 常見誤讀 |\n|---|---|---|---|\n| 道 | 道路、言說 | 萬物之所由、不可名的終極 | 當作人格神或物理規律 |\n| 德 | 得 | 萬物從道所得之性 | 當作倫理德目的總和 |\n| 無為 | 不妄作 | 因順自然的治理與行動方式 | 當作消極不做事 |\n| 自然 | 自己如此 | 事物本然的運作 | 當作自然界 |\n| 反 | 相反、返回 | 道的運動方式 | 只取「物極必反」 |\n| 樸 | 未雕之木 | 未被名分切割的本然 | 當作原始野蠻 |\n| 太上老君 | 神格稱號 | 漢末以降的宗教形象 | 回讀為老子自稱 |\n\n〔本文判斷〕名相表的用意，是區分「書中的用法」與「後世的用法」。這不是說後世用法錯，而是說兩者屬於不同層次；若把太上老君直接讀進《道德經》，就會把一部戰國秦漢的格言集，讀成一部道教神學的啟示錄。\n\n> **EN corresponding · Key Terms**\n>\n> The Daodejing turns ordinary words into philosophical terms while keeping their everyday senses. Dao begins as \"road\" and extends to method, speech, the source of things, and an ultimate that cannot be named. De is \"that which is obtained\": each thing obtains its nature from the Dao, so de is not primarily a moral virtue. Wuwei is not doing nothing but acting without coercion, in accord with the natural tendencies of things. Ziran means \"self-so,\" not \"nature.\" Fan means both \"reversal\" and \"return.\" Pu is uncarved wood, a metaphor for the state before names and desires divide things. Lord Lao is a later divine title and belongs to a different layer from the six terms above.\n\n## 二、史料地圖：哪些文本能承擔哪一層判斷\n\n老子的史料問題，比孟子更棘手。孟子至少有《孟子》七篇與《史記》列傳可以互相參照；老子則連「有沒有這個人」都無法確定。因此本節先列材料，再談生平。\n\n**第一類：簡帛與白文**。郭店楚簡《老子》甲、乙、丙三組，1993 年出土於湖北荊門郭店一號楚墓，墓葬年代約戰國中期偏晚（公元前 300 年前後）。簡本只有約今本三分之一，分章與文字與通行本差異甚大，且無「道經」「德經」之分。馬王堆帛書《老子》甲、乙本，1973 年出土於長沙馬王堆三號漢墓，甲本近篆隸，乙本隸書，均德篇在前、道篇在後。北京大學藏西漢簡《老子》，2009 年入藏，存竹簡二百餘枚，是目前所見最完整的漢簡本。這些材料能證明「戰國秦漢已有此類文句」，不能證明「老子其人如何」。\n\n**第二類：史傳與諸子**。《史記》卷六十三《老子韓非列傳》是現存最早的老子傳，但司馬遷已經在傳中並列三說，並說「世莫知其然否」。《漢書·藝文志》著錄「《老子鄰氏經傳》四篇」等，說明漢代已有不同傳本與解說。《韓非子》有〈解老〉〈喻老〉，是現存最早的《老子》解釋；《淮南子·道應訓》以故事證《老子》文句；《莊子·天下》把關尹、老聃列為一系；《荀子·天論》批評「老子有見於詘，無見於信」。這些材料能證明「戰國秦漢人如何讀老子」，不能直接當作老子本人的傳記。\n\n**第三類：注疏與目錄**。河上公章句以「治身」「治國」雙軌解經，把《老子》讀成養生與治術之書；《老子想爾注》是東漢末天師道的注本，把「道」宗教化為太上老君；王弼注以「無」為本，開魏晉玄學一路。《隋書·經籍志》著錄道家部七十八部五百二十五卷，並給出「道者蓋為萬物之奧」的界說。這些材料能證明「注家所見本與解釋框架」，不能證明原始經文。\n\n**第四類：宗教與制度**。邊韶《老子銘》記桓帝夢老子而祀之；《魏書·釋老志》記寇謙之自稱太上老君授以天師之位；《唐會要》卷五十記乾封元年追尊太上玄元皇帝、天寶年間累加尊號；《舊唐書·禮儀志》記開元二十九年置玄元皇帝廟與崇玄學；《新唐書·選舉志》稱「道舉」；《宋史·真宗紀》記大中祥符六年加號太上老君混元上德皇帝；《元史·釋老傳》記全真七子與丘處機；《明史·禮志》引朱熹批評三清置昊天上帝之上。這些材料能證明「國家與教團如何塑造老子」，不能回讀為《道德經》的作者自覺。\n\n| 層 | 代表材料 | 能承擔的判斷 | 不能承擔的判斷 | 等級 |\n|---|---|---|---|---|\n| 簡帛白文 | 郭店簡、帛書甲乙、北大漢簡 | 戰國秦漢已有此章此句；用字與分章差異 | 作者身分、全書一次寫定 | A |\n| 史傳諸子 | 《史記》卷63、《漢書》卷30、《韓非子》《淮南子》《莊子》《荀子》 | 漢人如何整合生平；戰國秦漢如何解釋 | 春秋現場、孔子問禮細節 | A／B |\n| 注疏目錄 | 河上公章句、想爾注、王弼注、《隋書·經籍志》 | 注家所見本、解釋框架、目錄著錄 | 原始經文、老子意圖 | B |\n| 宗教制度 | 《老子銘》《魏書·釋老志》《唐會要》《舊唐書》《宋史》《元史》《明史》 | 封號、設學、教團、祀典 | 老子本人的宗教認同 | A／B |\n\n〔本文判斷〕四類材料的關係，不是「越古越真」的單線，而是「不同層次各答不同問題」的並列。郭店簡最早，但它只是節抄本，不能據以否定通行本的其他章；《史記》最完整，但它是漢代的作品，不能當作春秋現場的紀錄；唐代封號最隆重，但它是政治與宗教的產物，不能當作老子生平的證據。\n\n> **EN corresponding · Source Map**\n>\n> The sources fall into four groups. Bamboo and silk manuscripts - Guodian, Mawangdui, and the Peking University slips - show that certain chapters and phrases existed in the Warring States and Han, and preserve variant wording and chapter order, but cannot establish authorship. The Historical Records, Han Bibliography, Hanfeizi, Huainanzi, Zhuangzi and Xunzi show how Warring States and Han readers understood Laozi, not what happened in the Spring and Autumn period. Commentaries and catalogues show what editions and interpretive frames existed. Religious and institutional sources show how the state and the church shaped the figure of Lord Lao. No group is simply \"more authentic\" than another; each answers a different question.\n\n## 三、其人：三個候選人與一條世系\n\n《史記》卷六十三〈老子韓非列傳〉開篇只給了一句話：\n\n> 老子者，楚苦縣厲鄉曲仁里人也，姓李氏，名耳，字耼，周守藏室之史也。（《史記》卷六十三，A）\n\n這句話包含四項信息：籍貫（楚苦縣厲鄉曲仁里）、姓氏（李）、名字（耳、聃）、官職（周守藏室之史）。四項都有問題。苦縣在今河南鹿邑一帶，戰國晚期屬楚，但「楚苦縣」是漢代的行政區劃回填，老子生時此地屬陳或屬楚，尚有爭議〔待核〕。「李」姓在春秋是否已作姓氏使用，也難確定；「老」可能是氏，也可能是尊稱。「聃」是字，意為耳長，與「耳」相應，後世因此有「老聃」之稱。「守藏室之史」是管理王室典籍的史官，這一起點很重要：它解釋了為什麼《道德經》像一部熟悉成敗禍福、擅長引古鑑今的書。\n\n接著是孔子問禮。這是老子傳中最具戲劇性的一段：\n\n> 孔子適周，將問禮於老子。老子曰：「子所言者，其人與骨皆已朽矣，獨其言在耳。且君子得其時則駕，不得其時則蓬累而行。吾聞之，良賈深藏若虛，君子盛德容貌若愚。去子之驕氣與多欲，態色與淫志，是皆無益於子之身。吾所以告子，若是而已。」孔子去，謂弟子曰：「鳥，吾知其能飛；魚，吾知其能游；獸，吾知其能走。走者可以為罔，游者可以為綸，飛者可以為矰。至於龍，吾不能知其乘風雲而上天。吾今日見老子，其猶龍邪！（《史記》卷六十三，A）\n\n這段話的文學性太強，反而使人懷疑它的史實性。孔子適周問禮，另見《史記·孔子世家》；《禮記·曾子問》也四引「老聃曰」，其中一段：\n\n> 吾聞諸老聃曰：『天子崩，國君薨，則祝取羣廟之主而藏諸祖廟，禮也。卒哭成事，而後主各反其廟。君去其國，大宰取羣廟之主以從，禮也。祫祭於祖，則祝迎四廟之主。主出廟、入廟，必蹕。老聃云。（《禮記·曾子問》，A）\n\n《曾子問》的老聃是熟悉喪禮、祫祭、遷廟之禮的專家，與《史記》「周守藏室之史」的身分相合。這說明戰國儒家記憶中確有一位知禮的老聃，孔子曾向他請益；但問禮的具體年份、地點、對話，則無法確定。後世有孔子十七歲、三十四歲、五十一歲三說，各有推算，本文兩存〔待核〕。\n\n「猶龍」之歎是後世最愛引用的句子。孔子說鳥能飛、魚能游、獸能走，皆可網羅；龍乘風雲而上天，不可捉摸。這是用比喻承認老子超出自己的理解範圍，不是說老子是神。漢代以後，這句話被道教用來證明老子是龍種、是神人，已是另一層的解釋。\n\n老子見周之衰，決定離去：\n\n> 老子修道德，其學以自隱無名為務。居周久之，見周之衰，乃遂去。至關，關令尹喜曰：「子將隱矣，彊為我著書。」於是老子乃著書上下篇，言道德之意五千餘言而去，莫知其所終。（《史記》卷六十三，A）\n\n\n\n《史記》接著並列兩說：\n\n> 或曰：老萊子亦楚人也，著書十五篇，言道家之用，與孔子同時云。（《史記》卷六十三，A）\n\n老萊子亦楚人，著書十五篇，言道家之用，與孔子同時。這是第一個候選人。老萊子與老子是否同一人，司馬遷沒有斷定；《漢書·藝文志》道家著錄「老萊子十六篇」，比《史記》多一篇，或是分卷不同，或是傳本有異〔待核〕。後世有「老萊子即老子」說，也有「老萊子另是一人」說；本文取後者，但不排除戰國人把兩位長壽的楚地老者混為一談。\n\n第二個候選人是太史儋：\n\n> 自孔子死之後百二十九年，而史記周太史儋見秦獻公曰：「始秦與周合，合五百歲而離，離七十歲而霸王者出焉。」或曰儋即老子，或曰非也，世莫知其然否。（《史記》卷六十三，A）\n\n「自孔子死之後百二十九年」若從孔子卒年（前479）推算，當在前350年左右；而秦獻公在位約前384至前362年，兩者不合。清代以來學者多疑此句有誤，或認為「百二十九年」是「百二十九年」之外的另一起算〔待核〕。「或曰儋即老子，或曰非也」，司馬遷自己也不確定。太史儋是周太史，老子是周守藏室之史，同為史官，年代則一在春秋末、一在戰國中，這可能是混同的來源。\n\n第三個候選人是李耳，也就是本傳開頭那位。但《史記》又說：\n\n> 蓋老子百有六十餘歲，或言二百餘歲，以其修道而養壽也。（《史記》卷六十三，A）\n\n一百六十餘歲、二百餘歲，都是「修道而養壽」的結果，不是可靠的年壽記錄。漢代人有把長壽神話化的習慣，老子既被視為得道之人，壽數自然被拉長。這一句與其說是傳記，不如說是漢代老子觀的證據。\n\n傳末還有一條世系：\n\n> 老子之子名宗，宗為魏將，封於段干。宗子注，注子宮，宮玄孫假，假仕於漢孝文帝。而假之子解為膠西王卬太傅，因家于齊焉。（《史記》卷六十三，A）\n\n老子之子名宗，宗為魏將，封於段干；宗生注，注生宮，宮的玄孫假仕於漢文帝；假之子解為膠西王卬太傅，因家於齊。這條世系把老子與漢初連接起來，但仔細推算：若老子與孔子同時（前六世紀末至前五世紀初），到漢文帝時（前二世紀中）已約三百年，僅傳八代，平均每代近四十年，偏長而非不可能。清代汪中《老子考異》已疑此世系為後人附益〔待核〕。膠西王卬參與吳楚七國之亂，事在前154年；解為其太傅，則解的活動年代在前二世紀中葉。這條線即使可信，也只能證明漢初有自稱老子後裔的李氏家族，不能證明其血統。\n\n傳末的贊語，是司馬遷對老子學術位置的總評：\n\n> 太史公曰：老子所貴道，虛無，因應變化於無為，故著書辭稱微妙難識。莊子散道德，放論，要亦歸之自然。申子卑卑，施之於名實。韓子引繩墨，切事情，明是非，其極慘礉少恩。皆原於道德之意，而老子深遠矣。（《史記》卷六十三，A）\n\n「虛無因應，變化於無為」八個字，是漢人對老子最精要的概括：以虛無為體，以因應為用，在無為中變化。司馬遷把莊子、申子、韓非都繫於「道德之意」，而說「老子深遠矣」；這不是說三人都是老子弟子，而是說戰國法家與漢初黃老都從《老子》吸取資源。這也提醒我們：老子形象的第一次大改造，不是道教，而是戰國秦漢的黃老之學。\n\n| 候選人 | 身分 | 年代 | 主要依據 | 問題 |\n|---|---|---|---|---|\n| 李耳（老聃） | 周守藏室之史 | 與孔子同時，春秋末 | 《史記》本傳、《禮記·曾子問》 | 籍貫、姓氏、問禮之年皆難定 |\n| 老萊子 | 楚人，著書十五篇 | 與孔子同時 | 《史記》「或曰」、《漢書·藝文志》 | 是否即老子，漢人已兩存 |\n| 太史儋 | 周太史 | 戰國中，見秦獻公 | 《史記》「或曰」 | 年代與「百二十九年」不合 |\n\n〔本文判斷〕三個候選人不必選一個。更合理的理解是：春秋末有一位知禮的老聃，戰國中有一位講道術的太史儋，戰國秦漢之間有一位被稱為老萊子的楚地隱者；三人事蹟在口傳與文獻中逐漸合流，司馬遷見到的已是合流後的傳說，故只能「或曰」「或曰」並存。這不是司馬遷疏漏，而是他誠實地保留了材料的不確定性。\n\n> **EN corresponding · The Person**\n>\n> The Historical Records gives four facts - birthplace, surname, name, and office - and each is uncertain. The \"keeper of the Zhou archive\" fits the book's knowledge of success and failure, and the Ritual Records preserves a separate memory of Lao Dan as a master of mourning ritual consulted by Confucius. The meeting and the \"dragon\" simile are literary set pieces whose date and detail cannot be fixed. Sima Qian then lists three candidates: Li Er, Lao Laizi, and the Grand Historian Dan, explicitly saying that the world does not know which is right. The genealogy linking Laozi to a Han official is late and chronologically strained. The article keeps the three candidates side by side rather than choosing one, and treats the increasing length of Laozi's lifespan as evidence of Han hagiography, not biography.\n\n## 四、其書：從郭店簡到王弼本\n\n《道德經》不是一次寫成的。現存材料顯示，戰國中期已有與今本相近的章句，漢初有德前道後的完整本，魏晉有分章定型的通行本，東漢末有宗教化的注本。每一種本子都值得獨立看待，不能只用通行本回推「原本」。\n\n**郭店楚簡**。1993 年出土於湖北荊門郭店一號楚墓，墓葬年代約戰國中期偏晚。簡本分甲、乙、丙三組，共存約今本三分之一，無道經、德經之分，章次與通行本不同，文字亦有大量通假與異文。例如甲組有一句：\n\n> 返也者，道○（动）也。溺（弱）也者，道之○（用）也。（郭店楚簡《老子》，B）\n\n「返」通「反」，「溺」通「弱」，「○（动）」「○（用）」是整理者補出的通假字或隸定字。這一句相當於通行本四十章「反者道之動，弱者道之用」，但簡本作「返也者，道動也；溺也者，道之用也」，句式不同，語氣也不同。簡本證明戰國中期已有「反—弱」這組觀念，但不能證明今本四十章的完整面貌。\n\n**馬王堆帛書**。1973 年出土於長沙馬王堆三號漢墓，甲本近篆隸，乙本隸書，均德篇在前、道篇在後。帛書本最大的價值，是提供了一個早於王弼本的完整章次與大量異文。例如開篇：\n\n> 道可道也 非恆道也 \n>\n> 名可名也 非恆名也 \n>\n> 无名萬物之始也 \n>\n> 有名萬物之母也 \n>\n> 故恆无欲也 以觀亓眇 恆有欲也 以觀亓所徼 \n>\n> 兩者同出 異名同謂 玄之又玄 眾眇之門（《老子》帛書本，A）\n\n通行本作「道可道，非常道」，帛書作「道可道也，非恆道也」。多出的「也」字是戰國秦漢的語法特徵；「恆」與「常」的差異，一般認為是通行本避漢文帝劉恆諱而改〔本文判斷〕。這類差異不是誰對誰錯，而是文本流傳的痕跡。\n\n帛書本此章作「小邦寡民」，通行本作「小國寡民」。若通行本避劉邦諱，則「邦」改「國」；但帛書甲本不避「邦」，乙本避「邦」作「國」，說明避諱是逐步發生的〔本文判斷〕。同一章中「使十百人之器毋用」，通行本作「使有什伯之器而不用」，文句亦大異。這些差異提醒我們：我們背誦的「小國寡民」，只是通行本的樣子。\n\n**北大漢簡**。2009 年北京大學入藏一批西漢竹簡，其中《老子》存簡二百餘枚，是目前所見保存最完整的漢簡本。其分章、文字多與通行本相合，也有與帛書相近之處；具體分章數與字數，本文未見原簡圖版，只據整理者描述，不列精確數字〔待核〕。\n\n**傅奕本**。唐初傅奕校定《道德經古本篇》，簡稱傅奕本。傅奕本多存古字古句，與帛書有若干相合之處，但它是唐代的校定本，不是戰國原本。宋代范應元《老子道德經古本集註》又引「古本」，與傅奕本互有異同；所謂「古本」是唐宋人眼中的古本，不能直接等同出土簡帛。\n\n**王弼本**。三國魏王弼（226—249）注《老子》，分八十一章，是後世通行最廣的本子。王弼以「無」為本，以「自然」為宗，注文簡奧，開魏晉玄學一路。今本王弼本附有晁說之跋：\n\n> 王弼老子道德經二卷，真得老子之學歟，蓋嚴君平指歸之流也。（晁說之《老子道德經跋》，A）\n\n晁說之說王弼「真得老子之學」，並將其與嚴君平《指歸》相比。這是宋人對王弼的評價，不是王弼的自述。王弼本八十一章的分法，也非王弼首創；漢代已有分章，王弼只是沿用並加以注釋。今人習慣說「《道德經》八十一章」，其實是通行本的定型，不是唯一形態。\n\n**河上公本**。舊題河上公注，分八十一章，每章有二字或四字章題，如「體道」「養身」「安民」「無源」「虛用」「成象」「韜光」「易性」「運夷」「能為」「無用」「檢慾」等。道經三十七章、德經四十四章。河上公用「治身」「治國」雙軌解經，把《老子》讀成養生與治術之書。其注開篇即說：\n\n> 謂經術政教之道也。\n> 非自然生長之道也。常道當以無為養神，無事安民，含光藏暉，滅跡匿端，不可稱道。（河上公章句，A）\n\n河上公把「可道」解為「經術政教之道」，把「常道」解為「自然生長之道」，並主張「常道當以無為養神，無事安民」。這是漢代黃老治術的典型讀法：道不是抽象本體，而是可以落實在治身與治國上的方法。其注六十一章又說：\n\n> 治大國，當如居下流，不逆細微。\n> 大國，天下士民之所交會。\n> 牝者，陰類也。柔謙和而不昌也。\n> 陰道以安靜為謙下。\n> 能謙下之，則常有之。\n> 此言國無大小，能持謙畜人，則無過失也。\n> 下者謂大國以下小國，小國以下大國，更以義相取。\n> 大國不失下，則兼併小國而牧畜之。\n> 使為臣僕。\n> 大國小國各欲得其所，大國又宜為謙下。（河上公章句，A）\n\n「治大國，當如居下流，不逆細微」，以謙下釋大國，以安靜釋牝，這是把經文直接轉為政治倫理。河上公本也把「治大國若烹小鮮」解為「不去腸、不去鱗、不敢撓」，比喻治國不可煩擾；這一注在後世影響極大，幾乎成為無為而治的口號。但要注意：這是河上公的解釋，不是經文唯一的讀法。\n\n**老子想爾注**。東漢末天師道的《老子》注本，今存殘卷。想爾注把「道」宗教化，以「一道誡」教人守一：\n\n> 一散形為氣，聚形為太上老君，常治崑崙。（《老子想爾注》，A）\n\n一散形為氣，聚形為太上老君，常治崑崙。這是老子神格化的重要文獻：道、氣、太上老君三者被說成同一回事。又說：\n\n> 今布道誡，教人守誡不違，即為守一矣。（《老子想爾注》，A）\n\n守誡不違，即為守一；不行其誡，即為失一。想爾注把《老子》從哲學文本改造成教團的倫理與修行手冊，這是宗教化的關鍵一步。\n\n| 版本 | 年代 | 分章 | 特徵 | 證據等級 |\n|---|---|---|---|---|\n| 郭店楚簡 | 戰國中期偏晚 | 分甲、乙、丙三組，無道／德二分 | 存約今本三分之一，通假字多 | A |\n| 馬王堆帛書 | 漢初 | 德篇在前、道篇在後 | 完整本，異文多，存「恆」「邦」等古字 | A |\n| 北大漢簡 | 西漢中期 | 分章與通行本相近 | 存簡二百餘枚，最完整漢簡本 | A |\n| 傅奕古本篇 | 唐初 | 八十一章 | 多存古字，與帛書有合 | B |\n| 王弼本 | 魏 | 八十一章 | 以無為本，通行最廣 | A（白文）／B（注） |\n| 河上公本 | 東漢 | 道經三十七、德經四十四 | 章題、治身治國雙軌 | B |\n| 想爾注 | 東漢末 | 殘卷 | 天師道，道誡、守一 | B |\n\n<figure style=\"margin:20px 0 24px\">\n<div class=\"scroll-x\" role=\"region\" aria-label=\"道德經版本譜系，窄屏可橫向滾動\">\n<svg viewBox=\"0 0 940 380\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;min-width:860px;max-width:980px;height:auto;display:block\" role=\"img\" aria-labelledby=\"lz-version-title lz-version-desc\">\n<title id=\"lz-version-title\">《道德經》版本譜系</title>\n<desc id=\"lz-version-desc\">從未知祖本分出郭店簡、帛書、北大漢簡、傅奕本、王弼本、河上公本與想爾注；虛線表示推定傳承，實線表示有文本依據。</desc>\n<defs><marker id=\"lz-arrow2\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L6,3 L0,6 z\" fill=\"currentColor\" opacity=\"0.55\"/></marker></defs>\n<text x=\"24\" y=\"28\" font-size=\"19\" font-weight=\"600\" fill=\"currentColor\">同一部書，七種面貌</text>\n<text x=\"24\" y=\"50\" font-size=\"12\" opacity=\"0.6\" fill=\"currentColor\">位置按年代大致排列；虛線為推定關係，不代表直接抄襲</text>\n<rect x=\"360\" y=\"70\" width=\"220\" height=\"44\" rx=\"6\" fill=\"#6a5a8a\" opacity=\"0.14\" stroke=\"#6a5a8a\" stroke-opacity=\"0.5\"/>\n<text x=\"392\" y=\"98\" font-size=\"14\" fill=\"currentColor\">未知祖本（口傳與早期記錄）</text>\n<path d=\"M470 114 L150 160\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-dasharray=\"5 4\" marker-end=\"url(#lz-arrow2)\"/>\n<path d=\"M470 114 L330 160\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-dasharray=\"5 4\" marker-end=\"url(#lz-arrow2)\"/>\n<path d=\"M470 114 L510 160\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-dasharray=\"5 4\" marker-end=\"url(#lz-arrow2)\"/>\n<path d=\"M470 114 L690 160\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-dasharray=\"5 4\" marker-end=\"url(#lz-arrow2)\"/>\n<g font-size=\"13\">\n<rect x=\"40\" y=\"164\" width=\"220\" height=\"120\" rx=\"6\" fill=\"#8a6d3b\" opacity=\"0.10\" stroke=\"#8a6d3b\" stroke-opacity=\"0.45\"/>\n<text x=\"56\" y=\"188\" font-size=\"14\" font-weight=\"600\" fill=\"#8a6d3b\">郭店楚簡</text>\n<text x=\"56\" y=\"210\" fill=\"currentColor\">戰國中期偏晚</text>\n<text x=\"56\" y=\"230\" fill=\"currentColor\">甲、乙、丙三組</text>\n<text x=\"56\" y=\"250\" fill=\"currentColor\">約今本三分之一</text>\n<text x=\"56\" y=\"270\" fill=\"currentColor\">無道／德二分</text>\n<rect x=\"290\" y=\"164\" width=\"220\" height=\"120\" rx=\"6\" fill=\"#4a7c59\" opacity=\"0.10\" stroke=\"#4a7c59\" stroke-opacity=\"0.45\"/>\n<text x=\"306\" y=\"188\" font-size=\"14\" font-weight=\"600\" fill=\"#4a7c59\">馬王堆帛書</text>\n<text x=\"306\" y=\"210\" fill=\"currentColor\">漢初（甲、乙本）</text>\n<text x=\"306\" y=\"230\" fill=\"currentColor\">德篇在前、道篇在後</text>\n<text x=\"306\" y=\"250\" fill=\"currentColor\">存「恆」「邦」等古字</text>\n<text x=\"306\" y=\"270\" fill=\"currentColor\">異文最多</text>\n<rect x=\"540\" y=\"164\" width=\"180\" height=\"120\" rx=\"6\" fill=\"#3f6b8a\" opacity=\"0.10\" stroke=\"#3f6b8a\" stroke-opacity=\"0.45\"/>\n<text x=\"556\" y=\"188\" font-size=\"14\" font-weight=\"600\" fill=\"#3f6b8a\">北大漢簡</text>\n<text x=\"556\" y=\"210\" fill=\"currentColor\">西漢中期</text>\n<text x=\"556\" y=\"230\" fill=\"currentColor\">存簡二百餘枚</text>\n<text x=\"556\" y=\"250\" fill=\"currentColor\">最完整漢簡本</text>\n<text x=\"556\" y=\"270\" fill=\"currentColor\">分章近通行本</text>\n<rect x=\"740\" y=\"164\" width=\"170\" height=\"120\" rx=\"6\" fill=\"#8a4a4a\" opacity=\"0.10\" stroke=\"#8a4a4a\" stroke-opacity=\"0.45\"/>\n<text x=\"756\" y=\"188\" font-size=\"14\" font-weight=\"600\" fill=\"#8a4a4a\">傅奕古本篇</text>\n<text x=\"756\" y=\"210\" fill=\"currentColor\">唐初校定</text>\n<text x=\"756\" y=\"230\" fill=\"currentColor\">多存古字</text>\n<text x=\"756\" y=\"250\" fill=\"currentColor\">與帛書有合</text>\n<text x=\"756\" y=\"270\" fill=\"currentColor\">非戰國原本</text>\n<rect x=\"200\" y=\"304\" width=\"230\" height=\"56\" rx=\"6\" fill=\"#3f6b8a\" opacity=\"0.10\" stroke=\"#3f6b8a\" stroke-opacity=\"0.45\"/>\n<text x=\"216\" y=\"326\" font-size=\"14\" font-weight=\"600\" fill=\"#3f6b8a\">王弼本</text>\n<text x=\"216\" y=\"346\" fill=\"currentColor\">魏・八十一章・通行最廣</text>\n<rect x=\"460\" y=\"304\" width=\"230\" height=\"56\" rx=\"6\" fill=\"#4a7c59\" opacity=\"0.10\" stroke=\"#4a7c59\" stroke-opacity=\"0.45\"/>\n<text x=\"476\" y=\"326\" font-size=\"14\" font-weight=\"600\" fill=\"#4a7c59\">河上公本</text>\n<text x=\"476\" y=\"346\" fill=\"currentColor\">東漢・章題・治身治國</text>\n<rect x=\"720\" y=\"304\" width=\"190\" height=\"56\" rx=\"6\" fill=\"#8a6d3b\" opacity=\"0.10\" stroke=\"#8a6d3b\" stroke-opacity=\"0.45\"/>\n<text x=\"736\" y=\"326\" font-size=\"14\" font-weight=\"600\" fill=\"#8a6d3b\">想爾注</text>\n<text x=\"736\" y=\"346\" fill=\"currentColor\">東漢末・天師道</text>\n<path d=\"M410 284 L320 304\" stroke=\"currentColor\" stroke-opacity=\"0.3\" stroke-dasharray=\"4 4\"/>\n<path d=\"M410 284 L560 304\" stroke=\"currentColor\" stroke-opacity=\"0.3\" stroke-dasharray=\"4 4\"/>\n<path d=\"M700 284 L800 304\" stroke=\"currentColor\" stroke-opacity=\"0.3\" stroke-dasharray=\"4 4\"/>\n</g>\n</svg>\n</div>\n<figcaption><strong>圖二</strong>　版本譜系。郭店簡最早但只是節抄；帛書最早提供完整章次；北大漢簡最近通行本；王弼本、河上公本、想爾注代表魏晉至東漢末的三種讀法。虛線表示推定關係，不是直接傳承。</figcaption>\n</figure>\n\n〔本文判斷〕版本譜系圖容易給人一種錯覺：好像有一條從祖本到今本的單線。實際情形更像一棵樹，多數中間環節已經失傳；我們看到的七種本子，是樹上幾根保存下來的枝條。因此本文引用時，凡涉及「原本」的判斷，一律降級為「現存最早材料所能支持的最大限度」。\n\n> **EN corresponding · The Book**\n>\n> The Daodejing was not written at one time. The Guodian slips (late fourth century BCE) preserve about one third of the later text in three groups, with no division into Dao and De, and with substantial variant wording. The Mawangdui silk manuscripts (early Han) place De before Dao and preserve archaic characters such as heng and bang. The Peking University slips are the most complete Han manuscript. The Fuyi recension is a Tang scholarly reconstruction, not a Warring States original. The Wang Bi and Heshang Gong editions fixed the eighty-one chapter form, while the Xiang'er commentary turned the text into a Daoist manual of precepts. The seven witnesses are surviving branches of a lost tree, not a single line of transmission.\n\n## 五、道：不可道之道\n\n《道德經》開篇第一句，就把「道」放在語言的極限上：\n\n> 道可道，非常道，名可名，非常名；\n> 無名，天地之始，有名，萬物之母。\n> 故常無欲，以觀其妙，\n> 常有欲，以觀其徼；\n> 此兩者，同出而異名，同謂之玄。玄之又玄，眾妙之門。（《老子》一章，A）\n\n三個「道」字，用法不同。第一個「道」是名詞，指終極的原理；第二個「道」是動詞，指言說；第三個「道」又是名詞，指被言說出來的「常道」。「道可道，非常道」的意思是：可以用言語表達的道，就不是那個恆常的道。下一句「名可名，非常名」同理：可以命名的名，就不是恆常的名。這不是文字遊戲，而是對語言能力的限定：終極的東西一旦被固定成概念，就已經不是它本身。\n\n但老子又不能不說。所以他接著說「無名，天地之始；有名，萬物之母」。無名與有名，不是兩個世界，而是同一個道的兩種面向：就其未分化而言是「無名」，就其生成萬物而言是「有名」。二十章說「此兩者，同出而異名，同謂之玄」，明說兩者同源。魏晉玄學把「無」抬為本體，王弼注以「無」為本，是後世的哲學發展；《道德經》本身只說「同出而異名」，沒有建立「有生於無」的形上學體系〔本文判斷〕。\n\n道不可見、不可聞、不可搏：\n\n> 視之不見名曰夷，聽之不聞名曰希，搏之不得名曰微。此三者，不可致詰，故混而為一。\n> 其上不皦，其下不昧。繩繩不可名，復歸於無物。是謂無狀之狀，無物之象，\n> 是謂惚恍。（《老子》十四章，A）\n\n「夷」「希」「微」都是「看不見、聽不到、摸不著」的意思。三者不可追問，所以「混而為一」。這個「一」不是數學的一，而是不可分割的整體。「其上不皦，其下不昧」，說它既不明亮也不昏暗；「繩繩不可名，復歸於無物」，說它綿延不斷卻無法命名，最後回到「無物」。「惚恍」是老子對終極的謙稱：不是清楚明白，而是若存若亡。\n\n道的生成義，見於第二十五章：\n\n> 有物混成，先天地生。\n> 寂兮寥兮，獨立而不改，\n> 周行而不殆，可以為天下母。\n> 吾不知其名，\n> 字之曰道，\n> 強為之名曰大。\n> 大曰逝，\n> 逝曰遠，遠曰反。\n> 故道大，天大，地大，王亦大。\n> 域中有四大，\n> 而王居其一焉。\n> 人法地，地法天，天法道，道法自然。（《老子》二十五章，A）\n\n「有物混成，先天地生」，是說道在天地之前就已存在，混然而成，不可分割。「寂兮寥兮，獨立不改，周行而不殆」，是說它無聲無形，獨立而不改變，運行而不停止。「可以為天下母」，是說它是天下萬物的根源。接著老子說「吾不知其名，字之曰道，強為之名曰大」：他不知道它叫什麼，只好給它一個字叫「道」，再勉強給它一個名叫「大」。這是全書對「道」這個詞最自覺的說明：道不是它的本名，而是不得已的標籤。\n\n「大曰逝，逝曰遠，遠曰反」，是道的運動：大到無所不在，就遠去；遠去至極，又返回。這就帶出「反」的觀念。「故道大，天大，地大，王亦大。域中有四大，而王居其一焉」，把王與道、天、地並列，是戰國政治思想的產物；但緊接著「人法地，地法天，天法道，道法自然」，又把四大的層級收束到「自然」。道法自然，不是道之上還有一個「自然」，而是道以「自己如此」為法；換言之，自然是道的存在方式，不是道的對象。\n\n道的生成序列，見於第四十二章：\n\n> 道生一，一生二，二生三，三生萬物。萬物負陰而抱陽，沖氣以為和。（《老子》四十二章，A）\n\n\n\n道與萬物的關係，第五十一章說得更清楚：\n\n> 道生之，德畜之，物形之，勢成之。\n> 是以萬物莫不尊道而貴德。\n> 道之尊，德之貴，夫莫之命而常自然。\n> 故道生之，德畜之。長之育之，亭之毒之，蓋之覆之。\n> 生而不有，為而不恃，\n> 長而不宰。是謂玄德。（《老子》五十一章，A）\n\n道生、德畜、物形、勢成：道負責生，德負責畜，物賦予形體，環境完成其勢。四者各有所司，但都不是佔有。「生而不有，為而不恃，長而不宰，是謂玄德」，是說生養而不佔有，作為而不自恃，長養而不宰制，這就叫玄德。玄德不是神秘的德，而是「不佔有」的德。這一點是《道德經》與後世神學最大的差別：道不是一個要人崇拜的主宰，而是一個生養而不宰制的根源。\n\n道與對反的關係，見於第二章：\n\n> 天下皆知美之為美，斯惡已。皆知善之為善，斯不善已。故有無相生，難易相成，長短相較，高下相傾，音聲相和，前後相隨。（《老子》二章，A）\n\n天下皆知美之為美，就有惡；皆知善之為善，就有不善。這不是相對主義，而是說價值判斷總在對比中成立：有無、難易、長短、高下、音聲、前後，都是相互依存。聖人因此「處無為之事，行不言之教」，不從一端出發去強制另一端。這段話是「反」的認識論基礎：既然一切都在對反中成立，那麼固執一端就是不明。\n\n「反」的正式表述，在第四十章：\n\n> 反者道之動，\n> 弱者道之用。\n> 天下萬物生於有，有生於無。（《老子》四十章，A）\n\n「反者道之動，弱者道之用。天下萬物生於有，有生於無。」反是道的運動，弱是道的作用。物極必反，所以強者易折，弱者常存；有從無中生出，所以「無」不是空無，而是有的根源。帛書本作：\n\n> 反也者 道之動也 弱也者 道之用也 \n>\n> 天下之物生於有 有生於无（《老子》帛書本，A）\n\n帛書多出「也」字，並把「無」寫作「无」；「反也者，道之動也；弱也者，道之用也」，語氣更舒緩，判斷更明確。兩本對讀，可以看出通行本經過整齊化，但義理方向一致。\n\n道不是人人能聽懂的。第四十一章說：\n\n> 上士聞道，勤而行之；\n> 中士聞道，若存若亡；下士聞道，大笑之。不笑不足以為道。（《老子》四十一章，A）\n\n上士聞道，努力實行；中士聞道，若存若亡；下士聞道，大笑。老子接著說「不笑不足以為道」：如果下士不笑，那就不足以稱為道了。這句話有兩面：一面是自嘲，道本來就違反常識；一面是篩選，道只對願意實行的人有效。帛書本作：\n\n> 上士聞道 堇而行之 中士聞道 若存若亡 下士聞道 大笑之 弗笑 不足以為道（《老子》帛書本，A）\n\n「堇」通「勤」，努力之意。帛書本「弗笑，不足以為道」，通行本作「不笑不足以為道」，文句略異，意思相同。這段話也解釋了《道德經》為什麼多用反語：它要讓習慣常識的人先笑，再思考。\n\n道的「無」之用，最具體的比喻是車輪：\n\n> 三十輻共一轂，當其無，有車之用。\n> 埏埴以為器，當其無，有器之用。鑿戶牖以為室，當其無，有室之用。故有之以為利，無之以為用。（《老子》十一章，A）\n\n\n\n道也不是有意志的神。第五章說：\n\n> 天地不仁，以萬物為芻狗；\n> 聖人不仁，以百姓為芻狗。\n> 天地之間，其猶橐籥乎？虛而不屈，動而愈出。\n> 多言數窮，不如守中。（《老子》五章，A）\n\n「天地不仁，以萬物為芻狗；聖人不仁，以百姓為芻狗。」「不仁」不是殘忍，而是不偏愛：天地不因為你是人而特別照顧你，也不因為你是芻狗而特別輕視你；聖人治國，不因私情而偏愛某人，也不因厭惡而棄絕某人。接著說「天地之間，其猶橐籥乎？虛而不屈，動而愈出」：天地像風箱，空虛而不竭，愈動而愈出。這是用器物比喻道的生成方式：不是有意識地創造，而是虛空中的不斷湧出。「多言數窮，不如守中」，則是對統治者的告誡：政令繁多反而窮盡，不如守住中道。\n\n道對所有人開放，不分善惡。第六十二章說：\n\n> 道者萬物之奧。\n> 善人之寶，\n> 不善人之所保。\n> 美言可以市，尊行可以加人。\n> 人之不善，何棄之有？\n> 故立天子，置三公，\n> 雖有拱璧以先駟馬，不如坐進此道。\n> 古之所以貴此道者何？不曰以求得，有罪以免邪？故為天下貴。（《老子》六十二章，A）\n\n\n\n〔本文判斷〕《道德經》的「道」至少有四種功能：①**根源**，萬物由之而生；②**規律**，反、弱、損益、循環；③**方法**，無為、守中、知足；④**界限**，不可道、不可名、不可見。四種功能共用一個「道」字，是老子語言的特點，也是後世爭論的來源。若只取其中一種，就會把《道德經》讀成單一體系：只取根源，會讀成宇宙論；只取規律，會讀成自然哲學；只取方法，會讀成治術；只取界限，會讀成神秘主義。四者合觀，才接近全書的複雜性。\n\n> **EN corresponding · The Way**\n>\n> The opening line places the Way beyond language: a Way that can be spoken is not the constant Way. Yet the text must speak, so it distinguishes the nameless as the beginning of Heaven and Earth from the named as the mother of things, saying that the two emerge together under different names. The Way is invisible, inaudible, intangible - \"the shape of no-shape.\" Chapter 25 calls it a chaotic whole born before Heaven and Earth, gives it the courtesy name Dao and the forced name Great, and ends with \"the Way follows self-so.\" Chapter 42 sketches a generative sequence of one, two, three, and the ten thousand things, while chapter 51 distinguishes Dao as generator from De as nurturer. Chapter 40 states that reversal is the movement of the Dao and weakness its function. Chapter 11 uses the empty hub, vessel, and room to show the use of non-being. Chapter 5's \"Heaven and Earth are not humane\" denies divine favoritism rather than asserting cruelty. The Dao is a functional ultimate, not a personal god.\n\n## 六、德與無為：上德不德\n\n如果說「道」是共同的來源，「德」就是各自的分有。第五十一章已說「道生之，德畜之」；第三十八章則把德、仁、義、禮排成一條下降的鏈：\n\n> 上德不德，是以有德；下德不失德，是以無德。上德無為而無以為，下德為之而有以為。上仁為之而無以為，上義為之而有以為。上禮為之而莫之應， 則攘臂而扔之。故失道而後德，失德而後仁，失仁而後義，失義而後禮。夫禮者，忠信之薄，而亂之首。前識者，道之華，而愚之始。是以大丈夫處其厚，不居其薄；處其實，不居其華。故去彼取此。（《老子》三十八章，A）\n\n這是《道德經》中最具爭議的一段。上德不以為自己有德，所以有德；下德生怕失去德，所以無德。上德無為而無以為，上仁為之而無以為，上義為之而有以為，上禮為之而莫之應，則攘臂而扔之。然後是「失道而後德，失德而後仁，失仁而後義，失義而後禮」。這不是說德、仁、義、禮沒有價值，而是說它們是道失落之後的補救：有道時不需要標舉德，有德時不需要標舉仁，有仁時不需要標舉義，有義時不需要標舉禮。到了禮，已經是「忠信之薄而亂之首」。\n\n帛書本文字更古：\n\n> 上德不德 是以有德 下德不失德 是以无德 \n>\n> 上德无為 而无以為也 上仁為之 而无以為也 上義為之 而有以為也 上禮為之 而莫之應也 則攘臂而扔之 \n>\n> 故失道而后德 失德而后仁 失仁而后義 失義而后禮 夫禮者 忠信之泊也 而亂之首也 \n>\n> 前識者 道之華也 而愚之首也 \n>\n> 是以大丈夫居亓厚而不居亓泊 居亓實而不居亓華 故去彼取此（《老子》帛書本，A）\n\n帛書作「上德无為，而无以為也」，多「也」字；「夫禮者，忠信之泊也」，通行本作「忠信之薄」，「泊」與「薄」通假。最值得注意的是「前識者，道之華也，而愚之首也」：通行本作「前識者，道之華而愚之始」，意思相近，但帛書的「愚之首」更重。前識是預先的智巧，老子認為那是道的浮華、愚昧的開端。這就把「禮」與「智」連在一起批評：禮是外在的規範，智是預先的算計，兩者都離道愈來愈遠。\n\n第十八章用另一種方式說同一件事：\n\n> 大道廢，有仁義；\n> 智慧出，有大偽；\n> 六親不和，有孝慈；國家昏亂，有忠臣。（《老子》十八章，A）\n\n大道廢，才有仁義；智慧出，才有大偽；六親不和，才有孝慈；國家昏亂，才有忠臣。這段話常被誤讀為老子反仁義、反孝慈、反忠臣。其實老子說的是「出現的條件」：仁義在道廢之後才成為必要，孝慈在六親不和之後才被標舉，忠臣在國家昏亂之後才顯現。這不是否定仁義，而是提醒：當一個社會大力標舉某種德目時，往往正是那種德目最匱乏的時候〔本文判斷〕。\n\n<figure style=\"margin:20px 0 24px\">\n<div class=\"scroll-x\" role=\"region\" aria-label=\"道道德仁義禮的下降鏈，窄屏可橫向滾動\">\n<svg viewBox=\"0 0 940 330\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;min-width:860px;max-width:980px;height:auto;display:block\" role=\"img\" aria-labelledby=\"lz-chain-title lz-chain-desc\">\n<title id=\"lz-chain-title\">道、德、仁、義、禮的下降鏈</title>\n<desc id=\"lz-chain-desc\">由道而下，每失一層便補以一層：失道而後德，失德而後仁，失仁而後義，失義而後禮。箭頭旁的「失」表示補救的起點，不是價值的高低排序。</desc>\n<defs><marker id=\"lz-arrow3\" markerWidth=\"9\" markerHeight=\"9\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"currentColor\" opacity=\"0.6\"/></marker></defs>\n<text x=\"24\" y=\"30\" font-size=\"19\" font-weight=\"600\" fill=\"currentColor\">失道而後德：一條補救的鏈</text>\n<text x=\"24\" y=\"52\" font-size=\"12\" opacity=\"0.6\" fill=\"currentColor\">左至右為下降；每一層都是前一層失落後的補救，不是道德等級</text>\n<g font-size=\"14\">\n<rect x=\"30\" y=\"100\" width=\"150\" height=\"70\" rx=\"8\" fill=\"#6a5a8a\" opacity=\"0.14\" stroke=\"#6a5a8a\" stroke-opacity=\"0.5\"/>\n<text x=\"88\" y=\"130\" font-size=\"18\" font-weight=\"600\" fill=\"currentColor\">道</text>\n<text x=\"62\" y=\"153\" font-size=\"12\" fill=\"currentColor\">無名・自然</text>\n<rect x=\"222\" y=\"100\" width=\"150\" height=\"70\" rx=\"8\" fill=\"#4a7c59\" opacity=\"0.14\" stroke=\"#4a7c59\" stroke-opacity=\"0.5\"/>\n<text x=\"280\" y=\"130\" font-size=\"18\" font-weight=\"600\" fill=\"currentColor\">德</text>\n<text x=\"252\" y=\"153\" font-size=\"12\" fill=\"currentColor\">得・畜</text>\n<rect x=\"414\" y=\"100\" width=\"150\" height=\"70\" rx=\"8\" fill=\"#3f6b8a\" opacity=\"0.14\" stroke=\"#3f6b8a\" stroke-opacity=\"0.5\"/>\n<text x=\"472\" y=\"130\" font-size=\"18\" font-weight=\"600\" fill=\"currentColor\">仁</text>\n<text x=\"444\" y=\"153\" font-size=\"12\" fill=\"currentColor\">為之無以為</text>\n<rect x=\"606\" y=\"100\" width=\"150\" height=\"70\" rx=\"8\" fill=\"#8a6d3b\" opacity=\"0.14\" stroke=\"#8a6d3b\" stroke-opacity=\"0.5\"/>\n<text x=\"664\" y=\"130\" font-size=\"18\" font-weight=\"600\" fill=\"currentColor\">義</text>\n<text x=\"636\" y=\"153\" font-size=\"12\" fill=\"currentColor\">為之有以為</text>\n<rect x=\"798\" y=\"100\" width=\"120\" height=\"70\" rx=\"8\" fill=\"#8a4a4a\" opacity=\"0.14\" stroke=\"#8a4a4a\" stroke-opacity=\"0.5\"/>\n<text x=\"846\" y=\"130\" font-size=\"18\" font-weight=\"600\" fill=\"currentColor\">禮</text>\n<text x=\"820\" y=\"153\" font-size=\"12\" fill=\"currentColor\">攘臂而扔</text>\n<path d=\"M180 135 L214 135\" stroke=\"currentColor\" stroke-opacity=\"0.55\" stroke-width=\"1.6\" marker-end=\"url(#lz-arrow3)\"/>\n<path d=\"M372 135 L406 135\" stroke=\"currentColor\" stroke-opacity=\"0.55\" stroke-width=\"1.6\" marker-end=\"url(#lz-arrow3)\"/>\n<path d=\"M564 135 L598 135\" stroke=\"currentColor\" stroke-opacity=\"0.55\" stroke-width=\"1.6\" marker-end=\"url(#lz-arrow3)\"/>\n<path d=\"M756 135 L790 135\" stroke=\"currentColor\" stroke-opacity=\"0.55\" stroke-width=\"1.6\" marker-end=\"url(#lz-arrow3)\"/>\n<text x=\"184\" y=\"124\" font-size=\"11\" fill=\"currentColor\" opacity=\"0.75\">失道</text>\n<text x=\"376\" y=\"124\" font-size=\"11\" fill=\"currentColor\" opacity=\"0.75\">失德</text>\n<text x=\"568\" y=\"124\" font-size=\"11\" fill=\"currentColor\" opacity=\"0.75\">失仁</text>\n<text x=\"760\" y=\"124\" font-size=\"11\" fill=\"currentColor\" opacity=\"0.75\">失義</text>\n<text x=\"30\" y=\"220\" font-size=\"13\" fill=\"currentColor\">「上德不德，是以有德」：最高的德不自覺為德，所以保有德。</text>\n<text x=\"30\" y=\"246\" font-size=\"13\" fill=\"currentColor\">「夫禮者，忠信之薄也，而亂之首也」：到了禮，已是忠信不足之後的補救。</text>\n<text x=\"30\" y=\"272\" font-size=\"13\" fill=\"currentColor\">「前識者，道之華也，而愚之首也」：預先的智巧，是道的浮華、愚的開端。</text>\n<text x=\"30\" y=\"310\" font-size=\"12\" opacity=\"0.65\" fill=\"currentColor\">老子不是反仁義禮，而是說：德目被標舉，往往正是它最匱乏的時候（本文判斷）。</text>\n</g>\n</svg>\n</div>\n<figcaption><strong>圖三</strong>　道、德、仁、義、禮的下降鏈。箭頭旁的「失」是補救的起點：失道而後德，不是說道低於德，而是說德在道失落後才被標舉。</figcaption>\n</figure>\n\n「無為」是這條鏈的樞紐。第三十七章說：\n\n> 道常無為\n> 而無不為。\n> 侯王若能守之，萬物將自化。化而欲作，吾將鎮之以無名之樸。\n> 無名之樸，夫亦將無欲。\n> 不欲以靜，天下將自定。（《老子》三十七章，A）\n\n這段話把「無為」放在宇宙論與政治學的交界：道無為，所以萬物自化；侯王無為，所以百姓自定。無為不是不做，而是不以自己的意志去扭曲萬物的自化。\n\n第二章的「聖人處無為之事，行不言之教」，是無為的實踐面：\n\n> 是以聖人處無為之事，\n> 行不言之教；萬物作焉而不辭，生而不有，為而不恃，\n> 功成而弗居。\n> 夫唯弗居，是以不去。（《老子》二章，A）\n\n正因為不居功，功才不去。這是「無為」的悖論：不佔有，反而保有；不居功，反而有功。這不是權謀，而是說：當你不把成果據為己有，成果才不會因你的爭奪而失去。\n\n無為的修養面，見於第四十八章：\n\n> 為學日益，\n> 為道日損。\n> 損之又損，以至於無為。無為而無不為。（《老子》四十八章，A）\n\n求學是增加知識，求道是減少人為；減少再減少，直到無為；無為反而無所不為。這段話常被誤讀為反智。其實老子區分「為學」與「為道」：為學是積累，為道是去除；去除的是妄作、偏見、欲望，不是知識本身。若把「為道日損」讀成「不要讀書」，就把修養論讀成了反智主義〔本文判斷〕。\n\n「致虛極，守靜篤」是無為的工夫論：\n\n> 致虛極，守靜篤。\n> 萬物並作，吾以觀復。\n> 夫物芸芸，各復歸其根。歸根曰靜，是謂復命。復命曰常，\n> 知常曰明。（《老子》十六章，A）\n\n這是《道德經》最接近冥想修行的一段：虛、靜、觀、復、常、明，構成一個工夫的循環。但「觀復」不是離開世界去觀空，而是在萬物並作之中，看見它們各自返回根源的節律。知常曰明，是說懂得這個節律，才叫明智；不知常而妄作，就會招凶。\n\n「谷神不死」一章，則把道的生成性與修養連起來：\n\n> 谷神不死，是謂玄牝。玄牝之門，是謂天地根。緜緜若存，用之不勤。（《老子》六章，A）\n\n\n\n〔本文判斷〕「德」與「無為」的關係，可以概括為一句：德是道在萬物中的分有，無為是德在行動中的表現。有道者不必標舉德，因為他的行動不佔有、不宰制；有德者不必刻意無為，因為他的行動本來就因順。反之，當一個人開始標舉「我在行德」「我在無為」，就已經落入下德。這就是「上德不德」的意思。\n\n> **EN corresponding · Virtue and Non-Action**\n>\n> Chapter 51 distinguishes Dao as the generator from De as the nurturer; chapter 38 arranges Dao, De, humanity, rightness, and ritual in a descending chain of remedy. The highest De does not think of itself as De, and therefore has it. The text is not rejecting humanity or rightness; it is saying that virtues become conspicuous when they are lacking. Non-action is the hinge: the Dao does nothing yet nothing is left undone, and a ruler who holds it lets the people transform themselves. Chapter 2 describes the sage who acts without coercion and teaches without words, giving life without possessing and completing without claiming. Chapter 48's \"learning increases, the Way decreases\" is about removing coercion, not rejecting knowledge. Chapter 16's emptiness and stillness lead to observing return, and chapter 6's valley spirit is a metaphor for inexhaustible generation. De is the Dao as distributed in things; non-action is De in practice.\n\n## 七、治：四等之治與烹小鮮\n\n《道德經》對「怎麼治」有非常具體的想像。第十七章給出四等階梯：\n\n> 太上，下知有之，\n> 其次，親而譽之，\n> 其次，畏之，\n> 其次，侮之。\n> 信不足焉，有不信焉。\n> 悠兮其貴言，功成事遂，百姓皆謂：我自然。（《老子》十七章，A）\n\n四等之中，最高一等「下知有之」，百姓只知有君；最下一等「侮之」，誠信盡失。這是老子政治思想的最高境界：統治者存在，但不出場。\n\n郭店楚簡丙組有對應文字：\n\n> 大上下智（知）又（有）之，其即（次）新（亲）誉之，其既〈即（次）〉○（畏）之，其即（次）○（侮）之。（郭店楚簡《老子》，B）\n\n簡本作「大上」，通「太上」；「智」通「知」，「新」通「親」，「即」通「次」；「○（畏）」「○（侮）」是整理者補出的字。簡本只存前四句，沒有通行本後面的「信不足焉」與「百姓皆謂我自然」，說明戰國中期已有此框架，文句仍在變動。\n\n四等之治的關鍵是「貴言」：政令一出，就必須靠刑賞執行；說得越多，越容易失信。百姓「皆謂我自然」，不是不知道君主存在，而是不覺得生活被安排。這種「自然」不是無政府，而是統治的最高技術：讓制度像空氣一樣，存在而不壓迫。\n\n無為之治的具體措施，見於第三章：\n\n> 不尚賢，使民不爭；不貴難得之貨，使民不為盜；不見可欲，使民心不亂。（《老子》三章，A）\n\n這三句常被批評為愚民政策，但放回戰國語境，它針對的是君主的「尚賢」「貴貨」「見可欲」：君主標舉賢才，下面就爭名；珍視難得之物，下面就盜竊；展示欲望，下面就亂。老子不是說百姓本來愚昧，而是說君主的作為會製造競爭與貪欲〔本文判斷〕。\n\n第三章接著說：\n\n> 是以聖人之治，虛其心，實其腹，\n> 弱其志，強其骨。\n> 常使民無知無欲。\n> 使夫智者不敢為也。\n> 為無為，則無不治。（《老子》三章，A）\n\n「無知無欲」不是要百姓變成白痴，而是不要用巧智與貪欲驅動他們；「使夫智者不敢為」是讓想用智巧牟利的人不敢妄動。這套治理觀有強烈的反智色彩，但它反的是統治者與投機者的「智」〔本文判斷〕。\n\n第三十二章說，侯王若能守道，萬物將自賓：\n\n> 道常無名，樸雖小，天下莫能臣也。侯王若能守之，萬物將自賓。\n> 天地相合，以降甘露，民莫之令而自均。\n> 始制有名，名亦既有，夫亦將知止，知止所以不殆。（《老子》三十二章，A）\n\n老子不是不要制度，而是不要讓制度無限膨脹：制度一旦建立，就必須知道界限。\n\n第四十九章說，聖人無常心，以百姓心為心：\n\n> 聖人無常心，以百姓心為心。\n> 善者，吾善之；不善者，吾亦善之，\n> 德善。\n> 信者，吾信之；不信者，吾亦信之，德信。聖人在天下歙歙，為天下渾其心，\n> 百姓皆注其耳目,\n> 聖人皆孩之。（《老子》四十九章，A）\n\n\n\n治大國最具體的比喻，是第六十章：\n\n> 治大國，若烹小鮮。\n> 以道莅天下，其鬼不神；\n> 非其鬼不神，其神不傷人；\n> 非其神不傷人，聖人亦不傷人。\n> 夫兩不相傷，故德交歸焉。（《老子》六十章，A）\n\n小魚易碎，翻動太多就會爛；治大國也是如此，政令頻繁、刑罰嚴苛，反而擾亂社會。河上公注解得最直白：\n\n> 治大國者若烹小鮮。\n> 鮮，魚。烹小魚不去腸、不去鱗、不敢撓，恐其糜也。（河上公章句，A）\n\n「烹小魚不去腸、不去鱗、不敢撓，恐其糜也。治國煩則下亂，治身煩則精散。」這個注把「烹小鮮」從政治比喻擴展到治身：治國與治身都不能煩。\n\n大國與小國的關係，第六十一章說：\n\n> 大國者下流，\n> 天下之交。\n> 天下之牝，\n> 牝常以靜勝牡，以靜為下。\n> 故大國以下小國，\n> 則取小國；\n> 小國以下大國，則取大國。\n> 故或下以取，或下而取。\n> 大國不過欲兼畜人，小國不過欲入事人。夫兩者各得其所欲，大者宜為下。（《老子》六十一章，A）\n\n大國像江河的下游，處下才能匯聚。這不是道德說教，而是戰國國際政治的現實主義：大國若以強凌弱，小國就會聯合力抗；大國若謙下，小國才願意歸附。\n\n第六十六章用江海作比喻：\n\n> 江海所以能為百谷王者，以其善下之，故能為百谷王。是以欲上民，必以言下之。欲先民，必以身後之。是以聖人處上而民不重，處前而民不害。是以天下樂推而不厭，以其不爭，故天下莫能與之爭。（《老子》六十六章，A）\n\n江海處下而為百谷王；聖人欲上民，必以言下之；欲先民，必以身後之。這是「柔弱勝剛強」在政治上的應用：不是軟弱，而是以退為進、以下為上。\n\n「以正治國」一章，區分三種統治方式：\n\n> 以正治國，以奇用兵，以無事取天下。\n> 吾何以知其然哉？以此。天下多忌諱，而民彌貧；民多利器，國家滋昬；\n> 人多伎巧，奇物滋起；\n> 法令滋彰，盜賊多有。\n> 故聖人云﹕「我無為而民自化，我好靜而民自正，我無事而民自富，我無欲而民自樸。」（《老子》五十七章，A）\n\n統治者的「有為」會產生反效果：忌諱多則民貧，利器多則國昏，伎巧多則奇物起，法令彰則盜賊有。最好的治理是減少干預。\n\n第五十八章說，政治的好壞會反映在民的狀態：\n\n> 其政悶悶，其民淳淳；\n> 其政察察，其民缺缺。（《老子》五十八章，A）\n\n政治寬厚，百姓淳樸；政治苛察，百姓狡黠。這不是說法律越少越好，而是說統治者的精明會訓練出百姓的算計。接著是「禍兮福之所倚，福兮禍之所伏」：\n\n> 禍兮福之所倚，福兮禍之所伏。孰知其極？其無正。（《老子》五十八章，A）\n\n聖人「方而不割，廉而不劌，直而不肆，光而不耀」：有原則，但不以原則傷人。\n\n第五十九章把「治人事天」歸結為「嗇」：\n\n> 治人事天，莫若嗇。\n> 夫唯嗇，是謂早服；\n> 早服謂之重積德；\n> 重積德則無不克，無不克則莫知其極；\n> 莫知其極，可以有國；\n> 有國之母，可以長久；\n> 是謂深根固柢，長生久視之道。（《老子》五十九章，A）\n\n\n\n對民的關懷，是《道德經》政治思想中最鋒利的一面。第七十五章說：\n\n> 民之饑，以其上食稅之多，是以饑。民之難治，以其上之有為，是以難治。民之輕死，以其上求生之厚，是以輕死。夫唯無以生為者，是賢於貴生。（《老子》七十五章，A）\n\n這段話把社會問題的責任放在統治者身上，而不是百姓身上：饑、難治、輕死，皆由上面食稅多、有為、求生厚。\n\n第四十六章說，知足是天下有道的指標：\n\n> 天下有道，卻走馬以糞。\n> 天下無道，戎馬生於郊。\n> 禍莫大於不知足；咎莫大於欲得。故知足之足，常足矣。（《老子》四十六章，A）\n\n戰馬退還農田施肥，是和平的象徵；戰馬在郊野產駒，是戰爭的象徵。老子的判準不是國力，而是百姓能否安於其所。\n\n第七十四章說得更激烈：\n\n> 民不畏死，奈何以死懼之？若使民常畏死，而為奇者，吾得執而殺之，孰敢？\n> 常有司殺者殺，夫代司殺者殺，是謂代大匠斲。\n> 夫代大匠斲者，希有不傷其手矣。（《老子》七十四章，A）\n\n老子不是主張廢除刑罰，而是說刑罰有其界限：殺人的權柄不應由統治者任意代行。「代大匠斲，希有不傷其手」，正是對濫刑的警告。\n\n第七十七章以張弓比喻天之道：\n\n> 天之道，其猶張弓與？高者抑之，下者舉之；有餘者損之，不足者補之。天之道，損有餘而補不足。\n> 人之道則不然，\n> 損不足以奉有餘。\n> 孰能有餘以奉天下？唯有道者。（《老子》七十七章，A）\n\n\n\n最具體的社會藍圖，是第八十章：\n\n> 小國寡民，\n> 使有什伯之器而不用，\n> 使民重死而不遠徙。\n> 雖有舟輿，無所乘之；雖有甲兵，無所陳之。\n> 使人復結繩而用之，甘其食，美其服，安其居，樂其俗。鄰國相望，雞犬之聲相聞，民至老死，不相往來。（《老子》八十章，A）\n\n小國寡民：使有什伯之器而不用；使民重死而不遠徙；雖有舟輿，無所乘之；雖有甲兵，無所陳之；使民復結繩而用之。甘其食，美其服，安其居，樂其俗；鄰國相望，雞犬之聲相聞，民至老死不相往來。這是一幅烏托邦圖景：不是沒有器物，而是不用；不是沒有舟車，而是不遠行。帛書本作「小邦寡民」，文句略有不同：\n\n> 小邦寡民 \n>\n> 使十百人之器毋用 使民重死而遠徙 有車周无所乘之 有甲兵无所陳之 使民復結繩而用之 \n>\n> 甘亓食 美亓服 樂亓俗 安亓居 \n>\n> 鄰邦相望 雞狗之聲相聞 民至老死 不相往來（《老子》帛書本，A）\n\n帛書本「使十百人之器毋用」，通行本作「使有什伯之器而不用」；「有車周无所乘之」，通行本作「雖有舟輿，無所乘之」。這些差異說明「小國寡民」不是一條固定的經文。至於老子是不是主張回到原始社會，本文持保留態度：這段話更像對「有國者」的諷刺——你們爭城奪地，不如讓百姓安於鄉土〔本文判斷〕。\n\n「為無為，事無事，味無味」是治術的總原則：\n\n> 為無為，事無事，味無味。\n> 大小多少，報怨以德。\n> 圖難於其易，為大於其細；天下難事必作於易，天下大事必作於細。是以聖人終不為大，故能成其大。夫輕諾必寡信，多易必多難。是以聖人猶難之，\n> 故終無難矣（《老子》六十三章，A）\n\n為無為，事無事，味無味。大小多少，報怨以德。圖難於其易，為大於其細；天下難事，必作於易；天下大事，必作於細。是以聖人終不為大，故能成其大。在事情還容易時著手，在事情還細小時處理；不輕許諾，不輕視困難，所以最終沒有困難。\n\n第六十四章把這個原則延伸到事物發展的規律：\n\n> 其安易持，其未兆易謀。\n> 其脆易泮，其微易散。\n> 為之於未有，\n> 治之於未亂。\n> 合抱之木，生於毫末；九層之臺，起於累土；千里之行，始於足下。（《老子》六十四章，A）\n\n其安易持，其未兆易謀；其脆易泮，其微易散。為之於未有，治之於未亂。合抱之木，生於毫末；九層之臺，起於累土；千里之行，始於足下。這是「防微杜漸」的經典表述：不是等問題大了再解決，而是在問題還沒成形時就處理。\n\n但老子也警告，過度干預會失敗：\n\n> 千里之行，始於足下。為者敗之，執者失之。\n> 是以聖人無為故無敗，無執故無失。民之從事，常於幾成而敗之。\n> 慎終如始，則無敗事。是以聖人欲不欲，不貴難得之貨；\n> 學不學，復眾人之所過。\n> 以輔萬物之自然，而不敢為。（《老子》六十四章，A）\n\n為者敗之，執者失之。聖人無為，故無敗；無執，故無失。民之從事，常於幾成而敗之；慎終如始，則無敗事。是以聖人欲不欲，不貴難得之貨；學不學，復眾人之所過；以輔萬物之自然，而不敢為。這是「輔萬物之自然」的出處：聖人不是什麼都不做，而是輔助萬物自己的發展，不敢強加干預。\n\n<figure style=\"margin:20px 0 24px\">\n<div class=\"scroll-x\" role=\"region\" aria-label=\"無為治理的鏈條，窄屏可橫向滾動\">\n<svg viewBox=\"0 0 940 360\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;min-width:860px;max-width:980px;height:auto;display:block\" role=\"img\" aria-labelledby=\"lz-gov-title lz-gov-desc\">\n<title id=\"lz-gov-title\">無為治理的鏈條</title>\n<desc id=\"lz-gov-desc\">道無為，侯王守之，百姓自化、自正、自富、自樸；統治者的作為越少，百姓的自主越強。下方列出四等之治。</desc>\n<defs><marker id=\"lz-arrow4\" markerWidth=\"9\" markerHeight=\"9\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"currentColor\" opacity=\"0.6\"/></marker></defs>\n<text x=\"24\" y=\"30\" font-size=\"19\" font-weight=\"600\" fill=\"currentColor\">無為的治理鏈：從道到百姓</text>\n<text x=\"24\" y=\"52\" font-size=\"12\" opacity=\"0.6\" fill=\"currentColor\">不是命令的傳遞，而是限制統治者的作為，讓萬物自化</text>\n<g font-size=\"14\">\n<rect x=\"30\" y=\"86\" width=\"150\" height=\"58\" rx=\"6\" fill=\"#6a5a8a\" opacity=\"0.12\" stroke=\"#6a5a8a\" stroke-opacity=\"0.45\"/>\n<text x=\"86\" y=\"112\" font-size=\"15\" font-weight=\"600\" fill=\"currentColor\">道</text>\n<text x=\"58\" y=\"132\" font-size=\"12\" fill=\"currentColor\">常無為</text>\n<rect x=\"230\" y=\"86\" width=\"150\" height=\"58\" rx=\"6\" fill=\"#4a7c59\" opacity=\"0.12\" stroke=\"#4a7c59\" stroke-opacity=\"0.45\"/>\n<text x=\"270\" y=\"112\" font-size=\"15\" font-weight=\"600\" fill=\"currentColor\">侯王</text>\n<text x=\"250\" y=\"132\" font-size=\"12\" fill=\"currentColor\">守之・無欲</text>\n<rect x=\"430\" y=\"86\" width=\"150\" height=\"58\" rx=\"6\" fill=\"#3f6b8a\" opacity=\"0.12\" stroke=\"#3f6b8a\" stroke-opacity=\"0.45\"/>\n<text x=\"470\" y=\"112\" font-size=\"15\" font-weight=\"600\" fill=\"currentColor\">百姓</text>\n<text x=\"446\" y=\"132\" font-size=\"12\" fill=\"currentColor\">自化・自正</text>\n<rect x=\"630\" y=\"86\" width=\"150\" height=\"58\" rx=\"6\" fill=\"#8a6d3b\" opacity=\"0.12\" stroke=\"#8a6d3b\" stroke-opacity=\"0.45\"/>\n<text x=\"662\" y=\"112\" font-size=\"15\" font-weight=\"600\" fill=\"currentColor\">自富・自樸</text>\n<text x=\"650\" y=\"132\" font-size=\"12\" fill=\"currentColor\">我無欲而民自樸</text>\n<rect x=\"830\" y=\"86\" width=\"80\" height=\"58\" rx=\"6\" fill=\"#8a4a4a\" opacity=\"0.12\" stroke=\"#8a4a4a\" stroke-opacity=\"0.45\"/>\n<text x=\"846\" y=\"112\" font-size=\"15\" font-weight=\"600\" fill=\"currentColor\">天下</text>\n<text x=\"846\" y=\"132\" font-size=\"12\" fill=\"currentColor\">自定</text>\n<path d=\"M180 115 L222 115\" stroke=\"currentColor\" stroke-opacity=\"0.55\" stroke-width=\"1.6\" marker-end=\"url(#lz-arrow4)\"/>\n<path d=\"M380 115 L422 115\" stroke=\"currentColor\" stroke-opacity=\"0.55\" stroke-width=\"1.6\" marker-end=\"url(#lz-arrow4)\"/>\n<path d=\"M580 115 L622 115\" stroke=\"currentColor\" stroke-opacity=\"0.55\" stroke-width=\"1.6\" marker-end=\"url(#lz-arrow4)\"/>\n<path d=\"M780 115 L822 115\" stroke=\"currentColor\" stroke-opacity=\"0.55\" stroke-width=\"1.6\" marker-end=\"url(#lz-arrow4)\"/>\n<text x=\"30\" y=\"196\" font-size=\"14\" font-weight=\"600\" fill=\"currentColor\">四等之治（第十七章）</text>\n<rect x=\"30\" y=\"210\" width=\"860\" height=\"30\" rx=\"4\" fill=\"#4a7c59\" opacity=\"0.16\"/>\n<text x=\"42\" y=\"230\" font-size=\"13\" fill=\"currentColor\">太上：下知有之　——　百姓只知存在，不受干擾</text>\n<rect x=\"30\" y=\"244\" width=\"860\" height=\"30\" rx=\"4\" fill=\"#3f6b8a\" opacity=\"0.16\"/>\n<text x=\"42\" y=\"264\" font-size=\"13\" fill=\"currentColor\">其次：親而譽之　——　百姓親近讚美，已見其功</text>\n<rect x=\"30\" y=\"278\" width=\"860\" height=\"30\" rx=\"4\" fill=\"#8a6d3b\" opacity=\"0.16\"/>\n<text x=\"42\" y=\"298\" font-size=\"13\" fill=\"currentColor\">其次：畏之　——　百姓畏懼，靠刑罰維持</text>\n<rect x=\"30\" y=\"312\" width=\"860\" height=\"30\" rx=\"4\" fill=\"#8a4a4a\" opacity=\"0.16\"/>\n<text x=\"42\" y=\"332\" font-size=\"13\" fill=\"currentColor\">最下：侮之　——　百姓輕侮，誠信盡失</text>\n<text x=\"30\" y=\"358\" font-size=\"11\" opacity=\"0.65\" fill=\"currentColor\">「悠兮其貴言，功成事遂，百姓皆謂我自然」：最好的治理讓人覺得不被治理。</text>\n</g>\n</svg>\n</div>\n<figcaption><strong>圖四</strong>　無為治理鏈與四等之治。箭頭不是權力的傳遞，而是「限制統治者的作為」所產生的自化效果；四等之治的標準，是百姓感受到的干預程度。</figcaption>\n</figure>\n\n〔本文判斷〕老子的治理觀有兩個層次：一是**治術**，如何以最少干預取得最大效果；二是**批判**，指出統治者的有為正是社會問題的來源。前者被黃老與法家吸收，後者常被忽略。若只讀治術，老子會變成權謀家；若只讀批判，老子會變成無政府主義者。\n\n> **EN corresponding · Government**\n>\n> Chapter 17 gives four grades of rule: the highest is known only to exist; next comes being loved and praised; next being feared; last being despised. The best ruler speaks little, and when the work is done the people say, \"We are like this naturally.\" Chapter 3's \"do not exalt the worthy\" targets the ruler's display of preferences rather than the people's intelligence. Chapter 32's uncarved block and chapter 49's \"no fixed mind\" describe a ruler who does not impose his own likes and dislikes. Chapter 60's \"governing a great state is like cooking a small fish\" warns against constant interference, and Heshang Gong glosses it as not gutting, scaling, or stirring the fish. Chapters 61 and 66 recommend the low position of great states and rivers. Chapter 57 contrasts orthodox rule, surprise in war, and non-interference. Chapters 75 and 74 put responsibility for hunger and death on excessive taxation and harsh punishment. Chapter 77's bow image makes the Way a principle of balancing excess and deficiency. Chapter 80's small state is a satire of expansion, not a policy program.\n\n## 八、柔弱與不爭：水的隱喻場\n\n《道德經》最著名的比喻是水。第八章說：\n\n> 上善若水。水善利萬物而不爭，處眾人之所惡，\n> 故幾於道。（《老子》八章，A）\n\n水滋養萬物，卻不與萬物爭高下；水往低處流，停在人們厭惡的卑濕之地，所以接近道。這三句是水喻的總綱：利、不爭、處下。接著是七善：\n\n> 居善地，心善淵，與善仁，言善信，正善治，事善能，動善時。夫唯不爭，故無尤。（《老子》八章，A）\n\n\n\n水是柔弱，卻能攻堅：\n\n> 天下莫柔弱於水，而攻堅強者，莫之能勝，其無以易之。\n> 弱之勝強，柔之勝剛，天下莫不知莫能行。是以聖人云﹕「受國之垢，是謂社稷主；受國不祥，是為天下王。」正言若反。（《老子》七十八章，A）\n\n天下莫柔弱於水，而攻堅強者莫之能勝，以其無以易之。弱之勝強，柔之勝剛，天下莫不知，莫能行。是以聖人云：受國之垢，是謂社稷主；受國不祥，是謂天下王。正言若反。水最柔弱，卻能穿透最堅硬的東西，因為沒有什麼能替代它的柔韌。「弱之勝強，柔之勝剛」，天下人都知道，卻沒有人能做到。聖人說：能承受國家的屈辱，才配做社稷之主；能承受國家的不祥，才配做天下之王。這正是「正言若反」：正確的話聽起來像反話。\n\n第七十八章的「正言若反」，是《道德經》語言策略的自我說明。類似的話還有第四十三章：\n\n> 天下之至柔，馳騁天下之至堅。\n> 無有入無間，吾是以知無為之有益。（《老子》四十三章，A）\n\n\n\n柔弱的極致，是嬰兒：\n\n> 含德之厚，比於赤子。蜂蠆虺蛇不螫，猛獸不據，攫鳥不搏。\n> 骨弱筋柔而握固。\n> 未知牝牡之合而全作，\n> 精之至也。終日號而不嗄，\n> 和之至也。（《老子》五十五章，A）\n\n含德之厚，比於赤子。毒蟲不螫，猛獸不據，攫鳥不搏。骨弱筋柔而握固，未知牝牡之合而全作，精之至也；終日號而不嗄，和之至也。含德深厚的人，像初生嬰兒：毒蟲不螫他，猛獸不傷害他，猛禽不搏擊他。嬰兒骨弱筋柔，小手卻握得很緊；不知男女之事，小生殖器卻常勃起，這是精氣充沛到極點；整天哭號，喉嚨卻不沙啞，這是和氣到極點。這段話有漢代養生學的痕跡，但核心比喻很清楚：柔弱不是衰弱，而是生命力最飽滿的狀態。\n\n第七十六章從生死對比說明柔弱：\n\n> 人之生也柔弱，其死也堅強。\n> 萬物草木之生也柔脆，其死也枯槁。\n> 故堅強者死之徒，柔弱者生之徒。\n> 是以兵強則不勝，\n> 木強則兵。\n> 強大處下，\n> 柔弱處上。（《老子》七十六章，A）\n\n人活著時身體柔軟，死後僵硬；草木活著時柔脆，死後枯槁。所以堅強屬於死亡，柔弱屬於生命。軍隊太強就會失敗，樹木太硬就會被砍伐。這是用生命現象證明柔弱優越，不是道德說教。\n\n不爭的典型，是第七章的天地：\n\n> 天長地久。天地所以能長且久者，以其不自生，\n> 故能長生。是以聖人後其身而身先；外其身而身存。非以其無私邪，故能成其私。（《老子》七章，A）\n\n天長地久。天地所以能長且久，因為它不自生，所以能長生。聖人後其身而身先，外其身而身存。不是因為他無私嗎？所以能成就他的私。這段話常被讀成權謀：故意退後，反而領先；故意不顧自己，反而保全自己。但老子的重點是「不自生」：天地不為自己而生，所以能長生；聖人不把自己放在第一位，反而能成全自己。這是「無私」的悖論，不是算計。\n\n「知其雄，守其雌」是另一種不爭：\n\n> 知其雄，守其雌，為天下谿。為天下谿，常德不離，復歸於嬰兒。\n> 知其白，守其黑，為天下式。\n> 為天下式，常德不忒，\n> 復歸於無極。\n> 知其榮，守其辱，為天下谷，常德乃足，復歸於樸。（《老子》二十八章，A）\n\n知其雄，守其雌，為天下谿；為天下谿，常德不離，復歸於嬰兒。知其白，守其黑，為天下式；為天下式，常德不忒，復歸於無極。知其榮，守其辱，為天下谷；為天下谷，常德乃足，復歸於樸。知道什麼是雄強，卻守住雌柔；知道什麼是明白，卻守住暗昧；知道什麼是榮耀，卻守住屈辱。這不是無知，而是「知而不爭」：正因為知道雄強的好處，才選擇雌柔；正因為知道榮耀的誘惑，才選擇屈辱。莊子在《天下》篇引這段話，作為關尹、老聃之學的標誌：\n\n> 老耼曰：「知其雄，守其雌，爲天下谿。知其白，守其辱，爲天下谷。」（《莊子·天下》，A）\n\n莊子把「知其雄，守其雌」與「知其白，守其辱」並舉，說明戰國人已把這組話當作老子學派的核心。值得注意的是，莊子引文作「為天下谿」「為天下谷」，與通行本二十八章相合；但莊子只取這兩句，沒有引「知其榮，守其辱」，可見戰國流傳的版本與今本仍有出入。\n\n第六十七章的「三寶」，把柔弱、儉嗇、不敢為先列為三條原則：\n\n> 我有三寶，持而保之。一曰慈，二曰儉，三曰不敢為天下先。\n> 慈故能勇，\n> 儉故能廣，\n> 不敢為天下先，故能成器長。\n> 今舍慈且勇，\n> 舍儉且廣，舍後且先，死矣！\n> 夫慈以戰則勝，\n> 以守則固。天將救之，以慈衛之。（《老子》六十七章，A）\n\n我有三寶，持而保之：一曰慈，二曰儉，三曰不敢為天下先。慈故能勇，儉故能廣，不敢為天下先故能成器長。今捨慈且勇，捨儉且廣，捨後且先，則死矣。慈以戰則勝，以守則固，天將救之，以慈衛之。慈愛所以能勇敢，儉嗇所以能寬廣，不敢為先所以能成為領袖。這三條看似矛盾：慈怎麼會勇？儉怎麼會廣？不敢為先怎麼會成為領袖？老子的答案是：慈愛使人願意保護，所以勇；儉嗇使人不耗竭，所以廣；不爭先使人得到擁戴，所以成器長。\n\n知足是柔弱哲學的另一面。第四十四章說：\n\n> 名與身孰親？\n> 身與貨孰多？\n> 得與亡孰病？\n> 是故甚愛必大費，多藏必厚亡，\n> 知足不辱，知止不殆，可以長久。（《老子》四十四章，A）\n\n名與身孰親？身與貨孰多？得與亡孰病？是故甚愛必大費，多藏必厚亡。知足不辱，知止不殆，可以長久。名聲與身體哪個更親？身體與財貨哪個更多？得到與失去哪個更有害？過分愛惜必定大耗費，過多收藏必定厚重損失。知足不受辱，知止不危殆，可以長久。這是把「柔弱」從策略提升為生活態度：不是不能爭，而是知道爭的代價。\n\n第五十章論「出生入死」，把善攝生者描述為不避兕虎：\n\n> 出生入死。\n> 生之徒，十有三；死之徒，十有三；人之生，動之死地，亦十有三。夫何故？以其生生之厚。蓋聞善攝生者，陸行不遇兕虎，入軍不被甲兵；兕無所投其角，虎無所措其爪，兵無所容其刃。夫何故？以其無死地。（《老子》五十章，A）\n\n出生入死。生之徒十有三，死之徒十有三，人之生，動之死地，亦十有三。夫何故？以其生生之厚。蓋聞善攝生者，陸行不遇兕虎，入軍不被甲兵；兕無所投其角，虎無所措其爪，兵無所容其刃。夫何故？以其無死地。\n\n最後，第八十一章把「不爭」與「利而不害」連起來：\n\n> 信言不美，\n> 美言不信。\n> 善者不辯，辯者不善。\n> 知者不博，\n> 博者不知。\n> 聖人不積，\n> 既以為人己愈有，\n> 既以與人己愈多。\n> 天之道，利而不害；\n> 聖人之道，為而不爭。（《老子》八十一章，A）\n\n信言不美，美言不信；知者不博，博者不知；善者不多，多者不善。聖人無積，既以為人，己愈有；既以與人，己愈多。天之道，利而不害；聖人之道，為而不爭。真實的話不漂亮，漂亮的話不真實；真知的人不炫耀博雜，博雜的人不是真知；善的人不貪多，貪多的人不善。聖人不積藏，愈為別人，自己愈有；愈給別人，自己愈多。天道利萬物而不害，聖人之道有所作為而不爭。\n\n<figure style=\"margin:20px 0 24px\">\n<div class=\"scroll-x\" role=\"region\" aria-label=\"水的隱喻場，窄屏可橫向滾動\">\n<svg viewBox=\"0 0 940 400\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;min-width:860px;max-width:980px;height:auto;display:block\" role=\"img\" aria-labelledby=\"lz-water-title lz-water-desc\">\n<title id=\"lz-water-title\">水的隱喻場</title>\n<desc id=\"lz-water-desc\">以水為中心，向外連結利萬物、處下、不爭、柔弱勝剛強、七善、無尤六個面向；每個面向都對應《道德經》的章句。</desc>\n<defs><marker id=\"lz-arrow5\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L6,3 L0,6 z\" fill=\"currentColor\" opacity=\"0.5\"/></marker></defs>\n<text x=\"24\" y=\"30\" font-size=\"19\" font-weight=\"600\" fill=\"currentColor\">水：一個比喻的六個面向</text>\n<text x=\"24\" y=\"52\" font-size=\"12\" opacity=\"0.6\" fill=\"currentColor\">水不是道，而是「幾於道」：利、下、柔、不爭、隨時、無尤</text>\n<g font-size=\"13\">\n<circle cx=\"470\" cy=\"216\" r=\"56\" fill=\"#3f6b8a\" opacity=\"0.18\" stroke=\"#3f6b8a\" stroke-opacity=\"0.5\"/>\n<text x=\"442\" y=\"212\" font-size=\"20\" font-weight=\"600\" fill=\"currentColor\">水</text>\n<text x=\"432\" y=\"234\" font-size=\"12\" fill=\"currentColor\">幾於道</text>\n<rect x=\"60\" y=\"90\" width=\"200\" height=\"54\" rx=\"6\" fill=\"#4a7c59\" opacity=\"0.12\" stroke=\"#4a7c59\" stroke-opacity=\"0.45\"/>\n<text x=\"76\" y=\"112\" font-size=\"14\" font-weight=\"600\" fill=\"#4a7c59\">利萬物</text>\n<text x=\"76\" y=\"131\" fill=\"currentColor\">水善利萬物而不爭</text>\n<rect x=\"680\" y=\"90\" width=\"200\" height=\"54\" rx=\"6\" fill=\"#8a6d3b\" opacity=\"0.12\" stroke=\"#8a6d3b\" stroke-opacity=\"0.45\"/>\n<text x=\"696\" y=\"112\" font-size=\"14\" font-weight=\"600\" fill=\"#8a6d3b\">處下</text>\n<text x=\"696\" y=\"131\" fill=\"currentColor\">處眾人之所惡</text>\n<rect x=\"40\" y=\"190\" width=\"210\" height=\"54\" rx=\"6\" fill=\"#8a4a4a\" opacity=\"0.12\" stroke=\"#8a4a4a\" stroke-opacity=\"0.45\"/>\n<text x=\"56\" y=\"212\" font-size=\"14\" font-weight=\"600\" fill=\"#8a4a4a\">柔弱勝剛強</text>\n<text x=\"56\" y=\"231\" fill=\"currentColor\">馳騁天下之至堅</text>\n<rect x=\"690\" y=\"190\" width=\"210\" height=\"54\" rx=\"6\" fill=\"#6a5a8a\" opacity=\"0.12\" stroke=\"#6a5a8a\" stroke-opacity=\"0.45\"/>\n<text x=\"706\" y=\"212\" font-size=\"14\" font-weight=\"600\" fill=\"#6a5a8a\">七善</text>\n<text x=\"706\" y=\"231\" fill=\"currentColor\">居・心・與・言・正・事・動</text>\n<rect x=\"90\" y=\"300\" width=\"200\" height=\"54\" rx=\"6\" fill=\"#3f6b8a\" opacity=\"0.12\" stroke=\"#3f6b8a\" stroke-opacity=\"0.45\"/>\n<text x=\"106\" y=\"322\" font-size=\"14\" font-weight=\"600\" fill=\"#3f6b8a\">不爭</text>\n<text x=\"106\" y=\"341\" fill=\"currentColor\">夫唯不爭，故無尤</text>\n<rect x=\"650\" y=\"300\" width=\"220\" height=\"54\" rx=\"6\" fill=\"#4a7c59\" opacity=\"0.12\" stroke=\"#4a7c59\" stroke-opacity=\"0.45\"/>\n<text x=\"666\" y=\"322\" font-size=\"14\" font-weight=\"600\" fill=\"#4a7c59\">攻堅</text>\n<text x=\"666\" y=\"341\" fill=\"currentColor\">弱之勝強，柔之勝剛</text>\n<path d=\"M262 118 L414 186\" stroke=\"currentColor\" stroke-opacity=\"0.4\" marker-end=\"url(#lz-arrow5)\"/>\n<path d=\"M678 118 L526 186\" stroke=\"currentColor\" stroke-opacity=\"0.4\" marker-end=\"url(#lz-arrow5)\"/>\n<path d=\"M252 217 L412 217\" stroke=\"currentColor\" stroke-opacity=\"0.4\" marker-end=\"url(#lz-arrow5)\"/>\n<path d=\"M688 217 L528 217\" stroke=\"currentColor\" stroke-opacity=\"0.4\" marker-end=\"url(#lz-arrow5)\"/>\n<path d=\"M292 328 L414 246\" stroke=\"currentColor\" stroke-opacity=\"0.4\" marker-end=\"url(#lz-arrow5)\"/>\n<path d=\"M648 328 L526 246\" stroke=\"currentColor\" stroke-opacity=\"0.4\" marker-end=\"url(#lz-arrow5)\"/>\n<text x=\"24\" y=\"384\" font-size=\"12\" opacity=\"0.65\" fill=\"currentColor\">「上善若水」是總綱；七善是展開；「正言若反」是語言形式；「為而不爭」是結論。</text>\n</g>\n</svg>\n</div>\n<figcaption><strong>圖五</strong>　水的隱喻場。水同時是利他的、處下的、柔弱的、不爭的、隨時的；六個面向共用一個比喻，不能只取「柔」而丟掉「利」。 </figcaption>\n</figure>\n\n〔本文判斷〕柔弱哲學最容易被誤讀成「以退為進」的權謀。其實《道德經》的「不爭」有三個層次：①**策略**，不爭所以無尤；②**本體**，柔弱是生命與道的存在方式；③**倫理**，利萬物而不害。三者之中，若只取策略，老子會變成厚黑學；若只取本體，會變成玄談；若只取倫理，會變成道德教條。三層合觀，才看得出「柔弱」為什麼能同時是水、是嬰兒、是聖人的德。\n\n> **EN corresponding · Weakness and Non-Contention**\n>\n> Water is the central image: it benefits all things without contending, dwells in the low places people dislike, and is therefore close to the Way. The seven \"goodnesses\" apply the image to dwelling, heart, giving, speech, government, work, and timing. Water is the softest thing yet overcomes the hardest; this is the meaning of \"straight words sound reversed.\" The infant is another image of softness: weak bones and soft sinews, yet a firm grip and a voice that does not grow hoarse. Chapter 76 argues from life and death that the hard belongs to death and the soft to life. Chapter 7's Heaven and Earth do not live for themselves, and the sage puts himself last yet comes first. Chapter 28's \"know the male, keep the female\" is quoted by Zhuangzi as the mark of the Laozi school. Chapter 67's three treasures - compassion, frugality, and not daring to be first - invert ordinary logic. Chapters 44 and 50 add contentment and not placing oneself in a death zone. Chapter 81 concludes: the Way of Heaven benefits and does not harm; the Way of the sage acts and does not contend.\n\n## 九、語言與知識：知者不言\n\n《道德經》對語言有一種矛盾態度：它用五千言說道不可道，用格言反對格言，用「正言若反」提醒讀者不要照字面理解。這種矛盾不是缺點，而是它的方法。\n\n第十九章說：\n\n> 絕聖棄智，民利百倍；絕仁棄義，民復孝慈；絕巧棄利，盜賊無有。此三者以為文不足，故令有所屬﹕見素抱樸，少私寡欲。（《老子》十九章，A）\n\n絕聖棄智，民利百倍；絕仁棄義，民復孝慈；絕巧棄利，盜賊無有。此三者以為文不足，故令有所屬：見素抱樸，少私寡欲。「絕聖棄智」不是不要聖人與智慧，而是不要標舉聖智的名目；「絕仁棄義」不是不要仁義，而是不要用仁義的口號取代真實的孝慈；「絕巧棄利」不是不要工藝與利益，而是不要以巧利誘導百姓。三者作為文飾都不夠，所以要有所歸屬：見素抱樸，少私寡欲。這是對「名」的不信任：名目越漂亮，越容易掩蓋實質。\n\n第二十章說：\n\n> 絕學無憂，唯之與阿，相去幾何？善之與惡，相去若何？人之所畏，不可不畏。（《老子》二十章，A）\n\n絕學無憂。唯之與阿，相去幾何？善之與惡，相去若何？人之所畏，不可不畏。荒兮，其未央哉！\n\n第三十三章說：\n\n> 知人者智，自知者明。\n> 勝人者有力，自勝者強。\n> 知足者富。\n> 強行者有志。\n> 不失其所者久。\n> 死而不亡者壽。（《老子》三十三章，A）\n\n知人者智，自知者明；勝人者有力，自勝者強；知足者富，強行者有志；不失其所者久，死而不亡者壽。知人的人是明智，自知的人才是明白；勝過別人的人有力，勝過自己的人才堅強；知足的人富有，堅持力行的人有志向；不失去根本的人長久，死而不被遺忘的人長壽。這段話把「知」從外在轉向內在：真正的知識不是知道別人，而是知道自己；真正的力量不是勝過別人，而是勝過自己。\n\n第四十一章說，最大的形象反而無形：\n\n> 大方無隅，\n> 大器晚成，\n> 大音希聲，\n> 大象無形，\n> 道隱無名。夫唯道，善貸且成。（《老子》四十一章，A）\n\n大方無隅，大器晚成，大音希聲，大象無形；道隱無名，夫唯道，善貸且成。最大的方正沒有稜角，最大的器物最後完成，最大的聲音聽不見，最大的形象沒有形狀。道隱藏而無名，只有道善於施予且成就萬物。這是用「大」來取消對比：真正大的東西，不會以「大」的形態出現。因此不能用感官與概念去捕捉道，只能用否定性的語言去指向它。\n\n第四十七章說：\n\n> 不出戶，知天下；不闚牖，見天道。\n> 其出彌遠，其知彌少。\n> 是以聖人不行而知，不見而名，\n> 不為而成。（《老子》四十七章，A）\n\n不出戶，知天下；不闚牖，見天道。其出彌遠，其知彌少。是以聖人不行而知，不見而明，不為而成。不出門，知道天下；不望窗外，看見天道。走出去越遠，知道得越少。聖人不行而知，不見而明，不為而成。這段話常被讀成反經驗主義。但老子的重點不是「不要出門」，而是「不要用分散的見聞代替整體的理解」：走得越遠，見聞越多，若沒有統攝的原則，反而越迷惑〔本文判斷〕。\n\n第五十六章說：\n\n> 知者不言，\n> 言者不知。\n> 塞其兌，閉其門，挫其銳，\n> 解其分，\n> 和其光，\n> 同其塵，\n> 是謂玄同。故不可得而親，不可得而疏；\n> 不可得而利，不可得而害；\n> 不可得而貴，不可得而賤。\n> 故為天下貴。（《老子》五十六章，A）\n\n知者不言，言者不知。塞其兌，閉其門；挫其銳，解其紛；和其光，同其塵，是謂玄同。不可得而親，不可得而疏；不可得而利，不可得而害；不可得而貴，不可得而賤，故為天下貴。知道的人不說，說的人不知道。塞住感官的孔竅，關閉欲望的門戶；挫去鋒銳，解開紛爭；調和光芒，混同塵世，這叫玄同。到了玄同，就無法親近、疏遠、利益、傷害、尊貴、輕賤他，所以為天下所貴。這是對語言與分別的雙重否定：不僅不說，而且不讓自己被親疏利害的分類固定。\n\n第七十章是全書對自己語言的說明：\n\n> 吾言甚易知，甚易行。天下莫能知，莫能行。\n> 言有宗，事有君。\n> 夫唯無知，是以不我知。\n> 知我者希，則我者貴。\n> 是以聖人被褐懷玉。（《老子》七十章，A）\n\n吾言甚易知，甚易行；天下莫能知，莫能行。言有宗，事有君；夫唯無知，是以不我知。知我者希，則我者貴；是以聖人被褐懷玉。我的話很容易懂，很容易行；天下卻沒有人能懂，沒有人能行。言有宗旨，事有根據；正因為人們無知，所以不了解我。了解我的人越少，我就越珍貴；所以聖人穿著粗布衣，懷裡揣著玉。這段話有孤獨感，也有自信：道不因為多數人不理解而失效，反而因為稀少而珍貴。\n\n〔本文判斷〕《道德經》的語言策略，可以概括為三條：①**否定性**，用「不」「無」「非」指向語言達不到的地方；②**反轉性**，用「正言若反」打破常識；③**具體性**，用車、器、水、嬰兒、張弓等比喻，讓抽象的道回到可感的經驗。三條策略合起來，形成一種「說而不說」的文體：它說了許多，但最終要讀者放下文字。這也是為什麼《道德經》可以被哲學、宗教、政治、養生等不同傳統各自讀出不同的東西。\n\n> **EN corresponding · Language and Knowledge**\n>\n> The Daodejing distrusts names while depending on them. Chapter 19's \"cut off sagehood and discard wisdom\" targets the labels of sagehood, not wisdom itself; the point is to return to plainness and few desires. Chapter 20's \"cut off learning\" is about not being burdened by learning, not about ignorance. Chapter 33 turns knowledge inward: knowing others is cleverness, knowing oneself is clarity; conquering others is force, conquering oneself is strength. Chapter 41's great square without corners, great vessel finished last, great sound without sound, and great image without form use bigness to cancel comparison. Chapter 47's \"not going out the door\" warns against scattered information replacing integral understanding. Chapter 56's \"those who know do not speak\" leads to mysterious sameness beyond kinship, profit, and status. Chapter 70 admits that the words are easy to know and easy to practise, yet no one can; the sage wears coarse cloth with jade in his bosom. The style is negative, reversive, and concrete at once.\n\n## 十、戰國秦漢的接受：從解老到黃老\n\n老子活著的時候，沒有人稱他為「道家」；「道家」是漢代目錄學的分類。戰國秦漢人讀《老子》，各有各的目的：韓非用它講法術，莊子後學用它講全生，淮南王用它講治道，司馬談用它講六家要指。這些讀法共同塑造了「老子」的歷史形象。\n\n**莊子與老子**。《莊子·天下》把關尹、老聃列為一系：\n\n> 關尹、老耼聞其風而悅之。建之以常无有，主之以太一。以濡弱謙下爲表，以空虛不毀萬物爲實，關尹曰：「在己无居，形物自著。」其動若水，其靜若鏡，其應若響。芴乎若亡，寂乎若清。同焉者和，得焉者失。未嘗先人，而常隨人。老耼曰：「知其雄，守其雌，爲天下谿。知其白，守其辱，爲天下谷。」人皆取先，己獨取後，曰：「受天下之詬。」人皆取實，己獨取虛。无藏也，故有餘，巋然而有餘。其行身也，徐而不費，无爲也而笑巧。人皆求福，己獨曲全，曰：「苟免於咎。」以深爲根，以約爲紀，曰：「堅則毀矣，銳則挫矣。」常寬容於物，不削於人，可謂至極。關尹、老耼乎，古之博大眞人哉！（《莊子·天下》，A）\n\n這段話是現存最早對老子學派的系統描述：以「常无有」為建構，以「太一」為主宰；以柔弱謙下為外表，以空虛不毀萬物為實質；「其動若水，其靜若鏡，其應若響」；不與人爭先，常隨人後；「以深為根，以約為紀」；「堅則毀矣，銳則挫矣」；寬容待物，不削於人。最後讚歎「古之博大真人哉」。這段話與《道德經》的柔弱、處下、不爭、寬容完全合拍，但莊子後學的重點是「全生」與「精神自由」，與老子的治術重點不同。莊子引老子二十八章，只取「知其雄，守其雌」兩句，也說明戰國人對老子的接受是選擇性的。\n\n**荀子的批評**。《荀子·天論》說：\n\n> 老子有見於詘，無見於信。（《荀子·天論》，A）\n\n老子有見於詘，無見於信。詘是屈，信是伸。荀子說老子只看到屈的一面，沒看到伸的一面。這是一句非常準確的批評：老子講柔弱、處下、不爭，確實偏重於屈；但荀子認為，治理國家不能只有屈，還要有伸，要有制度、刑賞、教化。荀子不是否定老子，而是指出其片面。戰國末期，老子已經是一個可以被批評的學派，不再是不可質疑的隱者。\n\n**韓非的解老與喻老**。《韓非子》有〈解老〉〈喻老〉兩篇，是現存最早的《老子》解釋。〈解老〉說：\n\n> 德者，内也；得者，外也。「上德不德」，言其神不淫於外也。神不淫於外則身全，身全之謂德。德者，得身也。凡德者，以無爲集，以無欲成，以不思安，以不用固。爲之欲之，則德無舍；德無舍，則不全。用之思之則不固，不固則無功，無功則生於德。德則無德，不得則有德。故曰：「上德不德，是以有德。」（《韓非子·解老》，A）\n\n德是內在的，得是外在的；「上德不德」是說精神不淫於外，精神不淫於外則身體保全，身體保全就叫德。德就是得身。韓非把老子的「德」解為「得身」，又把「無為」解為「無欲」「不思」「不用」，這是法家化的讀法：德不是倫理，而是保全自身的方法。〈解老〉又說：\n\n> 道者，萬物之所然也，萬理之所稽也。（《韓非子·解老》，A）\n\n道是萬物之所以然，是萬理之所稽。〈解老〉接著說：\n\n> 理者，成物之文也；道者，萬物之所以成也。故曰：道，理之者也。物有理，不可以相薄；物有理不可以相薄，故理之爲物之制。萬物各異理（《韓非子·解老》，A）\n\n理是成物的文理，道是萬物之所以成；物有理，不能相互侵奪，所以理是物的制度。萬物各異理。韓非用「理」來解釋「道」，把道從不可名的終極，轉化為萬物各自的規律；再由「理」推出「法」：既然萬物各有理，君主就應以法為理，以刑名核實。這是《老子》與法家結合的關鍵一步。\n\n〈喻老〉則用歷史故事證《老子》文句：\n\n> 天下有道，無急患，則曰静，遽傳不用。故曰：「却走馬以糞。」天下無道，攻擊不休，相守數年不已，甲胄生蟣虱，鷰雀處帷幄，而兵不歸。故曰：「戎馬生於郊。（《韓非子·喻老》，A）\n\n天下有道，沒有急患，驛傳不用，所以說「卻走馬以糞」；天下無道，攻擊不休，甲胄生蟣虱，燕雀處帷幄，兵不歸，所以說「戎馬生於郊」。韓非把老子的話放進戰國戰爭的現場，用具體後果說明「有道」與「無道」的差別。這種「以事證言」的方法，後來成為《淮南子·道應訓》的範本。\n\n**漢初黃老**。漢初六十年，黃老之學成為政治主流。曹參師蓋公，以清靜治齊；文帝本好刑名之言，竇太后好黃老；司馬談〈論六家要指〉說：\n\n> 道家使人精神專一，動合無形，贍足萬物。其為術也，因陰陽之大順，采儒墨之善，撮名法之要，與時遷移，應物變化，立俗施事，無所不宜，指約而易操，事少而功多。（《史記》卷一三〇，A）\n\n道家使人精神專一，動合無形，贍足萬物；其術因陰陽之大順，采儒墨之善，撮名法之要，與時遷移，應物變化，立俗施事，無所不宜；指約而易操，事少而功多。這段話是漢初黃老的綱領：它不是純粹的老子，而是陰陽、儒、墨、名、法的綜合；它以「精神專一」為體，以「因應變化」為用，以「事少功多」為效。漢初的「無為而治」，正是這種綜合的產物：輕徭薄賦、與民休息、不用繁刑，不是什麼都不做，而是不做擾民的事。\n\n**淮南子的道應**。《淮南子·道應訓》用故事解《老子》，其中一段問答：\n\n> 太淸問於無窮子曰：「子知道乎？」無窮子曰：「吾弗知也。」又問於無爲「吾知道有數。」曰：「其數奈何？」無爲曰：「吾知道之可以弱，可以強；可以柔，可以剛；可以陰，可以陽；可以窈，可以明；可以包裹天地，可以應待無方。此吾所以知道之數也。」太淸又問於無始曰：「向者，吾道於無窮，曰：『吾弗知之。」 又問於無爲，無爲曰：『吾知道。』曰：『子之知道，亦有數乎？』無爲曰：『吾知道有數。』曰：『其數奈何？』無爲曰：『吾知道之可以弱，可以強；可以柔，可以剛；可以陰，可以陽；可以窈，可以明；可以包裹天地，可以應待無方。吾所以知道之數也。』若是，則無爲知與無窮之弗知，孰是孰非？」無始曰：「弗知之深，而知之淺；弗知内，而知之外；弗知精，而知之粗。（《淮南子·道應訓》，A）\n\n\n\n《道應訓》又說：\n\n> 道不可聞，聞而非也；道不可見，見而非也；道不可言，言而非也。（《淮南子·道應訓》，A）\n\n道不可聞，聞而非也；道不可見，見而非也；道不可言，言而非也。這三句與《莊子·知北遊》「道不可聞，聞而非也」相同，說明戰國秦漢的道論有共享的語彙。但《淮南子》的用法是治道：它用「道不可言」提醒君主不要以言語政令代替實際治理。\n\n**漢書藝文志的分類**。《漢書·藝文志》諸子略道家類說：\n\n> 道家者流，蓋出於史官，歷記成敗存亡禍福古今之道，然後知秉要執本，清虛以自守，卑弱以自持，此君人南面之術也。（《漢書》卷三十，A）\n\n道家出於史官，歷記成敗存亡禍福古今之道，然後知秉要執本，清虛以自守，卑弱以自持，這是君人南面之術。這段話是漢人對道家的定位：它出於史官，所以熟悉歷史成敗；它的長處是「秉要執本」，以清虛卑弱自守；它的用途是「君人南面之術」，即統治術。這與《史記》把老子列為史官完全一致。但《漢書》接著批評：\n\n> 及放者為之，則欲絕去禮學，兼棄仁義，曰獨任清虛可以為治。（《漢書》卷三十，A）\n\n\n\n**隋書經籍志的道之界說**。《隋書·經籍志》道家類小序說：\n\n> 道者蓋爲萬物之奥聖人之至賾也易曰一隂一陽之謂道又曰仁者見之謂之仁智者見之謂之智百姓日用而不知（《隋書》卷三十四，B）\n\n又著錄：\n\n> 右七十八部合五百二十五卷（《隋書》卷三十四，B）\n\n道家部七十八部，五百二十五卷。這個數字說明，隋代所見的道家文獻已經遠遠超出《老子》一書；「道家」作為目錄學分類，與「道教」作為宗教，已經開始重疊但仍可區分。\n\n| 時期 | 代表 | 讀法 | 重點 | 與《老子》的關係 |\n|---|---|---|---|---|\n| 戰國 | 莊子後學 | 全生、精神自由 | 柔弱、處下、不爭 | 選擇性引用，重人生 |\n| 戰國末 | 荀子 | 批評 | 有見於詘，無見於信 | 指出片面 |\n| 戰國末 | 韓非 | 法術 | 德者得身、道為萬理之所稽 | 以理釋道，轉為法治 |\n| 漢初 | 黃老 | 治道 | 清靜無為、與民休息 | 綜合陰陽儒墨名法 |\n| 漢 | 淮南子 | 故事證言 | 道不可聞見言 | 以事解經 |\n| 漢 | 班固 | 目錄學 | 出於史官、君人南面之術 | 分類與批評並舉 |\n| 隋 | 隋書經籍志 | 目錄學 | 道為萬物之奧 | 道家文獻的總結 |\n\n〔本文判斷〕戰國秦漢的接受史，可以概括為「三次轉化」：第一次是莊子後學把老子轉化為全生之學；第二次是韓非把老子轉化為法術之學；第三次是漢初黃老把老子轉化為治道之學。三次轉化都不是背叛，而是《道德經》本身的開放性所允許的：它既講道，也講治，也講修身；不同讀者各取一面，就形成不同的老子。到了漢末，第四次轉化出現：宗教化的老子。這是下一節的主題。\n\n> **EN corresponding · Warring States and Han Reception**\n>\n> Zhuangzi's \"Under Heaven\" describes the Laozi school as building on constant non-being, taking the Great One as master, using weakness and humility as its surface, and emptiness as its substance. Xunzi's criticism is precise: Laozi saw the bent but not the straight. Hanfeizi's \"Explaining Laozi\" reads De as \"obtaining the body\" and Dao as the \"what makes things so\" that all patterns follow; his \"Illustrating Laozi\" uses historical examples to gloss phrases. In the early Han, Sima Tan's essay on the six schools presents Daoism as a synthesis of yin-yang, Confucian, Mohist, and Legalist resources, \"few affairs but much achievement.\" The Huainanzi's \"Responses of the Dao\" distinguishes not-knowing, knowing the numbers, and the deepest not-knowing, and insists that the Dao cannot be heard, seen, or spoken. The Han Bibliography locates Daoism in the office of the historian and calls it the art of the south-facing ruler, while criticizing those who would abandon ritual and rightness altogether. The Sui Catalogue defines the Dao as the mystery of all things and counts seventy-eight Daoist titles in 525 fascicles.\n\n## 十一、漢末魏晉的宗教化：從隱君子到太上老君\n\n漢代以前，老子是「隱君子」，是史官，是道術的傳授者；漢代以後，老子逐漸變成神。這個轉變不是一夜之間發生的，而是黃老治術、神仙方術、民間信仰、佛教刺激四條線索交會的結果。\n\n**漢末的祭祀**。東漢桓帝延熹八年（165），皇帝夢見老子，遣使祭祀。邊韶《老子銘》記其事：\n\n> 延熹八年八月甲子，皇上尚惪弘道，含閎光大，存神養性，意在淩雲。是以潛心黃軒，同符高宗，夢見老子，尊而祀之。（《老子銘》，A）\n\n銘文說桓帝「尚惪弘道，含閎光大，存神養性，意在淩雲」，潛心黃軒，同符高宗，夢見老子，尊而祀之。這是正史以外的直接證據：至遲在東漢末，老子已進入宮廷祭祀。銘文又說：\n\n> 由是世之好道者，觸類而長之，以老子離合於混沌之氣，與三光爲終始。觀天作讖，闕降升斗字星，隨日九變，與時消息。規矩三光，四靈在旁。存想丹田，大一紫房。道成身化，蟬蛻渡世。（《老子銘》，A）\n\n「世之好道者，觸類而長之」，把老子說成「離合於混沌之氣，與三光為終始」，觀天作讖，存想丹田，道成身化，蟬蛻渡世。這段話最重要的一句是「觸類而長之」：它不是說老子本來就是神，而是說好道的人順著線索加以推衍。邊韶作為碑銘作者，一方面記錄宮廷祭祀，一方面也承認神話是「推衍」出來的。這是研究老子神化最誠實的材料之一。\n\n**列仙傳的老子**。《列仙傳》舊題劉向，學界多認為是東漢人所作。卷上記老子：\n\n> 老子姓李名耳字伯陽陳人也生於殷時為周柱下史好飬精氣貴接而不施轉為守藏史積八十餘年史記云二百餘年時稱為君子謚曰耼仲尼至周見老子知其聖人乃師之後周徳衰乃乗青牛車去入大秦過西闗闗令尹喜待而迎之知真人也乃强使著書作道徳經上下二卷（《列仙傳》卷上，B）\n\n\n\n這段話有幾個新元素：①「生於殷時」，把老子年代提前；②「好養精氣，貴接而不施」，引入養生術；③「乘青牛車去，入大秦」，把西出關變成西行化胡的伏筆；④「關令尹喜待而迎之，知真人也」，把尹喜從關吏變成知真人的道士。這些元素在《史記》中都沒有，是漢代神仙傳的加工。\n\n**猶龍傳與混元史略**。宋代以降，老子傳記進一步神話化。《猶龍傳》記老子降生：\n\n> 母氏因逍遙於李下，由左腋而生。（《猶龍傳》，B）\n\n母氏逍遙於李樹下，由左腋而生。這是佛傳「右脅而生」的鏡像：佛陀從右脅生，老子從左腋生，兩者互相對照，顯示佛道競爭的痕跡〔本文判斷〕。\n\n《太上混元老子史略》則把老子放到更古老的宇宙開端：\n\n> 龍漢、延康以來，盤古、太極之際，老君降世不一。洪荒之世，載籍叵詳，今存而勿論，姑氏於天皇氏焉。（《太上混元老子史略》，B）\n\n龍漢、延康以來，盤古、太極之際，老君降世不一；洪荒之世，載籍叵詳，今存而勿論，姑氏於天皇氏焉。這是「老子歷世降生」的典型敘述：老君不是一個歷史人物，而是不斷降世的神；從龍漢、延康到天皇氏，時間被拉長到宇宙尺度。\n\n**天師道與想爾注**。東漢順帝時，張陵在蜀地創立天師道（五斗米道），其孫張魯在漢中建立政教合一的政權。天師道以《老子》為經典，但讀法與黃老不同：它把《老子》當作教團的戒律與修行手冊。《老子想爾注》是這一讀法的代表。前引「一散形為氣，聚形為太上老君」與「守誡不違，即為守一」，已見其大概。想爾注的特點是：①把「道」人格化為太上老君；②把「無為」解為守道誡；③把「清靜」解為節欲養生；④以「道誡」取代禮法。這是《老子》宗教化的關鍵文本。\n\n**魏晉南北朝的教團與經典**。魏晉時期，玄學與道教分途。王弼、何晏以《老》《莊》《易》為「三玄」，談有無、本末、體用；道教則向神仙、方術、科儀發展。東晉南朝，上清經、靈寶經相繼出現，形成三洞四輔的經典體系。北魏道士寇謙之自稱太上老君降授：\n\n> 稱太上老君。謂謙之曰：「往辛亥年，嵩岳鎮靈集仙宮主，表天曹，稱自天師張陵去世已來，地上曠誠，修善之人，無所師授。嵩岳道士上谷寇謙之，立身直理，行合自然，才任軌範，首處師位，吾故來觀汝，授汝天師之位，賜汝雲中音誦新科之誡二十卷。（《魏書·釋老志》，A）\n\n太上老君謂寇謙之：往辛亥年，嵩岳鎮靈集仙宮主表天曹，稱自天師張陵去世以來，地上曠誠，修善之人無所師授；嵩岳道士上谷寇謙之，立身直理，行合自然，才任軌範，首處師位，故來觀汝，授汝天師之位，賜汝《雲中音誦新科之誡》二十卷。這是北魏道教改革的核心文獻：太上老君直接授職，寇謙之成為天師，新科之誡成為教團的規範。太上老君又說：\n\n> 汝宣吾新科，清整道教，除去三張偽法，租米錢稅，及男女合氣之術。大道清虛，豈有斯事。專以禮度為首，而加之以服食閉練。（《魏書·釋老志》，A）\n\n\n\n南朝陶弘景（456—536）作《真靈位業圖》，把道教神仙排成七個階位，三清的地位逐漸確立。三清是玉清元始天尊、上清靈寶天尊、太清道德天尊；太上老君即道德天尊。這個體系不是《道德經》的內容，而是魏晉南北朝道教神學的建構。朱熹後來批評：\n\n> 道家之徒欲倣其所為，遂尊老子為三清：元始天尊，太上道君，太上老君。而昊天上帝反坐其下。悖戾僭逆，莫此為甚！（《朱子語類》卷一二五，B）\n\n朱熹的批評，正好說明三清體系的形成：它是仿照佛教三身而建立的道教神譜，把老子放在三清之一，卻又在某些排序中置於昊天上帝之上。這是宗教競爭的產物，不是《道德經》的教義。\n\n**道教經典的通俗化**。《太上老君說常清靜經》開篇說：\n\n> 老君曰：大道無形，生育天地；大道無情，運行日月；大道無名，長養萬物；吾不知其名，強名曰道。（《太上清靜經》，A）\n\n這段話明顯改寫《道德經》第二十五章與第一章，把「道」變成一個有生育、運行、長養功能的神聖本體。經文舊題太上老君說，成書年代有六朝、唐等說〔待核〕；它後來成為道教日誦經典，影響極大。\n\n《太上感應篇》開篇說：\n\n> 禍福無門，惟人自召；善惡之報，如影隨形。（《太上感應篇》，A）\n\n\n\n<figure style=\"margin:20px 0 24px\">\n<div class=\"scroll-x\" role=\"region\" aria-label=\"老子宗教化時間軸，窄屏可橫向滾動\">\n<svg viewBox=\"0 0 940 330\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;min-width:860px;max-width:980px;height:auto;display:block\" role=\"img\" aria-labelledby=\"lz-religion-title lz-religion-desc\">\n<title id=\"lz-religion-title\">老子宗教化時間軸</title>\n<desc id=\"lz-religion-desc\">從東漢桓帝延熹八年祀老子，到東漢末想爾注、北魏寇謙之、南朝陶弘景三清體系、唐宋封號，五個節點展示老子如何從隱君子變成太上老君。</desc>\n<text x=\"24\" y=\"30\" font-size=\"19\" font-weight=\"600\" fill=\"currentColor\">從隱君子到太上老君</text>\n<text x=\"24\" y=\"52\" font-size=\"12\" opacity=\"0.6\" fill=\"currentColor\">時間軸為示意，節點之間仍有大量民間信仰與經典發展</text>\n<line x1=\"60\" y1=\"170\" x2=\"880\" y2=\"170\" stroke=\"currentColor\" stroke-opacity=\"0.3\" stroke-width=\"2\"/>\n<g font-size=\"12\">\n<circle cx=\"120\" cy=\"170\" r=\"7\" fill=\"#8a6d3b\"/>\n<text x=\"70\" y=\"150\" font-size=\"13\" font-weight=\"600\" fill=\"#8a6d3b\">165</text>\n<text x=\"70\" y=\"196\" fill=\"currentColor\">桓帝祀老子</text>\n<text x=\"70\" y=\"214\" fill=\"currentColor\">邊韶《老子銘》</text>\n<circle cx=\"300\" cy=\"170\" r=\"7\" fill=\"#4a7c59\"/>\n<text x=\"250\" y=\"150\" font-size=\"13\" font-weight=\"600\" fill=\"#4a7c59\">東漢末</text>\n<text x=\"250\" y=\"196\" fill=\"currentColor\">天師道・想爾注</text>\n<text x=\"250\" y=\"214\" fill=\"currentColor\">道誡・守一</text>\n<circle cx=\"480\" cy=\"170\" r=\"7\" fill=\"#3f6b8a\"/>\n<text x=\"430\" y=\"150\" font-size=\"13\" font-weight=\"600\" fill=\"#3f6b8a\">415</text>\n<text x=\"430\" y=\"196\" fill=\"currentColor\">寇謙之受天師位</text>\n<text x=\"430\" y=\"214\" fill=\"currentColor\">清整道教</text>\n<circle cx=\"660\" cy=\"170\" r=\"7\" fill=\"#8a4a4a\"/>\n<text x=\"610\" y=\"150\" font-size=\"13\" font-weight=\"600\" fill=\"#8a4a4a\">6世紀</text>\n<text x=\"610\" y=\"196\" fill=\"currentColor\">陶弘景《真靈位業圖》</text>\n<text x=\"610\" y=\"214\" fill=\"currentColor\">三清體系形成</text>\n<circle cx=\"840\" cy=\"170\" r=\"7\" fill=\"#6a5a8a\"/>\n<text x=\"790\" y=\"150\" font-size=\"13\" font-weight=\"600\" fill=\"#6a5a8a\">7—11世紀</text>\n<text x=\"780\" y=\"196\" fill=\"currentColor\">唐封玄元皇帝</text>\n<text x=\"780\" y=\"214\" fill=\"currentColor\">宋加混元上德</text>\n<text x=\"60\" y=\"270\" font-size=\"12\" opacity=\"0.7\" fill=\"currentColor\">關鍵變化：①老子由人變神；②《老子》由哲學文本變教團經典；③太上老君由教團神變國家神。</text>\n<text x=\"60\" y=\"292\" font-size=\"12\" opacity=\"0.7\" fill=\"currentColor\">這不是「退化」，而是宗教市場、政治合法化與佛教競爭共同作用的結果（本文判斷）。</text>\n<text x=\"60\" y=\"318\" font-size=\"11\" opacity=\"0.6\" fill=\"currentColor\">三清：玉清元始天尊、上清靈寶天尊、太清道德天尊；太上老君即道德天尊。</text>\n</g>\n</svg>\n</div>\n<figcaption><strong>圖六</strong>　老子宗教化時間軸。五個節點不是單線因果，而是宮廷祭祀、教團建構、國家改革、神譜整理、王朝封贈的疊加。</figcaption>\n</figure>\n\n〔本文判斷〕宗教化常被寫成「老子被道教綁架」的故事，但這種寫法太簡單。從漢末到南北朝，老子神化至少滿足了四種需求：①**政治合法化**，王朝需要一個比孔子更古老的神聖祖師；②**教團組織**，天師道需要一個授職、頒誡的最高神；③**生死安頓**，普通信眾需要一個能保佑、審判、救度的神；④**佛教競爭**，道教需要自己的三身、經典、科儀來對抗佛教。老子被推到這個位置，不是因為《道德經》本來如此，而是因為歷史需要一個這樣的位置。\n\n> **EN corresponding · Religious Transformation**\n>\n> In 165 Emperor Huan dreamed of Laozi and had him sacrificed; the stele by Bian Shao records the event and admits that devotees \"extended the category\" into a myth of cosmic transformation. The Liexian zhuan turns Laozi into an immortal born in the Yin, nourishing his essence, riding an ox into the far west, and writing the Daodejing at the pass. The Way of the Celestial Masters adopted the Laozi as a book of precepts, and the Xiang'er commentary identifies the Dao with Lord Lao and interprets keeping the precepts as keeping the One. In the Northern Wei, Kou Qianzhi claimed that Lord Lao conferred on him the title of Celestial Master and new precepts, purging the excesses of the old Celestial Masters and adding ritual and bodily practices. Tao Hongjing's sixth-century hierarchy helped fix the Three Pure Ones, with Lord Lao as the Daoist virtue deity. The Qingjing jing and Ganying pian later popularized a devotional and moral reading. Deification was not a simple fall from philosophy; it met political, organizational, soteriological, and competitive needs.\n\n## 十二、唐宋：封號、崇玄與御註\n\n如果說漢末魏晉是老子「成神」的階段，唐宋就是老子「成為國家神」的階段。這一時期的關鍵詞不是哲學，而是封號、廟宇、科舉與御註。\n\n**唐初的認祖**。《唐會要》卷五十開篇記武德三年（620）晉州人吉善行在羊角山見一老叟，乘白馬朱鬣，儀容甚偉，對他說：「謂吾語唐天子，吾汝祖也。今年平賊後，子孫享國千歲。」高祖異之，乃立廟於其地。這個故事的政治功能很清楚：李唐皇室需要一個古老而神聖的祖先，老子姓李，正好勝任。此後，老子的封號逐步升級。\n\n乾封元年（666），高宗追尊老君為太上玄元皇帝：\n\n> 乾封元年三月二十日。追尊老君為太上元元皇帝。（《唐會要》卷五十，A）\n\n「元元」即「玄元」，因避唐玄宗諱而改字（《唐會要》為宋人所編，避宋始祖趙玄朗諱，故「玄」作「元」）〔本文判斷〕。這是老子第一次被正式封為「皇帝」。此後有反覆：武則天永昌元年（689）卻稱老君，中宗神龍元年（705）依舊號太上玄元皇帝。到了玄宗朝，封號開始累加：\n\n> 至天寶二年正月十五日。加太上元元皇帝號為大聖祖元元皇帝。八載六月十五日。加號為大聖祖大道元元皇帝。十三載二月七日。加號大聖高上大道金闕元元皇帝。（《唐會要》卷五十，A）\n\n天寶二年（743）加號大聖祖元元皇帝；八載（749）加號大聖祖大道元元皇帝；十三載（754）加號大聖高上大道金闕元元皇帝。每一次加號，都是把更多的神聖屬性疊加在老子身上：從「太上玄元皇帝」到「大聖祖」，再到「大道」，再到「金闕」，老子從一位被封贈的祖先，變成一個掌握宇宙大道的至高神。\n\n**玄元皇帝廟與崇玄學**。開元二十九年（741），玄宗下詔：\n\n> 開元二十九年正月己丑，詔兩京及諸州各置玄元皇帝廟一所，並置崇玄學。其生徒令習《道德經》及《莊子》、《列子》、《文子》等，每年准明經例舉送。（《舊唐書》卷二十四，A）\n\n兩京及諸州各置玄元皇帝廟一所，並置崇玄學；生徒學習《道德經》及《莊子》《列子》《文子》，每年准明經例舉送。《舊唐書·玄宗紀》也記此事：\n\n> 二十九年春正月丁丑，制兩京、諸州各置玄元皇帝廟並崇玄學，置生徒，令習《老子》、《莊子》、《列子》、《文子》，每年準明經例考試。（《舊唐書》卷九，A）\n\n兩京、諸州各置玄元皇帝廟並崇玄學，置生徒，令習《老子》《莊子》《列子》《文子》，每年準明經例考試。這就把道教經典納入國家教育與選官體系。天寶元年（742），玄宗進一步把玄元皇帝升入上聖，並封四子真人：\n\n> 丙申，詔：《古今人表》，玄元皇帝升入上聖。（《舊唐書》卷二十四，A）\n\n詔《古今人表》玄元皇帝升入上聖；莊子號南華真人，文子號通玄真人，列子號沖虛真人，庚桑子號洞虛真人；改《莊子》為《南華真經》，《文子》為《通玄真經》，《列子》為《沖虛真經》，《庚桑子》為《洞虛真經》。這是道教「四子」體系的國家認定，也說明《老子》不再是諸子之一，而是國家宗教的最高經典。\n\n《新唐書·選舉志》把這個制度稱為「道舉」：\n\n> 二十九年，始置崇玄學，習老子、莊子、文子、列子，亦曰道舉。（《新唐書》卷四十四，A）\n\n\n\n**御註**。唐玄宗親自注《道德經》，序說：\n\n> 昔在元聖，強著玄言，權輿真宗，啟迪來裔。（唐玄宗《道德真經註》，B）\n\n昔在元聖，強著玄言，權輿真宗，啟迪來裔。玄宗把老子稱為「元聖」，把自己的注釋說成是承接真宗、啟迪後世。其注第一章說：\n\n> 道者，虛極之妙用。名者，物得之所稱。用可於物，故云可道。名生於用，故云可名。應用且無方，則非常於一道。物殊而名異，則非常於一名。是則強名曰道，而道常無名也。（唐玄宗《道德真經註》，B）\n\n\n\n**宋代的加號**。宋真宗大中祥符六年（1013）加號：\n\n> 庚午，加號太上老君混元上德皇帝。（《宋史》卷八，A）\n\n太上老君混元上德皇帝。次年，王旦上冊寶：\n\n> 戊申，王旦上混元上德皇帝冊寶。（《宋史》卷八，A）\n\n大中祥符七年（1014），王旦上混元上德皇帝冊寶。這說明宋廷不僅加號，還舉行了隆重的冊封儀式。宋徽宗更進一步，自稱「教主道君皇帝」，並御解《道德經》；徽宗注本今存，與唐玄宗注、明太祖注並列為三種御註。宋代對老子的尊崇，與其說出於哲學興趣，不如說出於政治神學：真宗需要天書封禪，徽宗需要道教神權來支撐其統治〔本文判斷〕。\n\n| 公元 | 王朝 | 事件 | 出處 |\n|---|---|---|---|\n| 620 | 唐高祖 | 羊角山老叟自稱唐祖，立廟 | 《唐會要》卷50 |\n| 666 | 唐高宗 | 追尊太上玄元皇帝 | 《唐會要》卷50 |\n| 689 | 武則天 | 卻稱老君 | 《唐會要》卷50 |\n| 705 | 唐中宗 | 復號太上玄元皇帝 | 《唐會要》卷50 |\n| 741 | 唐玄宗 | 置玄元皇帝廟、崇玄學 | 《舊唐書》卷24、卷9 |\n| 742 | 唐玄宗 | 升入上聖；四子封真人 | 《舊唐書》卷24 |\n| 743 | 唐玄宗 | 加號大聖祖玄元皇帝 | 《唐會要》卷50 |\n| 749 | 唐玄宗 | 加號大聖祖大道玄元皇帝 | 《唐會要》卷50 |\n| 754 | 唐玄宗 | 加號大聖高上大道金闕玄元皇帝 | 《唐會要》卷50 |\n| 1013 | 宋真宗 | 加號太上老君混元上德皇帝 | 《宋史》卷8 |\n| 1014 | 宋真宗 | 王旦上冊寶 | 《宋史》卷8 |\n\n<figure style=\"margin:20px 0 24px\">\n<div class=\"scroll-x\" role=\"region\" aria-label=\"唐宋老子封號層累，窄屏可橫向滾動\">\n<svg viewBox=\"0 0 940 380\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;min-width:860px;max-width:980px;height:auto;display:block\" role=\"img\" aria-labelledby=\"lz-title-title lz-title-desc\">\n<title id=\"lz-title-title\">唐宋老子封號的層累</title>\n<desc id=\"lz-title-desc\">封號由短而長逐層疊加：太上玄元皇帝、大聖祖玄元皇帝、大聖祖大道玄元皇帝、大聖高上大道金闕玄元皇帝、太上老君混元上德皇帝。每一層都是在前一層之上加字。</desc>\n<text x=\"24\" y=\"30\" font-size=\"19\" font-weight=\"600\" fill=\"currentColor\">封號的層累：每加一次，神格升一級</text>\n<text x=\"24\" y=\"52\" font-size=\"12\" opacity=\"0.6\" fill=\"currentColor\">底層為 666 年，頂層為 1013 年；字數越多，神聖屬性越多</text>\n<g font-size=\"13\">\n<rect x=\"70\" y=\"300\" width=\"800\" height=\"42\" rx=\"4\" fill=\"#8a6d3b\" opacity=\"0.16\" stroke=\"#8a6d3b\" stroke-opacity=\"0.4\"/>\n<text x=\"86\" y=\"326\" fill=\"currentColor\">666　太上玄元皇帝</text>\n<rect x=\"120\" y=\"248\" width=\"750\" height=\"42\" rx=\"4\" fill=\"#4a7c59\" opacity=\"0.16\" stroke=\"#4a7c59\" stroke-opacity=\"0.4\"/>\n<text x=\"136\" y=\"274\" fill=\"currentColor\">743　大聖祖玄元皇帝</text>\n<rect x=\"170\" y=\"196\" width=\"700\" height=\"42\" rx=\"4\" fill=\"#3f6b8a\" opacity=\"0.16\" stroke=\"#3f6b8a\" stroke-opacity=\"0.4\"/>\n<text x=\"186\" y=\"222\" fill=\"currentColor\">749　大聖祖大道玄元皇帝</text>\n<rect x=\"220\" y=\"144\" width=\"650\" height=\"42\" rx=\"4\" fill=\"#8a4a4a\" opacity=\"0.16\" stroke=\"#8a4a4a\" stroke-opacity=\"0.4\"/>\n<text x=\"236\" y=\"170\" fill=\"currentColor\">754　大聖高上大道金闕玄元皇帝</text>\n<rect x=\"270\" y=\"92\" width=\"600\" height=\"42\" rx=\"4\" fill=\"#6a5a8a\" opacity=\"0.16\" stroke=\"#6a5a8a\" stroke-opacity=\"0.4\"/>\n<text x=\"286\" y=\"118\" fill=\"currentColor\">1013　太上老君混元上德皇帝</text>\n<path d=\"M470 300 L470 290\" stroke=\"currentColor\" stroke-opacity=\"0.4\"/>\n<path d=\"M470 248 L470 238\" stroke=\"currentColor\" stroke-opacity=\"0.4\"/>\n<path d=\"M470 196 L470 186\" stroke=\"currentColor\" stroke-opacity=\"0.4\"/>\n<path d=\"M470 144 L470 134\" stroke=\"currentColor\" stroke-opacity=\"0.4\"/>\n<text x=\"70\" y=\"368\" font-size=\"12\" opacity=\"0.65\" fill=\"currentColor\">「大聖祖」是祖宗神，「大道」是宇宙本源，「金闕」是神界宮殿，「混元上德」是創世功能：封號越長，越像一套神學。</text>\n</g>\n</svg>\n</div>\n<figcaption><strong>圖七</strong>　唐宋封號層累。每一層都在前一层之上加字，不是替換；這正是「層累」的字面意義：神格由添加而成，不是一次給定。</figcaption>\n</figure>\n\n〔本文判斷〕唐宋的封號與崇玄，常被視為「統治者利用宗教」的典型案例。這當然不錯，但只說「利用」會漏掉另一面：國家也在此過程中接受了道教的宇宙論與神譜。當玄宗把老子封為「大聖祖大道金闕玄元皇帝」，他不只是在給祖先加頭銜，也是在把李唐皇室的合法性嵌入一套宇宙生成論。政治與宗教在這裡是互相塑造，不是單向利用。\n\n> **EN corresponding · Tang and Song**\n>\n> In 620 a man from Jinzhou reported seeing an old man at Mount Yangjiao who called himself the ancestor of the Tang house; a shrine was built on the spot. In 666 Emperor Gaozong honored Laozi as \"Supreme August Emperor of Mystery and Origin.\" The title was revoked under Wu Zetian, restored in 705, and then accumulated under Xuanzong: \"Great Sage Ancestor\" in 743, \"Great Sage Ancestor of the Great Way\" in 749, and \"Great Sage Most High, Great Way, Golden Gate\" in 754. In 741 Xuanzong established shrines and schools of Mysterious Learning in the two capitals and the provinces, with students studying the Laozi, Zhuangzi, Liezi, and Wenzi and being recommended like classics candidates; the New Tang History calls this the \"Daoist examination.\" In 742 Laozi was raised to the highest saintly rank and the four masters received canonical titles. Xuanzong wrote his own commentary, explaining Dao as \"the wondrous function of ultimate emptiness.\" In 1013 Emperor Zhenzong added the title \"Lord Lao, August Emperor of the Primal Chaos and Highest Virtue,\" and a year later Wang Dan presented the imperial register. Tang and Song honors were political theology, but they also embedded the dynasty in a Daoist cosmology.\n\n## 十三、金元明清：全真、御註與批判\n\n唐宋以後，老子已經不只是哲學家或國家神，他還是道教各派的祖師、內丹家的象徵、士人批判的對象。金元明清四代，把這些不同的老子並置在同一個歷史舞台上。\n\n**全真道的興起**。金代王重陽（1112—1170）創全真道，主張三教合一、性命雙修、出家住庵。全真七子中，丘處機（1148—1227）最著名。《元史·釋老傳》說：\n\n> 丘處機，登州棲霞人，自號長春子。兒時，有相者謂其異日當為神仙宗伯。年十九，為全真學于寧海之崑（窬）〔崳〕山，與馬鈺、譚處端、劉處玄、王處一、郝大通、孫不二同師重陽王真人。（《元史》卷二〇二，A）\n\n丘處機後來應成吉思汗之召，遠赴西域：\n\n> 太祖時方西征，日事攻戰，處機每言欲一天下者，必在乎不嗜殺人。及問為治之方，則對以敬天愛民為本。問長生久視之道，則告以清心寡欲為要。（《元史》卷二〇二，A）\n\n這段對話是全真道與蒙古政權關係的關鍵：丘處機沒有傳授長生不老之術，而是以「不嗜殺人」「敬天愛民」「清心寡欲」回答，這既符合老子的治道，也符合全真的倫理。全真道因此在元代大興，丘處機的龍門派成為全真主流。\n\n全真道對老子的讀法，與漢唐注疏不同：它把《老子》納入內丹修煉，以「性命雙修」解「道」與「德」，以「清靜無為」解「煉精化氣」。這不是唯一的道教讀法，但它是金元以後最有影響的讀法之一。全真道也吸收佛教的出家、叢林、戒律，形成三教合一的形態；因此不能把全真道簡單地等同於《道德經》的忠實執行者〔本文判斷〕。\n\n**正一道與元室**。元代除了全真，還有正一道。正一道以龍虎山張天師為首，主江南道教。元世祖忽必烈召見第三十六代天師張宗演，封為「嗣漢天師」，命其統領江南道教。此後，正一道與全真道並列為元代兩大道派。正一道偏重符籙、齋醮、科儀，與全真的內丹、清修不同；但兩者都以老子為祖師，都尊《道德經》為經典。這說明「道教」不是一個統一的實體，而是多個道派共享一個祖師與經典的網絡。\n\n**明代的御註**。明太祖朱元璋作《御註道德真經》，其注第一章說：\n\n> 道猶路也，凡人律身行事，心無他欲，執此而行之，心即路也，路即心也，能執而不改，非常道也。（明太祖《道德真經註》，B）\n\n\n\n明代中葉，嘉靖帝崇道，寵信邵元節、陶仲文，追求長生；道教再次進入宮廷。但同時，士大夫對道教的批評也越來越激烈。《明史·禮志》說：\n\n> 道家以老子為師。硃熹有曰：「玉清元始天尊既非老子法身，上清太上道君又非老子報身，設有二像，又非與老子為一。而老子又自為上清太上老君，蓋仿釋氏而又失之者也。（《明史》卷五十，A）\n\n「道家以老子為師」，接著引朱熹的批評：三清既非老子法身，又非老子報身，設有二像，又非與老子為一；而老子又自為上清太上老君，這是仿照佛教而又失之。這段話被《明史·禮志》引用，說明明代官方對三清體系的態度：可以容忍道教，但不能容忍三清壓過昊天上帝。這是國家祭祀與道教神譜之間的張力。\n\n**清代的批判與整理**。清初王夫之作《老子衍》，自序說：\n\n> 昔之注《老子》者，代有殊宗，家傳異說，逮捕王輔嗣、何平叔合之於乾坤易簡，鳩摩羅什、梁武帝濫之於事理因果，則支補牽會，其誣久矣（王夫之《老子衍》，B）\n\n昔之注《老子》者，代有殊宗，家傳異說；王弼、何晏把老子合於乾坤易簡，鳩摩羅什、梁武帝把老子濫於事理因果，支補牽會，其誣久矣。王夫之不滿歷代注家，認為他們各自把老子拉進自己的系統。他又說：\n\n> 捨其顯釋，而強儒以合道，則誣儒；強道以合釋，則誣道；（王夫之《老子衍》，B）\n\n捨其顯釋，而強儒以合道，則誣儒；強道以合釋，則誣道。這是清代儒者對「三教合一」的批評：不要用儒解釋道，也不要用佛解釋道；老子有老子自己的話，應該讓它自己說話。王夫之的《老子衍》因此採取「衍其意」的方法，逐章疏解，不強合他家。\n\n明末憨山德清作《道德經註》，其注第一章說：\n\n> 老氏之學，盡在於此。其五千餘言，所敷演者，唯演此一章而已。（憨山《道德經註》，B）\n\n老氏之學，盡在於此；其五千餘言，所敷演者，唯演此一章而已。憨山是佛教禪師，卻用佛教的「體用」來解釋老子，認為整部《道德經》只是第一章的展開。這是三教合一的另一種形態：不是把老子拉進儒學，而是把老子拉進佛學。王夫之批評的，正是這種做法。\n\n朱熹的批評更系統：\n\n> 老子之學，大抵以虛靜無為、沖退自守為事。故其為說，常以懦弱謙下為表，以空虛不毀萬物為實。其為治，雖曰「我無為而民自化」，然不化者則亦不之問也。（《朱子語類》卷一二五，B）\n\n老子之學，大抵以虛靜無為、沖退自守為事；故其為說，常以懦弱謙下為表，以空虛不毀萬物為實；其為治，雖曰「我無為而民自化」，然不化者則亦不之問也。朱熹肯定老子有「虛靜無為」的一面，但批評他「不化者則亦不之問」：如果百姓不化，老子也不管。這是從儒家教化立場出發的批評：治理不能只靠無為，還要有教育、禮法、刑政。\n\n韓愈的批評更早，也更激烈：\n\n> 老子之小仁義，非毀之也，其見者小也。（韓愈《原道》，A）\n\n老子之小仁義，非毀之也，其見者小也。韓愈認為老子不是要毀掉仁義，而是他的眼界太小，只看到「道」的普遍性，看不到仁義的具體性。這句話常被引用為儒家對老子的經典批評：老子不是反道德，而是把道德抽象化了。\n\n| 時期 | 代表 | 立場 | 對老子的讀法 |\n|---|---|---|---|\n| 金元 | 全真道 | 道教內丹 | 三教合一、性命雙修 |\n| 元 | 正一道 | 符籙科儀 | 祖師、經典、齋醮 |\n| 明 | 明太祖 | 國家教化 | 道猶路也，心即路 |\n| 明 | 嘉靖 | 宮廷道教 | 崇道、求長生 |\n| 明 | 朱子（明史引） | 儒家批判 | 虛靜無為，不化者不問 |\n| 明末 | 憨山 | 佛教 | 五千言只演一章 |\n| 清 | 王夫之 | 儒家 | 不強合儒釋，衍其意 |\n| 唐 | 韓愈 | 儒家 | 小仁義，見者小 |\n\n〔本文判斷〕金元明清的老子，至少有三個形象同時存在：①**道教祖師**，全真、正一、內丹、科儀都以他為最高神；②**國家教化者**，明太祖御註把他讀成「道猶路也」的倫理教材；③**哲學批判對象**，朱熹、韓愈、王夫之從儒家立場檢討他的局限。三個形象互相重疊，也互相衝突；把它們壓成一個「真正的老子」，反而會失去歷史的複雜性。\n\n> **EN corresponding · Jin, Yuan, Ming, and Qing**\n>\n> The Quanzhen movement, founded by Wang Chongyang in the Jin, combined the three teachings, cultivated inner nature and life, and produced the seven masters. Qiu Chuji, the most famous, met Genghis Khan in the west and answered his questions with \"do not delight in killing,\" \"revere Heaven and love the people,\" and \"few desires and a quiet heart,\" rather than offering immortality. The Zhengyi tradition of the Zhang celestial masters led the Daoist establishments of the south under the Yuan. Ming Taizu's commentary reads Dao simply as \"the road\": if the heart has no other desire and follows it, the heart is the road. Jiajing's court patronage revived Daoist ritual, while the Ming History quoted Zhu Xi's attack on the Three Pure Ones for placing Laozi above the Lord on High. In the Qing, Wang Fuzhi's Laozi yan rejected forced Confucian or Buddhist readings; Hanshan Deqing, a Buddhist monk, read the whole book as an expansion of chapter one; Zhu Xi criticized the Laozi for not caring about those who do not transform; Han Yu said Laozi's fault was not rejecting humanity and rightness but seeing them too narrowly. The period holds several Laozi images at once.\n\n## 十四、結論：五個老子，一個問題\n\n寫到這裡，我們至少看見五個「老子」：\n\n1. **史傳的老子**：周守藏室之史，姓李名耳，字聃，孔子曾向他問禮；但生卒、籍貫、問禮之年皆無確證，司馬遷已並列三說。\n2. **文本的老子**：郭店簡、帛書、北大漢簡、傅奕本、王弼本、河上公本、想爾注背後的編輯者與傳抄者；《道德經》是層累的文本，不是一次寫成的書。\n3. **哲學的老子**：以「道」為終極、以「無為」為方法、以「反」與「弱」為運動的思想家；但「哲學」是後世的範疇，老子本人未必這樣理解自己。\n4. **宗教的老子**：太上老君、玄元皇帝、混元上德皇帝、三清之一的道德天尊；這是漢末至唐宋的宗教與制度建構。\n5. **解釋史的老子**：韓非、淮南、王弼、河上公、唐玄宗、宋徽宗、明太祖、憨山、王夫之、朱熹、韓愈各自讀出的老子；每一個讀法都帶著自己的時代問題。\n\n五個老子不是五個不同的人，而是同一個符號在不同層次中的功能。問題不是「哪一個才是真正的老子」，而是「當我們引用老子時，我們在引用哪一層」。\n\n本文的基本判斷有四條：\n\n**第一，老子其人不可考，三說並存是誠實的態度。** 李耳、老萊子、太史儋三說，各有文獻依據，也各有年代困難。與其選一個，不如承認材料的限度；這不是相對主義，而是史料學的基本要求。\n\n**第二，《道德經》是層累的文本，不能以通行本回推「原本」。** 郭店簡只有今本三分之一，帛書德前道後，王弼本八十一章是魏晉的定型。每一種本子都值得獨立研究；引用時應注明版本，不能把通行本的文句當作唯一的老子。\n\n**第三，「道」是功能性的終極，不是人格神；「無為」是因順而不妄作，不是消極不動。** 老子用「道」這個詞，是為了說明萬物的生成、運行與歸根，不是為了建立一個崇拜對象。後世把道人格化為太上老君，是宗教史的發展，不是《道德經》的本義。同樣，「無為」不是什麼都不做，而是不以自己的意志扭曲萬物；它既是治術，也是修養，也是倫理。\n\n**第四，宗教化不是「退化」，而是解釋史與制度史的產物。** 老子從隱君子變成太上老君，滿足了政治合法化、教團組織、生死安頓、佛教競爭等多種需求。我們可以批評某一個具體的宗教實踐，但不能用「本來面目」去否定整個宗教史；因為「本來面目」本身也是層累建構的。\n\n如果這四條成立，那麼閱讀《道德經》的方法也應該隨之調整：\n\n- **先分層**：這一章是簡本、帛書、通行本哪一個版本？這一句是經文、注文，還是後世的解釋？\n- **再定位**：這是講道、講治、講修身，還是講語言？同一個詞在不同章可能有不同功能。\n- **後比較**：漢唐注家、宋明儒者、現代學者各有讀法；比較不是為了選一個「正確答案」，而是為了看見問題的多面性。\n- **守邊界**：不把太上老君讀進《道德經》，也不把《道德經》讀成現代哲學；不把老子說成民主先驅，也不把他說成反智主義者。\n\n《道德經》五千餘言，最動人的地方，也許不是它回答了什麼，而是它知道有些東西不能回答。「道可道，非常道」——這句話既是限制，也是邀請：它邀請每一個時代的人，用自己的經驗去接近那個不可道之道，同時提醒他們，任何接近都只是接近。\n\n> **EN corresponding · Conclusion**\n>\n> Five Laozi figures emerge: the archive keeper of the historical tradition, whose life is uncertain and whose three candidates Sima Qian already left side by side; the composite textual Laozi behind the Guodian, Mawangdui, Peking University, Fuyi, Wang Bi, Heshang Gong, and Xiang'er witnesses; the philosophical Laozi of Dao, non-action, reversal, and weakness, though \"philosophy\" is a later category; the religious Laozi as Lord Lao, August Emperor of Mystery and Origin, and one of the Three Pure Ones; and the Laozi of interpretation, from Hanfeizi and Huainanzi through Wang Bi, Heshang Gong, the Tang and Song emperors, Hanshan, Wang Fuzhi, Zhu Xi, and Han Yu. These are not five persons but five functions of one symbol. The article's four judgments are: the person is unknowable and the three candidates should be kept; the book is composite and cannot be reconstructed from the received edition alone; the Dao is a functional ultimate rather than a personal god, and non-action is responsive non-coercion rather than passivity; deification is a product of religious and institutional history, not a simple decline. Reading the text therefore requires attention to layer, function, comparison, and boundary.\n\n## 附錄 A　老子年表（有爭議者兩存）\n\n| 公元 | 事件 | 依據 | 備註 |\n|---|---|---|---|\n| 約前6世紀 | 老子生於楚苦縣厲鄉曲仁里 | 《史記》卷63 | 生卒年無確證〔待核〕 |\n| 約前518 | 孔子適周問禮於老子 | 《史記》卷63、卷47 | 另有前501、前511等推算〔待核〕 |\n| 約前5世紀 | 老子西出關，著書五千餘言 | 《史記》卷63 | 「關」所指與尹喜其人皆有爭〔待核〕 |\n| 約前374 | 太史儋見秦獻公 | 《史記》卷63 | 與「孔子死後百二十九年」不合〔待核〕 |\n| 約前300 | 郭店一號楚墓下葬 | 考古推定 | 簡本《老子》約今本三分之一 |\n| 約前168 | 馬王堆三號漢墓下葬 | 考古推定 | 帛書甲、乙本，德前道後 |\n| 約前140—前87 | 司馬遷撰《史記》 | 《史記》 | 老子傳並列三說 |\n| 165 | 桓帝夢老子，遣使祀之 | 《老子銘》 | 延熹八年八月甲子 |\n| 約142—約220 | 張陵、張魯天師道 | 《後漢書》等 | 年代與事蹟多有傳說成分〔待核〕 |\n| 約190—220 | 《老子想爾注》成書 | 殘卷 | 天師道注本 |\n| 415 | 寇謙之稱太上老君授天師位 | 《魏書·釋老志》 | 神瑞二年〔待核〕 |\n| 666 | 唐高宗追尊太上玄元皇帝 | 《唐會要》卷50 | 乾封元年 |\n| 741 | 唐玄宗置玄元皇帝廟、崇玄學 | 《舊唐書》卷24 | 開元二十九年 |\n| 742 | 玄元皇帝升入上聖；四子封真人 | 《舊唐書》卷24 | 天寶元年 |\n| 754 | 加號大聖高上大道金闕玄元皇帝 | 《唐會要》卷50 | 天寶十三載 |\n| 1013 | 宋真宗加號混元上德皇帝 | 《宋史》卷8 | 大中祥符六年 |\n| 1112 | 王重陽生 | 《元史》卷202 | 全真道創始人 |\n| 1222 | 丘處機見成吉思汗 | 《元史》卷202 | 西域大雪山 |\n| 約1655 | 王夫之《老子衍》 | 自序 | 成書年代〔待核〕 |\n| 2009 | 北京大學入藏西漢竹簡《老子》 | 整理報導 | 存簡二百餘枚 |\n\n〔換算說明〕公元紀年依通行紀年換算，僅供參考；《史記》不記老子生卒，孔子問禮之年、太史儋之年、寇謙之受授之年皆有異說。郭店、馬王堆的墓葬年代為考古推定，不是文本寫成年代；簡帛的抄寫年代可能早於墓葬。王夫之《老子衍》的成書年代，本文據其自序與通行年譜，未能確認確年〔待核〕。\n\n## 附錄 B　引文索引\n\n下表收正文所引一百二十二條，按版本與章次大致排列；「所在節」指本文節次，「字數」為引文全長（含標點與分行空白）。同一章多條分列，非《老子》經文者標明來源。\n\n| 版本・章 | 所在節 | 字數 |\n|---|---|---:|\n| 《老子》一章・一章 | 五、道：不可道之道 | 80 |\n| 《老子》二章・二章 | 五、道：不可道之道 | 56 |\n| 《老子》二章・二章 | 六、德與無為：上德不德 | 53 |\n| 《老子》三章・三章 | 七、治：四等之治與烹小鮮 | 33 |\n| 《老子》三章・三章 | 七、治：四等之治與烹小鮮 | 53 |\n| 《老子》五章・五章 | 五、道：不可道之道 | 58 |\n| 《老子》六章・六章 | 六、德與無為：上德不德 | 31 |\n| 《老子》七章・七章 | 八、柔弱與不爭：水的隱喻場 | 58 |\n| 《老子》八章・八章 | 八、柔弱與不爭：水的隱喻場 | 27 |\n| 《老子》八章・八章 | 八、柔弱與不爭：水的隱喻場 | 37 |\n| 《老子》十一章・十一章 | 五、道：不可道之道 | 61 |\n| 《老子》十四章・十四章 | 五、道：不可道之道 | 80 |\n| 《老子》十六章・十六章 | 六、德與無為：上德不德 | 52 |\n| 《老子》十七章・十七章 | 七、治：四等之治與烹小鮮 | 63 |\n| 《老子》十八章・十八章 | 六、德與無為：上德不德 | 36 |\n| 《老子》十九章・十九章 | 九、語言與知識：知者不言 | 55 |\n| 《老子》二十章・二十章 | 九、語言與知識：知者不言 | 35 |\n| 《老子》二十五章・二十五章 | 五、道：不可道之道 | 119 |\n| 《老子》二十八章・二十八章 | 八、柔弱與不爭：水的隱喻場 | 85 |\n| 《老子》三十二章・三十二章 | 七、治：四等之治與烹小鮮 | 72 |\n| 《老子》三十三章・三十三章 | 九、語言與知識：知者不言 | 51 |\n| 《老子》三十七章・三十七章 | 六、德與無為：上德不德 | 63 |\n| 《老子》三十八章・三十八章 | 六、德與無為：上德不德 | 155 |\n| 《老子》四十章・四十章 | 五、道：不可道之道 | 27 |\n| 《老子》四十一章・四十一章 | 五、道：不可道之道 | 38 |\n| 《老子》四十一章・四十一章 | 九、語言與知識：知者不言 | 38 |\n| 《老子》四十二章・四十二章 | 五、道：不可道之道 | 31 |\n| 《老子》四十三章・四十三章 | 八、柔弱與不爭：水的隱喻場 | 31 |\n| 《老子》四十四章・四十四章 | 八、柔弱與不爭：水的隱喻場 | 51 |\n| 《老子》四十六章・四十六章 | 七、治：四等之治與烹小鮮 | 49 |\n| 《老子》四十七章・四十七章 | 九、語言與知識：知者不言 | 48 |\n| 《老子》四十八章・四十八章 | 六、德與無為：上德不德 | 30 |\n| 《老子》四十九章・四十九章 | 七、治：四等之治與烹小鮮 | 85 |\n| 《老子》五十章・五十章 | 八、柔弱與不爭：水的隱喻場 | 99 |\n| 《老子》五十一章・五十一章 | 五、道：不可道之道 | 94 |\n| 《老子》五十五章・五十五章 | 八、柔弱與不爭：水的隱喻場 | 66 |\n| 《老子》五十六章・五十六章 | 九、語言與知識：知者不言 | 91 |\n| 《老子》五十七章・五十七章 | 七、治：四等之治與烹小鮮 | 112 |\n| 《老子》五十八章・五十八章 | 七、治：四等之治與烹小鮮 | 21 |\n| 《老子》五十八章・五十八章 | 七、治：四等之治與烹小鮮 | 23 |\n| 《老子》五十九章・五十九章 | 七、治：四等之治與烹小鮮 | 83 |\n| 《老子》六十章・六十章 | 七、治：四等之治與烹小鮮 | 62 |\n| 《老子》六十一章・六十一章 | 七、治：四等之治與烹小鮮 | 105 |\n| 《老子》六十二章・六十二章 | 五、道：不可道之道 | 102 |\n| 《老子》六十三章・六十三章 | 七、治：四等之治與烹小鮮 | 96 |\n| 《老子》六十四章・六十四章 | 七、治：四等之治與烹小鮮 | 67 |\n| 《老子》六十四章・六十四章 | 七、治：四等之治與烹小鮮 | 102 |\n| 《老子》六十六章・六十六章 | 七、治：四等之治與烹小鮮 | 88 |\n| 《老子》六十七章・六十七章 | 八、柔弱與不爭：水的隱喻場 | 98 |\n| 《老子》七十章・七十章 | 九、語言與知識：知者不言 | 62 |\n| 《老子》七十四章・七十四章 | 七、治：四等之治與烹小鮮 | 72 |\n| 《老子》七十五章・七十五章 | 七、治：四等之治與烹小鮮 | 65 |\n| 《老子》七十六章・七十六章 | 八、柔弱與不爭：水的隱喻場 | 73 |\n| 《老子》七十七章・七十七章 | 七、治：四等之治與烹小鮮 | 76 |\n| 《老子》七十八章・七十八章 | 八、柔弱與不爭：水的隱喻場 | 80 |\n| 《老子》八十章・八十章 | 七、治：四等之治與烹小鮮 | 95 |\n| 《老子》八十一章・八十一章 | 八、柔弱與不爭：水的隱喻場 | 79 |\n| 《老子》帛書本・帛書德篇第一章（38章） | 六、德與無為：上德不德 | 164 |\n| 《老子》帛書本・帛書第四章（40章） | 五、道：不可道之道 | 32 |\n| 《老子》帛書本・帛書第三章（41章） | 五、道：不可道之道 | 37 |\n| 《老子》帛書本・帛書第三十章（80章） | 七、治：四等之治與烹小鮮 | 90 |\n| 《老子》帛書本・帛書第四十五章（1章） | 四、其書：從郭店簡到王弼本 | 87 |\n| 郭店楚簡《老子》・郭店甲組 | 四、其書：從郭店簡到王弼本 | 26 |\n| 郭店楚簡《老子》・郭店丙組（17章） | 七、治：四等之治與烹小鮮 | 50 |\n| 河上公章句・河上公注一章 | 四、其書：從郭店簡到王弼本 | 48 |\n| 河上公章句・河上公注六十一章 | 四、其書：從郭店簡到王弼本 | 151 |\n| 河上公章句・河上公章句第六十章「居位」 | 七、治：四等之治與烹小鮮 | 34 |\n| 《老子想爾注》・想爾注十章 | 四、其書：從郭店簡到王弼本 | 19 |\n| 《老子想爾注》・想爾注十章 | 四、其書：從郭店簡到王弼本 | 18 |\n| 《韓非子·解老》・解老 | 十、戰國秦漢的接受：從解老到黃老 | 139 |\n| 《韓非子·解老》・解老 | 十、戰國秦漢的接受：從解老到黃老 | 17 |\n| 《韓非子·解老》・解老 | 十、戰國秦漢的接受：從解老到黃老 | 62 |\n| 《韓非子·喻老》・喻老 | 十、戰國秦漢的接受：從解老到黃老 | 73 |\n| 《淮南子·道應訓》・道應訓 | 十、戰國秦漢的接受：從解老到黃老 | 314 |\n| 《淮南子·道應訓》・道應訓 | 十、戰國秦漢的接受：從解老到黃老 | 30 |\n| 《史記》卷六十三・史記老子傳 | 三、其人：三個候選人與一條世系 | 33 |\n| 《史記》卷六十三・史記老子傳 | 三、其人：三個候選人與一條世系 | 195 |\n| 《史記》卷六十三・史記老子傳 | 三、其人：三個候選人與一條世系 | 81 |\n| 《史記》卷六十三・史記老子傳 | 三、其人：三個候選人與一條世系 | 30 |\n| 《史記》卷六十三・史記老子傳 | 三、其人：三個候選人與一條世系 | 26 |\n| 《史記》卷六十三・史記老子傳 | 三、其人：三個候選人與一條世系 | 70 |\n| 《史記》卷六十三・史記老子傳 | 三、其人：三個候選人與一條世系 | 57 |\n| 《史記》卷六十三・史記老子傳贊 | 三、其人：三個候選人與一條世系 | 95 |\n| 《史記》卷一三〇・太史公自序 | 十、戰國秦漢的接受：從解老到黃老 | 75 |\n| 《漢書》卷三十・漢書藝文志 | 十、戰國秦漢的接受：從解老到黃老 | 53 |\n| 《漢書》卷三十・漢書藝文志 | 十、戰國秦漢的接受：從解老到黃老 | 28 |\n| 《隋書》卷三十四・隋書經籍志 | 十、戰國秦漢的接受：從解老到黃老 | 46 |\n| 《隋書》卷三十四・隋書經籍志 | 十、戰國秦漢的接受：從解老到黃老 | 12 |\n| 《禮記·曾子問》・禮記曾子問 | 三、其人：三個候選人與一條世系 | 90 |\n| 《莊子·天下》・莊子天下 | 十、戰國秦漢的接受：從解老到黃老 | 271 |\n| 《莊子·天下》・莊子天下 | 八、柔弱與不爭：水的隱喻場 | 32 |\n| 《荀子·天論》・荀子天論 | 十、戰國秦漢的接受：從解老到黃老 | 12 |\n| 《老子銘》・邊韶老子銘 | 十一、漢末魏晉的宗教化：從隱君子到太上老君 | 84 |\n| 《老子銘》・邊韶老子銘 | 十一、漢末魏晉的宗教化：從隱君子到太上老君 | 53 |\n| 《列仙傳》卷上・列仙傳卷上 | 十一、漢末魏晉的宗教化：從隱君子到太上老君 | 110 |\n| 《魏書·釋老志》・魏書釋老志 | 十一、漢末魏晉的宗教化：從隱君子到太上老君 | 113 |\n| 《魏書·釋老志》・魏書釋老志 | 十一、漢末魏晉的宗教化：從隱君子到太上老君 | 57 |\n| 《猶龍傳》・猶龍傳 | 十一、漢末魏晉的宗教化：從隱君子到太上老君 | 15 |\n| 《太上混元老子史略》・太上混元老子史略 | 十一、漢末魏晉的宗教化：從隱君子到太上老君 | 47 |\n| 《太上清靜經》・太上老君說常清靜經開篇 | 十一、漢末魏晉的宗教化：從隱君子到太上老君 | 45 |\n| 《太上感應篇》・太上感應篇開篇 | 十一、漢末魏晉的宗教化：從隱君子到太上老君 | 20 |\n| 《唐會要》卷五十・唐會要卷五十 | 十二、唐宋：封號、崇玄與御註 | 22 |\n| 《唐會要》卷五十・唐會要卷五十 | 十二、唐宋：封號、崇玄與御註 | 72 |\n| 《舊唐書》卷二十四・舊唐書禮儀志 | 十二、唐宋：封號、崇玄與御註 | 69 |\n| 《舊唐書》卷九・舊唐書玄宗紀 | 十二、唐宋：封號、崇玄與御註 | 63 |\n| 《舊唐書》卷二十四・舊唐書禮儀志 | 十二、唐宋：封號、崇玄與御註 | 21 |\n| 《新唐書》卷四十四・新唐書選舉志 | 十二、唐宋：封號、崇玄與御註 | 29 |\n| 《宋史》卷八・宋史真宗紀 | 十二、唐宋：封號、崇玄與御註 | 16 |\n| 《宋史》卷八・宋史真宗紀 | 十二、唐宋：封號、崇玄與御註 | 15 |\n| 《元史》卷二〇二・元史釋老傳 | 十三、金元明清：全真、御註與批判 | 85 |\n| 《元史》卷二〇二・元史釋老傳 | 十三、金元明清：全真、御註與批判 | 65 |\n| 《明史》卷五十・明史禮志引朱熹 | 十三、金元明清：全真、御註與批判 | 77 |\n| 唐玄宗《道德真經註》・唐玄宗御註道德真經序 | 十二、唐宋：封號、崇玄與御註 | 20 |\n| 唐玄宗《道德真經註》・唐玄宗註一章 | 十二、唐宋：封號、崇玄與御註 | 78 |\n| 明太祖《道德真經註》・明太祖御註一章 | 十三、金元明清：全真、御註與批判 | 44 |\n| 王夫之《老子衍》・王夫之老子衍自序 | 十三、金元明清：全真、御註與批判 | 62 |\n| 王夫之《老子衍》・王夫之老子衍自序 | 十三、金元明清：全真、御註與批判 | 26 |\n| 憨山《道德經註》・憨山道德經註一章 | 十三、金元明清：全真、御註與批判 | 29 |\n| 《朱子語類》卷一二五・朱子語類老子門 | 十三、金元明清：全真、御註與批判 | 71 |\n| 《朱子語類》卷一二五・朱子語類 | 十一、漢末魏晉的宗教化：從隱君子到太上老君 | 53 |\n| 韓愈《原道》・韓愈原道 | 十三、金元明清：全真、御註與批判 | 18 |\n| 晁說之《老子道德經跋》・王弼本附晁說之跋 | 四、其書：從郭店簡到王弼本 | 28 |\n\n〔說明〕王弼本章次依代本「==一章==」至「==八十一章==」；帛書本章次依帛書校勘版，德篇在前、道篇在後，故章號與通行本不同，表中保留帛書原章號並注通行本章號。郭店簡分甲、乙、丙三組，簡文含整理者所加「○（動）」等標記，引用時照錄。河上公本章題與王弼本章次對應，表中標王弼本章次以便對照。\n\n## 附錄 C　未竟書目\n\n- **北京大學藏西漢竹書《老子》**：本文僅據整理報導與二手描述，未見原簡圖版與完整釋文；分章、字數、異文均待核〔未竟〕。\n- **敦煌寫本《老子》**：想爾注殘卷、五千文本、唐寫本等，本文僅用維基文庫本，未及敦煌原卷與縮微膠片〔未竟〕。\n- **傅奕本、范應元《老子道德經古本集註》**：本文僅據通行介紹，未取得完整校本；傅奕本與帛書的具體異同，待逐條校勘〔未竟〕。\n- **嚴遵《老子指歸》**：僅用卷一，其餘六卷未及；嚴遵以「虛無」解老，與王弼的關係待研究〔未竟〕。\n- **《抱朴子內篇》《真靈位業圖》《雲笈七籤》**：道教神譜與修煉體系的核心文獻，本文未取得，故論三清與內丹只能點到為止〔未竟〕。\n- **《老子化胡經》**：東漢末至西晉的佛道爭論文獻，本文未取得原文，僅提及而不引述〔未竟〕。\n- **唐、宋、明御註的全本**：唐玄宗、宋徽宗、明太祖三家注，本文只引唐玄宗與明太祖數條，宋徽宗注未及〔未竟〕。\n- **《道藏》版本與明代編纂**：本文未及《正統道藏》《萬曆續道藏》的版本譜系，只據單篇白文〔未竟〕。\n- **東亞流傳**：日本、朝鮮、越南的《老子》接受史與注釋傳統，本文未及〔未竟〕。\n- **現代研究**：本文未讀專著，不列書目以免充數；相關討論待日後補〔未竟〕。\n\n## 附錄 D　版本與注家名錄\n\n| 名稱 | 時代 | 性質 | 存佚／用途 | 本文使用 |\n|---|---|---|---|---|\n| 郭店楚簡《老子》 | 戰國中期偏晚 | 簡本，甲、乙、丙三組 | 存，約今本三分之一 | 引 q063、q064 |\n| 馬王堆帛書《老子》甲本 | 漢初 | 帛書，德前道後 | 存，殘 | 據校勘版 |\n| 馬王堆帛書《老子》乙本 | 漢初 | 帛書，德前道後 | 存，殘 | 據校勘版 |\n| 北大漢簡《老子》 | 西漢中期 | 簡本 | 存，二百餘枚 | 僅據報導 |\n| 傅奕《道德經古本篇》 | 唐初 | 校定本 | 存 | 僅據介紹 |\n| 王弼《老子注》 | 魏 | 注本，八十一章 | 存 | 引 q122 |\n| 河上公《老子章句》 | 東漢 | 注本，章題 | 存 | 引 q065–q067 |\n| 《老子想爾注》 | 東漢末 | 天師道注本 | 殘卷 | 引 q068、q069 |\n| 嚴遵《老子指歸》 | 西漢 | 注本 | 存，七卷 | 僅用卷一 |\n| 唐玄宗《道德真經註》 | 唐 | 御註 | 存 | 引 q113、q114 |\n| 宋徽宗《御解道德真經》 | 宋 | 御註 | 存 | 未及 |\n| 明太祖《御註道德真經》 | 明 | 御註 | 存 | 引 q115 |\n| 憨山《道德經註》 | 明末 | 佛教注本 | 存 | 引 q118 |\n| 王夫之《老子衍》 | 清初 | 儒家注本 | 存 | 引 q116、q117 |\n| 焦竑《老子翼》 | 明 | 集註 | 存 | 未及 |\n| 高亨《老子正詁》 | 現代 | 校詁 | 存 | 未讀 |\n| 馬敘倫《老子校詁》 | 現代 | 校詁 | 存 | 未讀 |\n\n## 參考來源與版本說明\n\n本文引文均取本地快照，逐字回源，代本與訪問日期如下（逐檔雜湊見 `workspace/laozi/manifest.json`）：\n\n| 代本 | 所據版本 | 用途 |\n|---|---|---|\n| 維基文庫《道德經（王弼本）》 | 王弼注本，八十一章 | 通行本經文與晁說之跋 |\n| 維基文庫《老子（帛書校勘版）》 | 帛書甲、乙本校勘 | 帛書異文 |\n| 維基文庫《郭店楚墓竹簡》 | 整理者釋文 | 郭店簡甲、丙組 |\n| 維基文庫《老子河上公章句》上、德經 | 河上公章句 | 章題、注文 |\n| 維基文庫《老子想爾注》 | 殘卷 | 天師道注 |\n| 維基文庫《道德經古本篇》 | 傅奕本 | 版本對照（未引） |\n| 維基文庫《道德真經》 | 道藏白文 | 版本對照（未引） |\n| 維基文庫《老子指歸》卷一 | 嚴遵 | 版本對照（未引） |\n| 維基文庫《史記》卷63 | 點校本 | 老子傳 |\n| 維基文庫《史記》卷130 | 點校本 | 論六家要指 |\n| 維基文庫《漢書》卷30 | 漢書藝文志 | 道家分類 |\n| 維基文庫《隋書（四庫全書本）》卷34 | 隋書經籍志 | 道之界說、部數卷數 |\n| 維基文庫《禮記》曾子問 | 禮記 | 孔子引老聃 |\n| 維基文庫《莊子》天下 | 莊子 | 關尹老聃之學 |\n| 維基文庫《荀子》天論篇 | 荀子 | 批評老子 |\n| 維基文庫《韓非子》解老、喻老 | 韓非子 | 最早的老子解釋 |\n| 維基文庫《淮南子》道應訓 | 淮南子 | 以事證言 |\n| 維基文庫《原道》 | 韓愈 | 儒家批評 |\n| 維基文庫《朱子語類》卷125 | 朱熹 | 老子評、三清評 |\n| 維基文庫《老子銘》 | 邊韶 | 桓帝祀老子 |\n| 維基文庫《列仙傳（四庫全書本）》卷上 | 舊題劉向 | 老子神仙傳 |\n| 維基文庫《魏書》卷114 | 魏書釋老志 | 寇謙之 |\n| 維基文庫《猶龍傳》 | 宋人 | 老子降生神話 |\n| 維基文庫《太上混元老子史略》 | 宋人 | 老君歷世降生 |\n| 維基文庫《太上老君說常清靜經》 | 道教經典 | 道的通俗化 |\n| 維基文庫《太上感應篇》 | 道教經典 | 善惡報應 |\n| 維基文庫《唐會要》卷50 | 唐會要 | 封號序列 |\n| 維基文庫《舊唐書》卷24 | 舊唐書禮儀志 | 玄元皇帝廟、崇玄學 |\n| 維基文庫《舊唐書》卷9 | 舊唐書玄宗紀 | 崇玄學置生徒 |\n| 維基文庫《新唐書》卷44 | 新唐書選舉志 | 道舉 |\n| 維基文庫《宋史》卷8 | 宋史真宗紀 | 混元上德皇帝 |\n| 維基文庫《元史》卷202 | 元史釋老傳 | 全真七子、丘處機 |\n| 維基文庫《明史》卷50 | 明史禮志 | 三清與老子 |\n| 維基文庫《唐玄宗御註道德真經》 | 唐玄宗 | 御註 |\n| 維基文庫《大明太祖高皇帝御註道德真經》 | 明太祖 | 御註 |\n| 維基文庫《老子道德經註》上篇 | 憨山 | 佛教注本 |\n| 維基文庫《船山遺書》老子衍 | 王夫之 | 清代注本 |\n\n訪問日期：2026-12-04。所有引文經 `workspace/laozi/verify_quotes.py` 字符級校驗（manifest 雜湊、王弼本八十一章與河上公本章題計數、逐條回源、正文使用五段）；字形不歸一，異體照錄；《隋書》四庫本、《列仙傳》四庫本無句讀，正文所加標點均已注明。帛書甲、乙本正文被代本 sectionlabel 吞沒，僅存章題骨架，本文不引；《後漢書·襄楷傳》奏疏正文為空、《宋史·禮志八》實為文宣王廟、憨山《老子道德經註》主頁為 stub，均隔離不用。\n", "data_source": "", "data_pool": "practice", "back": {"tab": "gap", "label": "文献页 · 道家与道教"}, "updated_at": "2026-12-05"};
+</script>
+<script>
+// ═══ 独立文章页渲染器 (articles/<id>.html) ═══
+// ARTICLE 已由 build.py 内嵌；依赖 common.js 中的 _mdFullToHTML/_mdInline/_mdDocEmbed。
+function renderArticle(){
+  var a=(typeof ARTICLE!=='undefined')?ARTICLE:null;
+  var root=document.getElementById('article-root');
+  if(!root){return;}
+  if(!a){root.innerHTML='<p style=font-size:0.85em;color:var(--red)>文章数据缺失（ARTICLE 未定义）。</p>';return;}
+
+  var embed=(typeof _mdDocEmbed==='function')?_mdDocEmbed(a.doc_md||''):{html:'',toc:[]};
+  var h='';
+
+  // ── 面包屑 ──
+  h+='<div style="font-size:0.74em;color:var(--text2);margin-bottom:12px;">';
+  h+='<a href="../index.html" style="color:var(--blue);text-decoration:none">主页</a> › ';
+  h+='<a href="index.html" style="color:var(--blue);text-decoration:none">独立文章目录</a>';
+  if(a.back && a.back.tab){
+    h+=' › <a href="../tabs/'+a.back.tab+'.html" style="color:var(--blue);text-decoration:none">'+a.back.label+'</a>';
+  }
+  h+='</div>';
+
+  // ── 页头横幅 ──
+  h+='<div style="background:linear-gradient(120deg,rgba(184,134,60,0.12),rgba(94,139,158,0.08));border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin-bottom:16px;">';
+  h+='  <div style="font-size:0.76em;color:var(--text2);letter-spacing:0.5px">📄 独立文章页</div>';
+  h+='  <h2 data-skip-toc="1" style="color:var(--gold);margin:6px 0 4px">'+(a.icon?a.icon+' ':'')+a.title+'</h2>';
+  if(a.title_sub)h+='  <div style="font-size:0.85em;color:var(--text2)">'+a.title_sub+'</div>';
+  if(a.title_en)h+='  <div class="en-line" style="font-size:0.8em;color:var(--text2);font-style:italic">'+a.title_en+'</div>';
+  if(a.version)h+='  <div style="font-size:0.78em;color:var(--text2);margin-top:6px">'+a.version+'</div>';
+  if(a.back && a.back.tab){
+    h+='  <a href="../tabs/'+a.back.tab+'.html" style="font-size:0.75em;color:var(--blue);margin-top:10px;display:inline-block">← 返回 '+a.back.label+'</a>';
+  }
+  h+='</div>';
+
+  // ── 导览 ──
+  if(a.meta){
+    h+='<div class="section" style="border-left:4px solid var(--gold)" data-chrome="1"><h2>📌 导览</h2>';
+    h+='<p style="font-size:0.8em;line-height:1.9;white-space:pre-line">'+_mdInline(a.meta)+'</p></div>';
+  }
+
+  // ── 自动目录 ──
+  if(embed.toc.length){
+    h+='<div class="section" data-chrome="1"><h2>🧭 本文目录</h2>';
+    h+='<div style="column-width:250px;column-gap:26px;font-size:0.8em;line-height:1.75">';
+    embed.toc.forEach(function(t){
+      var pad=(t.lv>2?'padding-left:'+((t.lv-2)*16)+'px;':'');
+      h+='<div style="'+pad+'"><a href="#'+t.id+'" style="color:'+(t.lv===2?'var(--gold)':'var(--text2)')+';text-decoration:none">'+t.text+'</a></div>';
+    });
+    h+='</div></div>';
+  }
+
+  // ── 会众全景流程图（MiaoyanFlow；简明结构流程图；置于目录之后、全文之前）──
+  if((typeof renderMiaoyanFlow==='function')&&(typeof ARTICLE_ASSEMBLY!=='undefined')&&ARTICLE_ASSEMBLY&&(ARTICLE_ASSEMBLY.classes||[]).length){
+    h+='<div class="section" data-chrome="1" id="article-flow" style="border-left:4px solid var(--gold)"></div>';
+  }
+
+  // ── 全文 ──
+  h+='<div class="section" style="border-left:4px solid var(--gold)" id="article-full">';
+  h+='<h2 data-skip-toc="1" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px"><span>📄 '+a.title+' · 全文</span>';
+  h+='<span style="display:flex;gap:6px;flex-wrap:wrap">';
+  // 名相会处知识图谱：仅当 build.py 内嵌了 ARTICLE_GRAPH（即 SQLite 中有本文名相表）时出现
+  if((typeof ARTICLE_GRAPH!=='undefined')&&ARTICLE_GRAPH&&(ARTICLE_GRAPH.terms||[]).length){
+    var _n=(ARTICLE_GRAPH.terms||[]).length,_e=(ARTICLE_GRAPH.links||[]).length;
+    h+='<button class="f-nav-btn" onclick="openGraphPanel()" title="查看本文名相节点、边与信度分级">🕸 名相会处（'+_n+' 节点／'+_e+' 边）</button>';
+  }
+  // 会众名号数据剖面：仅当 build.py 内嵌了 ARTICLE_EDA（SQLite 中有本文 EDA 表）时出现
+  if((typeof ARTICLE_EDA!=='undefined')&&ARTICLE_EDA&&ARTICLE_EDA.payload){
+    var _m=ARTICLE_EDA.metrics||{};
+    h+='<button class="f-nav-btn" onclick="edaGo()" title="查看会众名号的词素切分、语义域、群组剖面与共现网络">🔬 会众名号剖面（'+(_m.tokens_total||0)+' 词素位／'+(_m.distinct_tokens||0)+' 词素）</button>';
+  }
+  // 数据科学层：仅当 build.py 内嵌 ARTICLE_BI（本文有 miaoyan_bi.yaml 分析）时出现
+  if((typeof ARTICLE_BI!=='undefined')&&ARTICLE_BI&&(typeof renderArticleBI==='function')){
+    var _b=(ARTICLE_BI.scorecard&&ARTICLE_BI.scorecard.items)||[];
+    h+='<button class="f-nav-btn" onclick="biGo()" title="跳至数据科学分析层：漏斗、语义域、交叉表、相似度、聚类、PCA、网络与稳健性">📊 数据科学（'+_b.length+' 项）</button>';
+  }
+  // 数据科学层（四视角）：仅当 build.py 内嵌 ARTICLE_DS（本文有 *_studies.yaml）时出现
+  if((typeof ARTICLE_DS!=='undefined')&&ARTICLE_DS&&ARTICLE_DS.linguistic){
+    h+='<button class="f-nav-btn" onclick="dsGo()" title="跳至数据科学层：语言统计·代数组合·拓扑·几何（同调·谱几何）四视角">📐 数据科学（四视角）</button>';
+  }
+  // 连环画 · 分镜信息图：仅当 build.py 内嵌 MIAOYAN_NARR / MIAOYAN_SB 任一时出现
+  // （静态版面 + 维度信息图，取代原两套 Canvas 播放器）
+  if((typeof renderStoryComic==='function')&&
+     (((typeof MIAOYAN_NARR!=='undefined')&&MIAOYAN_NARR&&(MIAOYAN_NARR.beats||[]).length)||
+      ((typeof MIAOYAN_SB!=='undefined')&&MIAOYAN_SB&&(MIAOYAN_SB.acts||[]).length))){
+    var _parts=[];
+    if((typeof MIAOYAN_SB!=='undefined')&&MIAOYAN_SB&&(MIAOYAN_SB.acts||[]).length){
+      var _sbn=0;(MIAOYAN_SB.acts||[]).forEach(function(x){_sbn+=((x.shots)||[]).length;});
+      _parts.push(MIAOYAN_SB.acts.length+' 幕 '+_sbn+' 镜');
+    }
+    if((typeof MIAOYAN_NARR!=='undefined')&&MIAOYAN_NARR&&(MIAOYAN_NARR.beats||[]).length){
+      _parts.push(MIAOYAN_NARR.beats.length+' 拍');
+    }
+    h+='<button class="f-nav-btn" onclick="comicGo()" title="跳至连环画式分镜总览与各维度信息图（静态·可检索可打印）">🎞 连环画·信息图（'+_parts.join(' · ')+'）</button>';
+  }
+  // 会众全景流程：仅当 build.py 内嵌了 ARTICLE_ASSEMBLY 且已加载 renderMiaoyanFlow 时出现
+  if((typeof renderMiaoyanFlow==='function')&&(typeof ARTICLE_ASSEMBLY!=='undefined')&&ARTICLE_ASSEMBLY&&(ARTICLE_ASSEMBLY.classes||[]).length){
+    var _afc=(ARTICLE_ASSEMBLY.classes||[]),_afn=0;_afc.forEach(function(c){_afn+=(c.members||[]).length;});
+    h+='<button class="f-nav-btn" onclick="flowGo()" title="跳至会众全景流程图：依经文列次四十类五环之结构流程图">🗺️ 全景流程（'+_afc.length+' 类／'+_afn+' 名）</button>';
+  }
+  h+='<button id="article-en-toggle" class="f-nav-btn" onclick="toggleArticleEN()" title="在「含英文批注」与「仅中文正文」之间切换显示">🌐 英文批注：显示</button>';
+  h+='</span></h2>';
+  h+=embed.html;
+  h+='</div>';
+
+  // ── 会众名号数据剖面（EDA；仅当 build.py 内嵌 ARTICLE_EDA 时出现，由 common.js renderArticleEDA 填充）──
+  // 交互面板一律纳入默认折叠壳（panel-fold），点开方显；内容渲染入壳内 #article-eda-inner。
+  if((typeof ARTICLE_EDA!=='undefined')&&ARTICLE_EDA&&ARTICLE_EDA.payload){
+    h+='<div class="section" data-chrome="1" id="article-eda" style="border-left:4px solid var(--gold);padding:0">';
+    h+=(typeof _foldShellHtml==='function')?_foldShellHtml('article-eda-inner','🔬 会众名号 · 数据剖面（交互）'):'';
+    h+='</div>';
+  }
+
+  // ── 相关艺术品 · 文物 · 壁画 · 考古（renderArticleArtifacts 自带 <details> 折叠，无需再包）──
+  if((typeof ARTICLE_ARTIFACTS!=='undefined')&&ARTICLE_ARTIFACTS&&(ARTICLE_ARTIFACTS.items||[]).length){
+    h+='<div class="section" data-chrome="1" id="article-artifacts" style="border-left:4px solid var(--gold)"></div>';
+  }
+
+  // ── 数据科学层（miaoyan_bi.yaml 解释层；置于页脚之前）──
+  // 面板自带 h2，恒展开会成附录十一后之独立一节；今包进折叠壳，内容渲染入 #bi-report-inner。
+  if(typeof renderArticleBI==='function'){
+    try{
+      var _biHtml=renderArticleBI();
+      if(_biHtml){
+        h+='<div class="section" data-chrome="1" style="border-left:4px solid var(--gold);padding:0">';
+        h+=(typeof _foldShellHtml==='function')?_foldShellHtml('bi-report-inner','📊 数据科学（解释·交互）'):_biHtml;
+        h+='</div>';
+      }
+    }catch(e){}
+  }
+
+  // ── 数据科学层（四视角）面板：仅当内嵌 ARTICLE_DS 时出现（内容渲染入壳内 #ds-inner）──
+  if((typeof ARTICLE_DS!=='undefined')&&ARTICLE_DS&&ARTICLE_DS.linguistic){
+    h+='<div class="section" data-chrome="1" id="article-ds" style="border-left:4px solid var(--gold);padding:0">';
+    h+=(typeof _foldShellHtml==='function')?_foldShellHtml('ds-inner','📐 数据科学 · 四视角（语言统计·代数组合·拓扑·几何（同调·谱））'):'';
+    h+='</div>';
+  }
+
+  // ── 连环画式分镜总览 + 维度信息图（story_comic.js；静态零 Canvas）──
+  // 仅当内嵌 MIAOYAN_NARR 或 MIAOYAN_SB 时出现；内容渲染入壳内 #story-comic-inner。
+  if((typeof renderStoryComic==='function')&&
+     (((typeof MIAOYAN_NARR!=='undefined')&&MIAOYAN_NARR&&(MIAOYAN_NARR.beats||[]).length)||
+      ((typeof MIAOYAN_SB!=='undefined')&&MIAOYAN_SB&&(MIAOYAN_SB.acts||[]).length))){
+    h+='<div class="section" data-chrome="1" id="story-comic" style="border-left:4px solid var(--gold);padding:0">';
+    h+=(typeof _foldShellHtml==='function')?_foldShellHtml('story-comic-inner','🎞 连环画 · 分镜信息图'):'';
+    h+='</div>';
+  }
+
+  // ── 页脚 ──
+  h+='<div style="margin-top:18px;padding-top:10px;border-top:1px solid var(--line);font-size:0.74em;color:var(--text2)">';
+  h+='<a href="index.html" style="color:var(--blue);text-decoration:none">📚 返回独立文章目录</a>';
+  if(a.back && a.back.tab){
+    h+=' · <a href="../tabs/'+a.back.tab+'.html" style="color:var(--blue);text-decoration:none">'+a.back.label+'</a>';
+  }
+  h+='</div>';
+
+  root.innerHTML=h;
+
+  function revealArticleTarget(el) {
+    if (window._reveal) window._reveal(el);
+    if (el.classList && el.classList.contains('secfold')) {
+      el.classList.remove('is-folded');
+      el.setAttribute('aria-expanded', 'true');
+    }
+    return el;
+  }
+
+  // 目录和文内引用须先展开折叠祖先，再避开顶部 sticky 页头。
+  root.addEventListener('click', function (e) {
+    if (e.defaultPrevented || e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    var a = e.target.closest ? e.target.closest('a[href^="#"]') : null;
+    if (!a) return;
+    var el = document.getElementById(a.getAttribute('href').slice(1));
+    if (!el) return;
+    e.preventDefault();
+    revealArticleTarget(el);
+    var sticky = document.getElementById('page-top');
+    var gap = sticky ? sticky.getBoundingClientRect().height + 8 : 0;
+    window.scrollTo({ top: Math.max(0, el.getBoundingClientRect().top + window.scrollY - gap), behavior: 'smooth' });
+    if (history.replaceState) history.replaceState(null, '', '#' + el.id);
+  });
+
+  // ── 命中文档名相（自动扫描＋显式标记）──
+  if(typeof _markTermRefs==='function' && document.getElementById('article-full')){
+    _markTermRefs('#article-full');
+  }
+  // ── 正文配图收为缩略图，点击看原图 ──
+  if(typeof initDocImages==='function' && document.getElementById('article-full')){
+    initDocImages('#article-full');
+  }
+  // ── 相关艺术品/文物/壁画/考古（默认折叠）──
+  if(typeof renderArticleArtifacts==='function' && document.getElementById('article-artifacts')){
+    renderArticleArtifacts('#article-artifacts');
+  }
+  // ── 会众名号数据剖面（EDA）：渲染入折叠壳内 ──
+  if(typeof renderArticleEDA==='function' && document.getElementById('article-eda-inner')){
+    renderArticleEDA('#article-eda-inner');
+  }
+  // ── 数据科学层（BI）：渲染入折叠壳内 #bi-report-inner（此前只发空壳，面板恒为空，2026-10-08 修复）──
+  if(typeof renderArticleBI==='function' && document.getElementById('bi-report-inner')){
+    try{ document.getElementById('bi-report-inner').innerHTML=renderArticleBI(); }catch(e){ console.warn('bi', e); }
+  }
+  // ── 数据科学层（四视角）：渲染入折叠壳内 #ds-inner ──
+  if(typeof renderDataScience==='function' && document.getElementById('ds-inner')){
+    try{ renderDataScience('#ds-inner'); }catch(e){ console.warn('ds', e); }
+  }
+
+  // ── 会众全景流程图（MiaoyanFlow；简明结构流程图）──
+  if(typeof renderMiaoyanFlow==='function' && document.getElementById('article-flow')){
+    try{ renderMiaoyanFlow('#article-flow'); }catch(e){ console.warn('flow', e); }
+  }
+
+  // ── 连环画 · 分镜信息图（静态）：渲染入折叠壳内 #story-comic-inner ──
+  if(typeof renderStoryComic==='function' && document.getElementById('story-comic-inner')){
+    try{ renderStoryComic('#story-comic-inner'); }catch(e){ console.warn('story-comic', e); }
+  }
+
+  // ── 阅读模式：识别「英文/术语批注」块，支持仅中文正文切换 ──
+  _initArticleENMode();
+
+  // ── 章节级折叠：h2/h3/h4/h5 分级折叠（默认全部折叠；标题 ▾ 号点击可单独收展）──
+  // 依站点设置：正文（含附录）所有标题层次默认折叠。
+  // 惟 EDA/数据科学/连环画·信息图 三面板已各自纳入 <details class="panel-fold"> 折叠壳，
+  // 若再施 _foldDoc 便会「壳折叠＋内层节折叠」双重套叠，点开壳仍见其内复折——故此处不再对
+  // 该三者施折叠；仅正文 #article-full 与页首会众流程 #article-flow 仍按 h2–h5 分级折叠。
+  // 各节工具栏一概不生成（noBar），改由页首「一套」页面级控件统管全页折叠/展开。
+  if(typeof _foldDoc==='function'){
+    try{ _foldDoc('#article-full', {noBar:true}); }catch(e){}
+    try{ _foldDoc('#article-flow .miaoyan-flow', {label:'会众全景流程', noBar:true}); }catch(e){}
+  }
+  // ── 页面级统一控件：整页仅此一对「全部折叠／全部展开」，兼管章节折叠与 <details>（表·图）──
+  if(typeof _installPageBar==='function'){
+    try{ _installPageBar({mountSel:'#article-full', rootSel:'#article-root'}); }catch(e){}
+  }
+
+  // ── 支持 #锚点 直达（目录跳转用真实 id 锚点；先展开折叠祖先节）──
+  if(location.hash){
+    setTimeout(function(){
+      var el=document.getElementById(location.hash.slice(1));
+      if (el) {
+        revealArticleTarget(el);
+        var sticky = document.getElementById('page-top');
+        var gap = sticky ? sticky.getBoundingClientRect().height + 8 : 0;
+        window.scrollTo({ top: Math.max(0, el.getBoundingClientRect().top + window.scrollY - gap), behavior: 'auto' });
+      }
+    },80);
+  }
+  // ── Mermaid 图表渲染（已禁用，使用 HTML/CSS 可视化） ──
+}
+
+if(document.readyState!=='loading'){renderArticle();}
+else{document.addEventListener('DOMContentLoaded',renderArticle);}
+
+// 会众名号数据剖面：自页头按钮跳至该节。三面板（EDA/数据科学/叙事）现默认折叠，
+// 故须经 _scrollReveal 先展开其折叠壳再滚动，否则滚至一处空白折叠条。
+function edaGo(){
+  if(typeof _scrollReveal==='function' && _scrollReveal('article-eda')) return;
+  var el=document.getElementById('article-eda'); if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
+}
+function biGo(){ // scroll to data-science layer
+  if(typeof _scrollReveal==='function' && _scrollReveal('bi-report')){ if(history.replaceState) history.replaceState(null,'','#bi-report'); return; }
+  var el=document.getElementById('bi-report');
+  if(!el)return;
+  el.scrollIntoView({behavior:'smooth',block:'start'});
+  if(history.replaceState) history.replaceState(null,'','#bi-report');
+}
+
+function comicGo(){ // scroll to storyboard-strip + information graphics panel
+  if(typeof _scrollReveal==='function' && _scrollReveal('story-comic')){ if(history.replaceState) history.replaceState(null,'','#story-comic'); return; }
+  var el=document.getElementById('story-comic');
+  if(!el)return;
+  el.scrollIntoView({behavior:'smooth',block:'start'});
+  if(history.replaceState) history.replaceState(null,'','#story-comic');
+}
+
+function flowGo(){ // scroll to assembly panorama flow diagram
+  var el=document.getElementById('article-flow');
+  if(!el)return;
+  el.scrollIntoView({behavior:'smooth',block:'start'});
+  if(history.replaceState) history.replaceState(null,'','#article-flow');
+}
+
+function dsGo(){ // scroll to data-science (four lenses) panel
+  if(typeof _scrollReveal==='function' && _scrollReveal('article-ds')){ if(history.replaceState) history.replaceState(null,'','#article-ds'); return; }
+  var el=document.getElementById('article-ds');
+  if(!el)return;
+  el.scrollIntoView({behavior:'smooth',block:'start'});
+  if(history.replaceState) history.replaceState(null,'','#article-ds');
+}
+
+// ═══ 多语对读阅读模式：折叠/展开英文批注块 ═══
+// 批注块特征：以「英译对读 / 节级英译要义 / 术语格义 / 主题对读注 / 卷末批注」开头的 blockquote 视作「外文批注」，
+// 可一键切换「仅中文正文」阅读；页头「源文本/对读体例」等研究说明块不受影响。
+function _initArticleENMode(){
+  var s=document.getElementById('article-en-style');
+  if(!s){
+    s=document.createElement('style');
+    s.id='article-en-style';
+    s.textContent='#article-full.en-hidden blockquote.en-block{display:none}';
+    document.head.appendChild(s);
+  }
+  var full=document.getElementById('article-full');
+  if(full&&!full.dataset.enMarked){
+    full.dataset.enMarked='1';
+    full.querySelectorAll('blockquote').forEach(function(bq){
+      var txt=(bq.textContent||'').replace(/\s+/g,' ').trim();
+      if(/^(英译对读|EN对应|EN\s*corresponding|EN\s*note|EN\s*register|EN\s*block|🔑|术语格义|主题对读注|卷末批注)/i.test(txt)) bq.classList.add('en-block');
+    });
+  }
+  _applyArticleENMode();
+}
+function toggleArticleEN(){
+  var cur=(sessionStorage.getItem('article_en_hide')||'')==='1';
+  sessionStorage.setItem('article_en_hide', cur?'0':'1');
+  localStorage.removeItem('article_en_hide');
+  _applyArticleENMode();
+  var block=document.getElementById('article-full');
+  if(block){
+    block.scrollIntoView({behavior:'smooth',block:'start'});
+    setTimeout(function(){window.scrollBy(0,-140);},200);
+  }
+}
+function _applyArticleENMode(){
+  var full=document.getElementById('article-full');
+  var btn=document.getElementById('article-en-toggle');
+  var hide=(sessionStorage.getItem('article_en_hide')||'')==='1';
+  if(full) full.classList.toggle('en-hidden', hide);
+  if(btn) btn.textContent=hide?'🌐 英文批注：展开':'🌐 英文批注：显示';
+}/* ============================================================================
+ * renderArticleBI —— 世主妙严品数据科学层渲染
+ *
+ * 守「严禁假信息」四条：
+ *  1. 一切数字与文字皆来自注入的 ARTICLE_BI（源自 data/translation/miaoyan_bi.yaml），
+ *     前端零硬编码数值；无数据即不渲染该节，绝不补空猜测。
+ *  2. 方法（method）、口径（note）、限制（caveat）与网络截断（truncation）原样呈现，
+ *     不得省略改写——省了限制，结论就会被误读为「经文事实」。
+ *  3. 三层不得混同：经文事实(assembly) → 编辑析构(EDA) → 解释判断(数据科学层)。
+ *     故本层各节标题皆标 [数据科学]，且 scorecard 刻意不给综合总分。
+ *  4. 图表仅绘制既有矩阵，不外推、不插值、不跨轴比较（归一后尤忌）。
+ * ==========================================================================*/
+function renderArticleBI(){
+  var bi = (typeof ARTICLE_BI !== 'undefined') ? ARTICLE_BI : null;
+  if(!bi) return '';
+
+  /* ---------- 小工具 ---------- */
+  function esc(t){return String(t==null?'':t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+  function md(t){return esc(t).replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>');}
+  function zhEn(zh,en){var s='';if(zh)s+='<div>'+md(zh)+'</div>';if(en)s+='<div class="en-line" style="color:var(--text2)">📖 '+md(en)+'</div>';return s;}
+  function num(v,d){
+    if(v===null||v===undefined||v==='')return '—';
+    var x=Number(v); if(!isFinite(x))return '—';
+    if(Math.abs(x)>=10000)return x.toFixed(0).replace(/\B(?=(\d{3})+(?!\d))/g,',');
+    if(Number.isInteger(x))return String(x);
+    return x.toFixed(d===undefined?4:d).replace(/0+$/,'').replace(/\.$/,'');
+  }
+  function pct(v,d){return (v===null||v===undefined)?'—':(num(v*100,d===undefined?2:d)+'%');}
+  function tbl(head,rows){
+    var s='<table class="bi-tbl">';
+    if(head)s+='<tr>'+head.map(function(x){return '<th>'+esc(x)+'</th>';}).join('')+'</tr>';
+    rows.forEach(function(r){s+='<tr>'+r.map(function(c){return '<td>'+(c==null?'':c)+'</td>';}).join('')+'</tr>';});
+    return s+'</table>';
+  }
+  function kv(k,v){return tbl(null,[[esc(k),'<span style="text-align:right;font-family:var(--mono,monospace)">'+v+'</span>']]);}
+  function note(zh,en){return '<div class="bi-note">'+zhEn(zh,en)+'</div>';}
+  function caveat(zh,en){
+    if(!zh&&!en)return '';
+    return '<div class="bi-caveat">⚠️ '+zhEn(zh,en)+'</div>';
+  }
+  /* 分节：折叠门，首节默认展开 */
+  var secState={};
+  function sec(id,icon,title,titleEn,body,openByDefault){
+    var open = secState[id]!==undefined ? secState[id] : !!openByDefault;
+    return '<div class="wu-door'+(open?' open':'')+'" id="'+id+'" onclick="this.classList.toggle(\'open\')">'
+      +'<span class="arrow">▶</span><span class="ttl">'+icon+' '+esc(title)+'</span>'
+      +(titleEn?'<div class="en-line" style="font-size:0.62em;color:var(--text2);margin-left:18px;margin-bottom:4px">📖 '+esc(titleEn)+'</div>':'')
+      +'<div class="body">'+body+'</div></div>';
+  }
+
+  var h='';
+  h+='<section id="bi-report">';
+  h+='<h2>📊 数据科学</h2>';
+  h+='<div class="en-line" style="font-size:0.66em;color:var(--text2);margin:-6px 0 10px">📖 Data Science</div>';
+
+  /* ---------- 0. 分层声明与总则 ---------- */
+  var head='';
+  if(bi.disclaimer&&(bi.disclaimer.zh||bi.disclaimer.en)) head+=note(bi.disclaimer.zh,bi.disclaimer.en);
+  var m=bi.method||{};
+  if(m.pipeline_zh)    head+='<div class="bi-li"><b>三层分源</b>：'+zhEn(m.pipeline_zh,m.pipeline_en)+'</div>';
+  if(m.determinism_zh) head+='<div class="bi-li"><b>可复现</b>：'+zhEn(m.determinism_zh,m.determinism_en)+'</div>';
+  if(m.deps_zh)        head+='<div class="bi-li"><b>零新增依赖</b>：'+zhEn(m.deps_zh,m.deps_en)+'</div>';
+  if(m.integrity_zh)   head+='<div class="bi-li"><b>不改动 EDA</b>：'+zhEn(m.integrity_zh,m.integrity_en)+'</div>';
+  h+=sec('bi-method','🔬','读法总则（分层 · 可复现 · 不改动上游）','How to Read This Report (Layers · Reproducibility)',head,true);
+
+  /* ---------- 1. 网络截断声明（置于一切中心性结论之前）---------- */
+  var nw=bi.network||{};
+  var tr=nw.truncation;
+  if(tr){
+    var tb='';
+    tb+='<div class="bi-caveat bi-caveat-warn">🔻 '+zhEn(tr.zh,tr.en)+'</div>';
+    tb+=tbl(['共现对之计量','数值'],[
+      ['全部相邻共现对',num(tr.n_all_pairs)],
+      ['实际入网之边（权重最高前 N）',num(tr.n_used_edges)],
+      ['被截断之对',num(tr.n_dropped_pairs)],
+      ['截断比例',pct(tr.dropped_pct,2)]
+    ]);
+    if(tr.pair_counting_zh) tb+=note(tr.pair_counting_zh,tr.pair_counting_en);
+    h+=sec('bi-truncation','🔻','网络截断声明（中心性之适用范围）','Network Truncation: Scope of Centrality Claims',tb,true);
+  }
+
+  /* ---------- 2. 记分卡 ---------- */
+  var sc=bi.scorecard;
+  if(sc&&sc.items&&sc.items.length){
+    var b='';
+    b+=note(sc.note,sc.note_en);
+    b+='<div class="bi-kpis">';
+    sc.items.forEach(function(it){
+      b+='<div class="bi-kpi"><div class="bi-kpi-v">'+esc(it.display!==undefined?it.display:num(it.value))+'</div>'
+        +'<div class="bi-kpi-k">'+esc(it.zh)+'</div>'
+        +(it.definition?'<div class="bi-kpi-d">'+esc(it.definition)+'</div>':'')
+        +(it.en?'<div class="en-line bi-kpi-d">📖 '+esc(it.en)+'</div>':'')+'</div>';
+    });
+    b+='</div>';
+    h+=sec('bi-scorecard','🪧','记分卡（分项列示 · 刻意不给综合总分）','Scorecard (Components Only — No Composite Score)',b,true);
+  }
+
+  /* ---------- 3. 漏斗（两轨不可连读）---------- */
+  var fn=bi.funnel;
+  if(fn){
+    var b=note(fn.note,fn.note_en);
+    function track(title,zh,en){
+      var s='<h4>'+esc(zh)+(en?'<span class="en-line" style="font-size:0.7em;color:var(--text2)"> 📖 '+esc(en)+'</span>':'')+'</h4>';
+      var st=zh&&zh.stages||[];
+      var mx=0; st.forEach(function(x){if(Number(x.n)>mx)mx=Number(x.n);});
+      st.forEach(function(x){
+        var w=mx?Number(x.n)/mx*100:0;
+        s+='<div class="bi-stage"><div class="bi-stage-h">'
+          +'<span class="bi-stage-zh">'+esc(x.zh)+'</span>'
+          +'<span class="bi-stage-n">'+num(x.n)+'　<span style="color:var(--text2)">'+pct(x.pct_of_track,1)+'</span></span></div>'
+          +'<div class="bi-bar"><span style="width:'+w.toFixed(1)+'%"></span></div>'
+          +(x.definition?'<div class="bi-stage-d">'+esc(x.definition)+(x.en?'<div class="en-line">📖 '+esc(x.en)+'</div>':'')+'</div>':'')
+          +'</div>';
+      });
+      return s;
+    }
+    if(fn.track_names)  b+=track('names',fn.track_names.zh,fn.track_names.en);
+    if(fn.track_tokens) b+=track('tokens',fn.track_tokens.zh,fn.track_tokens.en);
+    if(fn.conversion){
+      b+='<table class="bi-tbl" style="margin-top:8px"><tr><th>换算</th><th>值</th></tr>'
+        +'<tr><td>每名平均析为几位词素</td><td style="text-align:right">'+num(fn.conversion.tokens_per_name,4)+'</td></tr>'
+        +'<tr><td>无核名（记 ∅）</td><td style="text-align:right">'+num(fn.conversion.no_core)+'</td></tr></table>';
+    }
+    var g=fn.grades||{};
+    if(Object.keys(g).length){
+      var grows=[];
+      ['high','medium','low'].forEach(function(k){
+        var x=g[k]; if(!x)return;
+        grows.push([esc(k),num(x.n),pct(x.pct,2),esc(x.zh)+(x.duty?'<div style="font-size:0.85em;color:var(--text2)">'+esc(x.duty)+'</div>':'')
+          +(x.en?'<div class="en-line" style="font-size:0.9em;color:var(--text2)">📖 '+esc(x.en)+(x.duty_en?' · '+esc(x.duty_en):'')+'</div>':'')]);
+      });
+      b+=tbl(['判读等级','词素位','占比','说明 · 义务'],grows);
+    }
+    if(fn.reconciliation){
+      b+=note(fn.reconciliation.zh,fn.reconciliation.en);
+      b+=caveat(fn.reconciliation.caveat_zh,fn.reconciliation.caveat_en);
+    }
+    h+=sec('bi-funnel','📉','转换漏斗（一名析为多位 · 属扩张非流失）','Conversion Funnel (Expansion, Not Attrition)',b,false);
+  }
+
+  /* ---------- 4. 语义域景观 ---------- */
+  var dl=bi.domain_landscape;
+  if(dl&&dl.rows&&dl.rows.length){
+    var b=note(dl.note,dl.note_en);
+    var mx=0; dl.rows.forEach(function(r){if(Number(r.n)>mx)mx=Number(r.n);});
+    var rows=dl.rows.map(function(r){
+      var w=mx?Number(r.n)/mx*100:0;
+      return [ '<span style="display:inline-block;width:9px;height:9px;border-radius:2px;background:'+esc(r.color||'var(--gold)')+';margin-right:5px"></span>'+esc(r.zh||r.key),
+        String(r.rank),num(r.n),pct(r.pct,2),pct(r.cum_pct,2),
+        '<div class="bi-bar" style="min-width:70px"><span style="width:'+w.toFixed(1)+'%;background:'+esc(r.color||'var(--gold)')+'"></span></div>' ];
+    });
+    b+=tbl(['语义域','#','词素位','占比','累计','分布'],rows);
+    var c=dl.concentration||{};
+    if(c.hhi!==undefined){
+      b+=tbl(['集中度量','值','读法'],[
+        ['HHI（Σp²）',num(c.hhi,6),c.hhi_note+(c.hhi_note_en?'<div class="en-line" style="font-size:0.9em;color:var(--text2)">📖 '+esc(c.hhi_note_en)+'</div>':'')],
+        ['归一化熵',num(c.normalized_entropy,4),'0＝全聚于一项，1＝完全均布'],
+        ['有效域数 e^H',num(c.effective_domains,3),c.effective_note+(c.effective_note_en?'<div class="en-line" style="font-size:0.9em;color:var(--text2)">📖 '+esc(c.effective_note_en)+'</div>':'')]
+      ]);
+    }
+    h+=sec('bi-domain','🧭','语义域景观（构词层面貌 · 非教义权重）','Semantic-Domain Landscape (Morphemic Surface, Not Doctrinal Weight)',b,false);
+  }
+
+  /* ---------- 5. 群组 × 域 交叉表 ---------- */
+  var ct=bi.crosstab;
+  if(ct&&ct.matrix&&ct.groups&&ct.domains){
+    var b=note(ct.note,ct.note_en);
+    /* 行为语义域(17)，列为群组(5) */
+    var G=ct.groups,D=ct.domains;
+    var CW=Math.max(52,Math.min(74,Math.floor(820/Math.max(1,G.length))));
+    var LW=Math.max(92,Math.min(150,Math.floor(260/Math.max(1,D.length))*3));
+    var W=LW+G.length*CW+16, H=D.length*19+40;
+    var mx=0; ct.matrix.forEach(function(r){r.forEach(function(v){if(Number(v)>mx)mx=Number(v);});});
+    var svg='<svg viewBox="0 0 '+W+' '+H+'" style="width:100%;min-width:'+Math.min(W,900)+'px;height:auto" role="img" aria-label="group by domain heatmap">';
+    svg+='<text x="4" y="12" font-size="10" fill="currentColor">域 ＼ 群</text>';
+    G.forEach(function(g,j){
+      var cx=LW+j*CW+CW/2;
+      svg+='<text x="'+cx+'" y="12" font-size="9.5" fill="currentColor" text-anchor="end" transform="rotate(-42 '+cx+' 12)">'+esc(g.zh)+'</text>';
+    });
+    D.forEach(function(dm,i){
+      var y=22+i*19;
+      svg+='<text x="'+(LW-6)+'" y="'+(y+12)+'" font-size="9.5" text-anchor="end" fill="currentColor">'+esc(dm.zh||dm.key)+'</text>';
+      for(var j=0;j<G.length;j++){
+        var v=Number(ct.matrix[i][j]||0), t=mx?v/mx:0;
+        svg+='<rect x="'+(LW+j*CW)+'" y="'+y+'" width="'+(CW-2)+'" height="17" fill="var(--gold)" opacity="'+(0.05+0.62*t).toFixed(3)+'"><title>'+esc(dm.zh)+' / '+esc(G[j].zh)+': '+v+'</title></rect>';
+        if(v>0) svg+='<text x="'+(LW+j*CW+CW/2-1)+'" y="'+(y+12)+'" font-size="9" text-anchor="middle" fill="'+(t>0.55?'#1a1410':'currentColor')+'">'+v+'</text>';
+      }
+    });
+    svg+='</svg>';
+    b+='<div style="overflow-x:auto">'+svg+'</div>';
+    if(ct.chi2!==undefined){
+      b+=tbl(['统计量','值'],[
+        ['χ²',num(ct.chi2,4)],
+        ['自由度 df',num(ct.df)],
+        ['Cramér’s V',num(ct.cramers_v,4)],
+        ['p 值',esc(ct.p_approx_txt||num(ct.p_approx))+(ct.p_approx_txt_en?'<div class="en-line" style="font-size:0.9em;color:var(--text2)">📖 '+esc(ct.p_approx_txt_en)+'</div>':'')],
+        ['Wilson–Hilferty z',num(ct.p_wh_z,4)]
+      ]);
+    }
+    if(ct.df_note_zh)    b+=note(ct.df_note_zh,ct.df_note_en);
+    if(ct.v_strength_zh) b+=note(ct.v_strength_zh,ct.v_strength_en);
+    if(ct.p_note)        b+=note(ct.p_note,ct.p_note_en);
+    function liftTable(title,arr,color){
+      if(!arr||!arr.length)return '';
+      var s='<h4>'+esc(title)+'</h4>';
+      s+=tbl(['语义域','群组','观测','期望','lift'],arr.slice(0,12).map(function(r){
+        var hi=Number(r.lift)>1;
+        return [esc(r.domain_zh),esc(r.group_zh),num(r.obs),num(r.exp,2),
+          '<b style="color:'+(hi?'var(--gold)':'var(--text2)')+'">'+num(r.lift,3)+'</b>'];
+      }));
+      return s;
+    }
+    b+=liftTable('偏好此域之组合（lift > 1）· 前 12',ct.top_over);
+    b+=liftTable('回避此域之组合（lift < 1）· 前 12',ct.top_under);
+    h+=sec('bi-crosstab','🧮','群组 × 语义域 交叉表与独立性检验','Group × Domain Crosstab & Test of Independence',b,false);
+  }
+
+  /* ---------- 6. 相似度 ---------- */
+  var sm=bi.similarity;
+  if(sm){
+    var b=note((sm.space_zh||'')+'<br>'+(sm.caveat_zh||''),'');
+    if(sm.space_en) b+='<div class="en-line" style="color:var(--text2);font-size:0.9em">📖 '+esc(sm.space_en)+(sm.caveat_en?'<br>'+esc(sm.caveat_en):'')+'</div>';
+    if(sm.matrix&&sm.names&&sm.names.length){
+      var N=Math.min(sm.names.length,30);
+      var SZ=Math.max(360,Math.min(600,N*17));
+      var cell=SZ/N, LW2=Math.max(70,Math.min(130,SZ*0.22));
+      var W2=LW2+SZ+8, H2=22+SZ+8;
+      var mx3=0; for(var i=0;i<N;i++)for(var j=0;j<N;j++){var vv=Number(sm.matrix[i][j]||0);if(vv>mx3)mx3=vv;}
+      var svg2='<svg viewBox="0 0 '+W2+' '+H2+'" style="width:100%;max-width:780px;height:auto" role="img" aria-label="similarity heatmap">';
+      for(var i=0;i<N;i++)for(var j=0;j<N;j++){
+        var v=Number(sm.matrix[i][j]||0), t=mx3?v/mx3:0;
+        svg2+='<rect x="'+(LW2+j*cell)+'" y="'+(22+i*cell)+'" width="'+Math.max(1,cell-1)+'" height="'+Math.max(1,cell-1)+'" fill="var(--gold)" opacity="'+(0.05+0.6*t).toFixed(3)+'"><title>'+esc(sm.names[i])+' ↔ '+esc(sm.names[j])+': '+num(v,4)+'</title></rect>';
+      }
+      for(var i=0;i<N;i++){
+        svg2+='<text x="'+(LW2-4)+'" y="'+(28+i*cell)+'" font-size="8.5" text-anchor="end" fill="currentColor">'+esc(sm.names[i])+'</text>';
+        svg2+='<text x="'+(LW2+i*cell+2)+'" y="17" font-size="8.5" fill="currentColor" transform="rotate(-60 '+(LW2+i*cell+2)+' 17)">'+esc(sm.names[i])+'</text>';
+      }
+      svg2+='</svg>';
+      b+='<div style="overflow-x:auto">'+svg2+'</div>';
+      b+='<div style="font-size:0.74em;color:var(--text2);margin-top:4px">'+N+' / '+sm.names.length+' 类（按相似度矩阵前 '+N+' 类绘制；完整 40×40 见 YAML）</div>';
+    }
+    if(sm.within_mean!==undefined){
+      b+=tbl(['平均相似度','值','n'],[
+        ['同群组内',num(sm.within_mean,4),num(sm.within_n)],
+        ['跨群组',num(sm.across_mean,4),num(sm.across_n)]
+      ]);
+    }
+    if(sm.verdict_zh) b+=note(sm.verdict_zh,sm.verdict_en);
+    var cf=sm.confound;
+    if(cf){
+      if(cf.adj_same_template_mean!==undefined){
+        b+=tbl(['去混淆（同为类尾同字者 vs 不同）','值'],[
+          ['相邻且同类尾',num(cf.adj_same_template_mean,4)],
+          ['相邻但类尾不同',num(cf.adj_diff_template_mean,4)],
+          ['差（同−异）',num(cf.same_minus_diff,4)]
+        ]);
+      }
+      if(cf.tail_of_class) b+=note('类尾（模板代理）为：'+(cf.tail_of_class||[]).slice(0,12).map(function(t){return esc(t.cat)+'→'+esc(t.tail);}).join('、')+' …（共 '+(cf.tail_of_class||[]).length+' 类）','');
+    }
+    h+=sec('bi-sim','🔗','类间相似度（构词层语汇 · 非词义向量）','Inter-Class Similarity (Lexical Composition, Not Semantic Embedding)',b,false);
+  }
+
+  /* ---------- 7. 聚类 ---------- */
+  var cl=bi.clustering;
+  if(cl){
+    var b='';
+    b+=caveat(cl.caveat_zh,cl.caveat_en);
+    if(cl.method_zh) b+=note(cl.method_zh,cl.method_en);
+    if(cl.stability_method_zh) b+=note(cl.stability_method_zh,cl.stability_method_en);
+    b+=tbl(['选定项','值'],[
+      ['最佳簇数 k',num(cl.best_k)],
+      ['平均轮廓系数',num(cl.best_silhouette,4)],
+      ['扫描区间','k = '+(cl.k_range||[]).join(' … ')],
+      ['共形相关系数',num(cl.cophenetic_corr,4)]
+    ]);
+    if(cl.k_boundary_note_zh) b+=note(cl.k_boundary_note_zh,cl.k_boundary_note_en);
+    if(cl.weak_structure_zh)   b+=note(cl.weak_structure_zh,cl.weak_structure_en);
+    if(cl.cophenetic_note_zh)  b+=note(cl.cophenetic_note_zh,cl.cophenetic_note_en);
+    /* k–轮廓曲线 */
+    if(cl.curve&&cl.curve.length){
+      var W4=560,H4=200,P4=38;
+      var xs=cl.curve.map(function(c){return Number(c.k);});
+      var ys=cl.curve.map(function(c){return Number(c.silhouette);});
+      var x0=Math.min.apply(null,xs),x1=Math.max.apply(null,xs);
+      var y0=Math.min.apply(null,ys),y1=Math.max.apply(null,ys);
+      var sx=function(v){return P4+(x1===x0?0:(v-x0)/(x1-x0)*(W4-2*P4));};
+      var sy=function(v){return H4-P4-(y1===y0?0:(v-y0)/(y1-y0)*(H4-2*P4));};
+      var pts=cl.curve.map(function(c){return sx(Number(c.k)).toFixed(1)+','+sy(Number(c.silhouette)).toFixed(1);}).join(' ');
+      var svg4='<svg viewBox="0 0 '+W4+' '+H4+'" style="width:100%;max-width:600px;height:auto" role="img" aria-label="silhouette curve">';
+      svg4+='<line x1="'+P4+'" y1="'+(H4-P4)+'" x2="'+(W4-P4)+'" y2="'+(H4-P4)+'" stroke="currentColor" opacity="0.35"/>';
+      svg4+='<polyline points="'+pts+'" fill="none" stroke="var(--gold)" stroke-width="1.6"/>';
+      cl.curve.forEach(function(c){
+        var bk=Number(c.k)===Number(cl.best_k);
+        svg4+='<circle cx="'+sx(Number(c.k)).toFixed(1)+'" cy="'+sy(Number(c.silhouette)).toFixed(1)+'" r="'+(bk?4.5:2.4)+'" fill="'+(bk?'var(--gold)':'currentColor')+'" opacity="'+(bk?1:0.6)+'"><title>k='+c.k+': '+num(c.silhouette,4)+'</title></circle>';
+        svg4+='<text x="'+sx(Number(c.k)).toFixed(1)+'" y="'+(H4-P4+12)+'" font-size="8.5" text-anchor="middle" fill="currentColor">'+c.k+'</text>';
+      });
+      svg4+='<text x="4" y="12" font-size="9.5" fill="currentColor">轮廓系数</text><text x="'+(W4-4)+'" y="'+(H4-6)+'" font-size="9.5" text-anchor="end" fill="currentColor">k</text>';
+      svg4+='</svg>';
+      b+='<div style="overflow-x:auto">'+svg4+'</div>';
+    }
+    /* 簇成员 */
+    if(cl.clusters&&cl.clusters.length){
+      var rows=cl.clusters.map(function(c,ci){
+        var mem=c.members||[];
+        var gmap={}; mem.forEach(function(m){gmap[m.group_zh||m.group]=(gmap[m.group_zh||m.group]||0)+1;});
+        var memTxt=mem.map(function(m){return esc(m.cat);}).join('、');
+        return ['C'+(ci+1),String(mem.length),
+          mem.length?esc(Object.keys(gmap).map(function(k){return k+'×'+gmap[k];}).join('　')):'—',
+          '<span style="font-size:0.86em">'+memTxt+'</span>'];
+      });
+      b+=tbl(['簇','规模','群组构成','成员类'],rows);
+    }
+    h+=sec('bi-cluster','🌿','聚类结构（探索性切分 · 非经文自有类别）','Cluster Structure (Exploratory Partition, Not Sutra-given)',b,false);
+  }
+
+  /* ---------- 8. PCA ---------- */
+  var pc=bi.pca;
+  if(pc){
+    var b=caveat(pc.caveat_zh,pc.caveat_en);
+    if(pc.method_zh) b+=note(pc.method_zh,pc.method_en);
+    if(pc.explained&&pc.explained.length){
+      var W5=560,H5=170,P5=36;
+      var mx5=0; pc.explained.forEach(function(e){if(Number(e.pct)>mx5)mx5=Number(e.pct);});
+      var svg5='<svg viewBox="0 0 '+W5+' '+H5+'" style="width:100%;max-width:600px;height:auto" role="img" aria-label="explained variance">';
+      var bw=W5/(pc.explained.length*1.7);
+      pc.explained.forEach(function(e,i){
+        var v=Number(e.pct), hgt=mx5?v/mx5*(H5-2*P5):0;
+        var x=P5+i*bw*1.7,y=H5-P5-hgt;
+        svg5+='<rect x="'+x.toFixed(1)+'" y="'+y.toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+hgt.toFixed(1)+'" fill="var(--gold)" opacity="0.75"><title>PC'+e.pc+': '+pct(v,2)+'</title></rect>';
+        svg5+='<text x="'+(x+bw/2).toFixed(1)+'" y="'+(y-4).toFixed(1)+'" font-size="9" text-anchor="middle" fill="currentColor">'+pct(v,1)+'</text>';
+        svg5+='<text x="'+(x+bw/2).toFixed(1)+'" y="'+(H5-P5+12)+'" font-size="9" text-anchor="middle" fill="currentColor">PC'+e.pc+'</text>';
+      });
+      svg5+='<line x1="'+P5+'" y1="'+(H5-P5)+'" x2="'+(W5-P5)+'" y2="'+(H5-P5)+'" stroke="currentColor" opacity="0.35"/>';
+      svg5+='</svg>';
+      b+='<div style="overflow-x:auto">'+svg5+'</div>';
+    }
+    if(pc.points&&pc.points.length){
+      var xs=pc.points.map(function(p){return Number(p.x);});
+      var ys=pc.points.map(function(p){return Number(p.y);});
+      var xa=Math.min.apply(null,xs),xb=Math.max.apply(null,xs);
+      var ya=Math.min.apply(null,ys),yb=Math.max.apply(null,ys);
+      var W6=640,H6=440,P6=46;
+      var sx=function(v){return P6+(xb===xa?0:(v-xa)/(xb-xa)*(W6-2*P6));};
+      var sy=function(v){return H6-P6-(yb===ya?0:(v-ya)/(yb-ya)*(H6-2*P6));};
+      var gc=pc.group_centroids||{};
+      var gcol={}; var pal=['#b8863c','#5e8b9e','#8b5e8b','#6b8b3c','#a05e3c'];
+      Object.keys(gc||{}).forEach(function(g,i){gcol[g]=pal[i%pal.length];});
+      var svg6='<svg viewBox="0 0 '+W6+' '+H6+'" style="width:100%;max-width:660px;height:auto" role="img" aria-label="PCA scatter">';
+      svg6+='<line x1="'+P6+'" y1="'+(H6-P6)+'" x2="'+(W6-P6)+'" y2="'+(H6-P6)+'" stroke="currentColor" opacity="0.35"/>';
+      svg6+='<line x1="'+P6+'" y1="'+P6+'" x2="'+P6+'" y2="'+(H6-P6)+'" stroke="currentColor" opacity="0.35"/>';
+      svg6+='<line x1="'+P6+'" y1="'+(sy(0).toFixed(1))+'" x2="'+(W6-P6)+'" y2="'+(sy(0).toFixed(1))+'" stroke="currentColor" opacity="0.16" stroke-dasharray="3 3"/>';
+      svg6+='<line x1="'+sx(0).toFixed(1)+'" y1="'+P6+'" x2="'+sx(0).toFixed(1)+'" y2="'+(H6-P6)+'" stroke="currentColor" opacity="0.16" stroke-dasharray="3 3"/>';
+      pc.points.forEach(function(p){
+        var cx=sx(Number(p.x)),cy=sy(Number(p.y));
+        var r=Math.max(3,Math.min(9,Math.sqrt(Number(p.n_named||1))*1.5));
+        svg6+='<circle cx="'+cx.toFixed(1)+'" cy="'+cy.toFixed(1)+'" r="'+r.toFixed(1)+'" fill="'+(gcol[p.group]||'var(--gold)')+'" opacity="0.8"><title>'+esc(p.cat)+' ('+esc(p.group_zh)+'): n_named='+num(p.n_named)+'</title></circle>';
+      });
+      Object.keys(gc||{}).forEach(function(g){
+        var c0=gc[g]; if(!c0)return;
+        var cx=sx(Number(c0.x!==undefined?c0.x:c0.cx)),cy=sy(Number(c0.y!==undefined?c0.y:c0.cy));
+        svg6+='<path d="M'+(cx-6)+','+cy+'L'+(cx+6)+','+cy+'M'+cx+','+(cy-6)+'L'+cx+','+(cy+6)+'" stroke="'+(gcol[g]||'currentColor')+'" stroke-width="1.8"/>';
+      });
+      svg6+='<text x="'+(W6/2)+'" y="'+(H6-8)+'" font-size="10" text-anchor="middle" fill="currentColor">PC1</text>';
+      svg6+='<text x="12" y="'+(H6/2)+'" font-size="10" text-anchor="middle" fill="currentColor" transform="rotate(-90 12 '+(H6/2)+')">PC2</text>';
+      svg6+='</svg>';
+      b+='<div style="overflow-x:auto">'+svg6+'</div>';
+      var leg='<div class="bi-legend">';
+      Object.keys(gc||{}).forEach(function(g){
+        leg+='<span class="bi-lg"><i style="background:'+(gcol[g]||'var(--gold)')+'"></i>'+esc((gc[g]&&(gc[g].zh||gc[g].group_zh))||g)+'</span>';
+      });
+      b+=leg+'</div>';
+      b+='<div style="font-size:0.74em;color:var(--text2)">气泡大小＝该类名号数；十字＝群组重心（40 类逐类实点，未作任何外推）</div>';
+    }
+    h+=sec('bi-pca','📐','主成分分析（降维观察 · 投影有损）','PCA (Dimension Reduction; Projection Is Lossy)',b,false);
+  }
+
+  /* ---------- 9. 帕累托 ---------- */
+  var pa=bi.pareto;
+  if(pa&&pa.series&&pa.series.length){
+    var b=note(pa.note_zh,pa.note_en);
+    var rows=pa.series.map(function(s){
+      return [esc(s.label)+(s.label_en?'<div class="en-line" style="font-size:0.9em;color:var(--text2)">📖 '+esc(s.label_en)+'</div>':''),
+        num(s.total),num(s.n_items),num(s.k80),pct(s.k80_pct_items,2)];
+    });
+    b+=tbl(['量度','总频次','项数','k80','k80 占项数比'],rows);
+    /* 首项累计曲线（取第一组之 points） */
+    var s0=pa.series[0];
+    if(s0&&s0.points&&s0.points.length){
+      var pts=s0.points.slice(0,40);
+      var W7=600,H7=220,P7=40;
+      var xs7=pts.map(function(p){return Number(p.rank);});
+      var ys7=pts.map(function(p){return Number(p.cum_pct);});
+      var x7a=Math.min.apply(null,xs7),x7b=Math.max.apply(null,xs7);
+      var y7a=Math.min.apply(null,ys7),y7b=Math.max.apply(null,ys7);
+      var sx7=function(v){return P7+(x7b===x7a?0:(v-x7a)/(x7b-x7a)*(W7-2*P7));};
+      var sy7=function(v){return H7-P7-(y7b===y7a?0:(v-y7a)/(y7b-y7a)*(H7-2*P7));};
+      var svg7='<svg viewBox="0 0 '+W7+' '+H7+'" style="width:100%;max-width:640px;height:auto" role="img" aria-label="cumulative curve">';
+      /* 80% 参考线 */
+      var y80=sy7(0.8);
+      svg7+='<line x1="'+P7+'" y1="'+y80.toFixed(1)+'" x2="'+(W7-P7)+'" y2="'+y80.toFixed(1)+'" stroke="var(--red)" stroke-width="1" stroke-dasharray="4 3" opacity="0.8"/>';
+      svg7+='<text x="'+(W7-P7)+'" y="'+(y80-4).toFixed(1)+'" font-size="9" text-anchor="end" fill="var(--red)">80% 线</text>';
+      svg7+='<line x1="'+P7+'" y1="'+(H7-P7)+'" x2="'+(W7-P7)+'" y2="'+(H7-P7)+'" stroke="currentColor" opacity="0.35"/>';
+      svg7+='<polyline points="'+pts.map(function(p){return sx7(Number(p.rank)).toFixed(1)+','+sy7(Number(p.cum_pct)).toFixed(1);}).join(' ')+'" fill="none" stroke="var(--gold)" stroke-width="1.8"/>';
+      pts.forEach(function(p){
+        svg7+='<circle cx="'+sx7(Number(p.rank)).toFixed(1)+'" cy="'+sy7(Number(p.cum_pct)).toFixed(1)+'" r="2.2" fill="var(--gold)"><title>#'+p.rank+' '+esc(p.key)+' n='+num(p.n)+' 累计 '+pct(p.cum_pct,2)+'</title></circle>';
+      });
+      svg7+='<text x="4" y="12" font-size="9.5" fill="currentColor">'+esc(s0.label)+' · 累计占比（前 '+pts.length+' 项）</text>';
+      svg7+='<text x="'+(W7/2)+'" y="'+(H7-6)+'" font-size="9.5" text-anchor="middle" fill="currentColor">位次 rank</text>';
+      svg7+='</svg>';
+      b+='<div style="overflow-x:auto">'+svg7+'</div>';
+    }
+    h+=sec('bi-pareto','📊','帕累托与集中度（语汇集中于少数词素）','Pareto & Concentration',b,false);
+  }
+
+  /* ---------- 10. 网络中心性（必置于截断声明之后）---------- */
+  if(nw&&(nw.n_nodes!==undefined)){
+    var b=note(nw.note_zh,nw.note_en);
+    b+=caveat('本页以下中心性数值仅为**强共现子图**上之中心性，'+num(tr?tr.n_used_edges:0)+' 边（自全部 '+num(tr?tr.n_all_pairs:0)+' 对截断而来），**非全网之中心性**。','All centrality figures below are computed on the strong-co-occurrence subgraph, not on the full network.');
+    b+=tbl(['网络规模','值'],[
+      ['节点数（不同词素）',num(nw.n_nodes)],
+      ['入网边数',num(nw.n_edges)],
+      ['活跃节点（入网者）',num(nw.n_active)],
+      ['孤立节点（零共现）',num(nw.isolated)]
+    ]);
+    if(nw.isolated_note_zh) b+=note(nw.isolated_note_zh,nw.isolated_note_en);
+    if(nw.top_pagerank&&nw.top_pagerank.length){
+      b+='<h4>PageRank（前 12）</h4>';
+      b+=tbl(['词素','语义域','出现次数','PageRank','度'],[
+        nw.top_pagerank.slice(0,12).map(function(r){
+          return [esc(r.zh||r.id),esc(r.domain||''),num(r.n),num(r.pagerank,6),num(r.degree)];
+        })
+      ]);
+    }
+    if(nw.top_betweenness&&nw.top_betweenness.length){
+      b+='<h4>介数中心性（前 10）</h4>';
+      b+=tbl(['词素','语义域','介数'],[
+        nw.top_betweenness.slice(0,10).map(function(r){
+          return [esc(r.zh||r.id),esc(r.domain||''),num(r.betweenness!==undefined?r.betweenness:r.value,6)];
+        })
+      ]);
+    }
+    if(nw.communities&&nw.communities.length){
+      b+='<h4>社群（'+(nw.communities||[]).length+' 个 · 覆盖 '+pct(nw.community_coverage,1)+'）</h4>';
+      b+=tbl(['社群','规模','代表词素（前 8）'],[
+        nw.communities.slice(0,12).map(function(c,i){
+          var mem=c.members||[];
+          return ['G'+(i+1),num(c.size!==undefined?c.size:mem.length),
+            '<span style="font-size:0.86em">'+mem.slice(0,8).map(function(m){return esc(m.zh||m.id);}).join('、')+'</span>'];
+        })
+      ]);
+    }
+    if(nw.method_zh) b+=note(nw.method_zh,nw.method_en);
+    h+=sec('bi-network','🕸️','词素共现网络中心性（限强共现子图）','Morpheme Co-occurrence Centrality (Strong Subgraph Only)',b,false);
+  }
+
+  /* ---------- 11. 序位置换检验 ---------- */
+  var od=bi.ordinal;
+  if(od){
+    var b=note(od.note_zh,od.note_en);
+    if(od.method_zh) b+=note(od.method_zh,od.method_en);
+    b+=tbl(['观测量','值'],[
+      ['相邻类平均相似度（观测）',num(od.adjacent_mean,4)],
+      ['零分布均值（随机置换）',num(od.null_mean,4)],
+      ['零分布标准差',num(od.null_sd,4)],
+      ['z 值',num(od.z,4)],
+      ['p 值（正态近似）',od.p===0?'< 1e-9':num(od.p,6)],
+      ['全部两两平均相似度',num(od.all_pairs_mean,4)],
+      ['同群组相邻对',num(od.same_group_adjacent,4)],
+      ['跨群组相邻对',num(od.cross_group_adjacent,4)]
+    ]);
+    var cf2=od.confound;
+    if(cf2&&cf2.adj_same_template_mean!==undefined){
+      b+=tbl(['去混淆（模板代理＝类尾）','值'],[
+        ['相邻且同类尾',num(cf2.adj_same_template_mean,4)],
+        ['相邻但类尾不同',num(cf2.adj_diff_template_mean,4)],
+        ['差（同−异）',num(cf2.same_minus_diff,4)]
+      ]);
+      b+=caveat('模板标签为**类首名末字之代理**（如「主城神」「主地神」皆以「神」为类尾），系分析层之代理变量，非经文所定之语义类。','Template labels are a proxy derived from the last character of each class name, not a sutra-given semantic class.');
+    }
+    if(od.segments&&od.segments.length){
+      b+=tbl(['分段','类次范围','类数','段内相邻平均相似度'],[
+        od.segments.map(function(s){
+          return [esc(s.zh||s.group),(s.from_idx!==undefined?(s.from_idx+'–'+s.to_idx):'—'),num(s.n_classes),num(s.mean_sim_internal,4)];
+        })
+      ]);
+    }
+    if(od.conclusion_zh) b+='<div class="bi-find">'+zhEn(od.conclusion_zh,od.conclusion_en)+'</div>';
+    h+=sec('bi-ordinal','🔢','序位结构检验（类次编排含语义梯度？）','Ordinal Structure Test: Is Sutra Order Semantic?',b,false);
+  }
+
+  /* ---------- 12. 质量与稳健性 ---------- */
+  var q=bi.quality;
+  if(q){
+    var b=note(q.note_zh,q.note_en);
+    if(q.grade_policy_zh) b+='<div class="bi-caveat">'+zhEn(q.grade_policy_zh,q.grade_policy_en)+'</div>';
+    if(q.robustness&&q.robustness.length){
+      var rows=q.robustness.map(function(r){
+        return [esc(r.id||''),'<b>'+md(r.claim_zh||r.zh||'')+'</b>'+(r.claim_en?'<div class="en-line" style="font-size:0.9em;color:var(--text2)">📖 '+esc(r.claim_en||r.en)+'</div>':'')
+          ,md(r.finding_zh||r.result_zh||r.result||'')+(r.finding_en||r.result_en?'<div class="en-line" style="font-size:0.9em;color:var(--text2)">📖 '+esc(r.finding_en||r.result_en)+'</div>':'')];
+      });
+      b+=tbl(['#','稳健性检验','结果'],rows);
+    }
+    if(q.worst_classes&&q.worst_classes.length){
+      b+='<h4>判读存疑率最高之群</h4>';
+      b+=tbl(['群组','判读存疑率'],[
+        q.worst_classes.slice(0,8).map(function(r){
+          return [esc(r.zh||r.key||r.group_zh),pct(r.rate!==undefined?r.rate:r.pct,2)];
+        })
+      ]);
+    }
+    if(q.outliers&&q.outliers.length){
+      b+='<h4>离群类（语汇面貌与他类皆不相近）</h4>';
+      b+=tbl(['类','群组','与他类平均相似度'],[
+        q.outliers.map(function(r){return [esc(r.cat),esc(r.group_zh),num(r.mean_sim,4)];})
+      ]);
+      if(q.outlier_note_zh) b+=note(q.outlier_note_zh,q.outlier_note_en);
+    }
+    h+=sec('bi-quality','✅','数据质量与稳健性（度量分析自身之可信度）','Data Quality & Robustness (Reliability of This Analysis)',b,false);
+  }
+
+  /* ---------- 13. 结论摘要 ---------- */
+  var ex=bi.executive;
+  if(ex&&ex.findings&&ex.findings.length){
+    var b=note(ex.note_zh,ex.note_en);
+    b+='<ol class="bi-findings">';
+    ex.findings.forEach(function(f){
+      b+='<li>'+(f.id?'<b>'+esc(f.id)+'</b>　':'')+md(f.zh||f.text_zh||'')
+        +(f.en||f.text_en?'<div class="en-line" style="color:var(--text2);font-size:0.94em">📖 '+md(f.en||f.text_en)+'</div>':'')
+        +(f.evidence?'<div style="font-size:0.78em;color:var(--text2);margin-top:2px">🔎 证据：'+esc(f.evidence)+'</div>':'')+'</li>';
+    });
+    b+='</ol>';
+    h+=sec('bi-exec','📌','分析结论（解释层 · 非经文）','Findings (Interpretive Layer, Not Sutra Text)',b,false);
+  }
+
+  h+='</section>';
+  return h;
+}
+
+</script>
+<script src="../js/reading_pos.js?v=202612051246"></script>
+
+</body>
+</html>

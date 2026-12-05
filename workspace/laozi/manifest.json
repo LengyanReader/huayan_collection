@@ -1,0 +1,702 @@
+{
+  "laozi_huijiao": {
+    "title": "老子 (匯校版)",
+    "url": "https://zh.wikisource.org/wiki/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "revid": "11135349",
+    "fetched_at": "2026-12-04T10:45:07+08:00",
+    "chars": 8664,
+    "sha256": {
+      "txt": "1617c85435c758a71d71d31d3ef00ea1a5ac7fdc6ada0cb10f13515e7e615223",
+      "wiki.txt": "814d82cca84f0edd3c662e0569bc866c1b807947c72a7f6519c2a56403776989"
+    },
+    "evidence_tier": "A",
+    "usable_for_quotes": true,
+    "edition_note": "匯校版，正文間夾「一作…」校記，引用時只取正文，校記另標。"
+  },
+  "laozi_wangbi": {
+    "title": "道德經 (王弼本)",
+    "url": "https://zh.wikisource.org/wiki/%E9%81%93%E5%BE%B7%E7%B6%93_%28%E7%8E%8B%E5%BC%BC%E6%9C%AC%29",
+    "revid": "12824403",
+    "fetched_at": "2026-12-04T10:45:07+08:00",
+    "chars": 28133,
+    "sha256": {
+      "txt": "f530be6b2186d79333be0f2dd811711078d707441174858f0323451cb541c08b",
+      "wiki.txt": "24d7b5a1582dca8052e368d838afaa63b264697c95083ec21e37343c4f34d23c"
+    },
+    "evidence_tier": "A",
+    "usable_for_quotes": true,
+    "edition_note": "王弼注本；經文與注文以「:{{*|…}}」分行，已另出經文節本 wangbi_jing。"
+  },
+  "laozi_heshang_shang": {
+    "title": "老子河上公章句/上",
+    "url": "https://zh.wikisource.org/wiki/%E8%80%81%E5%AD%90%E6%B2%B3%E4%B8%8A%E5%85%AC%E7%AB%A0%E5%8F%A5/%E4%B8%8A",
+    "revid": "2019760",
+    "fetched_at": "2026-12-04T10:45:07+08:00",
+    "chars": 12883,
+    "sha256": {
+      "txt": "b4633ac1cf31d521e622523c05140e60b322086cad901d009420727d50b99fcf",
+      "wiki.txt": "4296db365284a3a0d5cba137ca7be722457ea834d7673b851ef68d7b0c13aa27"
+    },
+    "evidence_tier": "A",
+    "usable_for_quotes": true,
+    "edition_note": "河上公章句道經；經文、注文分行，已另出 jing / zhu 節本。"
+  },
+  "laozi_heshang_de": {
+    "title": "老子河上公章句/德經",
+    "url": "https://zh.wikisource.org/wiki/%E8%80%81%E5%AD%90%E6%B2%B3%E4%B8%8A%E5%85%AC%E7%AB%A0%E5%8F%A5/%E5%BE%B7%E7%B6%93",
+    "revid": "1552800",
+    "fetched_at": "2026-12-04T10:45:07+08:00",
+    "chars": 14391,
+    "sha256": {
+      "txt": "3c0062ab26dfb5043ca1a218018cbd952dd9d1b0a6951f2bdfefc765dbda53aa",
+      "wiki.txt": "fdcaaa26c6a380607ddb3e5990034d3162dae6c1208c43be294cea229517200e"
+    },
+    "evidence_tier": "A",
+    "usable_for_quotes": true,
+    "edition_note": "河上公章句德經；同上。"
+  },
+  "laozi_xianger": {
+    "title": "老子想爾注",
+    "url": "https://zh.wikisource.org/wiki/%E8%80%81%E5%AD%90%E6%83%B3%E7%88%BE%E6%B3%A8",
+    "revid": "2607101",
+    "fetched_at": "2026-12-04T10:45:07+08:00",
+    "chars": 13076,
+    "sha256": {
+      "txt": "38cd8e30bafbd9bbee2ab79b4fe52bc9d67a3f2a396eb1df6d77834bb7915eda",
+      "wiki.txt": "5191c03f225ef04c2a7fa606ec0b1c31978a371690e6f8a7302d134d639eda37"
+    },
+    "evidence_tier": "A",
+    "usable_for_quotes": true,
+    "edition_note": "敦煌殘卷，卷首缺，起於第三章；□為闕文，照錄。"
+  },
+  "laozi_boshu_jiaoben": {
+    "title": "老子 (帛書校勘版)",
+    "url": "https://zh.wikisource.org/wiki/%E8%80%81%E5%AD%90_%28%E5%B8%9B%E6%9B%B8%E6%A0%A1%E5%8B%98%E7%89%88%29",
+    "revid": "12856286",
+    "fetched_at": "2026-12-04T10:45:07+08:00",
+    "chars": 8885,
+    "sha256": {
+      "txt": "ac8c7fbbb0f2408dc9539694c40cc8ca3b24b436cb20a8f129bb4d19f4c02e4d",
+      "wiki.txt": "be77aa9c3dbc8608b95e45cb877dd550fd16604ec91912243c4e39bcd60c65b9"
+    },
+    "evidence_tier": "A",
+    "usable_for_quotes": true,
+    "edition_note": "帛書甲乙本合校補缺本，用字作「无」「亓」，字距以空格分行，照錄。"
+  },
+  "laozi_boshu_jia": {
+    "title": "老子 (帛書甲本)",
+    "url": "https://zh.wikisource.org/wiki/%E8%80%81%E5%AD%90_%28%E5%B8%9B%E6%9B%B8%E7%94%B2%E6%9C%AC%29",
+    "revid": "11135289",
+    "fetched_at": "2026-12-04T10:45:11+08:00",
+    "chars": 2751,
+    "sha256": {
+      "txt": "ccb6c9dae4a446fc8e1065886f4c44fbd3e67e08c8e7c3a7ba46d4a0e3b40a6e",
+      "wiki.txt": "fa0688d32984a8326c3f9dda2853fdec17e54f16c424f966b233bb46b2b1c73c"
+    },
+    "evidence_tier": "A",
+    "usable_for_quotes": false,
+    "edition_note": "帛書甲本正文被 sectionlabel 吞沒，僅存章題骨架；不可引。"
+  },
+  "laozi_boshu_yi": {
+    "title": "老子 (帛書乙本)",
+    "url": "https://zh.wikisource.org/wiki/%E8%80%81%E5%AD%90_%28%E5%B8%9B%E6%9B%B8%E4%B9%99%E6%9C%AC%29",
+    "revid": "11135282",
+    "fetched_at": "2026-12-04T10:45:11+08:00",
+    "chars": 5337,
+    "sha256": {
+      "txt": "6fc8cb6af148709463cd0846b1f2feef4e6056772fb6a2b6d88de2bbb7534b17",
+      "wiki.txt": "bfbc4d87cd3ebdeb6d2ae3764ceec953d064c16fc15f5babd8d2898f2034915b"
+    },
+    "evidence_tier": "A",
+    "usable_for_quotes": false,
+    "edition_note": "帛書乙本正文被 sectionlabel 吞沒，僅存章題骨架；不可引。"
+  },
+  "laozi_guben": {
+    "title": "道德經古本篇",
+    "url": "https://zh.wikisource.org/wiki/%E9%81%93%E5%BE%B7%E7%B6%93%E5%8F%A4%E6%9C%AC%E7%AF%87",
+    "revid": "11135762",
+    "fetched_at": "2026-12-04T10:45:11+08:00",
+    "chars": 8278,
+    "sha256": {
+      "txt": "84927718034774f404e6f9f4e62403ae10458d355bede2503017422ccf97059a",
+      "wiki.txt": "5b3df290a2d7212bf64c57e6bb19ee339bac101c0dca053aa247238fcbd40934"
+    },
+    "evidence_tier": "A",
+    "usable_for_quotes": true,
+    "edition_note": "傅奕校定古本篇，附章數字數；章次與通行本有出入，照錄。"
+  },
+  "laozi_daozang": {
+    "title": "道德真經",
+    "url": "https://zh.wikisource.org/wiki/%E9%81%93%E5%BE%B7%E7%9C%9F%E7%B6%93",
+    "revid": "11135763",
+    "fetched_at": "2026-12-04T10:45:11+08:00",
+    "chars": 6334,
+    "sha256": {
+      "txt": "6b25f3bca7c1ca0e13b2921f4008217d58dbdb78f8967232d4fab8d1d97fef89",
+      "wiki.txt": "ccdca23921b28d16eb0a9fca5defd33bce5cea5aaa5e34ff403520e5dc83a0a5"
+    },
+    "evidence_tier": "A",
+    "usable_for_quotes": true,
+    "edition_note": "《正統道藏》洞神部本文類白文，無句讀，本文所加標點已注明。"
+  },
+  "laozi_zhigui_1": {
+    "title": "老子指歸/卷1",
+    "url": "https://zh.wikisource.org/wiki/%E8%80%81%E5%AD%90%E6%8C%87%E6%AD%B8/%E5%8D%B71",
+    "revid": "1313501",
+    "fetched_at": "2026-12-04T10:45:11+08:00",
+    "chars": 5505,
+    "sha256": {
+      "txt": "e7d765ee1e1846dfe2caa579853e61565b9cbbf48c2ecdefcf03e08bac9a84e8",
+      "wiki.txt": "e1c0b34337b59f86f49621fd6fcd41f8d7db94b016c80e075e5cfc38143d3110"
+    },
+    "evidence_tier": "B",
+    "usable_for_quotes": true,
+    "edition_note": ""
+  },
+  "shiji_laozi": {
+    "title": "史記 (維基文庫點校本)/卷063",
+    "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B7063",
+    "revid": "13509255",
+    "fetched_at": "2026-12-04T10:45:15+08:00",
+    "chars": 1584,
+    "sha256": {
+      "txt": "92c1fb9b06e6c0b5bfdbeb89ccf08c69948b1f029ff42de0ac161ea4e0ef06de",
+      "wiki.txt": "230e4bc33238879ee704c64aa4599a69c628c9f4b1fcd25f4502bc234e19f7e1"
+    },
+    "evidence_tier": "A",
+    "usable_for_quotes": true,
+    "edition_note": ""
+  },
+  "shiji_kongzi": {
+    "title": "史記 (維基文庫點校本)/卷047",
+    "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B7047",
+    "revid": "13509115",
+    "fetched_at": "2026-12-04T10:45:15+08:00",
+    "chars": 9699,
+    "sha256": {
+      "txt": "d51ed0c659080cb67075b1255c80b6d2d57f1f5200bed356e8dc1043d15c1c19",
+      "wiki.txt": "455195ae055c09b312a55097823fd3b87c1abb719e5b13db3adac6971a960193"
+    },
+    "evidence_tier": "A",
+    "usable_for_quotes": true,
+    "edition_note": ""
+  },
+  "shiji_taishigong": {
+    "title": "史記 (維基文庫點校本)/卷130",
+    "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B7130",
+    "revid": "13509856",
+    "fetched_at": "2026-12-04T10:45:15+08:00",
+    "chars": 9740,
+    "sha256": {
+      "txt": "ba3416a9bba1d2ff0b4d4a6bcdab14e0622f8395cab71670ac568117ed5d4957",
+      "wiki.txt": "4eaf247eb05cca2b24d5d0ee6e3aaabeef42c7ef18d75654304059199fc52141"
+    },
+    "evidence_tier": "A",
+    "usable_for_quotes": true,
+    "edition_note": ""
+  },
+  "hanshu_yiwenzhi": {
+    "title": "漢書/卷030",
+    "url": "https://zh.wikisource.org/wiki/%E6%BC%A2%E6%9B%B8/%E5%8D%B7030",
+    "revid": "7908197",
+    "fetched_at": "2026-12-04T10:45:15+08:00",
+    "chars": 12936,
+    "sha256": {
+      "txt": "e241b899dc9a803ea9ec4d2951d74e8027528d8a5ca53fddf1783dc3b267f670",
+      "wiki.txt": "11a3016cb4a21721f7a715fb380161a8323750d5830291163a930f117cd8a849"
+    },
+    "evidence_tier": "A",
+    "usable_for_quotes": true,
+    "edition_note": ""
+  },
+  "suishu_jingjizhi_3": {
+    "title": "隋書 (四庫全書本)/卷34",
+    "url": "https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B734",
+    "revid": "750790",
+    "fetched_at": "2026-12-04T10:45:15+08:00",
+    "chars": 10553,
+    "sha256": {
+      "txt": "1c7b236525d3569edc7352ab5da21d7761b8391fa44a83422f38d518c9a63d47",
+      "wiki.txt": "461c36339609e65d317ecd872ef50b675c409d32dee325617dadafec26a25801"
+    },
+    "evidence_tier": "B",
+    "usable_for_quotes": true,
+    "edition_note": "四庫本，有諱字與 OCR 殘損；只引可判讀片段。"
+  },
+  "liji_zengziwen": {
+    "title": "禮記/曾子問",
+    "url": "https://zh.wikisource.org/wiki/%E7%A6%AE%E8%A8%98/%E6%9B%BE%E5%AD%90%E5%95%8F",
+    "revid": "11117085",
+    "fetched_at": "2026-12-04T10:45:15+08:00",
+    "chars": 4632,
+    "sha256": {
+      "txt": "4376efedceb955abf17468f00499b6dfb3d18e31767dbf6f38e4e46cc361bb8e",
+      "wiki.txt": "4d1e938ff43a41bf53d1217cecb4601592a60b275a4f48315ee0279d5bb86f03"
+    },
+    "evidence_tier": "A",
+    "usable_for_quotes": true,
+    "edition_note": ""
+  },
+  "zhuangzi_tianxia": {
+    "title": "莊子/天下",
+    "url": "https://zh.wikisource.org/wiki/%E8%8E%8A%E5%AD%90/%E5%A4%A9%E4%B8%8B",
+    "revid": "11117721",
+    "fetched_at": "2026-12-04T10:45:18+08:00",
+    "chars": 3315,
+    "sha256": {
+      "txt": "0b3cc52d8d1e4fe683f07030304fc58b244ef3e3b9590c4b463005aebc6b80df",
+      "wiki.txt": "288e30069718573790c425c4f78c497185a9b552d60e32e358d154a6cdc1377a"
+    },
+    "evidence_tier": "A",
+    "usable_for_quotes": true,
+    "edition_note": ""
+  },
+  "xunzi_tianlun": {
+    "title": "荀子/天論篇",
+    "url": "https://zh.wikisource.org/wiki/%E8%8D%80%E5%AD%90/%E5%A4%A9%E8%AB%96%E7%AF%87",
+    "revid": "1392638",
+    "fetched_at": "2026-12-04T10:45:18+08:00",
+    "chars": 2166,
+    "sha256": {
+      "txt": "0233d22a675f87e7ac9ce8b01adc20820eaca6299b584451fd52d71d0d165f5e",
+      "wiki.txt": "bc31d95186daebccee9f38d9c8c277a1a23d525c2f224deb6323fb8d039d94c0"
+    },
+    "evidence_tier": "A",
+    "usable_for_quotes": true,
+    "edition_note": ""
+  },
+  "hanfei_jielao": {
+    "title": "韓非子/解老",
+    "url": "https://zh.wikisource.org/wiki/%E9%9F%93%E9%9D%9E%E5%AD%90/%E8%A7%A3%E8%80%81",
+    "revid": "2327679",
+    "fetched_at": "2026-12-04T10:45:18+08:00",
+    "chars": 7187,
+    "sha256": {
+      "txt": "80af8923691c9eab9ba1c76a8db80fb452a72075fb5ab15f94d4b8f7771b035b",
+      "wiki.txt": "bd04d0820c9cc92df03ef34d05a5b75b1568703de6e6c3c3d918e16a6a9ad93f"
+    },
+    "evidence_tier": "A",
+    "usable_for_quotes": true,
+    "edition_note": ""
+  },
+  "hanfei_yulao": {
+    "title": "韓非子/喻老",
+    "url": "https://zh.wikisource.org/wiki/%E9%9F%93%E9%9D%9E%E5%AD%90/%E5%96%BB%E8%80%81",
+    "revid": "2266728",
+    "fetched_at": "2026-12-04T10:45:18+08:00",
+    "chars": 3215,
+    "sha256": {
+      "txt": "14fdfaf4f7b39d37fee91999b3f1b42b1267c61733271d2e853fc0e7075a20e3",
+      "wiki.txt": "52a58a3127a31c8f926f37c929ac973bee841d4f7d57d67dcba0c79503710637"
+    },
+    "evidence_tier": "A",
+    "usable_for_quotes": true,
+    "edition_note": ""
+  },
+  "huainanzi_daoying": {
+    "title": "淮南子/道應訓",
+    "url": "https://zh.wikisource.org/wiki/%E6%B7%AE%E5%8D%97%E5%AD%90/%E9%81%93%E6%87%89%E8%A8%93",
+    "revid": "1965494",
+    "fetched_at": "2026-12-04T10:45:18+08:00",
+    "chars": 11376,
+    "sha256": {
+      "txt": "ae7887ab8592143226eb22c34516478d754ccacbc7847edf75ffb0b0c0629ddf",
+      "wiki.txt": "c2f696ece8c4172ecb00e07ee16110b38b75bc85fdd252a4a62c0d9a7e0464f5"
+    },
+    "evidence_tier": "A",
+    "usable_for_quotes": true,
+    "edition_note": ""
+  },
+  "hanyu_yuandao": {
+    "title": "原道",
+    "url": "https://zh.wikisource.org/wiki/%E5%8E%9F%E9%81%93",
+    "revid": "2595219",
+    "fetched_at": "2026-12-04T10:45:18+08:00",
+    "chars": 1747,
+    "sha256": {
+      "txt": "3ee9bbd62f24c4dcae5a0e255b06872425e2277a7cf119b753578560477c5186",
+      "wiki.txt": "3c8dc2792100eadb40042484f45fbcad23ec373e62b9a34b81a674e21ee3027b"
+    },
+    "evidence_tier": "A",
+    "usable_for_quotes": true,
+    "edition_note": ""
+  },
+  "zhuzi_yulei_125": {
+    "title": "朱子語類/125",
+    "url": "https://zh.wikisource.org/wiki/%E6%9C%B1%E5%AD%90%E8%AA%9E%E9%A1%9E/125",
+    "revid": "1542020",
+    "fetched_at": "2026-12-04T10:45:22+08:00",
+    "chars": 11491,
+    "sha256": {
+      "txt": "46e0e55f050f15ce322bddf7a92755dc75f08d5bb0b3d9a389d12ea492d5448b",
+      "wiki.txt": "e2d1ef2bedeaf76638b42e2b710cb372cdcc2f3aea1f308c176ef2c26ee09457"
+    },
+    "evidence_tier": "B",
+    "usable_for_quotes": true,
+    "edition_note": "朱子語類老子門；四庫本闕卷，用通行排印本代本。"
+  },
+  "laoziming": {
+    "title": "老子銘",
+    "url": "https://zh.wikisource.org/wiki/%E8%80%81%E5%AD%90%E9%8A%98",
+    "revid": "364807",
+    "fetched_at": "2026-12-04T10:45:22+08:00",
+    "chars": 982,
+    "sha256": {
+      "txt": "900972e1bb9d7ca4cfe93342a91a3ee5d1e10b1ebb21e64ab0a394737a77ef0c",
+      "wiki.txt": "32e0aef82c583a294abb9ccc2de056af4a13dc5a717b55bcfa990692682555e3"
+    },
+    "evidence_tier": "A",
+    "usable_for_quotes": true,
+    "edition_note": ""
+  },
+  "liexianzhuan_shang": {
+    "title": "列仙傳 (四庫全書本)/卷上",
+    "url": "https://zh.wikisource.org/wiki/%E5%88%97%E4%BB%99%E5%82%B3_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7%E4%B8%8A",
+    "revid": "768394",
+    "fetched_at": "2026-12-04T10:45:22+08:00",
+    "chars": 5396,
+    "sha256": {
+      "txt": "b16f7d54171fad1ad8a7bf0a4fb94be29c92699b7674d9412339cfcf9c5cff4b",
+      "wiki.txt": "416e0c0facb6a9923238606da69368db91020cf7814848df9be5e50349592f54"
+    },
+    "evidence_tier": "B",
+    "usable_for_quotes": true,
+    "edition_note": ""
+  },
+  "shenxianzhuan_1": {
+    "title": "神仙傳/卷一",
+    "url": "https://zh.wikisource.org/wiki/%E7%A5%9E%E4%BB%99%E5%82%B3/%E5%8D%B7%E4%B8%80",
+    "revid": "1967323",
+    "fetched_at": "2026-12-04T10:45:22+08:00",
+    "chars": 3229,
+    "sha256": {
+      "txt": "c0c660674121036661de9ad23f92d6c6a545ab2cc79f44716d3a1d7ec0c8bd82",
+      "wiki.txt": "b2a50a38f569eb4eeb504fa8667e0c55682579dd5e21e9fd4f2d199a0217afd5"
+    },
+    "evidence_tier": "B",
+    "usable_for_quotes": true,
+    "edition_note": ""
+  },
+  "weishu_shilao": {
+    "title": "魏書/卷114",
+    "url": "https://zh.wikisource.org/wiki/%E9%AD%8F%E6%9B%B8/%E5%8D%B7114",
+    "revid": "1558876",
+    "fetched_at": "2026-12-04T10:45:22+08:00",
+    "chars": 16120,
+    "sha256": {
+      "txt": "7dadeee4f7a1b48bde88ff7885cff35edcfa1f46d89fce530364dd01b84a0b8a",
+      "wiki.txt": "1c7fb1441e73e678b770c9dd7a6293ae866566ce5573e2d0b721aeb78ebc6be5"
+    },
+    "evidence_tier": "A",
+    "usable_for_quotes": true,
+    "edition_note": "四庫本《魏書·釋老志》，有諱字；只引可判讀片段。"
+  },
+  "youlongzhuan": {
+    "title": "猶龍傳",
+    "url": "https://zh.wikisource.org/wiki/%E7%8C%B6%E9%BE%8D%E5%82%B3",
+    "revid": "7904943",
+    "fetched_at": "2026-12-04T10:45:22+08:00",
+    "chars": 44047,
+    "sha256": {
+      "txt": "e3ead0ff493a431c20c62f83b6614db29cf07100f038b336c4875d05f79772d8",
+      "wiki.txt": "eac73f435941a61b37747c9758166bd90b6270df5c64206fe331c300f55349c2"
+    },
+    "evidence_tier": "B",
+    "usable_for_quotes": true,
+    "edition_note": "《正統道藏》本，原有的 #1 #2 校記序號已剔除。"
+  },
+  "taishang_hunyuan": {
+    "title": "太上混元老子史略",
+    "url": "https://zh.wikisource.org/wiki/%E5%A4%AA%E4%B8%8A%E6%B7%B7%E5%85%83%E8%80%81%E5%AD%90%E5%8F%B2%E7%95%A5",
+    "revid": "1335227",
+    "fetched_at": "2026-12-04T10:45:25+08:00",
+    "chars": 27962,
+    "sha256": {
+      "txt": "c966425ab828985fabf5131c1521b73264ebd1b08b717acc053aa765f1650709",
+      "wiki.txt": "b21eb95c6de191a8905cb9b0d59dd392849b6625916aa9d88db9275f75dbddf6"
+    },
+    "evidence_tier": "B",
+    "usable_for_quotes": true,
+    "edition_note": "《正統道藏》本老子傳記，神話層材料。"
+  },
+  "qingjingjing": {
+    "title": "太上老君說常清靜經",
+    "url": "https://zh.wikisource.org/wiki/%E5%A4%AA%E4%B8%8A%E8%80%81%E5%90%9B%E8%AA%AA%E5%B8%B8%E6%B8%85%E9%9D%9C%E7%B6%93",
+    "revid": "12757155",
+    "fetched_at": "2026-12-04T10:45:25+08:00",
+    "chars": 1505,
+    "sha256": {
+      "txt": "2ac6d0fadea6af334fe57db24ab3228686e087fe2c9d3e97a0ac9c17abc40e74",
+      "wiki.txt": "a383b8f98a11447d0a3f31265d809f8dac16f80cd19671f14aac2fa9df20a503"
+    },
+    "evidence_tier": "A",
+    "usable_for_quotes": true,
+    "edition_note": ""
+  },
+  "ganyingpian": {
+    "title": "太上感應篇",
+    "url": "https://zh.wikisource.org/wiki/%E5%A4%AA%E4%B8%8A%E6%84%9F%E6%87%89%E7%AF%87",
+    "revid": "2569348",
+    "fetched_at": "2026-12-04T10:45:25+08:00",
+    "chars": 1717,
+    "sha256": {
+      "txt": "93a196b047a5e3c3b84ff3bcd6407b57a4b1b34713761e0ee3645fe34f328473",
+      "wiki.txt": "d446bf8feb643e8309c70f414e22800829a8eb4ad8b736a1ea1525f1d436d125"
+    },
+    "evidence_tier": "A",
+    "usable_for_quotes": true,
+    "edition_note": ""
+  },
+  "jiutangshu_liyi_4": {
+    "title": "舊唐書/卷24",
+    "url": "https://zh.wikisource.org/wiki/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B724",
+    "revid": "7904773",
+    "fetched_at": "2026-12-04T10:45:26+08:00",
+    "chars": 14567,
+    "sha256": {
+      "txt": "8b1d47b54719f976b92535353555e4a369f16a1c2b019a245bd989f0f391e431",
+      "wiki.txt": "9264ed109e752e22254abaec2e57b568e10ec34e3f59212364b9f7f6ffc4eb5f"
+    },
+    "evidence_tier": "A",
+    "usable_for_quotes": true,
+    "edition_note": ""
+  },
+  "jiutangshu_xuanzong": {
+    "title": "舊唐書/卷9",
+    "url": "https://zh.wikisource.org/wiki/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B79",
+    "revid": "2307860",
+    "fetched_at": "2026-12-04T10:45:26+08:00",
+    "chars": 13607,
+    "sha256": {
+      "txt": "1bb69cc30d31f51119cc24a2141e6a328baea9d3cfa241570838051059a38410",
+      "wiki.txt": "80b85470e7ffa5006988946cb06a6a300662a056852bb532ed5c9ddbb6c4afa1"
+    },
+    "evidence_tier": "A",
+    "usable_for_quotes": true,
+    "edition_note": ""
+  },
+  "tanghuiyao_50": {
+    "title": "唐會要/卷050",
+    "url": "https://zh.wikisource.org/wiki/%E5%94%90%E6%9C%83%E8%A6%81/%E5%8D%B7050",
+    "revid": "1485278",
+    "fetched_at": "2026-12-04T10:45:29+08:00",
+    "chars": 9535,
+    "sha256": {
+      "txt": "f4d1b5a5625da393b6cae80a2bb85da3c5d01c9bc71e89f585592a20d17112a3",
+      "wiki.txt": "ad00cc692b6166ade6674c83377a66d56ca29e118ebac749a94f35b3af3cb190"
+    },
+    "evidence_tier": "A",
+    "usable_for_quotes": true,
+    "edition_note": ""
+  },
+  "songshi_lizhi_8": {
+    "title": "宋史/卷105",
+    "url": "https://zh.wikisource.org/wiki/%E5%AE%8B%E5%8F%B2/%E5%8D%B7105",
+    "revid": "2631989",
+    "fetched_at": "2026-12-04T10:45:29+08:00",
+    "chars": 8298,
+    "sha256": {
+      "txt": "bf325485904fe85162694471928f4466385cbd71edd537e802b6c75c05b81102",
+      "wiki.txt": "4318814c55089b28d0052ea6f962b134274b0c4704e68bf13e5fb26f339c88a5"
+    },
+    "evidence_tier": "A",
+    "usable_for_quotes": false,
+    "edition_note": "卷105 禮志八實為文宣王廟，非老子祀典；不可引。"
+  },
+  "mingshi_lizhi_4": {
+    "title": "明史/卷50",
+    "url": "https://zh.wikisource.org/wiki/%E6%98%8E%E5%8F%B2/%E5%8D%B750",
+    "revid": "2594663",
+    "fetched_at": "2026-12-04T10:45:29+08:00",
+    "chars": 10539,
+    "sha256": {
+      "txt": "baac0b43d99efdecd21a59178bf86cf5cab592aeb8fad10a3bd469138f003109",
+      "wiki.txt": "1e4f69e1c32a1d0aad81fda30c8207d0f9cbdd6ec52a43c53a2f81feb16820f5"
+    },
+    "evidence_tier": "A",
+    "usable_for_quotes": true,
+    "edition_note": ""
+  },
+  "tang_xuanzong_zhu": {
+    "title": "唐玄宗御註道德真經",
+    "url": "https://zh.wikisource.org/wiki/%E5%94%90%E7%8E%84%E5%AE%97%E5%BE%A1%E8%A8%BB%E9%81%93%E5%BE%B7%E7%9C%9F%E7%B6%93",
+    "revid": "1520563",
+    "fetched_at": "2026-12-04T10:45:29+08:00",
+    "chars": 28305,
+    "sha256": {
+      "txt": "67fad847a229e063428b6e89ca09c4ee3b4bc9ba5d4a40801dcc71a9142c1ad2",
+      "wiki.txt": "d72c871bd203993156bdc150e5fd3cb1aa368f9372fd1a50aa62d0d105db8150"
+    },
+    "evidence_tier": "B",
+    "usable_for_quotes": true,
+    "edition_note": ""
+  },
+  "song_huizong_zhu": {
+    "title": "宋徽宗御解道德真經",
+    "url": "https://zh.wikisource.org/wiki/%E5%AE%8B%E5%BE%BD%E5%AE%97%E5%BE%A1%E8%A7%A3%E9%81%93%E5%BE%B7%E7%9C%9F%E7%B6%93",
+    "revid": "1520571",
+    "fetched_at": "2026-12-04T10:45:29+08:00",
+    "chars": 39801,
+    "sha256": {
+      "txt": "8ab714971f7053d4adf23410356f193fe3b69d7e79609cc832564ca2d663c1e4",
+      "wiki.txt": "b272e71c074d67bdc2ac1a6103b5b3ed8b83ade43b458df53cf20a7e9a9858e2"
+    },
+    "evidence_tier": "B",
+    "usable_for_quotes": true,
+    "edition_note": ""
+  },
+  "ming_taizu_zhu": {
+    "title": "大明太祖高皇帝御註道德真經",
+    "url": "https://zh.wikisource.org/wiki/%E5%A4%A7%E6%98%8E%E5%A4%AA%E7%A5%96%E9%AB%98%E7%9A%87%E5%B8%9D%E5%BE%A1%E8%A8%BB%E9%81%93%E5%BE%B7%E7%9C%9F%E7%B6%93",
+    "revid": "2073917",
+    "fetched_at": "2026-12-04T10:45:33+08:00",
+    "chars": 27773,
+    "sha256": {
+      "txt": "45612a7e3865987d7243db2c8559d4a66860e991da3ee1b7ea4a1a19a772ec4a",
+      "wiki.txt": "14739b3a1db9547fe8ad96c28ddedbdc26f919a52d010eb9e03f8f5903aca1ae"
+    },
+    "evidence_tier": "B",
+    "usable_for_quotes": true,
+    "edition_note": ""
+  },
+  "hanshan_zhu": {
+    "title": "老子道德經註",
+    "url": "https://zh.wikisource.org/wiki/%E8%80%81%E5%AD%90%E9%81%93%E5%BE%B7%E7%B6%93%E8%A8%BB",
+    "revid": "2506445",
+    "fetched_at": "2026-12-04T10:45:33+08:00",
+    "chars": 13,
+    "sha256": {
+      "txt": "8665cae2a2a819094ee798c707cd2016f0b0ccb65f98269156b67e61075f9c2e",
+      "wiki.txt": "6af58f41a20ad480fe6ee7c8df31107b417fefd645aa3d8366ef2f71e67b0f59"
+    },
+    "evidence_tier": "B",
+    "usable_for_quotes": false,
+    "edition_note": "頁面為 13 字 stub；改用 hanshan_shang／hanshan_xia。"
+  },
+  "wangfuzhi_yan": {
+    "title": "船山遺書/老子衍",
+    "url": "https://zh.wikisource.org/wiki/%E8%88%B9%E5%B1%B1%E9%81%BA%E6%9B%B8/%E8%80%81%E5%AD%90%E8%A1%8D",
+    "revid": "2633059",
+    "fetched_at": "2026-12-04T10:45:33+08:00",
+    "chars": 24740,
+    "sha256": {
+      "txt": "fcbb47fd49aac18c8bd36b24059fa53dcd7ae5d529f0437f9d3d1ba26f7fbbbd",
+      "wiki.txt": "6b2e293466179c6133d6cee3041a0556f6860109e5622f88fedd7588223089a0"
+    },
+    "evidence_tier": "B",
+    "usable_for_quotes": true,
+    "edition_note": ""
+  },
+  "hanshan_shang": {
+    "title": "老子道德經註/上篇",
+    "url": "https://zh.wikisource.org/wiki/%E8%80%81%E5%AD%90%E9%81%93%E5%BE%B7%E7%B6%93%E8%A8%BB/%E4%B8%8A%E7%AF%87",
+    "revid": "2561507",
+    "fetched_at": "2026-12-04T10:47:46+08:00",
+    "chars": 23328,
+    "sha256": {
+      "txt": "f2f8b71e804c68ba7ba45d596d9019b901af1da7c8c99acace386ea63c33b3dc",
+      "wiki.txt": "16962b306c5f455a6700a30ed9dc79c179477e472277da1fbae4ab43941451ce"
+    },
+    "evidence_tier": "B",
+    "usable_for_quotes": true,
+    "edition_note": ""
+  },
+  "hanshan_xia": {
+    "title": "老子道德經註/下篇",
+    "url": "https://zh.wikisource.org/wiki/%E8%80%81%E5%AD%90%E9%81%93%E5%BE%B7%E7%B6%93%E8%A8%BB/%E4%B8%8B%E7%AF%87",
+    "revid": "2561508",
+    "fetched_at": "2026-12-04T10:47:46+08:00",
+    "chars": 26674,
+    "sha256": {
+      "txt": "393fde0cd3c64b5d9d2704c83a018d59e80970f92c17abc34c5eb2c5b9b59bbe",
+      "wiki.txt": "08de770b2b13b785e509c8f4fa014a2d795aa2228b97ede079b57b9e31d2ddec"
+    },
+    "evidence_tier": "B",
+    "usable_for_quotes": true,
+    "edition_note": ""
+  },
+  "jiaohong_1": {
+    "title": "老子翼/卷一",
+    "url": "https://zh.wikisource.org/wiki/%E8%80%81%E5%AD%90%E7%BF%BC/%E5%8D%B7%E4%B8%80",
+    "revid": "1374772",
+    "fetched_at": "2026-12-04T10:47:46+08:00",
+    "chars": 10397,
+    "sha256": {
+      "txt": "fa3f807f0a10a77644384898b73285e81b55dccd303e304d6d8f25ac4fc72926",
+      "wiki.txt": "e0114581b772d2f8a2d6c8a4db10acb0945208875d8ccbc3dd70af8a3ce2cb4c"
+    },
+    "evidence_tier": "B",
+    "usable_for_quotes": true,
+    "edition_note": ""
+  },
+  "houhanshu_xiangkai": {
+    "title": "後漢書/卷30下",
+    "url": "https://zh.wikisource.org/wiki/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B730%E4%B8%8B",
+    "revid": "2563736",
+    "fetched_at": "2026-12-04T10:47:50+08:00",
+    "chars": 1119,
+    "sha256": {
+      "txt": "2f2635ac2c27c3ba6c7faf711daec93e970dc18277fb3ab17a4465008a14406d",
+      "wiki.txt": "b882a6c47832c8a4ae624fbfd6a02ca54ab01ddcf8e35acab65f2c6814ff1b75"
+    },
+    "evidence_tier": "A",
+    "usable_for_quotes": false,
+    "edition_note": "襄楷奏疏正文在代本中為空，僅存標題與少量前文；不可引。"
+  },
+  "yuanshi_shilao": {
+    "title": "元史/卷202",
+    "url": "https://zh.wikisource.org/wiki/%E5%85%83%E5%8F%B2/%E5%8D%B7202",
+    "revid": "2190450",
+    "fetched_at": "2026-12-04T10:47:50+08:00",
+    "chars": 7102,
+    "sha256": {
+      "txt": "7cd58ba84a9c989f6b4473b3002859f75dbcf312abd294b9cdcd2a04035b6b4a",
+      "wiki.txt": "0842af053bb4c41599de6cac1b65b59863ea7984e7f2b472e071e60f22643036"
+    },
+    "evidence_tier": "A",
+    "usable_for_quotes": true,
+    "edition_note": ""
+  },
+  "xintangshu_xuanju": {
+    "title": "新唐書/卷044",
+    "url": "https://zh.wikisource.org/wiki/%E6%96%B0%E5%94%90%E6%9B%B8/%E5%8D%B7044",
+    "revid": "2017555",
+    "fetched_at": "2026-12-04T10:49:21+08:00",
+    "chars": 5791,
+    "sha256": {
+      "txt": "80e7a91b6ff0bf825579cc116df3744a3f41549ee8e543df64f3835b7f246924",
+      "wiki.txt": "e3f695cb16c560da82f9f455ab5dadbcecc88876e1b9be04d2a5872f1a537b62"
+    },
+    "evidence_tier": "A",
+    "usable_for_quotes": true,
+    "edition_note": ""
+  },
+  "songshi_zhenzong": {
+    "title": "宋史/卷008",
+    "url": "https://zh.wikisource.org/wiki/%E5%AE%8B%E5%8F%B2/%E5%8D%B7008",
+    "revid": "7908326",
+    "fetched_at": "2026-12-04T10:49:21+08:00",
+    "chars": 12159,
+    "sha256": {
+      "txt": "56c69827ac593037007fe192461da683df90f0bf92f15a9b5345f630a5786eb9",
+      "wiki.txt": "29c5988b8ff99645602134aab6fe249eb6c63ad4e295882da3ceae3e758ffdf1"
+    },
+    "evidence_tier": "A",
+    "usable_for_quotes": true,
+    "edition_note": ""
+  },
+  "guodian_laozi": {
+    "title": "郭店楚墓竹簡",
+    "url": "https://zh.wikisource.org/wiki/%E9%83%AD%E5%BA%97%E6%A5%9A%E5%A2%93%E7%AB%B9%E7%B0%A1",
+    "revid": "1705904",
+    "fetched_at": "2026-12-04T11:00:03+08:00",
+    "chars": 28368,
+    "sha256": {
+      "txt": "10d36421d26a61c6ca557f33c531269ab3262a932c61a4785a801f6f499469e4",
+      "wiki.txt": "b87341c1f16c96d5e312421b0a91099cbbf82a31448aa8d1dafb920030dde81e"
+    },
+    "evidence_tier": "B",
+    "usable_for_quotes": true,
+    "edition_note": ""
+  }
+}
