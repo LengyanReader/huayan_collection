@@ -576,6 +576,12 @@ for obj in sorted(os.listdir(ARTICLES)):
         ):
             if token not in html:
                 bad.append(label)
+        if not re.search(r"tag==='SVG'", html) or 'p.tagName.toUpperCase()' not in html:
+            bad.append('祖师名深链未排除 SVG 文本')
+        cjs_path = os.path.join(DEMO, 'js', 'common.js')
+        cjs = open(cjs_path, encoding='utf-8').read() if os.path.exists(cjs_path) else ''
+        if not re.search(r"n\.tagName\.toUpperCase\(\)\s*===\s*['\"]SVG['\"]", cjs):
+            bad.append('共享术语标注未排除 SVG 文本')
     # 会众名号 EDA 页：数据与调用在页面内，渲染器本体在 js/common.js（外链共享），故分处检查。
     # 分源之要：经文事实（ARTICLE_ASSEMBLY）须与编辑性析构（ARTICLE_EDA）并存且页面明言之。
     if 'var ARTICLE_EDA' in html:

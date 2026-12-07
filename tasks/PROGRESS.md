@@ -4795,6 +4795,28 @@ done(
 - **重建**：以 `git show HEAD:data/translation/standalone_articles.yaml` 暫換後執行 `build.py`，完後還原工作區版本，避開 L.539 登記表修訂污染；重建 `articles/kongzi.html`、`articles/index.html`、`tabs/gap.html`。
 - **授權邊界**：本地 commit；push 未授權。
 
+
+
+
+## 三语线·L.519 v1 再处理＋译注信度（2026-12-04）
+
+- **调研缺口**：术语库 50 条仅 13 带藏文字形；偈颂祖本为主未落；注释/信度/拼装字段缺失；英文文体未统一；seg5 枚举清单需 M5；B/C 算力挂起。
+- **再处理**：ch1/ch14–18 共 35 段有译文——正文按 v1 转繁体、术语照 T10n0279 可控归一；补 `confidence` 四轴＋grade、`zh_compose`、`zh_pre_v1`/`en_pre_v1` 历史。
+- **译注**：20 段带 `annotations`；seg5 条目草稿 5 项（金网/帐/盖/缯绮/垫褥），`པོག་རེ` 与八十「層級」异文各照底本；页面徽标 M5 草稿·待签。
+- **偈颂**：ch17 合译窗补 `verse_policy=模型白话；祖本为主待核`。
+- **产物**：`reprocess_L519_v1.py`、`verify_annotations_L519.py`、`tibetan_avatamsaka_v1_reprocess_L519.json`、`..._v1_verify_L519.json`、`..._v1_gap_L519.json`。
+- **门禁**：v1 verifier PASS（35 译/20 注/C34+D1/0 error/3 warn）；M2 G2.2/G2.3/G2.5 PASS，G2.1 FAIL=1（18 5/6+19–31 预期）。
+- **跨线未绿（非本轮）**：haiyun C14、t1 bikan/反向验证、4 篇文章 updated_at 声明不符；须另批修复。
+- **next**：M5 seg5 签核；seg6 逐项注；ch17 段级祖本验证；M6 glossary 藏文字形补齐；ch19–31 按 v1。
+
+## 三语线·L.519 v1 续（seg6 逐项注＋M5 待签）（2026-12-04）
+
+- **seg6 归一**：一萬→十千（天女/梵王/光明）、大梵天眾→梵王、座席→座；补 5 条逐项译注（珠瓔/衣服/天女/梵王/光明），注 12 条；天女/天子异文标 B。
+- **seg5 M5 待签**：新增 m5_review 4 问（པོག་རེ 墊褥/層級、座名普光明藏/遍照藏、天女/天子、十千数词），签核人/日期空白；页面显示“M5 待签清单（未签）”。
+- **校验**：verify_annotations_L519 PASS（35 译/20 注/C34+D1/0 error/2 warning）；M2 G2.2/G2.3/G2.5 PASS，G2.1 FAIL=1（18 5/6+19–31 预期）。
+- **跨线**：全局 verify_demo 4 项既有失败（haiyun C14、t1 bikan/反向、4 篇 updated_at）仍在，非本轮。
+- **next**：M5 seg5 人工签核；ch17 段级祖本；M6 glossary 字形；ch19–31。
+
 ## L.559（獨立文章）· 2026-12-04 · 《孟子》篇交付記錄
 
 - **成篇**：`docs/宗派研究/孟子：性善、仁政與士的尊嚴.md`，凡例＋閱讀路徑＋導論＋十五節＋結論，附錄 A–D 與參考來源；29,198 CJK、8 圖、23 表、18 段 EN。
@@ -4834,7 +4856,6 @@ done(
 - **待核**：莊周生卒與國別、蒙之宋梁、郭象刪篇動機、篇卷分合、道藏原刻葉次、影本冊次（卷一、十、二十二以外）、王闓運與章炳麟底本（詳正文與附錄 A、C）。
 - **授權邊界**：本地 commit；push 未授權。
 
-
 ---
 
 2026-12-07 · 《荀子》篇交付記錄
@@ -4847,3 +4868,12 @@ done(
 - **門禁**：`python .harness/check.py .` → OK；390px 量測 `docSW=390 / innerWidth=390`、0 溢出、console 無 error、25 張表。
 - **待核**：生卒與遊齊之年（五十／十五）、〈性惡〉與〈禮論〉先後、〈非十二子〉「五行」實指、〈大略〉以下真偽、楊倞改名與卷次、蘭陵令任期、漢志三十三篇與劉向三十二篇之異、〈辨荀子〉與〈讀荀子書後〉撰者（詳正文與附錄 A）。
 - **授權邊界**：本地 commit；push 未授權。
+
+
+## 三语线·L.519 v1 ch19 开段（2026-12-04）
+
+- **ch19 开批**：品14〈须弥顶上偈赞品〉146 段／15,022 字符；seg1（324 字符/4 shad）整段触发 1800s 上限仅 9 字符 → 3 子段（78/123/123）中英齐备后 compose；ch19 1/6。
+- **v1**：ch19 seg1 已纳入 reprocess（繁体/术语/confidence/zh_compose/zh_pre_v1）；v1 verifier 36 译/21 注/C35+D1/0 error。
+- **G2.2**：b3 ch19 bo_open 旧偏移半词错切，登记〔订正〕→ PASS。
+- **门禁**：G2.2/G2.3/G2.5 PASS；G2.1 FAIL=1（18 5/6、19 1/6＋20–31）；G2.4 manual；全局 verify_demo 4 项跨线既有失败仍在。
+- **next**：ch19 seg2（614 字符/22 shad，必须 3 子段）→ seg3–6；M5 seg5 并行；M6 字形；ch17 祖本。

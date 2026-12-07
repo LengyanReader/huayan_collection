@@ -1,0 +1,48 @@
+{
+ "batch": "L.519",
+ "date": "2026-12-07",
+ "report": [
+  {
+   "file": "tibetan_avatamsaka_trilingual_segments.json",
+   "chapter": 1,
+   "segments": 1552,
+   "changed": 6
+  },
+  {
+   "file": "tibetan_avatamsaka_trilingual_segments_ch14.json",
+   "chapter": 14,
+   "segments": 278,
+   "changed": 6
+  },
+  {
+   "file": "tibetan_avatamsaka_trilingual_segments_ch15.json",
+   "chapter": 15,
+   "segments": 170,
+   "changed": 6
+  },
+  {
+   "file": "tibetan_avatamsaka_trilingual_segments_ch16.json",
+   "chapter": 16,
+   "segments": 201,
+   "changed": 6
+  },
+  {
+   "file": "tibetan_avatamsaka_trilingual_segments_ch17.json",
+   "chapter": 17,
+   "segments": 712,
+   "changed": 5
+  },
+  {
+   "file": "tibetan_avatamsaka_trilingual_segments_ch18.json",
+   "chapter": 18,
+   "segments": 33,
+   "changed": 6
+  },
+  {
+   "file": "tibetan_avatamsaka_trilingual_segments_ch19.json",
+   "chapter": 19,
+   "segments": 146,
+   "changed": 1
+  }
+ ]
+}

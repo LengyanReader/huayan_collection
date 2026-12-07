@@ -1,0 +1,264 @@
+Verifying C:\DA_Practice\huayan_collection\web\demo\index.html
+
+  OK:   index.html (8,463 bytes)
+  OK:   index: starts with <!DOCTYPE html>
+  OK:   index: ends with </html>
+  OK:   famai shell: routes lineage subpage + registry provenance present
+  OK:   F.3 person-chronicle 5τÑû/33τ½Ö┬╖sourced28ΘÇÉσ¡ùσ£¿σ£║┬╖pending5µáçπÇöσ╛àµá╕πÇò
+  OK:   F.4 σÅ¬Φ»╗µèòσ╜▒ S3Φªüσ£░12┬╖S4τÑûσ╕ê18/Θ¬¿σ╣▓5Σ╕û┬╖S5Φë▓σ¥ù6┬╖µ£¬σà╖σÉìσ╝ƒσ¡É7µáçπÇöσ╛àµá╕πÇò┬╖σÅìσÉæΦ╛╣σ╖▓σëö
+  OK:   F.5 ΦºåΦºëµîüσ╣│ µ╗æΦ╜¿500ΓÇô900┬╖µÉ£τ┤ó/tooltip┬╖µ£▒τ║óGhost┬╖τ╛èτÜ«τ║╕σ¡ùµáê┬╖µû¡τé╣σè¿τö╗┬╖σ╣┤σÅ╖Φ»Üσ«₧πÇöσ╛àµá╕πÇò
+  OK:   F.6a µ│òΦäëµù╢Θù┤σîû g-linmap┬╖toggle┬╖person_geo 171 µ¥í┬╖τÑûσ╕ê geo Φªåτ¢û 18/18
+  OK:   G.0 D3 v7.9.0 σåàΦüö┬╖lineage_net σÅ¬Φ»╗µèòσ╜▒ 80 τé╣/97 Φ╛╣/22 µö»┬╖Θ¢╢Φç¬τÄ»┬╖Θ¢╢ΦçåΘÇáΦ╛╣
+  OK:   G.1 σìòτÑûσ¡Éµáæ d3-hierarchy∩╝Ühierarchy/tree.nodeSize/zoom/µèÿσÅá/lin-g/elbow Φ┐₧τ║┐Θ╜Éσñç
+  OK:   G.2 σà¿µ│òΦäëτ╜æτ╗£ d3-force∩╝Ülineage-net-svg σ«╣σÖ¿┬╖σè¢σ»╝σÉæ┬╖Σ╕ëΦ╛╣σ₧ï┬╖Θ¥ÖµÇüσà£σ║òΦ╛╣Φí¿σ£¿σ£║
+  OK:   G.3 µö╛σ░äσ╝Åµù╢Θù┤Φ╜┤ d3.tree radial∩╝Ülineage-radial-svg σ«╣σÖ¿┬╖linkRadial Φ┐₧τ║┐┬╖τ║¬σ╣┤/Σ╗úΘÖàΦºÆ┬╖S4 σ╝ƒσ¡ÉΘô╛ΘÇÉσ¡ùσà£σ║òσ£¿σ£║
+  OK:   G.4 σ¢¢Φºåσ¢╛Φüöσè¿┬╖ΘÇëµï⌐µÇ╗τ║┐∩╝Übs-status Θ¥óµ¥┐┬╖bsSelect/bsApply Φ╖¿Φºåσ¢╛Θ½ÿΣ║«┬╖.bs-hl/.bs-neighbor┬╖URL σÉ½ sel/view Θ¢╢σ¥Éµáç
+  OK:   F.2 shanhe subpage + license page complete (registry live verified)
+  OK:   index: links to all 6 tab pages
+
+Verifying tabs/lineage.html (µ│òΦäëΣ╝áµë┐)
+  OK:   lineage: DOCTYPE
+  OK:   lineage: ends with </html>
+  OK:   lineage: div balanced (59)
+  OK:   lineage: var GRAPH embedded
+  OK:   lineage: size 423,159 bytes
+Verifying tabs/gap.html (σìÄΣ╕Ñµûçτî«)
+  OK:   gap: DOCTYPE
+  OK:   gap: ends with </html>
+  OK:   gap: div balanced (254)
+  OK:   gap: var GAP embedded
+  OK:   gap: sidebar nav links (12)
+  OK:   gap: size 2,638,267 bytes
+Verifying tabs/jiaoxing.html (µòÖµ╡╖ΦíîΣ║æ)
+  OK:   jiaoxing: DOCTYPE
+  OK:   jiaoxing: ends with </html>
+  OK:   jiaoxing: div balanced (358)
+  OK:   jiaoxing: var PRACTICE_DATA embedded
+  OK:   jiaoxing: sidebar nav links (14)
+  OK:   jiaoxing: size 2,720,867 bytes
+Verifying tabs/frontier.html (σëìµ▓┐σ»╣Φ»¥)
+  OK:   frontier: DOCTYPE
+  OK:   frontier: ends with </html>
+  OK:   frontier: div balanced (95)
+  OK:   frontier: var FRONTIER_DATA embedded
+  OK:   frontier: sidebar nav links (8)
+  OK:   frontier: size 2,577,663 bytes
+Verifying tabs/cosmology.html (Σ╕ûΣ╕╗σªÖΣ╕Ñ)
+  OK:   cosmology: DOCTYPE
+  OK:   cosmology: ends with </html>
+  OK:   cosmology: div balanced (110)
+  OK:   cosmology: var SPIRIT_DATA embedded
+  OK:   cosmology: sidebar nav links (5)
+  OK:   cosmology: size 2,586,249 bytes
+Verifying tabs/spirit.html (τü╡µÇºΣ╗üµ£¼)
+  OK:   spirit: DOCTYPE
+  OK:   spirit: ends with </html>
+  OK:   spirit: div balanced (92)
+  OK:   spirit: var SPIRIT_DATA embedded
+  OK:   spirit: sidebar nav links (7)
+  OK:   spirit: size 2,577,077 bytes
+  OK:   haiyun evidence: µ¥íτ¢«∩╝Ü38 µ¥í∩╝êstrong 23∩╝Åmedium 10∩╝Ålimit 5∩╝ë
+    σ«₧Φ»üσ║ôσ╝òτö¿∩╝Ü38 σñä∩╝îµ╢ë 38/38 µ¥í
+      µÅÉτñ║ D µ£ë 52 Σ╕¬Φ╛âΘò┐µ«╡ΦÉ╜µ£¬ΦºüΣ┐íσ║ªµáçΦ«░∩╝êΘí╗Σ║║σ╖Ñτí«Φ«ñµÿ»σÉªΣ╕║τ║»Φ┐çµ╕íσÅÑ∩╝ë
+      µÅÉτñ║ F1 Σ╕ñσ║ôτ╝ûσÅ╖Σ╕ìµÆ₧∩╝êT0 7 µ¥í∩╝ÅT1 4 µ¥í∩╝ë
+      µÅÉτñ║ I ΘÖäσ╜òτ¢«σ╜ò 4 Θí╣τÜåµ£ëµ¡úµûçµáçΘóÿ∩╝êΣ╕ÇπÇüΣ╕âπÇüΣ║îπÇüΣ║ö∩╝ë
+    FAIL 1 Θí╣∩╝Ü
+      - F µ¡úµûçσ╝òτö¿Σ║å T1 σ║ôΣ╕ìσ¡ÿσ£¿Σ╣ïτ╝ûσÅ╖∩╝ÜC14
+  FAIL: haiyun: draft Θù¿τªüσñ▒Φ┤Ñ∩╝êrc=1∩╝ë
+  OK:   haiyun: σÅìσÉæΘ¬îΦ»ü 22/22 σªéµ£ƒσñ▒Φ┤Ñ
+  OK:   t1 quote: ALL CHECKS PASSED
+    D σÉªσ«ÜµÇºΦ«░σ╜ò∩╝êµ»öσïÿΘí╗σÅîσÉæ∩╝ë
+    E τ╗ôΦ«║Φªåτ¢ûΣ║öΦèé
+    F σ╝òτö¿Σ╕ìµé¼τ⌐║
+      FAIL  τ╗ôΦ«║σ╝òτö¿Σ╕ìσ¡ÿσ£¿τÜäσ╝òµûç C14
+    σ╝òµûç 31∩╝ÅσÉªσ«ÜΦ«░σ╜ò 4∩╝Åτ╗ôΦ«║ 5 Φèé
+    FAIL∩╝ê2 Θí╣∩╝ë
+  FAIL: t1: bikan Θù¿τªüσñ▒Φ┤Ñ∩╝êrc=1∩╝ë
+      OK    σÉªσ«ÜΦ«░σ╜òσêáΘÖñ         ΓåÆτö▒bikan µìòΦÄ╖∩╝êσ╝òµûç=ΘÇÜΦ┐ç∩╝ë
+      OK    τ╗ôΦ«║σ╝òτö¿µé¼τ⌐║         ΓåÆτö▒bikan µìòΦÄ╖∩╝êσ╝òµûç=ΘÇÜΦ┐ç∩╝ë
+      OK    τ╗ôΦ«║τ╝║Σ╕ÇΦèé          ΓåÆτö▒bikan µìòΦÄ╖∩╝êσ╝òµûç=ΘÇÜΦ┐ç∩╝ë
+      SKIP  id µû¡σÅ╖          πÇÉΘöÜτé╣Σ╕ìσ¡ÿσ£¿∩╝îσÅÿσ╝éµ£¬τöƒµòêΓÇöΓÇöΣ╕ìτ«ùΘÇÜΦ┐çπÇæ
+    
+    σ»╣τàº∩╝Üµ£¬σÅÿσ╝éΣ╣ïσ║ô quote rc=0∩╝ÅσÅ░Φ┤ª rc=1∩╝ê**τ½ƒσñ▒Φ┤Ñ**∩╝ë
+    σÅìσÉæΘ¬îΦ»ü 7/8 σªéµ£ƒσñ▒Φ┤Ñ
+    FAIL∩╝Üµ£¬σÅÿσ╝éΣ╣ïσ║ôτ½ƒΣ╕ìΦ┐ç∩╝îΘù¿τªüµ£¼Φ║½µ£ëΦ»»
+  FAIL: t1: σÅìσÉæΘ¬îΦ»üµ£¬σà¿µò░µìòΦÄ╖∩╝êrc=1∩╝ë
+  OK:   jj Θù¿τªü: ALL CHECKS PASSED∩╝êL.111 Σ╣¥Σ╣¥ΦÅ»σÜ┤ OCR τ½ïσåî∩╝ë
+  OK:   jj σÅìσÉæ: σÅìσÉæΘ¬îΦ»ü∩╝Ü8/8 σªéµ£ƒµìòΦÄ╖
+
+Verifying articles/ (standalone article pages)
+
+  OK:   articles/index: catalog title
+  OK:   articles/index: links to 136 article pages
+  OK:   articles/index: all hrefs resolve
+  OK:   articles updated_at: 106 µ¥íσú░µÿÄτÜåΣ╕║ ISO YYYY-MM-DD
+  OK:   articles updated_at: µùáµ£¬µ│¿σåîΦÇîµÿ╛µù╢Θù┤ΦÇà
+  OK:   articles updated_at: 106 µ¥íσú░µÿÄΣ╕ÄΣ║ºτë⌐Σ╕ÇΣ╕Çσ»╣Φ┤ª
+  OK:   articles/ai-wisdom-alignment.html (110,765 bytes, all checks)
+  OK:   articles/avatamsaka-studies.html (260,938 bytes, all checks)
+  OK:   articles/buddhist-ai.html (222,124 bytes, all checks)
+  OK:   articles/chan-beyond.html (288,687 bytes, all checks)
+  OK:   articles/chan-traces.html (96,277 bytes, all checks)
+  OK:   articles/daojia-origins.html (130,842 bytes, all checks)
+  OK:   articles/daozang-tongkao.html (247,494 bytes, all checks)
+  OK:   articles/faxiang.html (80,405 bytes, all checks)
+  OK:   articles/firsthui-jiaopan.html (63,670 bytes, all checks)
+  OK:   articles/four-agamas-southern-buddhism.html (158,546 bytes, all checks)
+  OK:   articles/haiyun-lectures.html (279,327 bytes, all checks)
+  OK:   articles/huayan-80-60-matrix.html: skip_html σàÑσÅú (external builder┬╖10,842B) ΓÇö DOCTYPE/µö╢σ░╛/Σ╜ôΘçÅ OK
+  OK:   articles/huayan-asamkhya-pin.html (88,350 bytes, all checks)
+  OK:   articles/huayan-chufaxin-gongde-pin.html (180,580 bytes, all checks)
+  OK:   articles/huayan-dazang-mapping.html (536,354 bytes, all checks)
+  OK:   articles/huayan-doushuaigongzhongjizan-pin.html (78,704 bytes, all checks)
+  OK:   articles/huayan-fanxing-pin.html (123,813 bytes, all checks)
+  OK:   articles/huayan-fobusiyi-pin.html (110,172 bytes, all checks)
+  OK:   articles/huayan-guangmingjue-pin.html (147,648 bytes, all checks)
+  OK:   articles/huayan-jingxing-pin.html (139,597 bytes, all checks)
+  OK:   articles/huayan-lishijian-pin.html (204,308 bytes, all checks)
+  OK:   articles/huayan-mingfa-pin.html (176,578 bytes, all checks)
+  OK:   articles/huayan-putanxing-pin.html (86,645 bytes, all checks)
+  OK:   articles/huayan-rlchuxian-pin.html (126,331 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-01.html (63,876 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-02.html (64,351 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-03.html (63,934 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-04.html (63,767 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-05.html (64,082 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-06.html (65,218 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-07.html (71,789 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-08.html (64,740 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-09.html (63,784 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-10.html (65,378 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-11.html (63,877 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-12.html (63,158 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-13.html (65,712 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-14.html (63,287 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-15.html (63,217 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-16.html (62,822 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-17.html (64,126 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-18.html (73,225 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-19.html (66,276 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-20.html (64,780 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-21.html (62,349 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-22.html (62,497 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-23.html (62,183 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-24.html (62,574 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-25.html (65,669 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-26.html (63,076 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-27.html (62,399 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-28.html (65,167 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-29.html (62,280 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-30.html (63,758 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-31.html (61,977 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-32.html (69,017 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-33.html (62,922 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-34.html (71,179 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-35.html (71,260 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-36.html (68,480 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-37.html (66,598 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-38.html (72,155 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-39.html (72,702 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-40.html (75,554 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-41.html (75,623 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-42.html (73,688 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-43.html (63,403 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-44.html (61,883 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-45.html (63,996 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-46.html (61,271 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-47.html (61,005 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-48.html (62,440 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-49.html (61,339 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-50.html (63,164 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-51.html (75,839 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-52.html (92,258 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-53.html (63,989 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-54.html (75,340 bytes, all checks)
+  OK:   articles/huayan-rufajie-can-index.html (64,403 bytes, all checks)
+  OK:   articles/huayan-rufajie-journey.html: skip_html σàÑσÅú (external builder┬╖33,480B) ΓÇö DOCTYPE/µö╢σ░╛/Σ╜ôΘçÅ OK
+  OK:   articles/huayan-rufajie-pin.html (639,645 bytes, all checks)
+  OK:   articles/huayan-series-outline.html (79,708 bytes, all checks)
+  OK:   articles/huayan-shengdoushuaitiangong-pin.html (92,610 bytes, all checks)
+  OK:   articles/huayan-shengxumishanding-pin.html (133,288 bytes, all checks)
+  OK:   articles/huayan-shengyemotiangong-pin.html (81,518 bytes, all checks)
+  OK:   articles/huayan-shidi-pin.html (166,720 bytes, all checks)
+  OK:   articles/huayan-shiding-pin.html (141,336 bytes, all checks)
+  OK:   articles/huayan-shihuiuxiang-pin.html (201,087 bytes, all checks)
+  OK:   articles/huayan-shiren-pin.html (91,426 bytes, all checks)
+  OK:   articles/huayan-shishenxiang-pin.html (90,939 bytes, all checks)
+  OK:   articles/huayan-shitong-pin.html (84,876 bytes, all checks)
+  OK:   articles/huayan-shiwujincang-pin.html (111,006 bytes, all checks)
+  OK:   articles/huayan-shixing-pin.html (99,589 bytes, all checks)
+  OK:   articles/huayan-shizhu-pin.html (162,625 bytes, all checks)
+  OK:   articles/huayan-shouliang-pin.html (76,233 bytes, all checks)
+  OK:   articles/huayan-sidi-pin.html (134,451 bytes, all checks)
+  OK:   articles/huayan-studies.html (74,011 bytes, all checks)
+  OK:   articles/huayan-suihao-pin.html (89,935 bytes, all checks)
+  OK:   articles/huayan-wenming-pin.html (155,369 bytes, all checks)
+  OK:   articles/huayan-xianshou-pin.html (199,984 bytes, all checks)
+  OK:   articles/huayan-xumidingjizan-pin.html (146,690 bytes, all checks)
+  OK:   articles/huayan-yemogongzhongjizan-pin.html (90,726 bytes, all checks)
+  OK:   articles/huayan-zhuchu-pin.html (82,291 bytes, all checks)
+  OK:   articles/huayan-zong.html (59,751 bytes, all checks)
+  OK:   articles/huazang-shijie.html (154,758 bytes, all checks)
+  OK:   articles/jj-huayan-collation.html: skip_html σàÑσÅú (external builder┬╖3,505,841B) ΓÇö DOCTYPE/µö╢σ░╛/Σ╜ôΘçÅ OK
+  OK:   articles/lou-yulie.html (147,790 bytes, all checks)
+  OK:   articles/master-chengguan.html (105,368 bytes, all checks)
+  OK:   articles/master-dushun.html (98,915 bytes, all checks)
+  OK:   articles/master-fazang.html (90,210 bytes, all checks)
+  OK:   articles/master-litongxuan.html (82,712 bytes, all checks)
+  OK:   articles/master-mengcan.html (70,691 bytes, all checks)
+  OK:   articles/master-zhiyan.html (83,651 bytes, all checks)
+  OK:   articles/master-zongmi.html (120,866 bytes, all checks)
+  OK:   articles/mimi.html (70,382 bytes, all checks)
+  OK:   articles/mirror-mind.html (212,072 bytes, all checks)
+  OK:   articles/nanyu.html (54,445 bytes, all checks)
+  OK:   articles/panjiao.html (169,006 bytes, all checks)
+  OK:   articles/piluzhena.html (145,228 bytes, all checks)
+  OK:   articles/puxian-sanmei.html (136,878 bytes, all checks)
+  OK:   articles/ru-lai-xian-xiang.html (251,143 bytes, all checks)
+  OK:   articles/rulai-minghao.html (155,012 bytes, all checks)
+  OK:   articles/ruxue-overview.html (323,571 bytes, all checks)
+  OK:   articles/sanshiqi.html (68,390 bytes, all checks)
+  OK:   articles/shijie-chengjiu.html (143,702 bytes, all checks)
+  OK:   articles/shizhu-miaoyan.html: µò░µì«τºæσ¡ª schema σÑæτ║ª 23 Θö«Φ╖»σ╛äΘ╜Éσñç
+  OK:   articles/shizhu-miaoyan.html (2,055,455 bytes, all checks)
+  OK:   articles/tiantai.html (72,010 bytes, all checks)
+  OK:   articles/tibetan-avatamsaka-alignment-demo.html: skip_html σàÑσÅú (external builder┬╖31,568B) ΓÇö DOCTYPE/µö╢σ░╛/Σ╜ôΘçÅ OK
+  OK:   articles/tibetan-avatamsaka-trilingual-ch01.html (41,353 bytes, all checks)
+  OK:   articles/tibetan-avatamsaka-trilingual-ch14.html (39,791 bytes, all checks)
+  OK:   articles/tibetan-avatamsaka-trilingual-ch15.html (40,822 bytes, all checks)
+  OK:   articles/tibetan-avatamsaka-trilingual-ch16.html (37,557 bytes, all checks)
+  OK:   articles/tibetan-avatamsaka-trilingual-ch17.html (35,454 bytes, all checks)
+  OK:   articles/tibetan-avatamsaka-trilingual-ch18.html (37,165 bytes, all checks)
+  OK:   articles/tibetan-avatamsaka-trilingual.html: skip_html σàÑσÅú (external builder┬╖66,573B) ΓÇö DOCTYPE/µö╢σ░╛/Σ╜ôΘçÅ OK
+  OK:   articles/vijnana-mind.html (223,521 bytes, all checks)
+  OK:   articles/wuming-prajna.html (125,378 bytes, all checks)
+  OK:   articles/yikong.html (80,588 bytes, all checks)
+  OK:   articles/yogacarabhumi-guide.html (182,776 bytes, all checks)
+  OK:   articles/yongjia-xuanjue.html (78,647 bytes, all checks)
+  OK:   articles/zhenwei.html (106,519 bytes, all checks)
+  OK:   articles/zhougong.html (136,636 bytes, all checks)
+  OK:   tabs: all article-chip hrefs resolve
+  OK:   gap sidebar: 8 article entries link straight to standalone pages
+  OK:   gap: articlePageHref helper present
+
+Verifying built JavaScript syntax
+  OK:   js/can_panel.js: syntax OK
+  OK:   js/common.js: syntax OK
+  OK:   js/pin_nav.js: syntax OK
+  OK:   js/reading_pos.js: syntax OK
+  OK:   js/sutra_panel.js: syntax OK
+  OK:   articles/shizhu-miaoyan.html: data-science render ΓÇö OK  renderArticleBI: 196,882 chars, 14 sections, 6 svg, no leaks
+  OK:   articles/ru-lai-xian-xiang.html: story-comic render ΓÇö OK: 10µïì ┬╖ 3σ¢╛ ┬╖ 64 en-line
+  OK:   articles/shizhu-miaoyan.html: story-comic render ΓÇö OK: 4σ╣ò/26µá╝ ┬╖ 11µïì ┬╖ 4σ¢╛ ┬╖ 229 en-line
+  OK:   story-comic reverse ΓÇö σÅìσÉæΘ¬îΦ»ü∩╝Ü21/21 σªéµ£ƒσñ▒Φ┤Ñ + Σ╕ñµ¡úµ£¼ΘÇÜΦ┐ç
+  OK:   articles/shizhu-miaoyan.html: flow render ΓÇö OK: flow render - 40 classes, 414 members, 5 contiguous group bands; diagram has 40 cells + 5 bands + 4 arrows; cats/leaders present in DOM AND verbatim in T279 (no-loss); cats/leaders/vows/members all verbatim in T279; static (no interaction); no leaks
+  OK:   articles/ru-lai-xian-xiang.html: data-science render ΓÇö verify_data_science_render[ru-lai-xian-xiang]: ALL CHECKS PASSED
+  OK:   articles/shizhu-miaoyan.html: data-science render ΓÇö verify_data_science_render[shizhu-miaoyan]: ALL CHECKS PASSED
+  OK:   data-science reverse ΓÇö σÅìσÉæΘ¬îΦ»üΘÇÜΦ┐ç∩╝Ü50/50 σªéµ£ƒσñ▒Φ┤Ñ + Σ╕ñµ¡úµ£¼ΘÇÜΦ┐ç
+  OK:   shizhu: Σ╕ôΣ╣ªΘù¿τªü ΓÇö ALL CHECKS PASSED ΓÇöΓÇö πÇèΣ╕ûΣ╕╗σªÖΣ╕ÑσôüπÇïΘù¿τªüσà¿τ╗┐
+  OK:   shizhu: σÅìσÉæΘ¬îΦ»ü ΓÇö σÅìσÉæΘ¬îΦ»ü 10/10 σªéµ£ƒσñ▒Φ┤Ñ
+  OK:   ru-lai: Σ╕ôΣ╣ªΘù¿τªü ΓÇö ALL CHECKS PASSED ΓÇöΓÇö πÇèσªéµ¥ÑτÄ░τ¢╕σôüπÇïΘù¿τªüσà¿τ╗┐
+  OK:   ru-lai: σÅìσÉæΘ¬îΦ»ü ΓÇö σÅìσÉæΘ¬îΦ»ü 39/39 σªéµ£ƒσñ▒Φ┤Ñ
+
+========================================
+Γ¥î 3 ERROR(S) FOUND

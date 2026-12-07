@@ -1,0 +1,15 @@
+{
+ "batch": "L.519 v1",
+ "translated": 36,
+ "annotated": 21,
+ "grades": {
+  "C": 35,
+  "D": 1
+ },
+ "errors": [],
+ "warnings": [
+  "ch1 seg6: term 光明 not in zh (note: 八十作十千光明)",
+  "ch14 seg1: term 光明 not in zh (note: 八十作十千光明)"
+ ],
+ "status": "PASS"
+}

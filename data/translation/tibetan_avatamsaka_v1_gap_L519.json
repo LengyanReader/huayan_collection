@@ -1,0 +1,84 @@
+{
+ "id": "tibetan_avatamsaka_v1_gap_L519",
+ "batch": "L.519 v1",
+ "date": "2026-12-04",
+ "scope": "已译 ch1·ch14–18（36 段接受＋seg5 M5 草稿）",
+ "strengthened": [
+  "已译正文按 v1 转繁体；术语照 T10n0279 可控归一（天帝釋/師子座/普光明藏/妙勝殿）",
+  "每段补信度四轴＋grade＋basis；历史原译存 zh_pre_v1/en_pre_v1",
+  "每段补 zh_compose（single/window/subunits/en_parts/merged-into）",
+  "重点藏文条目加 annotations（藏文/汉/EN/注/级）",
+  "seg5 保留 M5 草稿徽标，逐项列金网/帐/盖/缯绮/垫褥，异文各照底本"
+ ],
+ "gaps": [
+  {
+   "id": "G1",
+   "topic": "术语库藏文字形缺口",
+   "status": "open",
+   "detail": "glossary 50 条仅 13 带 bo_unicode；37 条缺字形（M6）"
+  },
+  {
+   "id": "G2",
+   "topic": "偈颂祖本为主",
+   "status": "partial",
+   "detail": "ch17 合译窗仍以模型白话为正文；段级祖本对应未验，已标 verse_policy"
+  },
+  {
+   "id": "G3",
+   "topic": "M5 人工签核",
+   "status": "open",
+   "detail": "0 段已签；现有 grade C/D，不得称可引用译文"
+  },
+  {
+   "id": "G4",
+   "topic": "注释粒度",
+   "status": "partial",
+   "detail": "按术语表命中加注；未做逐句语法/名相解释"
+  },
+  {
+   "id": "G5",
+   "topic": "英文文体统一",
+   "status": "open",
+   "detail": "本轮只繁体中文化；英文术语/句法未按 v1 统一复核"
+  },
+  {
+   "id": "G6",
+   "topic": "枚举清单逐项审计",
+   "status": "partial",
+   "detail": "seg5 已逐项；seg6 三分段完成但未逐项加注"
+  },
+  {
+   "id": "G7",
+   "topic": "B/C 算力扩展",
+   "status": "hold",
+   "detail": "GGUF/API 提案挂起，须 A 档试点数据与显式授权"
+  }
+ ],
+ "next": [
+  "M5 seg5 人工签核",
+  "seg6 逐项术语注",
+  "ch17 段级祖本对应验证",
+  "M6 glossary bo 字形补齐",
+  "ch19–31 按 v1 批量"
+ ],
+ "cross_line_gate_drift": [
+  {
+   "gate": "haiyun draft",
+   "error": "结论引用不存在的引文 C14",
+   "owner": "海云讲记线",
+   "relation": "与本轮三语 v1 无关"
+  },
+  {
+   "gate": "t1 bikan / reverse",
+   "error": "bikan 门禁失败＋反向验证未全数捕获",
+   "owner": "T1 比勘线",
+   "relation": "与本轮三语 v1 无关"
+  },
+  {
+   "gate": "articles updated_at",
+   "error": "4 篇声明 2026-11-29 / 产物 2026-11-07",
+   "owner": "文章线",
+   "relation": "与本轮三语 v1 无关"
+  }
+ ]
+}

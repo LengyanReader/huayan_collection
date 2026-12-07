@@ -100,7 +100,39 @@
    "bam_po": 19,
    "en_raw": "The Mahāvaipulya Sūtra, Buddhāvataṃsaka, bam po 19.",
    "en_raw2": "Then, through the power of the Buddha, all the world systems of the eastern direction, and likewise those of the southern, western, and northern directions, as well as the intermediate direction of the northeast, [became visible].",
-   "body_en": "Then, through the power of the Buddha, all the world systems of the eastern direction, and likewise those of the southern, western, and northern directions, as well as the intermediate direction of the northeast, [became visible]."
+   "body_en": "Then, through the power of the Buddha, all the world systems of the eastern direction, and likewise those of the southern, western, and northern directions, as well as the intermediate direction of the northeast, [became visible].",
+   "chapter_no": 18,
+   "annotations": [
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    },
+    {
+     "bo": "འཇིག་རྟེན་གྱི་ཁམས",
+     "wylie": "'jig rten gyi khams",
+     "zh": "世界",
+     "en": "world realm",
+     "note": "祖本用世界",
+     "grade": "A"
+    }
+   ],
+   "zh_pre_v1": "《大方廣佛華嚴經》第十九包 隨後，藉著佛陀的神力，東方的一切世界，以及南方、西方、北方、東北方等各個方位，皆悉顯現。",
+   "en_pre_v1": "The Mahāvaipulya Sūtra, Buddhāvataṃsaka, bam po 19. Then, through the power of the Buddha, all the world systems of the eastern direction, and likewise those of the southern, western, and northern directions, as well as the intermediate direction of the northeast, [became visible].",
+   "style_version": "v1",
+   "zh_compose": "single",
+   "confidence": {
+    "忠实度": "first-ok",
+    "术语": "consistent",
+    "完整度": "complete",
+    "文体": "polished:L519-v1",
+    "grade": "C",
+    "basis": "v1 再处理：繁体＋祖本可控术语；忠实度待 M5 签核",
+    "ts": "2026-12-07T11:34:06"
+   }
   },
   {
    "no": 2,
@@ -179,6 +211,30 @@
     "frame": false,
     "needs_review": false,
     "ts": "2026-11-12T11:46:51"
+   },
+   "chapter_no": 18,
+   "annotations": [
+    {
+     "bo": "འཇིག་རྟེན་གྱི་ཁམས",
+     "wylie": "'jig rten gyi khams",
+     "zh": "世界",
+     "en": "world realm",
+     "note": "祖本用世界",
+     "grade": "A"
+    }
+   ],
+   "zh_pre_v1": "在東南方、西南方、西北方、下方及上方等一切世界之中，於此四大洲以及其餘每一處四大洲，皆悉顯現有如來如彼安住。",
+   "en_pre_v1": "In the southeastern direction, the southwestern direction, the northwestern direction, the downward direction, and the upward direction—in all the world systems of these intermediate directions—within each of these four-continent worlds, such as this one, those Tathāgatas likewise appeared to be residing.",
+   "style_version": "v1",
+   "zh_compose": "single",
+   "confidence": {
+    "忠实度": "first-ok",
+    "术语": "consistent",
+    "完整度": "complete",
+    "文体": "polished:L519-v1",
+    "grade": "C",
+    "basis": "v1 再处理：繁体＋祖本可控术语；忠实度待 M5 签核",
+    "ts": "2026-12-07T11:34:06"
    }
   },
   {
@@ -272,7 +328,71 @@
       "ts": "2026-11-13T14:55:48"
      }
     }
-   ]
+   ],
+   "chapter_no": 18,
+   "annotations": [
+    {
+     "bo": "བཅོམ་ལྡན་འདས",
+     "wylie": "bcom ldan 'das",
+     "zh": "世尊",
+     "en": "Blessed One",
+     "note": "祖本套语",
+     "grade": "A"
+    },
+    {
+     "bo": "ལྷའི་དབང་པོ་བརྒྱ་བྱིན",
+     "wylie": "lha'i dbang po brgya byin",
+     "zh": "天帝釋",
+     "en": "Śakra, lord of the gods",
+     "note": "祖本作天帝釋，非天主帝釋",
+     "grade": "A"
+    },
+    {
+     "bo": "བྱང་ཆུབ་སེམས་དཔའ",
+     "wylie": "byang chub sems dpa'",
+     "zh": "菩薩",
+     "en": "bodhisattva",
+     "note": "祖本用菩薩",
+     "grade": "A"
+    },
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    },
+    {
+     "bo": "རྫུ་འཕྲུལ",
+     "wylie": "rdzu 'phrul",
+     "zh": "神變",
+     "en": "miracle",
+     "note": "祖本用神變／神通",
+     "grade": "A"
+    },
+    {
+     "bo": "རི་རབ",
+     "wylie": "ri rab",
+     "zh": "須彌山",
+     "en": "Mount Sumeru",
+     "note": "祖本用須彌山",
+     "grade": "A"
+    }
+   ],
+   "zh_pre_v1": "那些菩薩們也承蒙如來的加持而宣說正法，並且各自覺知自己正安住在如來足下。\n世尊亦未收攝其所顯現的神變，便顯現出正往菩提樹下、位於須彌山頂帝釋天宮「最勝殿」的方向而去。",
+   "en_pre_v1": "Those bodhisattvas also, through the blessings of the Tathāgata, taught the Dharma and each perceived themselves to be sitting in the presence of the Tathāgata. Without retracting that miraculous manifestation, the Blessed One appeared to proceed from the foot of the Bodhi tree to the Vaijayanta palace of Śakra, the lord of the gods, atop the summit of Mount Sumeru.",
+   "style_version": "v1",
+   "zh_compose": "subunits:2",
+   "confidence": {
+    "忠实度": "unchecked",
+    "术语": "consistent",
+    "完整度": "subunit",
+    "文体": "polished:L519-v1",
+    "grade": "C",
+    "basis": "v1 再处理：繁体＋祖本可控术语；忠实度待 M5 签核",
+    "ts": "2026-12-07T11:34:06"
+   }
   },
   {
    "no": 4,
@@ -389,7 +509,47 @@
       "ts": "2026-11-15T15:33:13"
      }
     }
-   ]
+   ],
+   "chapter_no": 18,
+   "annotations": [
+    {
+     "bo": "བཅོམ་ལྡན་འདས",
+     "wylie": "bcom ldan 'das",
+     "zh": "世尊",
+     "en": "Blessed One",
+     "note": "祖本套语",
+     "grade": "A"
+    },
+    {
+     "bo": "རི་རབ",
+     "wylie": "ri rab",
+     "zh": "須彌山",
+     "en": "Mount Sumeru",
+     "note": "祖本用須彌山",
+     "grade": "A"
+    },
+    {
+     "bo": "འཇིག་རྟེན་གྱི་ཁམས",
+     "wylie": "'jig rten gyi khams",
+     "zh": "世界",
+     "en": "world realm",
+     "note": "祖本用世界",
+     "grade": "A"
+    }
+   ],
+   "zh_pre_v1": "正如世尊在此四洲世界中，顯現於須彌山頂；同樣地，在所有世界系的各個四洲世界中，也皆顯現於須彌山頂。且其往昔所賜予的加持，亦悉數顯現而未曾損減。",
+   "en_pre_v1": "Just as the Blessed One appeared to have ascended to the summit of Mount Sumeru in this four-continent world system, so too did he appear to others. Likewise, he appeared to proceed to the summit of Mount Sumeru in every four-continent world system of all the world realms. The previous blessings also appear without having diminished.",
+   "style_version": "v1",
+   "zh_compose": "en_parts:3",
+   "confidence": {
+    "忠实度": "first-ok",
+    "术语": "consistent",
+    "完整度": "subunit",
+    "文体": "polished:L519-v1",
+    "grade": "C",
+    "basis": "v1 再处理：繁体＋祖本可控术语；忠实度待 M5 签核",
+    "ts": "2026-12-07T11:34:06"
+   }
   },
   {
    "no": 5,
@@ -399,9 +559,9 @@
    "folio": "[238b.3]",
    "char_off": 1044,
    "bo": "དེ་ནས་ལྷའི་དབང་པོ་བརྒྱ་བྱིན་གྱིས་བཅོམ་ལྡན་འདས་རྣམ་ པར་རྒྱལ་བའི་ཁང་པ་ལོགས་སུ་མངོན་པར་གཤེགས་པ་རྒྱང་རིང་པོ་ནས་མཐོང་ནས་རྣམ་པར་རྒྱལ་བའི་ཁང་པའི་ནང་དུ་རིངས་པའི་གཟུགས་སུ་རྫུ་འཕྲུལ་གྱི་རང་བཞིན་སེང་གེའི་གདན་ཕྱོགས་རྣམ་པར་སྣང་བའི་སྙིང་པོ་ཅན་པོག་རེ་སྟོང་ཕྲག་བཅུས་བརྒྱན་པ། གསེར་གྱི་དྲ་བ་སྟོང་ ཕྲག་བཅུ་ཀུན་ཏུ་བྲེས་པ། གནམ་ཡོལ་སྟོང་ཕྲག་བཅུས་བླ་རེར་བྲེས་པ། གདུགས་སྟོང་ཕྲག་བཅུ་ཤིན་ཏུ་བཟུང་བ་དར་གྱི་ལྡ་ལྡི་སྟོང་ཕྲག་བཅུ་རབ་ཏུ་སྤྱངས་པ། ",
-   "zh": "",
-   "en": "",
-   "status": "needs_retry",
+   "zh": "爾時，天帝釋在妙勝殿前遙見世尊前來，即以神通力，於勝殿內化現師子座，名「普光明藏」〔異文：藏文直譯「遍照藏」〕，以十千墊褥而為莊嚴。\n十千金網遍佈交絡，十千種帳周遍張設，十千種蓋善為擎持，十千繒綺垂帶極為鮮明。",
+   "en": "At that time, Śakra, lord of the gods, saw from afar the Blessed One approaching the Vaijayanta Hall. By the power of his miracle, within the hall he manifested a lion throne named “Universal Light Treasury” (Tibetan literally “Array of Universal Illumination”), adorned with ten thousand cushions.\nTen thousand golden nets were spread everywhere; ten thousand canopies were arranged; ten thousand parasols were well upheld; ten thousand silk banners were brightly displayed.",
+   "status": "needs_review",
    "verified": true,
    "boundary": "soft",
    "subunits": [
@@ -471,6 +631,192 @@
     "glossary_src": "L.354a术语表+11-14供物表",
     "gen_s_total": 392.6,
     "ts": "2026-11-22T10:33:03"
+   },
+   "zh_badge": "M5 条目草稿 · 待人工签",
+   "en_badge": "M5 item-level draft · unsigned",
+   "zh_clean": {
+    "method": "m5-item-draft",
+    "complete": true,
+    "trimmed": false,
+    "validation": "ok",
+    "needs_review": false,
+    "source": "藏文逐项＋T10n0279 品13 祖本窗",
+    "note": "AI-assisted item-level draft; human sign required; not citable before M5"
+   },
+   "en_clean": {
+    "method": "m5-item-draft",
+    "complete": true,
+    "trimmed": false,
+    "validation": "ok",
+    "needs_review": false,
+    "source": "Tibetan items + T10n0279 pin13 ancestor window"
+   },
+   "m5_draft": {
+    "status": "unsigned",
+    "created": "2026-12-04T08:23:04",
+    "source": "Tibetan seg5 + 80-fascicle T10n0279 pin13 ancestor window",
+    "note": "AI-assisted item-level draft; པོག་རེ vs 八十「層級」异文待核；须人工签后方可引用",
+    "items": [
+     {
+      "bo": "པོག་རེ་སྟོང་ཕྲག་བཅུ",
+      "zh": "十千垫褥",
+      "en": "ten thousand cushions",
+      "note": "八十作「十千层级」·异文待核"
+     },
+     {
+      "bo": "གསེར་གྱི་དྲ་བ་སྟོང་ཕྲག་བཅུ",
+      "zh": "十千金网",
+      "en": "ten thousand golden nets",
+      "note": "八十同"
+     },
+     {
+      "bo": "གནམ་ཡོལ་སྟོང་ཕྲག་བཅུ",
+      "zh": "十千种帐",
+      "en": "ten thousand canopies",
+      "note": "八十同"
+     },
+     {
+      "bo": "གདུགས་སྟོང་ཕྲག་བཅུ",
+      "zh": "十千种盖",
+      "en": "ten thousand parasols",
+      "note": "八十同"
+     },
+     {
+      "bo": "དར་གྱི་ལྡ་ལྡི་སྟོང་ཕྲག་བཅུ",
+      "zh": "十千缯绮垂带",
+      "en": "ten thousand silk banners",
+      "note": "八十同"
+     }
+    ],
+    "ancestor": "T10n0279 品13：置普光明藏師子之座…十千層級…十千金網…十千種帳、十千種蓋…十千繒綺…"
+   },
+   "chapter_no": 18,
+   "annotations": [
+    {
+     "bo": "བཅོམ་ལྡན་འདས",
+     "wylie": "bcom ldan 'das",
+     "zh": "世尊",
+     "en": "Blessed One",
+     "note": "祖本套语",
+     "grade": "A"
+    },
+    {
+     "bo": "ལྷའི་དབང་པོ་བརྒྱ་བྱིན",
+     "wylie": "lha'i dbang po brgya byin",
+     "zh": "天帝釋",
+     "en": "Śakra, lord of the gods",
+     "note": "祖本作天帝釋，非天主帝釋",
+     "grade": "A"
+    },
+    {
+     "bo": "སེང་གེའི་གདན",
+     "wylie": "seng ge'i gdan",
+     "zh": "師子座",
+     "en": "lion throne",
+     "note": "祖本用「師子座」",
+     "grade": "A"
+    },
+    {
+     "bo": "རྣམ་པར་རྒྱལ་བའི་ཁང་པ",
+     "wylie": "rnam par rgyal ba'i khang pa",
+     "zh": "妙勝殿",
+     "en": "Vaijayanta Hall",
+     "note": "祖本作妙勝殿／勝殿",
+     "grade": "A"
+    },
+    {
+     "bo": "ཕྱོགས་རྣམ་པར་སྣང་བའི་སྙིང་པོ",
+     "wylie": "phyogs rnam par snang ba'i snying po",
+     "zh": "普光明藏",
+     "en": "Universal Light Treasury",
+     "note": "藏文直译「遍照藏」；八十作普光明藏",
+     "grade": "B"
+    },
+    {
+     "bo": "པོག་རེ",
+     "wylie": "pog re",
+     "zh": "墊褥",
+     "en": "cushion",
+     "note": "八十作「十千層級」；异文各照底本〔待核〕",
+     "grade": "C"
+    },
+    {
+     "bo": "གསེར་གྱི་དྲ་བ",
+     "wylie": "gser gyi dra ba",
+     "zh": "金網",
+     "en": "golden net",
+     "note": "八十作十千金網",
+     "grade": "A"
+    },
+    {
+     "bo": "གནམ་ཡོལ",
+     "wylie": "gnam yol",
+     "zh": "帳",
+     "en": "canopy",
+     "note": "八十作十千種帳",
+     "grade": "A"
+    },
+    {
+     "bo": "གདུགས",
+     "wylie": "gdungs",
+     "zh": "蓋",
+     "en": "parasol",
+     "note": "八十作十千種蓋",
+     "grade": "A"
+    },
+    {
+     "bo": "དར་གྱི་ལྡ་ལྡི",
+     "wylie": "dar gyi lda ldi",
+     "zh": "繒綺垂帶",
+     "en": "silk banner",
+     "note": "八十作十千繒綺以為垂帶",
+     "grade": "A"
+    }
+   ],
+   "zh_pre_v1": "尔时，天帝释在妙胜殿前遥见世尊前来，即以神通力，于胜殿内化现师子座，名「普光明藏」（藏文直译「遍照藏」〔异文〕），以十千垫褥（པོག་རེ；八十作「十千层级」，异文待核）而为庄严。\n十千金网遍布交络，十千种帐周遍张设，十千种盖善为擎持，十千缯绮垂带极为鲜明。",
+   "en_pre_v1": "At that time, Śakra, lord of the gods, saw from afar the Blessed One approaching the Vaijayanta Hall. By the power of his miracle, within the hall he manifested a lion throne named “Universal Light Treasury” (Tibetan literally “Array of Universal Illumination”), adorned with ten thousand cushions.\nTen thousand golden nets were spread everywhere; ten thousand canopies were arranged; ten thousand parasols were well upheld; ten thousand silk banners were brightly displayed.",
+   "style_version": "v1",
+   "zh_compose": "subunits:2",
+   "confidence": {
+    "忠实度": "first-ok",
+    "术语": "conflict:1",
+    "完整度": "subunit",
+    "文体": "polished:L519-v1",
+    "grade": "D",
+    "basis": "v1 再处理：繁体＋祖本可控术语；忠实度待 M5 签核",
+    "ts": "2026-12-07T11:34:06"
+   },
+   "m5_review": {
+    "status": "pending-human-sign",
+    "created": "2026-12-04T08:43:37",
+    "questions": [
+     {
+      "q": "པོག་རེ 应作「墊褥／靠墊」还是「層級」？",
+      "evidence": "藏文 pog re；八十作「十千層級」",
+      "decision": "待人工"
+     },
+     {
+      "q": "座名取八十「普光明藏」，藏文直译「遍照藏」是否作异文注？",
+      "evidence": "藏文 phyogs rnam par snang ba'i snying po；八十作普光明藏",
+      "decision": "待人工"
+     },
+     {
+      "q": "天女／天子：藏文 lha'i bu mo，八十作十千天子",
+      "evidence": "藏文天女；八十天子",
+      "decision": "待人工"
+     },
+     {
+      "q": "十千／万：数词是否统一照祖本「十千」？",
+      "evidence": "藏文 stong phrag bcu",
+      "decision": "已按十千"
+     }
+    ],
+    "signoff": {
+     "reviewer": "",
+     "date": "",
+     "decision": "",
+     "note": "须人工签后方可升格为可引用译文"
+    }
    }
   },
   {
@@ -481,7 +827,7 @@
    "folio": "[238b.5]",
    "char_off": 1474,
    "bo": "མུ་ཏིག་གི་སེ་མོ་དོ་སྟོང་ཕྲག་བཅུ་དགའ་དགའ་ལྟར་བྱས་པ། གོས་སྟོང་ཕྲག་བཅུས་མངོན་པར་བཀབ་ པ། ལྷའི་བུ་མོ་སྟོང་ཕྲག་བཅུས་མདུན་དུ་བྱས་པ། ཚངས་པ་སྟོང་ཕྲག་བཅུས་ཀུན་ནས་བསྐོར་བ། འོད་ཟེར་སྟོང་ཕྲག་བཅུས་ཤིན་ཏུ་སྣང་བར་གྱུར་པ། བཅོམ་ལྡན་འདས་ཀྱི་གདན་དུ་བཤམས་སོ། །",
-   "zh": "以十千串珍珠瓔珞令其歡喜，並以十千件衣服覆蓋其上。\n由一萬名天女簇擁於前，並有一萬名大梵天眾環繞其側。\n以萬道光芒映照得極其明亮，並為世尊敷設了座席。",
+   "zh": "以十千串珍珠瓔珞令其歡喜，並以十千件衣服覆蓋其上。\n由十千天女簇擁於前，並有十千梵王環繞其側。\n以十千光明映照得極其明亮，並為世尊敷設了座。",
    "en": "Adorned with ten thousand pearl necklaces as if in a state of great joy, and completely covered with ten thousand garments. He was preceded by ten thousand celestial maidens and surrounded on all sides by ten thousand Brahmās. A seat for the Blessed One was prepared, brilliantly illuminated by ten thousand rays of light.",
    "status": "done",
    "verified": true,
@@ -585,7 +931,80 @@
       "ts": "2026-11-17T10:09:23"
      }
     }
-   ]
+   ],
+   "chapter_no": 18,
+   "annotations": [
+    {
+     "bo": "བཅོམ་ལྡན་འདས",
+     "wylie": "bcom ldan 'das",
+     "zh": "世尊",
+     "en": "Blessed One",
+     "note": "祖本套语",
+     "grade": "A"
+    },
+    {
+     "bo": "མུ་ཏིག",
+     "wylie": "mu tig",
+     "zh": "珠",
+     "en": "pearl",
+     "note": "八十作十千珠瓔",
+     "grade": "A"
+    },
+    {
+     "bo": "གོས",
+     "wylie": "gos",
+     "zh": "衣服",
+     "en": "garment",
+     "note": "八十作十千衣服",
+     "grade": "A"
+    },
+    {
+     "bo": "ལྷའི་བུ་མོ",
+     "wylie": "lha'i bu mo",
+     "zh": "天女",
+     "en": "celestial maiden",
+     "note": "八十作十千天子；异文",
+     "grade": "B"
+    },
+    {
+     "bo": "ཚངས་པ",
+     "wylie": "tshangs pa",
+     "zh": "梵王",
+     "en": "Brahmā",
+     "note": "八十作十千梵王",
+     "grade": "A"
+    },
+    {
+     "bo": "འོད་ཟེར",
+     "wylie": "'od zer",
+     "zh": "光明",
+     "en": "rays of light",
+     "note": "八十作十千光明",
+     "grade": "A"
+    },
+    {
+     "bo": "སྟོང་ཕྲག་བཅུ",
+     "wylie": "stong phrag bcu",
+     "zh": "十千",
+     "en": "ten thousand",
+     "note": "数词照祖本，不用阿拉伯数字",
+     "grade": "A"
+    }
+   ],
+   "zh_pre_v1": "以十千串珍珠瓔珞令其歡喜，並以十千件衣服覆蓋其上。\n由一萬名天女簇擁於前，並有一萬名大梵天眾環繞其側。\n以萬道光芒映照得極其明亮，並為世尊敷設了座席。",
+   "en_pre_v1": "Adorned with ten thousand pearl necklaces as if in a state of great joy, and completely covered with ten thousand garments. He was preceded by ten thousand celestial maidens and surrounded on all sides by ten thousand Brahmās. A seat for the Blessed One was prepared, brilliantly illuminated by ten thousand rays of light.",
+   "style_version": "v1",
+   "zh_compose": "subunits:3",
+   "confidence": {
+    "忠实度": "unchecked",
+    "术语": "consistent",
+    "完整度": "subunit",
+    "文体": "polished:L519-v1",
+    "grade": "C",
+    "basis": "v1 再处理：繁体＋祖本可控术语；忠实度待 M5 签核",
+    "ts": "2026-12-07T11:34:06"
+   },
+   "annotation_note": "数词照祖本作「十千」；八十对应十千珠瓔/衣服/天子/梵王/光明；天女与天子为异文。"
   },
   {
    "no": 7,
@@ -599,7 +1018,36 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 18,
+   "annotations": [
+    {
+     "bo": "ལྷའི་དབང་པོ་བརྒྱ་བྱིན",
+     "wylie": "lha'i dbang po brgya byin",
+     "zh": "天帝釋",
+     "en": "Śakra, lord of the gods",
+     "note": "祖本作天帝釋，非天主帝釋",
+     "grade": "A"
+    },
+    {
+     "bo": "རི་རབ",
+     "wylie": "ri rab",
+     "zh": "須彌山",
+     "en": "Mount Sumeru",
+     "note": "祖本用須彌山",
+     "grade": "A"
+    },
+    {
+     "bo": "འཇིག་རྟེན་གྱི་ཁམས",
+     "wylie": "'jig rten gyi khams",
+     "zh": "世界",
+     "en": "world realm",
+     "note": "祖本用世界",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 8,
@@ -613,7 +1061,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 18,
+   "annotations": [
+    {
+     "bo": "བཅོམ་ལྡན་འདས",
+     "wylie": "bcom ldan 'das",
+     "zh": "世尊",
+     "en": "Blessed One",
+     "note": "祖本套语",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 9,
@@ -627,7 +1088,28 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 18,
+   "annotations": [
+    {
+     "bo": "བཅོམ་ལྡན་འདས",
+     "wylie": "bcom ldan 'das",
+     "zh": "世尊",
+     "en": "Blessed One",
+     "note": "祖本套语",
+     "grade": "A"
+    },
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 10,
@@ -641,7 +1123,36 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 18,
+   "annotations": [
+    {
+     "bo": "བཅོམ་ལྡན་འདས",
+     "wylie": "bcom ldan 'das",
+     "zh": "世尊",
+     "en": "Blessed One",
+     "note": "祖本套语",
+     "grade": "A"
+    },
+    {
+     "bo": "ལྷའི་དབང་པོ་བརྒྱ་བྱིན",
+     "wylie": "lha'i dbang po brgya byin",
+     "zh": "天帝釋",
+     "en": "Śakra, lord of the gods",
+     "note": "祖本作天帝釋，非天主帝釋",
+     "grade": "A"
+    },
+    {
+     "bo": "རྣམ་པར་རྒྱལ་བའི་ཁང་པ",
+     "wylie": "rnam par rgyal ba'i khang pa",
+     "zh": "妙勝殿",
+     "en": "Vaijayanta Hall",
+     "note": "祖本作妙勝殿／勝殿",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 11,
@@ -655,7 +1166,28 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 18,
+   "annotations": [
+    {
+     "bo": "བཅོམ་ལྡན་འདས",
+     "wylie": "bcom ldan 'das",
+     "zh": "世尊",
+     "en": "Blessed One",
+     "note": "祖本套语",
+     "grade": "A"
+    },
+    {
+     "bo": "འཇིག་རྟེན་གྱི་ཁམས",
+     "wylie": "'jig rten gyi khams",
+     "zh": "世界",
+     "en": "world realm",
+     "note": "祖本用世界",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 12,
@@ -669,7 +1201,28 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 18,
+   "annotations": [
+    {
+     "bo": "ལྷའི་དབང་པོ་བརྒྱ་བྱིན",
+     "wylie": "lha'i dbang po brgya byin",
+     "zh": "天帝釋",
+     "en": "Śakra, lord of the gods",
+     "note": "祖本作天帝釋，非天主帝釋",
+     "grade": "A"
+    },
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 13,
@@ -683,7 +1236,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 18,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 14,
@@ -697,7 +1253,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 18,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 15,
@@ -711,7 +1270,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 18,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 16,
@@ -725,7 +1287,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 18,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 17,
@@ -739,7 +1304,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 18,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 18,
@@ -753,7 +1321,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 18,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 19,
@@ -767,7 +1338,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 18,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 20,
@@ -781,7 +1355,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 18,
+   "annotations": [
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 21,
@@ -795,7 +1382,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 18,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 22,
@@ -809,7 +1399,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 18,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 23,
@@ -823,7 +1416,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 18,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 24,
@@ -837,7 +1433,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 18,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 25,
@@ -851,7 +1450,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 18,
+   "annotations": [
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 26,
@@ -865,7 +1477,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 18,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 27,
@@ -879,7 +1494,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 18,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 28,
@@ -893,7 +1511,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 18,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 29,
@@ -907,7 +1528,44 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 18,
+   "annotations": [
+    {
+     "bo": "ལྷའི་དབང་པོ་བརྒྱ་བྱིན",
+     "wylie": "lha'i dbang po brgya byin",
+     "zh": "天帝釋",
+     "en": "Śakra, lord of the gods",
+     "note": "祖本作天帝釋，非天主帝釋",
+     "grade": "A"
+    },
+    {
+     "bo": "འོད་ཟེར",
+     "wylie": "'od zer",
+     "zh": "光明",
+     "en": "rays of light",
+     "note": "八十作十千光明",
+     "grade": "A"
+    },
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    },
+    {
+     "bo": "འཇིག་རྟེན་གྱི་ཁམས",
+     "wylie": "'jig rten gyi khams",
+     "zh": "世界",
+     "en": "world realm",
+     "note": "祖本用世界",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 30,
@@ -921,7 +1579,28 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 18,
+   "annotations": [
+    {
+     "bo": "བཅོམ་ལྡན་འདས",
+     "wylie": "bcom ldan 'das",
+     "zh": "世尊",
+     "en": "Blessed One",
+     "note": "祖本套语",
+     "grade": "A"
+    },
+    {
+     "bo": "རྣམ་པར་རྒྱལ་བའི་ཁང་པ",
+     "wylie": "rnam par rgyal ba'i khang pa",
+     "zh": "妙勝殿",
+     "en": "Vaijayanta Hall",
+     "note": "祖本作妙勝殿／勝殿",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 31,
@@ -935,7 +1614,28 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 18,
+   "annotations": [
+    {
+     "bo": "བཅོམ་ལྡན་འདས",
+     "wylie": "bcom ldan 'das",
+     "zh": "世尊",
+     "en": "Blessed One",
+     "note": "祖本套语",
+     "grade": "A"
+    },
+    {
+     "bo": "འཇིག་རྟེན་གྱི་ཁམས",
+     "wylie": "'jig rten gyi khams",
+     "zh": "世界",
+     "en": "world realm",
+     "note": "祖本用世界",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 32,
@@ -949,7 +1649,36 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 18,
+   "annotations": [
+    {
+     "bo": "བཅོམ་ལྡན་འདས",
+     "wylie": "bcom ldan 'das",
+     "zh": "世尊",
+     "en": "Blessed One",
+     "note": "祖本套语",
+     "grade": "A"
+    },
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    },
+    {
+     "bo": "འཇིག་རྟེན་གྱི་ཁམས",
+     "wylie": "'jig rten gyi khams",
+     "zh": "世界",
+     "en": "world realm",
+     "note": "祖本用世界",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 33,
@@ -963,7 +1692,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 18,
+   "annotations": [
+    {
+     "bo": "རི་རབ",
+     "wylie": "ri rab",
+     "zh": "須彌山",
+     "en": "Mount Sumeru",
+     "note": "祖本用須彌山",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   }
  ]
 }

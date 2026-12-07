@@ -51,6 +51,38 @@
     "out_tokens": 200,
     "clipped_repeat": false,
     "ts": "2026-11-09T13:59:02"
+   },
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "བྱང་ཆུབ་སེམས་དཔའ",
+     "wylie": "byang chub sems dpa'",
+     "zh": "菩薩",
+     "en": "bodhisattva",
+     "note": "祖本用菩薩",
+     "grade": "A"
+    },
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    }
+   ],
+   "zh_pre_v1": "《佛說大毘盧遮那成佛神變加持經》（或譯《大集大虛空藏菩薩所問經》），第十七卷。爾時，文殊師利菩薩：「世尊！我今欲於如來前，發大誓願，願於未來世中，常得親近諸佛如來，承事供養，令諸如來悉皆歡喜。」爾時，世尊告文殊師利菩薩言：「善哉，善哉！文殊師利！汝能於我前發如是願，甚為希有。」爾時，文殊師利即於佛前，而說偈言： 「我今於佛前， 發大誓願心； 願於未來世， 常得親近佛。 承事供養尊， 令佛皆歡喜； 願我於來世， 常得見諸",
+   "en_pre_v1": "The Great Vaipulya Sutra entitled \"The Marvelous Buddha.\" Fascicle Seventeen. Then, the Bodhisattva Mañjuśrī,འཇིག་རྟེན་གྱི་ཁམས་འདི་ནས་ཤར་ཕྱོགས་ལོགས་སུ་འཇིག་ རྟེན་ གྱྀ་ཁམས་གང་གཱའི་ཀླུང་གི་བྱེ་མ་སྙེད་འདས་པ་ན། འཇིག་ར ིན་གྱི ཁ�",
+   "style_version": "v1",
+   "zh_compose": "single",
+   "confidence": {
+    "忠实度": "unchecked",
+    "术语": "consistent",
+    "完整度": "complete",
+    "文体": "polished:L519-v1",
+    "grade": "C",
+    "basis": "v1 再处理：繁体＋祖本可控术语；忠实度待 M5 签核",
+    "ts": "2026-12-07T11:34:06"
    }
   },
   {
@@ -61,7 +93,7 @@
    "folio": "[203b.3]",
    "char_off": 120,
    "bo": "བྱང་ཆུབ་སེམས་དཔའ་སངས་རྒྱས་དཔལ་ལ་འདི་སྐད་ཅེས་སྨྲས་སོ། །ཀྱེ་རྒྱལ་བའི་སྲས་དག་རང་བཞིན་གཅིག་པའི་སེམས་ལ་བྱེ་བྲག་ཐ་དད་པའི་རྣམ་པ་འདི་ལྟ་བུ་དག་འདི་ལྟ་སྟེ། བདེ་འགྲོར་འགྲོ་བ་དང་།",
-   "zh": "菩薩對佛德（佛陀吉祥）菩薩說道：「諸位佛子！在自性唯一的心之中，竟然會產生出如此種種不同的差別相狀，例如：往生善趣、」由此，應當了知，這便是菩薩摩訶薩的「無盡寶篋三昧」。 隨後，世尊對金剛藏菩薩摩訶薩如此說道：「金剛藏！你應當宣說這名為『無盡寶篋』的菩薩摩訶薩三昧。」 於是，金剛藏菩薩摩訶萨對佛陀這樣說道：「世尊！若菩薩摩訶薩能成就十種法，便能證得這名為『無盡寶篧』的菩薩摩訶薩大三昧。」\n「善男子！菩薩摩訶薩若能成就十種法，便能圓滿成就一切菩薩行。是哪十種呢？即是：能圓滿成就一切菩薩的",
+   "zh": "菩薩對佛德（佛陀吉祥）菩薩說道：「諸位佛子！在自性唯一的心之中，竟然會產生出如此種種不同的差別相狀，例如：往生善趣、」由此，應當了知，這便是菩薩摩訶薩的「無盡寶篋三昧」。 隨後，世尊對金剛藏菩薩摩訶薩如此說道：「金剛藏！你應當宣說這名為『無盡寶篋』的菩薩摩訶薩三昧。」 於是，金剛藏菩薩摩訶薩對佛陀這樣說道：「世尊！若菩薩摩訶薩能成就十種法，便能證得這名為『無盡寶篧』的菩薩摩訶薩大三昧。」\n「善男子！菩薩摩訶薩若能成就十種法，便能圓滿成就一切菩薩行。是哪十種呢？即是：能圓滿成就一切菩薩的",
    "en": "The bodhisattva Buddhashrī said this to the sons of the conquerors: \"O sons of the conquerors, within the mind that is of a single nature, there are such diverse and distinct aspects as these: namely, going to the higher realms,and so forth.and so forth.and [the state of] being born in the lower realms.and [the state of being born in] the lower realms.and [being born] in the lower realms.and so forth.The bodhisattva Buddhashri said this to the sons of the Conqueror: \"O sons of the Conqueror, within the mind that is of one nature, there are such diverse and different aspects as these: namely, going toward the higher realms,and so on.and so forth.O sons of the Conqueror! Within the mind that is of a single intrinsic nature, there are such diverse and",
    "status": "done",
    "verified": true,
@@ -84,6 +116,38 @@
     "out_tokens": 200,
     "clipped_repeat": false,
     "ts": "2026-11-09T14:35:36"
+   },
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "བྱང་ཆུབ་སེམས་དཔའ",
+     "wylie": "byang chub sems dpa'",
+     "zh": "菩薩",
+     "en": "bodhisattva",
+     "note": "祖本用菩薩",
+     "grade": "A"
+    },
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    }
+   ],
+   "zh_pre_v1": "菩薩對佛德（佛陀吉祥）菩薩說道：「諸位佛子！在自性唯一的心之中，竟然會產生出如此種種不同的差別相狀，例如：往生善趣、」由此，應當了知，這便是菩薩摩訶薩的「無盡寶篋三昧」。 隨後，世尊對金剛藏菩薩摩訶薩如此說道：「金剛藏！你應當宣說這名為『無盡寶篋』的菩薩摩訶薩三昧。」 於是，金剛藏菩薩摩訶萨對佛陀這樣說道：「世尊！若菩薩摩訶薩能成就十種法，便能證得這名為『無盡寶篧』的菩薩摩訶薩大三昧。」\n「善男子！菩薩摩訶薩若能成就十種法，便能圓滿成就一切菩薩行。是哪十種呢？即是：能圓滿成就一切菩薩的",
+   "en_pre_v1": "The bodhisattva Buddhashrī said this to the sons of the conquerors: \"O sons of the conquerors, within the mind that is of a single nature, there are such diverse and distinct aspects as these: namely, going to the higher realms,and so forth.and so forth.and [the state of] being born in the lower realms.and [the state of being born in] the lower realms.and [being born] in the lower realms.and so forth.The bodhisattva Buddhashri said this to the sons of the Conqueror: \"O sons of the Conqueror, within the mind that is of one nature, there are such diverse and different aspects as these: namely, going toward the higher realms,and so on.and so forth.O sons of the Conqueror! Within the mind that is of a single intrinsic nature, there are such diverse and",
+   "style_version": "v1",
+   "zh_compose": "single",
+   "confidence": {
+    "忠实度": "unchecked",
+    "术语": "consistent",
+    "完整度": "complete",
+    "文体": "polished:L519-v1",
+    "grade": "C",
+    "basis": "v1 再处理：繁体＋祖本可控术语；忠实度待 M5 签核",
+    "ts": "2026-12-07T11:34:06"
    }
   },
   {
@@ -94,7 +158,7 @@
    "folio": "[203b.3]",
    "char_off": 288,
    "bo": "ངན་སོང་དུ་འགྲོ་བ་དང་། དབང་པོ་ཚང་བ་དང་ དབང་པོ་མ་ཚང་བ་དང་། སྐྱེ་བ་འཐུན་པ་དང་། སྐྱེ་བ་མི་འཐུན་པ་དང་།",
-   "zh": "墮入惡趣、諸根完具或諸根殘缺、投生於同類或投生於異類。第二，若菩薩摩訶薩在修行般若波羅蜜多時，能如實了知：一切法皆無所從來，亦無所從去。若菩薩摩訶薩修行般若波羅蜜多時能如是觀察，即是在行般若波羅蜜多。須菩提！若菩薩摩訶薩能如是行，則能圓滿成就一切智智。\n若菩薩摩訶薩修行深般若波羅蜜多時，作是思惟：「一切法皆無所從來，無所從去。」須菩提！若菩薩摩訆薩能如是行，是為行般若波羅蜜多。\n若菩薩摩訶萨修行般若波羅蜜多時作是思惟：「一切諸法皆無所從來，亦復無",
+   "zh": "墮入惡趣、諸根完具或諸根殘缺、投生於同類或投生於異類。第二，若菩薩摩訶薩在修行般若波羅蜜多時，能如實了知：一切法皆無所從來，亦無所從去。若菩薩摩訶薩修行般若波羅蜜多時能如是觀察，即是在行般若波羅蜜多。須菩提！若菩薩摩訶薩能如是行，則能圓滿成就一切智智。\n若菩薩摩訶薩修行深般若波羅蜜多時，作是思惟：「一切法皆無所從來，無所從去。」須菩提！若菩薩摩訆薩能如是行，是為行般若波羅蜜多。\n若菩薩摩訶薩修行般若波羅蜜多時作是思惟：「一切諸法皆無所從來，亦復無",
    "en": "going to the lower realms; having complete faculties or incomplete faculties; favorable births and unfavorable births;The first is the cause of the arising of the body, which is the karma that projects the aggregates. The second is the cause of the arising of experience, which is the karma that brings about the experience of the aggregates.The first is the cause of arising, which is the karma that projects [rebirth]. The second is the cause of experience, which is the karma of ripening.The first is the cause that projects [rebirth], which is the karma that projects the [new] aggregates. The second is the cause that brings about [experience], which is the karma of ripening that brings about the experience of the [new] aggregates.The first is the projecting cause, which is the karma that projects rebirth. The second is the completing cause, which is the karma of ripened experience that brings about the experience of the new aggregates.The first is",
    "status": "done",
    "verified": true,
@@ -117,6 +181,20 @@
     "out_tokens": 200,
     "clipped_repeat": false,
     "ts": "2026-11-09T15:12:59"
+   },
+   "chapter_no": 15,
+   "zh_pre_v1": "墮入惡趣、諸根完具或諸根殘缺、投生於同類或投生於異類。第二，若菩薩摩訶薩在修行般若波羅蜜多時，能如實了知：一切法皆無所從來，亦無所從去。若菩薩摩訶薩修行般若波羅蜜多時能如是觀察，即是在行般若波羅蜜多。須菩提！若菩薩摩訶薩能如是行，則能圓滿成就一切智智。\n若菩薩摩訶薩修行深般若波羅蜜多時，作是思惟：「一切法皆無所從來，無所從去。」須菩提！若菩薩摩訆薩能如是行，是為行般若波羅蜜多。\n若菩薩摩訶萨修行般若波羅蜜多時作是思惟：「一切諸法皆無所從來，亦復無",
+   "en_pre_v1": "going to the lower realms; having complete faculties or incomplete faculties; favorable births and unfavorable births;The first is the cause of the arising of the body, which is the karma that projects the aggregates. The second is the cause of the arising of experience, which is the karma that brings about the experience of the aggregates.The first is the cause of arising, which is the karma that projects [rebirth]. The second is the cause of experience, which is the karma of ripening.The first is the cause that projects [rebirth], which is the karma that projects the [new] aggregates. The second is the cause that brings about [experience], which is the karma of ripening that brings about the experience of the [new] aggregates.The first is the projecting cause, which is the karma that projects rebirth. The second is the completing cause, which is the karma of ripened experience that brings about the experience of the new aggregates.The first is",
+   "style_version": "v1",
+   "zh_compose": "single",
+   "confidence": {
+    "忠实度": "unchecked",
+    "术语": "unchecked",
+    "完整度": "complete",
+    "文体": "polished:L519-v1",
+    "grade": "C",
+    "basis": "v1 再处理：繁体＋祖本可控术语；忠实度待 M5 签核",
+    "ts": "2026-12-07T11:34:06"
    }
   },
   {
@@ -150,6 +228,20 @@
     "out_tokens": 200,
     "clipped_repeat": false,
     "ts": "2026-11-09T15:54:04"
+   },
+   "chapter_no": 15,
+   "zh_pre_v1": "請觀察那些可愛、不可愛，以及感受快樂與痛苦的種種顯現。業力本身並不能了知心。由業所造作， 心為彼增上， 心依於業轉， 業依心而轉。 心依於業轉，業依心而轉者，謂由業所造作，心為彼增上，心依於業轉，業亦依心轉。 論曰： 由業所造作者，謂由業所造作故。 心為彼增上者，謂心是彼增上緣故。 心依於業轉者，謂心隨業轉故。 業依心而轉者，由心增上力，業方轉故。 如是心業互為增上，故說心業更互相依。 如偈言： 心依於業轉，亦依心而轉。 論",
+   "en_pre_v1": "Look at the appearances of the pleasant, the unpleasant, the experience of happiness, and the experience of suffering. Karma does not know the mind.ལས་ཀླུ་ཡི་རྒ๛ུ་ལས་བྱུང་བ་ཡིན་ཏེ། ལས་ནི་སུའི་ཡང་བྱེད་པ་པོ་མ་ཡིན་ནོ།། ལས་དེ་ཡང་འདི་ལྟ་སྟེ། སེམས་པ་དང་བསམས་པའི་ལས་སོ།། �",
+   "style_version": "v1",
+   "zh_compose": "single",
+   "confidence": {
+    "忠实度": "unchecked",
+    "术语": "unchecked",
+    "完整度": "complete",
+    "文体": "polished:L519-v1",
+    "grade": "C",
+    "basis": "v1 再处理：繁体＋祖本可控术语；忠实度待 M5 签核",
+    "ts": "2026-12-07T11:34:06"
    }
   },
   {
@@ -183,6 +275,20 @@
     "out_tokens": 200,
     "clipped_repeat": false,
     "ts": "2026-11-10T09:56:57"
+   },
+   "chapter_no": 15,
+   "zh_pre_v1": "心不能了知業，受不能了知異熟，異熟亦不能了知受。此外，這十二緣起支，每一支都具備了「無常」、「苦」以及「無我」的本質。此中，何者為「無明」？所謂「無明」，是指對於過去、未來以及現在這三世，都處於一種無知的狀態。所謂「無明」，是指在過去、未來與現在這三世之中，都處於一種無知的狀態，這就稱為無明。所謂「無明」是指什麼呢？就是指對於過去、未來以及現在這「三世」的一切，都處於一種無知的狀態；這就稱為「無明」。所謂「無明」，就是指對於過去、未來以及現在，這三世的一切，都處於一種無知的蒙昧狀態。所謂「無明」（無知），是指對於過去、未來以及現在，在這三世之中",
+   "en_pre_v1": "The mind does not know karma; feeling does not know the ripening; and the ripening does not know feeling.འདི་ལྟར་ཆོས་ཐམས་ཅད་ནི་མ་བྱས་པ། མངོན་པར་འདུས་མ་བྲུས་པ། དངོས་པོ་མེད་པ། རྫས་མེད་བ། རྣམ་ཐར་པ་གསུམ་གྱི་རང་བཞིན་ཅན་ཏེ། ཆོས་ཐེམས་",
+   "style_version": "v1",
+   "zh_compose": "single",
+   "confidence": {
+    "忠实度": "unchecked",
+    "术语": "unchecked",
+    "完整度": "complete",
+    "文体": "polished:L519-v1",
+    "grade": "C",
+    "basis": "v1 再处理：繁体＋祖本可控术语；忠实度待 M5 签核",
+    "ts": "2026-12-07T11:34:06"
    }
   },
   {
@@ -193,7 +299,7 @@
    "folio": "[203b.5]",
    "char_off": 611,
    "bo": "སེམས་ཀྱིས་ནི་ཚོར་བ་མི་ཤེས་སོ། །ཚོར་བས་ནི་སེམས་མི་ཤེས་སོ། །རྒྱུས་ནི་རྐྱེན་མི་ཤེས་སོ། །རྐྱེན་ཀྱིས་ནི་རྒྱུ་མི་ཤེས་སོ།",
-   "zh": "心不能了知受，受不能了知心；因不能了知緣，緣不能了知因。此外，須菩提！菩薩摩訶薩應當修學「一切種智」。須菩提！菩薩摩訶萨应当修学一切种智。དེ་ལ་མི་འཇིགས་པ་བཞི་གང་ཞེ་ན། འདི་ལྟ་སྟེ། ང་ནི་ཡང་དག་པར་རྫོགས་པའི་སངས་རྒ྾ས་ཏེ། འདིར་ང་ལ་ཆོས་འདི་དག་མངོན་པ",
+   "zh": "心不能了知受，受不能了知心；因不能了知緣，緣不能了知因。此外，須菩提！菩薩摩訶薩應當修學「一切種智」。須菩提！菩薩摩訶薩應當修學一切種智。དེ་ལ་མི་འཇིགས་པ་བཞི་གང་ཞེ་ན། འདི་ལྟ་སྟེ། ང་ནི་ཡང་དག་པར་རྫོགས་པའི་སངས་རྒ྾ས་ཏེ། འདིར་ང་ལ་ཆོས་འདི་དག་མངོན་པ",
    "en": "The mind does not know feeling, and feeling does not know the mind. The cause does not know the condition, and the condition does not know the cause.འདི་ལྟར་ཆོས་ཐམས་ཅད་ནི་མ་སྐྱཻས་པ་དང་། མ་བྱུང་བ་དང་། དངོས་པོ་མེད་པ་དང་འདུས་མ་བྱས་པ་དང། ཡ་མ་བརླ་དང་། །སྒྱེ་མ་མཆིས་པ་དངོས་པ",
    "status": "done",
    "verified": true,
@@ -216,6 +322,20 @@
     "out_tokens": 200,
     "clipped_repeat": false,
     "ts": "2026-11-10T10:53:00"
+   },
+   "chapter_no": 15,
+   "zh_pre_v1": "心不能了知受，受不能了知心；因不能了知緣，緣不能了知因。此外，須菩提！菩薩摩訶薩應當修學「一切種智」。須菩提！菩薩摩訶萨应当修学一切种智。དེ་ལ་མི་འཇིགས་པ་བཞི་གང་ཞེ་ན། འདི་ལྟ་སྟེ། ང་ནི་ཡང་དག་པར་རྫོགས་པའི་སངས་རྒ྾ས་ཏེ། འདིར་ང་ལ་ཆོས་འདི་དག་མངོན་པ",
+   "en_pre_v1": "The mind does not know feeling, and feeling does not know the mind. The cause does not know the condition, and the condition does not know the cause.འདི་ལྟར་ཆོས་ཐམས་ཅད་ནི་མ་སྐྱཻས་པ་དང་། མ་བྱུང་བ་དང་། དངོས་པོ་མེད་པ་དང་འདུས་མ་བྱས་པ་དང། ཡ་མ་བརླ་དང་། །སྒྱེ་མ་མཆིས་པ་དངོས་པ",
+   "style_version": "v1",
+   "zh_compose": "single",
+   "confidence": {
+    "忠实度": "unchecked",
+    "术语": "unchecked",
+    "完整度": "complete",
+    "文体": "polished:L519-v1",
+    "grade": "C",
+    "basis": "v1 再处理：繁体＋祖本可控术语；忠实度待 M5 签核",
+    "ts": "2026-12-07T11:34:06"
    }
   },
   {
@@ -230,7 +350,28 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "བྱང་ཆུབ་སེམས་དཔའ",
+     "wylie": "byang chub sems dpa'",
+     "zh": "菩薩",
+     "en": "bodhisattva",
+     "note": "祖本用菩薩",
+     "grade": "A"
+    },
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 8,
@@ -244,7 +385,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 9,
@@ -258,7 +412,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 10,
@@ -272,7 +439,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 11,
@@ -286,7 +456,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 12,
@@ -300,7 +483,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 13,
@@ -314,7 +500,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 14,
@@ -328,7 +527,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 15,
@@ -342,7 +554,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 16,
@@ -356,7 +581,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 17,
@@ -370,7 +598,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 18,
@@ -384,7 +615,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 19,
@@ -398,7 +632,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 20,
@@ -412,7 +649,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 21,
@@ -426,7 +666,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 22,
@@ -440,7 +693,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "བྱང་ཆུབ་སེམས་དཔའ",
+     "wylie": "byang chub sems dpa'",
+     "zh": "菩薩",
+     "en": "bodhisattva",
+     "note": "祖本用菩薩",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 23,
@@ -454,7 +720,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 24,
@@ -468,7 +737,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "བྱང་ཆུབ་སེམས་དཔའ",
+     "wylie": "byang chub sems dpa'",
+     "zh": "菩薩",
+     "en": "bodhisattva",
+     "note": "祖本用菩薩",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 25,
@@ -482,7 +764,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 26,
@@ -496,7 +781,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 27,
@@ -510,7 +798,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 28,
@@ -524,7 +815,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 29,
@@ -538,7 +832,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 30,
@@ -552,7 +849,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 31,
@@ -566,7 +866,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 32,
@@ -580,7 +883,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 33,
@@ -594,7 +900,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 34,
@@ -608,7 +917,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 35,
@@ -622,7 +934,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 36,
@@ -636,7 +951,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 37,
@@ -650,7 +978,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 38,
@@ -664,7 +1005,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "བྱང་ཆུབ་སེམས་དཔའ",
+     "wylie": "byang chub sems dpa'",
+     "zh": "菩薩",
+     "en": "bodhisattva",
+     "note": "祖本用菩薩",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 39,
@@ -678,7 +1032,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "soft"
+   "boundary": "soft",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 40,
@@ -692,7 +1059,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "བྱང་ཆུབ་སེམས་དཔའ",
+     "wylie": "byang chub sems dpa'",
+     "zh": "菩薩",
+     "en": "bodhisattva",
+     "note": "祖本用菩薩",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 41,
@@ -706,7 +1086,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 42,
@@ -720,7 +1103,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 43,
@@ -734,7 +1130,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 44,
@@ -748,7 +1157,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 45,
@@ -762,7 +1174,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 46,
@@ -776,7 +1191,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 47,
@@ -790,7 +1208,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 48,
@@ -804,7 +1225,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 49,
@@ -818,7 +1242,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 50,
@@ -832,7 +1259,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 51,
@@ -846,7 +1276,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 52,
@@ -860,7 +1293,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 53,
@@ -874,7 +1310,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "བྱང་ཆུབ་སེམས་དཔའ",
+     "wylie": "byang chub sems dpa'",
+     "zh": "菩薩",
+     "en": "bodhisattva",
+     "note": "祖本用菩薩",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 54,
@@ -888,7 +1337,28 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    },
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 55,
@@ -902,7 +1372,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "རྫུ་འཕྲུལ",
+     "wylie": "rdzu 'phrul",
+     "zh": "神變",
+     "en": "miracle",
+     "note": "祖本用神變／神通",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 56,
@@ -916,7 +1399,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "འཇིག་རྟེན་གྱི་ཁམས",
+     "wylie": "'jig rten gyi khams",
+     "zh": "世界",
+     "en": "world realm",
+     "note": "祖本用世界",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 57,
@@ -930,7 +1426,28 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "བྱང་ཆུབ་སེམས་དཔའ",
+     "wylie": "byang chub sems dpa'",
+     "zh": "菩薩",
+     "en": "bodhisattva",
+     "note": "祖本用菩薩",
+     "grade": "A"
+    },
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 58,
@@ -944,7 +1461,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 59,
@@ -958,7 +1478,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 60,
@@ -972,7 +1495,28 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    },
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 61,
@@ -986,7 +1530,28 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    },
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 62,
@@ -1000,7 +1565,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 63,
@@ -1014,7 +1582,28 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    },
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 64,
@@ -1028,7 +1617,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 65,
@@ -1042,7 +1644,28 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    },
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 66,
@@ -1056,7 +1679,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 67,
@@ -1070,7 +1696,28 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    },
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 68,
@@ -1084,7 +1731,36 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "འོད་ཟེར",
+     "wylie": "'od zer",
+     "zh": "光明",
+     "en": "rays of light",
+     "note": "八十作十千光明",
+     "grade": "A"
+    },
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    },
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 69,
@@ -1098,7 +1774,28 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    },
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 70,
@@ -1112,7 +1809,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "ཚངས་པ",
+     "wylie": "tshangs pa",
+     "zh": "梵王",
+     "en": "Brahmā",
+     "note": "八十作十千梵王",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 71,
@@ -1126,7 +1836,36 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "བྱང་ཆུབ་སེམས་དཔའ",
+     "wylie": "byang chub sems dpa'",
+     "zh": "菩薩",
+     "en": "bodhisattva",
+     "note": "祖本用菩薩",
+     "grade": "A"
+    },
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    },
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 72,
@@ -1140,7 +1879,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "soft"
+   "boundary": "soft",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "བྱང་ཆུབ་སེམས་དཔའ",
+     "wylie": "byang chub sems dpa'",
+     "zh": "菩薩",
+     "en": "bodhisattva",
+     "note": "祖本用菩薩",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 73,
@@ -1154,7 +1906,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 74,
@@ -1168,7 +1923,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 75,
@@ -1182,7 +1950,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 76,
@@ -1196,7 +1977,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 77,
@@ -1210,7 +2004,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 78,
@@ -1224,7 +2021,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 79,
@@ -1238,7 +2038,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 80,
@@ -1252,7 +2065,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 81,
@@ -1266,7 +2092,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 82,
@@ -1280,7 +2109,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 83,
@@ -1294,7 +2136,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 84,
@@ -1308,7 +2163,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 85,
@@ -1322,7 +2190,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 86,
@@ -1336,7 +2217,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "བྱང་ཆུབ་སེམས་དཔའ",
+     "wylie": "byang chub sems dpa'",
+     "zh": "菩薩",
+     "en": "bodhisattva",
+     "note": "祖本用菩薩",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 87,
@@ -1350,7 +2244,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "soft"
+   "boundary": "soft",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 88,
@@ -1364,7 +2261,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 89,
@@ -1378,7 +2278,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "བྱང་ཆུབ་སེམས་དཔའ",
+     "wylie": "byang chub sems dpa'",
+     "zh": "菩薩",
+     "en": "bodhisattva",
+     "note": "祖本用菩薩",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 90,
@@ -1392,7 +2305,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 91,
@@ -1406,7 +2332,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 92,
@@ -1420,7 +2359,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 93,
@@ -1434,7 +2376,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 94,
@@ -1448,7 +2393,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 95,
@@ -1462,7 +2410,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 96,
@@ -1476,7 +2427,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 97,
@@ -1490,7 +2444,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 98,
@@ -1504,7 +2461,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 99,
@@ -1518,7 +2478,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 100,
@@ -1532,7 +2495,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 101,
@@ -1546,7 +2512,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 102,
@@ -1560,7 +2529,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 103,
@@ -1574,7 +2546,28 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "བྱང་ཆུབ་སེམས་དཔའ",
+     "wylie": "byang chub sems dpa'",
+     "zh": "菩薩",
+     "en": "bodhisattva",
+     "note": "祖本用菩薩",
+     "grade": "A"
+    },
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 104,
@@ -1588,7 +2581,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "soft"
+   "boundary": "soft",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 105,
@@ -1602,7 +2608,28 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "བྱང་ཆུབ་སེམས་དཔའ",
+     "wylie": "byang chub sems dpa'",
+     "zh": "菩薩",
+     "en": "bodhisattva",
+     "note": "祖本用菩薩",
+     "grade": "A"
+    },
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 106,
@@ -1616,7 +2643,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 107,
@@ -1630,7 +2670,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 108,
@@ -1644,7 +2687,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 109,
@@ -1658,7 +2714,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 110,
@@ -1672,7 +2741,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 111,
@@ -1686,7 +2768,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 112,
@@ -1700,7 +2795,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "གོས",
+     "wylie": "gos",
+     "zh": "衣服",
+     "en": "garment",
+     "note": "八十作十千衣服",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 113,
@@ -1714,7 +2822,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 114,
@@ -1728,7 +2849,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 115,
@@ -1742,7 +2876,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 116,
@@ -1756,7 +2903,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 117,
@@ -1770,7 +2930,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 118,
@@ -1784,7 +2957,28 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "བྱང་ཆུབ་སེམས་དཔའ",
+     "wylie": "byang chub sems dpa'",
+     "zh": "菩薩",
+     "en": "bodhisattva",
+     "note": "祖本用菩薩",
+     "grade": "A"
+    },
+    {
+     "bo": "ཡེ་ཤེས",
+     "wylie": "ye shes",
+     "zh": "智慧",
+     "en": "wisdom",
+     "note": "祖本用智慧",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 119,
@@ -1798,7 +2992,28 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    },
+    {
+     "bo": "ཡེ་ཤེས",
+     "wylie": "ye shes",
+     "zh": "智慧",
+     "en": "wisdom",
+     "note": "祖本用智慧",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 120,
@@ -1812,7 +3027,28 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "བྱང་ཆུབ་སེམས་དཔའ",
+     "wylie": "byang chub sems dpa'",
+     "zh": "菩薩",
+     "en": "bodhisattva",
+     "note": "祖本用菩薩",
+     "grade": "A"
+    },
+    {
+     "bo": "ཡེ་ཤེས",
+     "wylie": "ye shes",
+     "zh": "智慧",
+     "en": "wisdom",
+     "note": "祖本用智慧",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 121,
@@ -1826,7 +3062,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 122,
@@ -1840,7 +3079,28 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    },
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 123,
@@ -1854,7 +3114,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 124,
@@ -1868,7 +3131,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 125,
@@ -1882,7 +3158,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 126,
@@ -1896,7 +3175,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 127,
@@ -1910,7 +3192,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 128,
@@ -1924,7 +3209,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 129,
@@ -1938,7 +3236,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "བྱང་ཆུབ་སེམས་དཔའ",
+     "wylie": "byang chub sems dpa'",
+     "zh": "菩薩",
+     "en": "bodhisattva",
+     "note": "祖本用菩薩",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 130,
@@ -1952,7 +3263,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "བྱང་ཆུབ་སེམས་དཔའ",
+     "wylie": "byang chub sems dpa'",
+     "zh": "菩薩",
+     "en": "bodhisattva",
+     "note": "祖本用菩薩",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 131,
@@ -1966,7 +3290,28 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "གདུགས",
+     "wylie": "gdungs",
+     "zh": "蓋",
+     "en": "parasol",
+     "note": "八十作十千種蓋",
+     "grade": "A"
+    },
+    {
+     "bo": "བྱང་ཆུབ་སེམས་དཔའ",
+     "wylie": "byang chub sems dpa'",
+     "zh": "菩薩",
+     "en": "bodhisattva",
+     "note": "祖本用菩薩",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 132,
@@ -1980,7 +3325,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "ཚངས་པ",
+     "wylie": "tshangs pa",
+     "zh": "梵王",
+     "en": "Brahmā",
+     "note": "八十作十千梵王",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 133,
@@ -1994,7 +3352,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "བྱང་ཆུབ་སེམས་དཔའ",
+     "wylie": "byang chub sems dpa'",
+     "zh": "菩薩",
+     "en": "bodhisattva",
+     "note": "祖本用菩薩",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 134,
@@ -2008,7 +3379,28 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "བཅོམ་ལྡན་འདས",
+     "wylie": "bcom ldan 'das",
+     "zh": "世尊",
+     "en": "Blessed One",
+     "note": "祖本套语",
+     "grade": "A"
+    },
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 135,
@@ -2022,7 +3414,44 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    },
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    },
+    {
+     "bo": "རྫུ་འཕྲུལ",
+     "wylie": "rdzu 'phrul",
+     "zh": "神變",
+     "en": "miracle",
+     "note": "祖本用神變／神通",
+     "grade": "A"
+    },
+    {
+     "bo": "འཇིག་རྟེན་གྱི་ཁམས",
+     "wylie": "'jig rten gyi khams",
+     "zh": "世界",
+     "en": "world realm",
+     "note": "祖本用世界",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 136,
@@ -2036,7 +3465,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "བྱང་ཆུབ་སེམས་དཔའ",
+     "wylie": "byang chub sems dpa'",
+     "zh": "菩薩",
+     "en": "bodhisattva",
+     "note": "祖本用菩薩",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 137,
@@ -2050,7 +3492,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 138,
@@ -2064,7 +3519,28 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    },
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 139,
@@ -2078,7 +3554,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 140,
@@ -2092,7 +3571,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 141,
@@ -2106,7 +3598,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 142,
@@ -2120,7 +3625,28 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    },
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 143,
@@ -2134,7 +3660,28 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    },
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 144,
@@ -2148,7 +3695,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 145,
@@ -2162,7 +3712,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 146,
@@ -2176,7 +3729,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 147,
@@ -2190,7 +3756,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 148,
@@ -2204,7 +3773,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 149,
@@ -2218,7 +3790,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 150,
@@ -2232,7 +3807,36 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "བྱང་ཆུབ་སེམས་དཔའ",
+     "wylie": "byang chub sems dpa'",
+     "zh": "菩薩",
+     "en": "bodhisattva",
+     "note": "祖本用菩薩",
+     "grade": "A"
+    },
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    },
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 151,
@@ -2246,7 +3850,28 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "soft"
+   "boundary": "soft",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "བཅོམ་ལྡན་འདས",
+     "wylie": "bcom ldan 'das",
+     "zh": "世尊",
+     "en": "Blessed One",
+     "note": "祖本套语",
+     "grade": "A"
+    },
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 152,
@@ -2260,7 +3885,28 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "བྱང་ཆུབ་སེམས་དཔའ",
+     "wylie": "byang chub sems dpa'",
+     "zh": "菩薩",
+     "en": "bodhisattva",
+     "note": "祖本用菩薩",
+     "grade": "A"
+    },
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 153,
@@ -2274,7 +3920,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 154,
@@ -2288,7 +3937,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 155,
@@ -2302,7 +3964,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 156,
@@ -2316,7 +3991,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 157,
@@ -2330,7 +4018,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "ཡེ་ཤེས",
+     "wylie": "ye shes",
+     "zh": "智慧",
+     "en": "wisdom",
+     "note": "祖本用智慧",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 158,
@@ -2344,7 +4045,28 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    },
+    {
+     "bo": "ཡེ་ཤེས",
+     "wylie": "ye shes",
+     "zh": "智慧",
+     "en": "wisdom",
+     "note": "祖本用智慧",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 159,
@@ -2358,7 +4080,28 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    },
+    {
+     "bo": "ཡེ་ཤེས",
+     "wylie": "ye shes",
+     "zh": "智慧",
+     "en": "wisdom",
+     "note": "祖本用智慧",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 160,
@@ -2372,7 +4115,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 161,
@@ -2386,7 +4132,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 162,
@@ -2400,7 +4159,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 163,
@@ -2414,7 +4176,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "ཡེ་ཤེས",
+     "wylie": "ye shes",
+     "zh": "智慧",
+     "en": "wisdom",
+     "note": "祖本用智慧",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 164,
@@ -2428,7 +4203,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 165,
@@ -2442,7 +4220,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 166,
@@ -2456,7 +4237,44 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "soft"
+   "boundary": "soft",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    },
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    },
+    {
+     "bo": "ཡེ་ཤེས",
+     "wylie": "ye shes",
+     "zh": "智慧",
+     "en": "wisdom",
+     "note": "祖本用智慧",
+     "grade": "A"
+    },
+    {
+     "bo": "འཇིག་རྟེན་གྱི་ཁམས",
+     "wylie": "'jig rten gyi khams",
+     "zh": "世界",
+     "en": "world realm",
+     "note": "祖本用世界",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 167,
@@ -2470,7 +4288,28 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    },
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 168,
@@ -2484,7 +4323,20 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "soft"
+   "boundary": "soft",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "འཇིག་རྟེན་གྱི་ཁམས",
+     "wylie": "'jig rten gyi khams",
+     "zh": "世界",
+     "en": "world realm",
+     "note": "祖本用世界",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 169,
@@ -2498,7 +4350,28 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "annotations": [
+    {
+     "bo": "སངས་རྒྱས",
+     "wylie": "sangs rgyas",
+     "zh": "佛",
+     "en": "Buddha",
+     "note": "祖本用佛",
+     "grade": "A"
+    },
+    {
+     "bo": "ཆོས",
+     "wylie": "chos",
+     "zh": "法",
+     "en": "Dharma",
+     "note": "祖本用法",
+     "grade": "A"
+    }
+   ],
+   "style_version": "v1",
+   "zh_compose": "single"
   },
   {
    "no": 170,
@@ -2512,7 +4385,10 @@
    "en": null,
    "status": "pending",
    "verified": true,
-   "boundary": "final"
+   "boundary": "final",
+   "chapter_no": 15,
+   "style_version": "v1",
+   "zh_compose": "single"
   }
  ],
  "continued": {

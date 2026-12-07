@@ -263,12 +263,41 @@ def seg_blocks_for(d):
                   else ('（合译 段%d–%d）' % (win[0], win[1]) if win[1] > win[0] else ''))
         head = '#### 段 %d〔%s %s · %s〕%s' % (
             s['no'], s['vol'], s['folio'], s['marker'], suffix)
+        zb = s.get('zh_badge') or BADGE_ZH
+        eb = s.get('en_badge') or BADGE_EN
         card = '<div class="tri-seg" data-status="%s">\n%s\n%s\n%s\n</div>' % (
             s.get('status', 'pending'),
             lang_section('tri-bo', '藏', '德格原字形 · 逐字回源', s, 'bo'),
-            lang_section('tri-zh', '汉', BADGE_ZH, s, 'zh'),
-            lang_section('tri-en', 'EN', BADGE_EN, s, 'en'))
+            lang_section('tri-zh', '汉', zb, s, 'zh'),
+            lang_section('tri-en', 'EN', eb, s, 'en'))
         out.append(head + '\n\n' + card)
+        ann = s.get('annotations') or []
+        conf = s.get('confidence') or {}
+        if ann:
+            rows = ''.join(
+                '<tr><td style="padding:2px 4px;border-bottom:1px solid #e4dccb">%s</td>'
+                '<td style="padding:2px 4px;border-bottom:1px solid #e4dccb">%s</td>'
+                '<td style="padding:2px 4px;border-bottom:1px solid #e4dccb">%s</td>'
+                '<td style="padding:2px 4px;border-bottom:1px solid #e4dccb">%s</td></tr>'
+                % (esc(a.get('bo', '')), esc(a.get('zh', '')), esc(a.get('en', '')), esc(a.get('note', '')))
+                for a in ann)
+            out.append('<details class="tri-meta tri-notes"><summary>译注·术语（%d）</summary>'
+                       '<table style="width:100%%;border-collapse:collapse;font-size:.92em">'
+                       '<thead><tr><th>藏文</th><th>汉</th><th>EN</th><th>注</th></tr></thead>'
+                       '<tbody>%s</tbody></table></details>' % (len(ann), rows))
+        if conf:
+            out.append('<p class="tri-sub">信度 %s · 忠实 %s · 术语 %s · 完整 %s · 文体 %s</p>' % (
+                esc(conf.get('grade', '—')), esc(conf.get('忠实度', '—')), esc(conf.get('术语', '—')),
+                esc(conf.get('完整度', '—')), esc(conf.get('文体', '—'))))
+        if s.get('verse_policy'):
+            out.append('<p class="tri-sub">偈颂：%s</p>' % esc(s['verse_policy']))
+        mr = s.get('m5_review')
+        if mr:
+            qs = ''.join('<li><b>%s</b><br>%s → %s</li>' % (
+                esc(q.get('q', '')), esc(q.get('evidence', '')), esc(q.get('decision', '')))
+                for q in mr.get('questions') or [])
+            out.append('<details class="tri-meta"><summary>M5 待签清单（未签）</summary>'
+                       '<ul>%s</ul><p>签核人／日期：空白；签前不得称可引用译文。</p></details>' % qs)
     if hidden > 0:
         out.append('> 〔待譯·未展示〕另有 **%d 段**已全章切段存數據層（逐字回源復驗·段拼接無內容缺口），'
                    '按里程碑逐批譯出後在此展示。' % hidden)

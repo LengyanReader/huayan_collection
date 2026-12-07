@@ -1485,11 +1485,17 @@ L.194 · P14《须弥顶上偈赞品》充实批 成篇（2026-10-26）：附品
 - **重建**：以 `git show HEAD:data/translation/standalone_articles.yaml` 暫換後執行 `build.py`，完後還原工作區版本，避開 L.539 登記表修訂污染；重建 `articles/kongzi.html`、`articles/index.html`、`tabs/gap.html`。
 - **授權邊界**：本地 commit；push 未授權。
 
+
+
+- **三语线·L.519 v1**（2026-12-04）：35 段再处理（繁体+祖本术语+confidence四轴+zh_compose+zh_pre_v1）；20 段译注；seg5 M5 草稿 5 条（金网/帐/盖/缯绮/垫褥·པོག་རེ vs 層級异文）；ch17 verse_policy；v1 verifier PASS（C34/D1/0 err/3 warn）；M2 G2.2/G2.3/G2.5 PASS，G2.1 FAIL=1（18 5/6+19–31）；全局 verify_demo 4 项跨线既有失败（haiyun C14/t1 bikan/4 updated_at）非本轮。next=M5 seg5 签核、seg6 译注、ch17 祖本验证、M6 字形、ch19–31。
+- **三语线·L.519 v1 续**（2026-12-04）：seg6 数词/术语归一（一萬→十千、大梵天眾→梵王、座席→座）＋5 条逐项注；seg5 增 m5_review 4 问（པོག་རེ/座名/天女/十千），签核空白；v1 verifier PASS（35译/20注/C34+D1/0err/2warn）；M2 G2.2/G2.3/G2.5 PASS，G2.1 FAIL=1（18 5/6+19–31）。next=M5 seg5 签核、ch17祖本、M6字形、ch19–31。
+
 - **獨立文章·L.559《孟子》成篇入站**（2026-12-04）：`workspace/mengzi/` 32 快照；116 條引文全由切片生成並逐字回源（verify_quotes 五段 PASS）；正文 16 節＋8 圖＋18 段 EN、29,198 CJK；附錄 A 年表／B 引文索引 116 列／C 未竟書目／D 從祀名單；分章實測 260 章（滕文公上第三章標目脫漏，已說明）。`standalone_articles.yaml` 增 `mengzi`（ruxue／4）、`navigation.yaml` 增子目；主頁 `index.html` 新增 `entry-bar` 直達 `articles/index.html`，390px 0 溢出、console 無 error。待核：字號、師承、生卒、伐燕、元豐封爵年、洪武罷配享、節文條數。push 未授權。
 
 - **獨立文章·L.560《老子》成篇入站**（2026-12-05）：`workspace/laozi/` 50 代本快照；122 條引文全由切片生成並逐字回源（verify_quotes 五段 PASS，A=107／B=15）；正文 16 節＋7 圖＋16 段 EN、34,996 CJK；附錄 A 年表／B 引文索引 122 列／C 未竟書目／D 版本與注家名錄。帛書甲乙正文缺失、憨山 stub、襄楷奏疏空、宋史禮志八誤配，均隔離並記 edition_note。`standalone_articles.yaml` 增 `laozi`（daojia／2）、`navigation.yaml` 增子目；390px 0 溢出、console 無 error。待核：生卒籍貫、問禮之年、關名、太史儋年代、世系、北大簡分章、傅奕本源、避諱推論、道教經典年代。push 未授權。
 
 - **獨立文章·L.561《莊子》成篇入站**（2026-12-06）：`workspace/zhuangzi/` 98 快照；132 條引文全由切片生成並逐字回源（verify_quotes 五段 PASS）；正文 18 節＋7 圖＋23 表＋20 段 EN、34,999 CJK（全文 42,063）。來源升級：`witness.yaml` 逐條記版本・影本・信度，道藏本《南華真經註疏》以 IA 二十二冊影本親核卷首與卷一（A 2 條）、其餘以分段回檢三十五卷（B 108／C 22）。影本裁版心，葉碼〔待核〕。`standalone_articles.yaml` 增 `zhuangzi`（daojia／3）、`navigation.yaml` 增子目；390px 0 溢出、console 無 error。待核：生卒國別、蒙之宋梁、刪篇動機、篇卷分合、道藏葉次、影本冊次。push 未授權。
 
-
 - **獨立文章·L.562《荀子》成篇入站**（2026-12-07）：`workspace/xunzi/` 73 快照；118 條引文全由切片生成並逐字回源（verify_quotes 五段 PASS，B=103／C=15）；正文 20 節＋7 圖＋25 表＋24 段 EN、全文 37,544 CJK（正文約 32,760）。來源分級承莊子四級：witness 已核 36 條（B=28／C=8）、段校 247／283、`volmap.py` 集解二十卷↔三十二篇入附錄 D；影本（光緒十七年刻本 IA 02091525–34、考異、四庫薈要）未逐葉目驗，故無 A 級。`standalone_articles.yaml` 增 `xunzi`（ruxue／5）、重建文章頁／目錄頁（141 篇）／gap 頁；390px 0 溢出、console 無 error；`.harness/check.py` OK。待核：生卒與遊齊之年、性惡與禮論先後、非十二子「五行」、大略以下真偽、楊倞改名卷次、蘭陵令任期、漢志三十三篇之異、兩篇跋文撰者。push 未授權。
+
+- **三语线·L.519 v1 ch19 开段**（2026-12-04）：ch19 品14 146段；seg1 324字符 3子段（78/123/123）中英 compose→1/6；纳入 v1 reprocess；ch19 b3 旧偏移半词→〔订正〕G2.2 PASS；v1 verifier 36译/21注/C35+D1；G2.2/G2.3/G2.5 PASS，G2.1 FAIL=1（18 5/6、19 1/6+20-31）；global 4跨线错误仍在。next=seg2 614字/22shad 3子段→seg3-6。

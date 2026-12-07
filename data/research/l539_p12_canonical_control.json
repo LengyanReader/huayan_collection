@@ -1,0 +1,351 @@
+{
+ "id": "l539_p12_canonical_control",
+ "batch": "L.539",
+ "date": "2026-11-29",
+ "status": "baseline_issues_open",
+ "article_modified": false,
+ "sources": [
+  {
+   "path": "data/references/cbeta/T10n0279.xml",
+   "bytes": 4579678,
+   "sha256": "9d3de2c63a3eca5665352d12fb3a291e99a898cf470e1c0c71491731aa998d07"
+  },
+  {
+   "path": "data/references/cbeta/T09n0278.xml",
+   "bytes": 4923364,
+   "sha256": "a2bfcee6213f9a02012d8c6227ab125e2924a97619b7a3a89d6cf515410077b5"
+  },
+  {
+   "path": "data/references/cbeta/T35n1735.xml",
+   "bytes": 4543593,
+   "sha256": "53b69ce2d66853d62019893e74fefe207013235185373fa1d9af9abad57cd253"
+  },
+  {
+   "path": "data/references/cbeta_txt/T1735_澄观_华严经疏.txt",
+   "bytes": 2248623,
+   "sha256": "56c377245b8b67cebf64257d62642a9cd8ebb7d9b1fa5c4e647b955d00fc8c86"
+  },
+  {
+   "path": "web/demo/data/sutra/c80/p012.json",
+   "bytes": 35260,
+   "sha256": "be9a847cf13c35ad9823694a4439d1712d696463e9c499b4a5062cbdfbee125e"
+  },
+  {
+   "path": "data/references/cbeta_txt/T09n0278_juan6.txt",
+   "bytes": 27034,
+   "sha256": "597d53ed803ca3d7428a624ab41092175bc356bdff70fd0ecffbe3680b05f16e"
+  },
+  {
+   "path": "data/references/cbeta_txt/T09n0278_juan7.txt",
+   "bytes": 28360,
+   "sha256": "f88f12a0c44506a9bb3f4b5d285e7448d6e04845335bfe1043541263f21fa5f8"
+  },
+  {
+   "path": "docs/huayanhai/华严云海/浩瀚华严海/八十华严之12品贤首品/华严经贤首品导读_1.txt",
+   "bytes": 251004,
+   "sha256": "9ae0109521453fc848104827dbdb6c39ba3b25597a5b4b68a70738079f06d78b"
+  }
+ ],
+ "canonical80": {
+  "net": {
+   "compact_chars": 11610,
+   "bmp_cjk": 10144,
+   "unicode_han": 10145,
+   "compact_sha256": "58bfd0c5ec3fc9babaec84d448d8d8dee3849a341671efe8d2bb2b3331c76fc8",
+   "cjk_sha256": "be799eb2c2275d9237f8d7545d394252f6418d6af885a38d75b6f79ffee59e6a",
+   "units": 6,
+   "paragraphs": 3,
+   "lg": 3,
+   "l": 717,
+   "p_unicode_han": 107,
+   "lg_unicode_han": 10038,
+   "lg_l_counts": [
+    2,
+    278,
+    437
+   ]
+  },
+  "full": {
+   "compact_chars": 11694,
+   "bmp_cjk": 10228,
+   "unicode_han": 10229,
+   "compact_sha256": "7751077db26d046fdae73fd041b845a8aa206a312a47f0a3b10f5ef16c988cca",
+   "cjk_sha256": "c6761f13932ebba843987324a9d6ac8546cc982a338599d143c03ae2e7ab5b35"
+  },
+  "verse_lines": {
+   "compact_chars": 11483,
+   "bmp_cjk": 10037,
+   "unicode_han": 10038,
+   "compact_sha256": "09ebb62bb44ba934b9a3f48c2adcf5c1412df2e0102d10b3e47d5755fe350001",
+   "cjk_sha256": "ef45971d761e783145fc34923d3429d86c913ad590341417208b2b7f17eafc89"
+  },
+  "editorial_remainder": {
+   "compact_chars": 211,
+   "bmp_cjk": 191,
+   "unicode_han": 191,
+   "compact_sha256": "18a082824ab546537f1dbe540254fc307dd434683bbe39324b86bee84d8e5105",
+   "cjk_sha256": "88026d7ab043dfa018a6f69fe6d881dcda28259c62491eee868a861f42e32483"
+  },
+  "raw_title_anchors": [
+   124463,
+   129634
+  ],
+  "raw_stop_anchor": 137665,
+  "part_two_raw_offset": 5171,
+  "part_two_compact_offset": 4577,
+  "part_one_compact_chars": 4577,
+  "part_two_compact_chars": 7117,
+  "extension_b": [
+   [
+    221,
+    "𢔌",
+    "U+2250C"
+   ]
+  ],
+  "article_reconstruction": {
+   "numbered_rows": 717,
+   "first_row": 0,
+   "last_row": 716,
+   "compact_chars": 11694,
+   "bmp_cjk": 10228,
+   "unicode_han": 10229,
+   "compact_sha256": "7751077db26d046fdae73fd041b845a8aa206a312a47f0a3b10f5ef16c988cca",
+   "cjk_sha256": "c6761f13932ebba843987324a9d6ac8546cc982a338599d143c03ae2e7ab5b35",
+   "matches_xml_full_window": true
+  },
+  "legacy": {
+   "compact_chars": 11641,
+   "bmp_cjk": 10171,
+   "unicode_han": 10172,
+   "compact_sha256": "7167c1fb1fd9bd79fcf5208ef86110ec1af88247b68ecfdc7d75212548fe027e",
+   "cjk_sha256": "d73285e6adc153cac7c6eb3ab0f69ee41016f812c36224eb0dbe9fa8c533bb69",
+   "segments": [
+    14,
+    15
+   ],
+   "paragraphs": [
+    36,
+    51
+   ],
+   "raw_chars": 11641
+  }
+ },
+ "sixty": {
+  "net": {
+   "compact_chars": 11608,
+   "bmp_cjk": 10134,
+   "unicode_han": 10134,
+   "compact_sha256": "fc501effe633bbc7ec0b431b801abf998162432dd60ec4a9a70d8b26c0f360fc",
+   "cjk_sha256": "0b60155a6fd21936f79069bdc4c7ff227a735ffa023c1f03f7219c039bf95935",
+   "units": 4,
+   "paragraphs": 1,
+   "lg": 3,
+   "l": 731,
+   "p_unicode_han": 20,
+   "lg_unicode_han": 10114,
+   "lg_l_counts": [
+    30,
+    288,
+    413
+   ]
+  },
+  "full": {
+   "compact_chars": 11665,
+   "bmp_cjk": 10191,
+   "unicode_han": 10191,
+   "compact_sha256": "6ffcef6f8ad05b119a60bb66f63235e0e399ab633fa1f7aeb430884b5c231c3b",
+   "cjk_sha256": "f0e49d0b3fddc380d22080698c3aa38f83aa837859f11a6db697899b74a0e8f1"
+  },
+  "verse_lines": {
+   "compact_chars": 11586,
+   "bmp_cjk": 10114,
+   "unicode_han": 10114,
+   "compact_sha256": "4414a308cda9810c993e349ad8c0d25467fd60d4b93c01145d1e3cf1b020e98e",
+   "cjk_sha256": "d7bb9625d3d4497f649c780b146ffbce8d6ad546c8dccc4cd21ef4e39fc9a6f8"
+  },
+  "flat": {
+   "compact_chars": 11633,
+   "bmp_cjk": 10159,
+   "unicode_han": 10159,
+   "compact_sha256": "b5b17e9c33da5d06c76e3993e0708f35085fa0457a1fffebc7d433353eedd87e",
+   "cjk_sha256": "d72699119dfd5e0c890d0f3edec86eb9748a758d57c5f8847fd47ec1ebda0626"
+  },
+  "flat_rows": 736,
+  "flat_coordinates": {
+   "juan6_start": 4212,
+   "juan6_end": 9536,
+   "juan7_start": 391,
+   "juan7_end": 7436
+  },
+  "full_minus_flat_compact": 32,
+  "full_minus_net_unicode_han": 57
+ },
+ "analysis_quote_audit": {
+  "scope": "§2.1–§2.6 blockquote Han-only fragments after editorial and ellipsis removal",
+  "fragments": 68,
+  "misses": 0,
+  "by_section": [
+   {
+    "section": "2.1",
+    "fragments": 1,
+    "misses": 0
+   },
+   {
+    "section": "2.2",
+    "fragments": 3,
+    "misses": 0
+   },
+   {
+    "section": "2.3",
+    "fragments": 13,
+    "misses": 0
+   },
+   {
+    "section": "2.4",
+    "fragments": 6,
+    "misses": 0
+   },
+   {
+    "section": "2.5",
+    "fragments": 28,
+    "misses": 0
+   },
+   {
+    "section": "2.6",
+    "fragments": 17,
+    "misses": 0
+   }
+  ],
+  "limitation": "Source membership does not prove translation quality or every excerpt boundary."
+ },
+ "shua_quote_audit": {
+  "gate_han": 191,
+  "gate_cleaned_han": 188,
+  "gate_source_han_offset": 158827,
+  "gate_direct_match": false,
+  "gate_editorial_prefix": "賢首品",
+  "explication_han": 7603,
+  "explication_cleaned_han": 7597,
+  "explication_source_han_offset": 159015,
+  "explication_direct_match": false,
+  "inline_note_in_quote": true,
+  "inline_note_xml_occurrences": 1,
+  "cleaned_quotes_match_source": true
+ },
+ "lecture_claim_audit": {
+  "source_line": 255,
+  "speaker_claim_present": true,
+  "eighty_source": "長養一切諸善法",
+  "sixty_source": "增長一切諸善法",
+  "article_contains_speaker_error_marker": false,
+  "article_treats_as_real_variant": true
+ },
+ "gate_ranges": [
+  {
+   "name": "海印",
+   "start": 135,
+   "end": 146,
+   "lines": 12,
+   "slokas": 6.0,
+   "start_text": "或有剎土無有佛，於彼示現成正覺，"
+  },
+  {
+   "name": "華嚴",
+   "start": 147,
+   "end": 151,
+   "lines": 5,
+   "slokas": 2.5,
+   "start_text": "嚴淨不可思議剎，供養一切諸如來，"
+  },
+  {
+   "name": "因陀羅網",
+   "start": 152,
+   "end": 159,
+   "lines": 8,
+   "slokas": 4.0,
+   "start_text": "一微塵中入三昧，成就一切微塵定，"
+  },
+  {
+   "name": "手出廣供",
+   "start": 160,
+   "end": 195,
+   "lines": 36,
+   "slokas": 18.0,
+   "start_text": "若欲供養一切佛，入于三昧起神變，"
+  },
+  {
+   "name": "現諸法門",
+   "start": 196,
+   "end": 211,
+   "lines": 16,
+   "slokas": 8.0,
+   "start_text": "菩薩住在三昧中，種種自在攝眾生，"
+  },
+  {
+   "name": "四攝",
+   "start": 212,
+   "end": 245,
+   "lines": 34,
+   "slokas": 17.0,
+   "start_text": "有妙三昧名隨樂，菩薩住此普觀察，"
+  },
+  {
+   "name": "俯同世間",
+   "start": 246,
+   "end": 279,
+   "lines": 34,
+   "slokas": 17.0,
+   "start_text": "雅思淵才文中王，歌舞談說眾所欣，"
+  },
+  {
+   "name": "毛光",
+   "start": 280,
+   "end": 459,
+   "lines": 180,
+   "slokas": 90.0,
+   "start_text": "「有勝三昧名安樂，能普救度諸群生，"
+  },
+  {
+   "name": "主伴",
+   "start": 460,
+   "end": 471,
+   "lines": 12,
+   "slokas": 6.0,
+   "start_text": "有勝三昧能出現，眷屬莊嚴皆自在，"
+  },
+  {
+   "name": "寂用",
+   "start": 472,
+   "end": 540,
+   "lines": 69,
+   "slokas": 34.5,
+   "start_text": "有勝三昧名方網，菩薩住此廣開示，"
+  },
+  {
+   "name": "喻況",
+   "start": 541,
+   "end": 698,
+   "lines": 158,
+   "slokas": 79.0,
+   "start_text": "一切如來咸共說，眾生業報難思議，"
+  },
+  {
+   "name": "校量",
+   "start": 699,
+   "end": 716,
+   "lines": 18,
+   "slokas": 9.0,
+   "start_text": "第一智慧廣大慧，真實智慧無邊慧，"
+  }
+ ],
+ "article_baseline": {
+  "path": "docs/经学文献/华严经细读/第二会_普光明殿_差别因果周/华严经细读_第十二部_贤首品.md",
+  "bytes": 318915,
+  "sha256": "d182319eb2412cecf6e0acf5abf712d161159bba49104bdb6c741e38450d5133",
+  "lines": 3343,
+  "unicode_han": 76592,
+  "h2": 12,
+  "h3": 52,
+  "en_corresponding_blocks": 2
+ }
+}

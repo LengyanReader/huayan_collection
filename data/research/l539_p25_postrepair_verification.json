@@ -1,0 +1,159 @@
+{
+ "id": "l539_p25_postrepair_verification",
+ "batch": "L.539",
+ "date": "2026-11-29",
+ "status": "postrepair_canonical_coverage_verified",
+ "source_verified": true,
+ "article_modified": true,
+ "article_path": "docs/经学文献/华严经细读/第五会_兜率天宫_回向位/华严经细读_第二十五部_十回向品.md",
+ "article_bytes": 382577,
+ "article_sha256": "78a1a57b3a7814077d66bac11460c572373b1ac23ab64845a6299f507e901ee2",
+ "canonical_compact_chars": 86514,
+ "canonical_compact_sha256": "342291f2d298cc9506ba5c1cc6ec2a61c68406e64932a3164e1985477631a944",
+ "restored_passage": {
+  "prefix": "有所作得究竟故，知諸佛",
+  "right_marker": "> 云何為菩薩摩訶薩等一切佛迴向？「佛",
+  "prefix_compact_start": 6454,
+  "omitted_compact_start": 6465,
+  "omitted_compact_end": 8202,
+  "omitted_compact_chars": 1737,
+  "omitted_cjk": 1498,
+  "omitted_compact_sha256": "ce7c6baba22aaa8c1a2a4bd26f908fb13a940bc6a533f1743dd9ef496d27b31a",
+  "omitted_cjk_sha256": "f4a53d649aa5f6ac2fc175af73570393234e757ea03b883663cb918b28ea54f8",
+  "joined_window_compact_chars": 1765,
+  "joined_window_compact_sha256": "db57d192ad75ca88ee4632b51643adcfd9490d02225e10548eb42627a2bda811",
+  "canonical_match": true
+ },
+ "chinese_context_window": {
+  "xml_unit": 1,
+  "xml_id": "pT10p0124a2501",
+  "compact_chars": 443,
+  "cjk": 385,
+  "compact_sha256": "113429846e9f80e7c6fa0b5cefc208864f80b20394cc036046f83d34d6a2d131",
+  "canonical_match": true
+ },
+ "coverage": {
+  "canonical_compact_chars": 86514,
+  "candidate_lines": 994,
+  "matched_lines": 945,
+  "skipped_lines": 49,
+  "skipped_examples": [
+   {
+    "section_line": 1,
+    "chars": 26,
+    "preview": "卷第二十三～三十三（十迴向品第二十五·本品全文引次）"
+   },
+   {
+    "section_line": 7,
+    "chars": 9,
+    "preview": "十迴向品1十迴向品"
+   },
+   {
+    "section_line": 9,
+    "chars": 145,
+    "preview": "第二十五初來意者,當會序分已彰,正宗宜顯故。又已總示所依佛智,次別顯能依行位,故次來也。二釋名者,迴者轉也,向者趣也,轉自萬行趣向三處,故名迴向。迴向不同有其十"
+   },
+   {
+    "section_line": 11,
+    "chars": 102,
+    "preview": "開三為十:一迴自向他故。初迴向云「若有善根、不欲饒益一切眾生、不名迴向。」二迴少向多故。下文云「善根雖少,普攝眾生,以歡喜心廣大迴向。」又云「隨一善根,普以眾生"
+   },
+   {
+    "section_line": 13,
+    "chars": 111,
+    "preview": "第三迴向云「菩薩以諸善根迴向佛已,復即以此善根迴向一切菩薩,所謂願未滿者令得願滿,心未淨者令得清淨。」四迴因向果。此復二種:一向自果。下文云「修諸善根,迴向阿耨"
+   },
+   {
+    "section_line": 15,
+    "chars": 93,
+    "preview": "第三迴向云「願以我今所種善根,令諸佛樂轉更增勝故。」五迴劣向勝。謂隨喜凡夫二乘之福,迴向無上菩提故。六迴比向證,經文非一。七迴事向理故不壞迴向。云與諸法性相應,"
+   },
+   {
+    "section_line": 17,
+    "chars": 49,
+    "preview": "第六迴向云「永離依處,到於彼岸,故名迴向。永絕所作,至於彼岸,故名迴向。」八迴差別行向圓融行故。如"
+   },
+   {
+    "section_line": 19,
+    "chars": 51,
+    "preview": "第九迴向廣說。九迴世向出世故。下文云「所有善根皆悉隨順出世間法,教化成熟一切眾生,心常迴向出世之道。」"
+   },
+   {
+    "section_line": 21,
+    "chars": 38,
+    "preview": "第六迴向云「永出諸蘊,到於彼岸,故名迴向」等。十迴順理事行向理所成事故。廣如"
+   },
+   {
+    "section_line": 23,
+    "chars": 132,
+    "preview": "第八迴向所說。前十義中,初三皆迴向眾生、次三皆迴向菩提、次二迴向實際、後二義通於果及與實際。若依總云十迴向,即帶數釋。若準梵本、晉經,皆云金剛幢菩薩十迴向品,則"
+   },
+   {
+    "section_line": 27,
+    "chars": 9000,
+    "preview": "四釋文者,文有十分,一三昧分、二加分、三起分、四本分、五說分、六瑞應分、七結通分、八證成分、九偈讚勸修分、十校量功德分。初中,金剛幢入者,是眾首故,表歸向高出等"
+   },
+   {
+    "section_line": 29,
+    "chars": 30,
+    "preview": "（……释文余段照录从略·全文65556字·见T1735原文）"
+   },
+   {
+    "section_line": 31,
+    "chars": 49,
+    "preview": "体例：docs/工程治理/玄记体重排体例v1.md——疏文照录；下节逐段层保持不动，与此总纲互指。"
+   },
+   {
+    "section_line": 51,
+    "chars": 10,
+    "preview": "十迴向品第二十五之一"
+   },
+   {
+    "section_line": 82,
+    "chars": 20,
+    "preview": "三昧善根力故……（序分余文待深化批全引）"
+   },
+   {
+    "section_line": 87,
+    "chars": 59,
+    "preview": "-「迴者轉也，向者趣也，轉自萬行趣向三處，故名迴向」——释名：回者转、向者趣——转自万行趣向三处（众生·菩提·实际）。"
+   },
+   {
+    "section_line": 88,
+    "chars": 62,
+    "preview": "-「以義通收不出三處，謂眾生、菩提及以實際」——三处通收：随境所向义有多途，通收不出众生、菩提、实际——上二随相、实际离相。"
+   },
+   {
+    "section_line": 89,
+    "chars": 61,
+    "preview": "-「善根雖少，普攝眾生，以歡喜心廣大迴向」——回少向多例：善根虽少普摄众生、以欢喜心广大回向——一善根缘一切众生乃名回向。"
+   },
+   {
+    "section_line": 93,
+    "chars": 43,
+    "preview": "「佛子！菩薩摩訶薩有十種迴向。何等為十？一者救護一切眾生迴向……十者入法界無量迴向。」"
+   },
+   {
+    "section_line": 99,
+    "chars": 10,
+    "preview": "十迴向品第二十五之一"
+   }
+  ],
+  "first_used": {
+   "section_line": 52,
+   "canonical_start": 0,
+   "chars": 19
+  },
+  "end_position": 86514,
+  "covered_compact_chars": 86514,
+  "coverage": 1.0,
+  "gaps": [],
+  "gap_chars": 0,
+  "minimum_candidate_chars": 1,
+  "rule": "§二内全部含汉字候选行先去卷家具与Markdown标记；不设最短长度；按文章顺序取与当前位置重叠或紧随其后的canonical唯一/重复出现，形成无跳跃覆盖链。"
+ },
+ "duplicate_long_line_groups": [],
+ "tibetan_semantic_alignment_verified": false,
+ "scope_limit": "只验证补文后canonical有序覆盖、缺窗哈希、P01汉译窗与长行重复；不证明藏汉语义、注疏归属或全篇翻译质量。",
+ "generator": "scripts/l539_p25_canonical.py"
+}

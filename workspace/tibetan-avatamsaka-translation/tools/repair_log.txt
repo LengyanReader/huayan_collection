@@ -249,3 +249,25 @@ A seat for the Blessed One was prepared, brilliantly illuminated by ten thousand
 [10:26:30] 模型装载完成 (8s)，开始条目生成
 [10:33:03] sub2 item zh: raw=1 cleaned=0 complete=False (empty) gen=393s ::
 [10:33:03] seg5 条目级完成：status=needs_retry gen_s_total=392.6s
+[08:49:57] model ready 5.1s
+[09:20:06] seg1 zh: window=1 raw=9 cleaned=0 complete=False (empty)
+[09:20:06] --- cleaned ---
+
+[09:38:16] seg1 part1 zh: raw=27 cleaned=27 complete=True (ok); composed=False
+[09:38:16] --- cleaned ---
+隨後，藉著佛陀的神力，從十方世界各有十位菩薩前來集會。
+[09:51:18] seg1 part2 zh: raw=33 cleaned=33 complete=True (ok); composed=False
+[09:51:18] --- cleaned ---
+這些菩薩每一位都分別從多達佛剎極微塵數的世界之外而來，全都是如此。
+[10:06:24] seg1 part3 zh: raw=27 cleaned=27 complete=True (ok); composed=False
+[10:06:24] --- cleaned ---
+每一位菩薩，也都與數量多如佛土微塵般的菩薩一同抵達了。
+[10:18:49] seg1 part1 en: raw=93 cleaned=93 complete=True (ok); composed=False
+[10:18:49] --- cleaned ---
+Then, through the power of the Buddha, ten bodhisattvas each arrived from the ten directions.
+[10:52:53] seg1 part2 en: raw=106 cleaned=106 complete=True (ok); composed=False
+[10:52:53] --- cleaned ---
+Each of those bodhisattvas had come from beyond as many world systems as there are atoms in a buddhafield.
+[11:17:37] seg1 part3 en: raw=106 cleaned=106 complete=True (ok); composed=True
+[11:17:37] --- cleaned ---
+Each and every bodhisattva arrived together with as many bodhisattvas as there are atoms in a buddhafield.

@@ -2,115 +2,6 @@ sources:
 - topic_studies
 - huayan_masters
 others:
-- id: zhougong
-  group: 儒学与经学
-  family: ruxue
-  order_in_group: 2
-  title: 周公：历史人物、周初政治与礼乐典范的形成
-  title_en: 'The Duke of Zhou: Historical Person, Early Zhou Politics, and the Formation of a Ritual Ideal'
-  title_sub: 史料层累 · 摄政东征 · 营洛还政 · 德民官刑 · 礼乐典范
-  doc: docs/宗派研究/周公：历史人物、周初政治与礼乐典范的形成.md
-  back:
-    tab: gap
-    label: 文献页 · 儒学与经学
-  updated_at: '2026-11-30'
-- id: kongzi
-  group: 儒学与经学
-  family: ruxue
-  order_in_group: 3
-  title: 孔子：史料、觀念與後世形象
-  title_en: 'Confucius: Sources, Ideas, and the Making of a Sage'
-  title_sub: 五層史料 · 論語其書 · 生平證據 · 仁禮君子 · 弟子與六經 · 後世形象
-  doc: docs/宗派研究/孔子：史料、觀念與後世形象.md
-  back:
-    tab: gap
-    label: 文献页 · 儒学与经学
-  updated_at: '2026-12-02'
-- id: mengzi
-  group: 儒学与经学
-  family: ruxue
-  order_in_group: 4
-  title: 孟子：性善、仁政與士的尊嚴
-  title_en: 'Mencius: Human Nature, Humane Government, and the Dignity of the Scholar'
-  title_sub: 四層史料 · 性善四端 · 仁政藍圖 · 義利君臣 · 修養知言 · 亞聖升格
-  doc: docs/宗派研究/孟子：性善、仁政與士的尊嚴.md
-  back:
-    tab: gap
-    label: 文献页 · 儒学与经学
-  updated_at: '2026-12-04'
-- id: xunzi
-  group: 儒学与经学
-  family: ruxue
-  order_in_group: 5
-  title: 荀子：性惡、禮義與一個被重估兩千年的人
-  title_en: 'Xunzi: Bad Nature, Ritual Rightness, and a Man Revalued for Two Thousand Years'
-  title_sub: 四層史料 · 其人其書 · 性偽禮義 · 天論解蔽 · 正名性惡 · 王制議兵 · 荀學升降
-  doc: docs/宗派研究/荀子：性惡、禮義與一個被重估兩千年的人.md
-  back:
-    tab: gap
-    label: 文献页 · 儒学与经学
-  updated_at: '2026-12-07'
-- id: daojia-origins
-  group: 道家与道教
-  family: daojia
-  order_in_group: 1
-  title: 道家溯源
-  title_en: 'Daojia and Daojiao: Intellectual Resources, Catalogue Categories, and Institutional Religion'
-  title_sub: 名相考辨 · 出土文献 · 目录分类 · 制度宗教 · 形成指标
-  doc: docs/宗派研究/道家溯源.md
-  back:
-    tab: gap
-    label: 文献页 · 道家与道教
-  updated_at: '2026-11-30'
-- id: laozi
-  group: 道家与道教
-  family: daojia
-  order_in_group: 2
-  title: 老子：道、無為與一個被神化的作者
-  title_en: 'Laozi: The Way, Non-Action, and a Deified Author'
-  title_sub: 五層老子 · 其人其書 · 道與無為 · 治與柔弱 · 宗教化 · 唐宋封號
-  doc: docs/宗派研究/老子：道、無為與一個被神化的作者.md
-  back:
-    tab: gap
-    label: 文献页 · 道家与道教
-  updated_at: '2026-12-05'
-- id: zhuangzi
-  group: 道家与道教
-  family: daojia
-  order_in_group: 3
-  title: 莊子：逍遙、齊物與一個被註疏了兩千年的人
-  title_en: 'Zhuangzi: Free and Easy Wandering, Equalising Things, and a Man Commentated for Two Thousand Years'
-  title_sub: 五層史料 · 其人其書 · 內七篇 · 道與天 · 死生語言 · 魏晉至明清詮釋
-  doc: docs/宗派研究/莊子：逍遙、齊物與一個被註疏了兩千年的人.md
-  back:
-    tab: gap
-    label: 文献页 · 道家与道教
-  updated_at: '2026-12-06'
-- id: ruxue-overview
-  group: 儒学与经学
-  family: ruxue
-  order_in_group: 1
-  title: 儒学综述
-  title_en: 'Confucianism: Classics, Lineages, Institutions, and East Asian Worlds'
-  title_sub: 经典与经学 · 思想谱系 · 制度社会 · 东亚与世界
-  doc: docs/宗派研究/儒学综述.md
-  back:
-    tab: gap
-    label: 文献页 · 儒学与经学
-  updated_at: '2026-11-29'
-- id: daozang-tongkao
-  group: 道教与道藏
-  family: daozang
-  order_in_group: 1
-  icon: ☯
-  title: 道藏通考
-  title_en: 'The Daozang: Compilation, Structure, and Boundaries of a Daoist Canon'
-  title_sub: 辨名 · 编纂史 · 三洞四辅 · 十二类 · 实测分布 · 版本与藏外
-  doc: docs/道教研究/道藏通考.md
-  back:
-    tab: gap
-    label: 文献页 · 道教与道藏
-  updated_at: '2026-12-01'
 - id: mimi
   group: 宗派与判教
   family: sect_panjiiao
@@ -215,6 +106,118 @@ others:
     tab: jiaoxing
     label: 教行页 · 宗派与判教
   updated_at: '2026-11-26'
+- id: ruxue-overview
+  group: 儒学与经学
+  family: ruxue
+  order_in_group: 1
+  title: 儒学综述
+  title_en: 'Confucianism: Classics, Lineages, Institutions, and East Asian Worlds'
+  title_sub: 经典与经学 · 思想谱系 · 制度社会 · 东亚与世界
+  doc: docs/宗派研究/儒学综述.md
+  back:
+    tab: gap
+    label: 文献页 · 儒学与经学
+  updated_at: '2026-11-29'
+- id: zhougong
+  group: 儒学与经学
+  family: ruxue
+  order_in_group: 2
+  title: 周公：历史人物、周初政治与礼乐典范的形成
+  title_en: 'The Duke of Zhou: Historical Person, Early Zhou Politics, and the Formation of a Ritual Ideal'
+  title_sub: 史料层累 · 摄政东征 · 营洛还政 · 德民官刑 · 礼乐典范
+  doc: docs/宗派研究/周公：历史人物、周初政治与礼乐典范的形成.md
+  back:
+    tab: gap
+    label: 文献页 · 儒学与经学
+  updated_at: '2026-11-30'
+- id: kongzi
+  group: 儒学与经学
+  family: ruxue
+  order_in_group: 3
+  title: 孔子：史料、觀念與後世形象
+  title_en: 'Confucius: Sources, Ideas, and the Making of a Sage'
+  title_sub: 五層史料 · 論語其書 · 生平證據 · 仁禮君子 · 弟子與六經 · 後世形象
+  doc: docs/宗派研究/孔子：史料、觀念與後世形象.md
+  back:
+    tab: gap
+    label: 文献页 · 儒学与经学
+  updated_at: '2026-12-02'
+- id: mengzi
+  group: 儒学与经学
+  family: ruxue
+  order_in_group: 4
+  title: 孟子：性善、仁政與士的尊嚴
+  title_en: 'Mencius: Human Nature, Humane Government, and the Dignity of the Scholar'
+  title_sub: 四層史料 · 性善四端 · 仁政藍圖 · 義利君臣 · 修養知言 · 亞聖升格
+  doc: docs/宗派研究/孟子：性善、仁政與士的尊嚴.md
+  back:
+    tab: gap
+    label: 文献页 · 儒学与经学
+  updated_at: '2026-12-04'
+- id: xunzi
+  group: 儒学与经学
+  family: ruxue
+  order_in_group: 5
+  title: 荀子：性惡、禮義與一個被重估兩千年的人
+  title_en: 'Xunzi: Bad Nature, Ritual Rightness, and a Man Revalued for Two Thousand Years'
+  title_sub: 四層史料 · 其人其書 · 性偽禮義 · 天論解蔽 · 正名性惡 · 王制議兵 · 荀學升降
+  doc: docs/宗派研究/荀子：性惡、禮義與一個被重估兩千年的人.md
+  back:
+    tab: gap
+    label: 文献页 · 儒学与经学
+  updated_at: '2026-12-07'
+
+- id: daojia-origins
+  group: 道家与道教
+  family: daojia
+  order_in_group: 1
+  title: 道家溯源
+  title_en: 'Daojia and Daojiao: Intellectual Resources, Catalogue Categories, and Institutional Religion'
+  title_sub: 名相考辨 · 出土文献 · 目录分类 · 制度宗教 · 形成指标
+  doc: docs/宗派研究/道家溯源.md
+  back:
+    tab: gap
+    label: 文献页 · 道家与道教
+  updated_at: '2026-11-30'
+- id: zhuangzi
+  group: 道家与道教
+  family: daojia
+  order_in_group: 3
+  title: 莊子：逍遙、齊物與一個被註疏了兩千年的人
+  title_en: 'Zhuangzi: Free and Easy Wandering, Equalising Things, and a Man Commentated for Two Thousand Years'
+  title_sub: 五層史料 · 其人其書 · 內七篇 · 道與天 · 死生語言 · 魏晉至明清詮釋
+  doc: docs/宗派研究/莊子：逍遙、齊物與一個被註疏了兩千年的人.md
+  back:
+    tab: gap
+    label: 文献页 · 道家与道教
+  updated_at: '2026-12-06'
+
+- id: laozi
+  group: 道家与道教
+  family: daojia
+  order_in_group: 2
+  title: 老子：道、無為與一個被神化的作者
+  title_en: 'Laozi: The Way, Non-Action, and a Deified Author'
+  title_sub: 五層老子 · 其人其書 · 道與無為 · 治與柔弱 · 宗教化 · 唐宋封號
+  doc: docs/宗派研究/老子：道、無為與一個被神化的作者.md
+  back:
+    tab: gap
+    label: 文献页 · 道家与道教
+  updated_at: '2026-12-05'
+
+- id: daozang-tongkao
+  group: 道教与道藏
+  family: daozang
+  order_in_group: 1
+  icon: ☯
+  title: 道藏通考
+  title_en: 'The Daozang: Compilation, Structure, and Boundaries of a Daoist Canon'
+  title_sub: 辨名 · 编纂史 · 三洞四辅 · 十二类 · 实测分布 · 版本与藏外
+  doc: docs/道教研究/道藏通考.md
+  back:
+    tab: gap
+    label: 文献页 · 道教与道藏
+  updated_at: '2026-12-01'
 - id: sanshiqi
   group: 修学与禅门
   family: practice_zen
@@ -546,8 +549,9 @@ others:
   order_in_group: 17
   icon: 📖
   title: 九九华严第十二品 贤首品之拼读
+  title_en: The Chief of Worthies
   title_sub: 华严经第十二品·第二会·差别因果周·八十跨卷十四～十五（之一/之二二分）·文殊以偈问·贤首以偈答·宗眼「信为道元功德母」·初发心功德·十信相续链·三昧光明门·智自在譬喻·校量结叹·十方摩顶现证·偈颂数多源分歧（澄观359半·慧苑357半／依八十·智俨715半／依六十·颂偈口径别不裁）·注疏五家会读（澄观·法藏·智俨·慧苑·李通玄＋海云）·与六十《賢首菩薩品第八》对读·第二会六品收官·数据层·未完备已标明
-  updated_at: '2026-11-07'
+  updated_at: '2026-11-29'
   doc: docs/经学文献/华严经细读/第二会_普光明殿_差别因果周/华严经细读_第十二部_贤首品.md
   back:
     tab: gap
@@ -705,9 +709,9 @@ others:
   order_in_group: 27
   icon: 💎
   title: 九九华严第二十二品 十无尽藏品之拼读
-  title_en: 'Huayan Sutra Close Reading · Part Twenty-Two: The Ten Inexhaustible Treasuries'
-  title_sub: 第四会终曲·卷二十二（首承卷二十一末）·品文5,348·13段·无偈组（L.355 勘正·旧16,956/83/11系跨卷合计）·功德林续说十藏（信/戒/惭/愧/闻/施/慧/念/持/辩＝十行所依体）·藏27 开篇实测·L.254 核心成文·L.355 勘正
-  updated_at: '2026-11-07'
+  title_en: 'Huayan Sutra Close Reading · Part Twenty-Two: The Ten Inexhaustible Treasures'
+  title_sub: 第四会终曲·卷二十一·XML 13段/0偈组/净正文5,333 CJK·十藏逐段canonical补全·藏章27开篇471字符控制窗·22单元/15组关系试配·EN块标记修正·L.539试点
+  updated_at: '2026-11-29'
   doc: docs/经学文献/华严经细读/第四会_夜摩天宫_差别因果周/华严经细读_第二十二部_十无尽藏品.md
   back:
     tab: gap
@@ -721,9 +725,9 @@ others:
   order_in_group: 30
   icon: 🏔
   title: 九九华严第二十五品 十回向品之拼读
-  title_en: 'Huayan Sutra Close Reading · Part Twenty-Three: The Ten Dedications'
-  title_sub: 第五会首品·兜率天宫·卷二十三～三十三·品文75744（全经最大单一品·跨十一卷）·金刚幢菩萨智光三昧说十回向（救护众生→法界无量）·L.257骨架成文·深化批L.258–L.261预登记
-  updated_at: '2026-11-07'
+  title_en: 'Huayan Sutra Close Reading · Part Twenty-Five: The Ten Transferences'
+  title_sub: 第五会首品·兜率天宫·卷二十三～三十三·canonical 75,223 Unicode Han（BMP 75,218）·181p＋10lg＋604l·160 pb·金刚幢菩萨智光三昧说十回向·L.539补回1,498 CJK缺窗并去六组重复开章
+  updated_at: '2026-11-29'
   doc: docs/经学文献/华严经细读/第五会_兜率天宫_回向位/华严经细读_第二十五部_十回向品.md
   back:
     tab: gap
@@ -753,7 +757,9 @@ others:
   order_in_group: 32
   icon: 🔮
   title: 九九华严第二十七品 十定品之拼读
-  updated_at: '2026-11-07'
+  title_en: 'Huayan Sutra Close Reading · Part Twenty-Seven: The Ten Concentrations'
+  title_sub: 第七会首品·卷四十～四十三·XML 57段/0偈组/净正文26,981 CJK·十定canonical分段·藏章33开篇400字符控制窗·L.539试点
+  updated_at: '2026-11-29'
   doc: docs/经学文献/华严经细读/第七会_普光明殿_等觉/华严经细读_第二十七部_十定品.md
   back:
     tab: gap

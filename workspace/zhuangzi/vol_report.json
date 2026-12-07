@@ -1,0 +1,1269 @@
+[
+{
+"id": "q001",
+"key": "zz_01_xiaoyao",
+"pian": "逍遙遊",
+"vol": 1,
+"conf": "single",
+"score": {
+"1": 14
+}
+},
+{
+"id": "q002",
+"key": "zz_01_xiaoyao",
+"pian": "逍遙遊",
+"vol": 1,
+"conf": "single",
+"score": {
+"1": 7
+}
+},
+{
+"id": "q003",
+"key": "zz_01_xiaoyao",
+"pian": "逍遙遊",
+"vol": 1,
+"conf": "single",
+"score": {
+"1": 2
+}
+},
+{
+"id": "q004",
+"key": "zz_01_xiaoyao",
+"pian": "逍遙遊",
+"vol": 1,
+"conf": "single",
+"score": {
+"1": 9
+}
+},
+{
+"id": "q005",
+"key": "zz_01_xiaoyao",
+"pian": "逍遙遊",
+"vol": 1,
+"conf": "single",
+"score": {
+"1": 5
+}
+},
+{
+"id": "q006",
+"key": "zz_01_xiaoyao",
+"pian": "逍遙遊",
+"vol": 1,
+"conf": "single",
+"score": {
+"1": 7
+}
+},
+{
+"id": "q007",
+"key": "zz_01_xiaoyao",
+"pian": "逍遙遊",
+"vol": 1,
+"conf": "single",
+"score": {
+"1": 8
+}
+},
+{
+"id": "q008",
+"key": "zz_01_xiaoyao",
+"pian": "逍遙遊",
+"vol": 1,
+"conf": "single",
+"score": {
+"1": 4
+}
+},
+{
+"id": "q009",
+"key": "zz_01_xiaoyao",
+"pian": "逍遙遊",
+"vol": 1,
+"conf": "single",
+"score": {
+"1": 12
+}
+},
+{
+"id": "q010",
+"key": "zz_02_qiwu",
+"pian": "齊物論",
+"vol": 2,
+"conf": "window(9/9)",
+"score": {
+"2": 9,
+"3": 0
+}
+},
+{
+"id": "q011",
+"key": "zz_02_qiwu",
+"pian": "齊物論",
+"vol": 2,
+"conf": "window(1/1)",
+"score": {
+"2": 1,
+"3": 0
+}
+},
+{
+"id": "q012",
+"key": "zz_02_qiwu",
+"pian": "齊物論",
+"vol": 2,
+"conf": "window(3/3)",
+"score": {
+"2": 3,
+"3": 0
+}
+},
+{
+"id": "q013",
+"key": "zz_02_qiwu",
+"pian": "齊物論",
+"vol": 2,
+"conf": "window(2/2)",
+"score": {
+"2": 2,
+"3": 0
+}
+},
+{
+"id": "q014",
+"key": "zz_02_qiwu",
+"pian": "齊物論",
+"vol": 2,
+"conf": "window(5/5)",
+"score": {
+"2": 5,
+"3": 0
+}
+},
+{
+"id": "q015",
+"key": "zz_02_qiwu",
+"pian": "齊物論",
+"vol": 2,
+"conf": "window(2/2)",
+"score": {
+"2": 2,
+"3": 0
+}
+},
+{
+"id": "q016",
+"key": "zz_02_qiwu",
+"pian": "齊物論",
+"vol": 2,
+"conf": "window(13/13)",
+"score": {
+"2": 13,
+"3": 0
+}
+},
+{
+"id": "q017",
+"key": "zz_02_qiwu",
+"pian": "齊物論",
+"vol": 3,
+"conf": "window(11/11)",
+"score": {
+"2": 0,
+"3": 11
+}
+},
+{
+"id": "q018",
+"key": "zz_02_qiwu",
+"pian": "齊物論",
+"vol": 3,
+"conf": "window(16/16)",
+"score": {
+"2": 0,
+"3": 16
+}
+},
+{
+"id": "q019",
+"key": "zz_02_qiwu",
+"pian": "齊物論",
+"vol": 3,
+"conf": "window(12/12)",
+"score": {
+"2": 0,
+"3": 12
+}
+},
+{
+"id": "q020",
+"key": "zz_03_yangsheng",
+"pian": "養生主",
+"vol": 4,
+"conf": "single",
+"score": {
+"4": 0
+}
+},
+{
+"id": "q021",
+"key": "zz_03_yangsheng",
+"pian": "養生主",
+"vol": 4,
+"conf": "single",
+"score": {
+"4": 12
+}
+},
+{
+"id": "q022",
+"key": "zz_03_yangsheng",
+"pian": "養生主",
+"vol": 4,
+"conf": "single",
+"score": {
+"4": 4
+}
+},
+{
+"id": "q023",
+"key": "zz_03_yangsheng",
+"pian": "養生主",
+"vol": 4,
+"conf": "single",
+"score": {
+"4": 10
+}
+},
+{
+"id": "q024",
+"key": "zz_03_yangsheng",
+"pian": "養生主",
+"vol": 4,
+"conf": "single",
+"score": {
+"4": 4
+}
+},
+{
+"id": "q025",
+"key": "zz_03_yangsheng",
+"pian": "養生主",
+"vol": 4,
+"conf": "single",
+"score": {
+"4": 1
+}
+},
+{
+"id": "q026",
+"key": "zz_04_renjianshi",
+"pian": "人間世",
+"vol": 5,
+"conf": "single",
+"score": {
+"5": 8
+}
+},
+{
+"id": "q027",
+"key": "zz_04_renjianshi",
+"pian": "人間世",
+"vol": 5,
+"conf": "single",
+"score": {
+"5": 3
+}
+},
+{
+"id": "q028",
+"key": "zz_04_renjianshi",
+"pian": "人間世",
+"vol": 5,
+"conf": "single",
+"score": {
+"5": 2
+}
+},
+{
+"id": "q029",
+"key": "zz_04_renjianshi",
+"pian": "人間世",
+"vol": 5,
+"conf": "single",
+"score": {
+"5": 2
+}
+},
+{
+"id": "q030",
+"key": "zz_05_dechongfu",
+"pian": "德充符",
+"vol": 6,
+"conf": "single",
+"score": {
+"6": 2
+}
+},
+{
+"id": "q031",
+"key": "zz_05_dechongfu",
+"pian": "德充符",
+"vol": 6,
+"conf": "single",
+"score": {
+"6": 5
+}
+},
+{
+"id": "q032",
+"key": "zz_05_dechongfu",
+"pian": "德充符",
+"vol": 6,
+"conf": "single",
+"score": {
+"6": 3
+}
+},
+{
+"id": "q033",
+"key": "zz_06_dazongshi",
+"pian": "大宗師",
+"vol": 7,
+"conf": "window(3/3)",
+"score": {
+"7": 3,
+"8": 0
+}
+},
+{
+"id": "q034",
+"key": "zz_06_dazongshi",
+"pian": "大宗師",
+"vol": 7,
+"conf": "window(1/1)",
+"score": {
+"7": 1,
+"8": 0
+}
+},
+{
+"id": "q035",
+"key": "zz_06_dazongshi",
+"pian": "大宗師",
+"vol": 7,
+"conf": "window(11/11)",
+"score": {
+"7": 11,
+"8": 0
+}
+},
+{
+"id": "q036",
+"key": "zz_06_dazongshi",
+"pian": "大宗師",
+"vol": 7,
+"conf": "window(5/5)",
+"score": {
+"7": 5,
+"8": 0
+}
+},
+{
+"id": "q037",
+"key": "zz_06_dazongshi",
+"pian": "大宗師",
+"vol": 7,
+"conf": "window(4/4)",
+"score": {
+"7": 4,
+"8": 0
+}
+},
+{
+"id": "q038",
+"key": "zz_06_dazongshi",
+"pian": "大宗師",
+"vol": 8,
+"conf": "window(2/2)",
+"score": {
+"7": 0,
+"8": 2
+}
+},
+{
+"id": "q039",
+"key": "zz_07_yingdiwang",
+"pian": "應帝王",
+"vol": 9,
+"conf": "single",
+"score": {
+"9": 3
+}
+},
+{
+"id": "q040",
+"key": "zz_07_yingdiwang",
+"pian": "應帝王",
+"vol": 9,
+"conf": "single",
+"score": {
+"9": 17
+}
+},
+{
+"id": "q041",
+"key": "zz_08_pianmu",
+"pian": "駢拇",
+"vol": 10,
+"conf": "single",
+"score": {
+"10": 2
+}
+},
+{
+"id": "q042",
+"key": "zz_09_mati",
+"pian": "馬蹄",
+"vol": 11,
+"conf": "single",
+"score": {
+"11": 3
+}
+},
+{
+"id": "q043",
+"key": "zz_10_quqie",
+"pian": "胠篋",
+"vol": 12,
+"conf": "single",
+"score": {
+"12": 15
+}
+},
+{
+"id": "q044",
+"key": "zz_10_quqie",
+"pian": "胠篋",
+"vol": 12,
+"conf": "single",
+"score": {
+"12": 6
+}
+},
+{
+"id": "q045",
+"key": "zz_11_zaiyou",
+"pian": "在宥",
+"vol": 13,
+"conf": "single",
+"score": {
+"13": 2
+}
+},
+{
+"id": "q046",
+"key": "zz_12_tiandi",
+"pian": "天地",
+"vol": 14,
+"conf": "single",
+"score": {
+"14": 1
+}
+},
+{
+"id": "q047",
+"key": "zz_13_tiandao",
+"pian": "天道",
+"vol": 15,
+"conf": "single",
+"score": {
+"15": 2
+}
+},
+{
+"id": "q048",
+"key": "zz_14_tianyun",
+"pian": "天運",
+"vol": 16,
+"conf": "single",
+"score": {
+"16": 0
+}
+},
+{
+"id": "q049",
+"key": "zz_15_keyi",
+"pian": "刻意",
+"vol": 17,
+"conf": "single",
+"score": {
+"17": 10
+}
+},
+{
+"id": "q050",
+"key": "zz_16_shanxing",
+"pian": "繕性",
+"vol": 18,
+"conf": "single",
+"score": {
+"18": 4
+}
+},
+{
+"id": "q051",
+"key": "zz_17_qiushui",
+"pian": "秋水",
+"vol": 19,
+"conf": "single",
+"score": {
+"19": 4
+}
+},
+{
+"id": "q052",
+"key": "zz_17_qiushui",
+"pian": "秋水",
+"vol": 19,
+"conf": "single",
+"score": {
+"19": 5
+}
+},
+{
+"id": "q053",
+"key": "zz_17_qiushui",
+"pian": "秋水",
+"vol": 19,
+"conf": "single",
+"score": {
+"19": 10
+}
+},
+{
+"id": "q054",
+"key": "zz_17_qiushui",
+"pian": "秋水",
+"vol": 19,
+"conf": "single",
+"score": {
+"19": 4
+}
+},
+{
+"id": "q055",
+"key": "zz_17_qiushui",
+"pian": "秋水",
+"vol": 19,
+"conf": "single",
+"score": {
+"19": 6
+}
+},
+{
+"id": "q056",
+"key": "zz_17_qiushui",
+"pian": "秋水",
+"vol": 19,
+"conf": "single",
+"score": {
+"19": 3
+}
+},
+{
+"id": "q057",
+"key": "zz_18_zhile",
+"pian": "至樂",
+"vol": 20,
+"conf": "single",
+"score": {
+"20": 2
+}
+},
+{
+"id": "q058",
+"key": "zz_19_dasheng",
+"pian": "達生",
+"vol": 21,
+"conf": "single",
+"score": {
+"21": 32
+}
+},
+{
+"id": "q059",
+"key": "zz_20_shanmu",
+"pian": "山木",
+"vol": 22,
+"conf": "single",
+"score": {
+"22": 5
+}
+},
+{
+"id": "q060",
+"key": "zz_28_rangwang",
+"pian": "讓王",
+"vol": 30,
+"conf": "single",
+"score": {
+"30": 5
+}
+},
+{
+"id": "q061",
+"key": "zz_22_zhibeiyou",
+"pian": "知北遊",
+"vol": 24,
+"conf": "single",
+"score": {
+"24": 15
+}
+},
+{
+"id": "q062",
+"key": "zz_23_gengsangchu",
+"pian": "庚桑楚",
+"vol": 25,
+"conf": "single",
+"score": {
+"25": 1
+}
+},
+{
+"id": "q063",
+"key": "zz_26_waiwu",
+"pian": "外物",
+"vol": 28,
+"conf": "single",
+"score": {
+"28": 7
+}
+},
+{
+"id": "q064",
+"key": "zz_27_yuyan",
+"pian": "寓言",
+"vol": 29,
+"conf": "single",
+"score": {
+"29": 1
+}
+},
+{
+"id": "q065",
+"key": "zz_28_rangwang",
+"pian": "讓王",
+"vol": 30,
+"conf": "single",
+"score": {
+"30": 2
+}
+},
+{
+"id": "q066",
+"key": "zz_29_daozhi",
+"pian": "盜跖",
+"vol": 31,
+"conf": "single",
+"score": {
+"31": 4
+}
+},
+{
+"id": "q067",
+"key": "zz_31_yufu",
+"pian": "漁父",
+"vol": 33,
+"conf": "single",
+"score": {
+"33": 3
+}
+},
+{
+"id": "q068",
+"key": "zz_32_lieyukou",
+"pian": "列禦寇",
+"vol": 34,
+"conf": "single",
+"score": {
+"34": 8
+}
+},
+{
+"id": "q069",
+"key": "zz_33_tianxia",
+"pian": "天下",
+"vol": 35,
+"conf": "single",
+"score": {
+"35": 7
+}
+},
+{
+"id": "q070",
+"key": "zz_33_tianxia",
+"pian": "天下",
+"vol": 35,
+"conf": "single",
+"score": {
+"35": 41
+}
+},
+{
+"id": "q071",
+"key": "zz_33_tianxia",
+"pian": "天下",
+"vol": 35,
+"conf": "single",
+"score": {
+"35": 4
+}
+},
+{
+"id": "q072",
+"key": "zz_33_tianxia",
+"pian": "天下",
+"vol": 35,
+"conf": "single",
+"score": {
+"35": 0
+}
+},
+{
+"id": "q073",
+"key": "chengxuanying_xu",
+"pian": "",
+"vol": null,
+"conf": "raw-window(0)",
+"score": {}
+},
+{
+"id": "q074",
+"key": "chengxuanying_xu",
+"pian": "",
+"vol": 22,
+"conf": "raw-window(1)",
+"score": {}
+},
+{
+"id": "q075",
+"key": "nanzhua_zhushu_01",
+"pian": "",
+"vol": 1,
+"conf": "raw-window(11)",
+"score": {}
+},
+{
+"id": "q076",
+"key": "nanzhua_zhushu_01",
+"pian": "",
+"vol": 1,
+"conf": "raw-window(22)",
+"score": {}
+},
+{
+"id": "q077",
+"key": "nanzhua_zhushu_19",
+"pian": "",
+"vol": 19,
+"conf": "raw-window(29)",
+"score": {}
+},
+{
+"id": "q078",
+"key": "nanzhua_zhushu_35",
+"pian": "",
+"vol": 35,
+"conf": "raw-window(5)",
+"score": {}
+},
+{
+"id": "q079",
+"key": "wangkaiyun_xu",
+"pian": "",
+"vol": null,
+"conf": "raw-window(0)",
+"score": {}
+},
+{
+"id": "q080",
+"key": "wangkaiyun_xu",
+"pian": "",
+"vol": null,
+"conf": "raw-window(0)",
+"score": {}
+},
+{
+"id": "q081",
+"key": "zhuangzi_zhangyi_xu",
+"pian": "",
+"vol": null,
+"conf": "raw-window(0)",
+"score": {}
+},
+{
+"id": "q082",
+"key": "zhuangzi_yi_siku",
+"pian": "",
+"vol": null,
+"conf": "raw-window(0)",
+"score": {}
+},
+{
+"id": "q083",
+"key": "zhuangzi_kouyi_01",
+"pian": "",
+"vol": null,
+"conf": "raw-window(0)",
+"score": {}
+},
+{
+"id": "q084",
+"key": "zhuangzi_jiegu",
+"pian": "",
+"vol": null,
+"conf": "raw-window(0)",
+"score": {}
+},
+{
+"id": "q085",
+"key": "chuanshan_tong",
+"pian": "",
+"vol": null,
+"conf": "raw-window(0)",
+"score": {}
+},
+{
+"id": "q086",
+"key": "shiji_063",
+"pian": "",
+"vol": null,
+"conf": "raw-window(0)",
+"score": {}
+},
+{
+"id": "q087",
+"key": "shiji_063",
+"pian": "",
+"vol": null,
+"conf": "raw-window(0)",
+"score": {}
+},
+{
+"id": "q088",
+"key": "shiji_063",
+"pian": "",
+"vol": null,
+"conf": "raw-window(0)",
+"score": {}
+},
+{
+"id": "q089",
+"key": "hanshu_030",
+"pian": "",
+"vol": null,
+"conf": "raw-window(0)",
+"score": {}
+},
+{
+"id": "q090",
+"key": "suishu_34",
+"pian": "",
+"vol": null,
+"conf": "raw-window(0)",
+"score": {}
+},
+{
+"id": "q091",
+"key": "xintangshu_059",
+"pian": "",
+"vol": null,
+"conf": "raw-window(0)",
+"score": {}
+},
+{
+"id": "q092",
+"key": "songshi_205",
+"pian": "",
+"vol": null,
+"conf": "raw-window(0)",
+"score": {}
+},
+{
+"id": "q093",
+"key": "tongzhi_067",
+"pian": "",
+"vol": null,
+"conf": "raw-window(0)",
+"score": {}
+},
+{
+"id": "q094",
+"key": "xunzi_jiebi",
+"pian": "",
+"vol": null,
+"conf": "raw-window(0)",
+"score": {}
+},
+{
+"id": "q095",
+"key": "shishuo_wenxue",
+"pian": "",
+"vol": null,
+"conf": "raw-window(0)",
+"score": {}
+},
+{
+"id": "q096",
+"key": "zhuzi_yulei_125",
+"pian": "",
+"vol": 23,
+"conf": "raw-window(1)",
+"score": {}
+},
+{
+"id": "q097",
+"key": "ruanji_daren",
+"pian": "",
+"vol": null,
+"conf": "raw-window(0)",
+"score": {}
+},
+{
+"id": "q098",
+"key": "tanghuiyao_050",
+"pian": "",
+"vol": null,
+"conf": "raw-window(0)",
+"score": {}
+},
+{
+"id": "q099",
+"key": "jiutangshu_009",
+"pian": "",
+"vol": null,
+"conf": "raw-window(0)",
+"score": {}
+},
+{
+"id": "q100",
+"key": "songshi_022",
+"pian": "",
+"vol": null,
+"conf": "raw-window(0)",
+"score": {}
+},
+{
+"id": "q101",
+"key": "lisshi_zhenxian_6",
+"pian": "",
+"vol": null,
+"conf": "raw-window(0)",
+"score": {}
+},
+{
+"id": "q102",
+"key": "zz_01_xiaoyao",
+"pian": "逍遙遊",
+"vol": 1,
+"conf": "single",
+"score": {
+"1": 9
+}
+},
+{
+"id": "q103",
+"key": "zz_02_qiwu",
+"pian": "齊物論",
+"vol": 2,
+"conf": "window(3/3)",
+"score": {
+"2": 3,
+"3": 0
+}
+},
+{
+"id": "q104",
+"key": "zz_02_qiwu",
+"pian": "齊物論",
+"vol": 2,
+"conf": "window(16/16)",
+"score": {
+"2": 16,
+"3": 0
+}
+},
+{
+"id": "q105",
+"key": "zz_03_yangsheng",
+"pian": "養生主",
+"vol": 4,
+"conf": "single",
+"score": {
+"4": 4
+}
+},
+{
+"id": "q106",
+"key": "zz_04_renjianshi",
+"pian": "人間世",
+"vol": 5,
+"conf": "single",
+"score": {
+"5": 7
+}
+},
+{
+"id": "q107",
+"key": "zz_05_dechongfu",
+"pian": "德充符",
+"vol": 6,
+"conf": "single",
+"score": {
+"6": 5
+}
+},
+{
+"id": "q108",
+"key": "zz_06_dazongshi",
+"pian": "大宗師",
+"vol": 8,
+"conf": "window(2/2)",
+"score": {
+"7": 0,
+"8": 2
+}
+},
+{
+"id": "q109",
+"key": "zz_07_yingdiwang",
+"pian": "應帝王",
+"vol": 9,
+"conf": "single",
+"score": {
+"9": 3
+}
+},
+{
+"id": "q110",
+"key": "zz_09_mati",
+"pian": "馬蹄",
+"vol": 11,
+"conf": "single",
+"score": {
+"11": 5
+}
+},
+{
+"id": "q111",
+"key": "zz_10_quqie",
+"pian": "胠篋",
+"vol": 12,
+"conf": "single",
+"score": {
+"12": 1
+}
+},
+{
+"id": "q112",
+"key": "zz_11_zaiyou",
+"pian": "在宥",
+"vol": 13,
+"conf": "single",
+"score": {
+"13": 15
+}
+},
+{
+"id": "q113",
+"key": "zz_12_tiandi",
+"pian": "天地",
+"vol": 14,
+"conf": "single",
+"score": {
+"14": 10
+}
+},
+{
+"id": "q114",
+"key": "zz_13_tiandao",
+"pian": "天道",
+"vol": 15,
+"conf": "single",
+"score": {
+"15": 14
+}
+},
+{
+"id": "q115",
+"key": "zz_17_qiushui",
+"pian": "秋水",
+"vol": 19,
+"conf": "single",
+"score": {
+"19": 24
+}
+},
+{
+"id": "q116",
+"key": "zz_18_zhile",
+"pian": "至樂",
+"vol": 20,
+"conf": "single",
+"score": {
+"20": 30
+}
+},
+{
+"id": "q117",
+"key": "zz_19_dasheng",
+"pian": "達生",
+"vol": 21,
+"conf": "single",
+"score": {
+"21": 28
+}
+},
+{
+"id": "q118",
+"key": "zz_20_shanmu",
+"pian": "山木",
+"vol": 22,
+"conf": "single",
+"score": {
+"22": 16
+}
+},
+{
+"id": "q119",
+"key": "zz_21_tianzifang",
+"pian": "田子方",
+"vol": 23,
+"conf": "single",
+"score": {
+"23": 3
+}
+},
+{
+"id": "q120",
+"key": "zz_24_xuwugui",
+"pian": "徐無鬼",
+"vol": 26,
+"conf": "single",
+"score": {
+"26": 30
+}
+},
+{
+"id": "q121",
+"key": "zz_25_zeyang",
+"pian": "則陽",
+"vol": 27,
+"conf": "single",
+"score": {
+"27": 12
+}
+},
+{
+"id": "q122",
+"key": "zz_26_waiwu",
+"pian": "外物",
+"vol": 28,
+"conf": "single",
+"score": {
+"28": 34
+}
+},
+{
+"id": "q123",
+"key": "zz_28_rangwang",
+"pian": "讓王",
+"vol": 30,
+"conf": "single",
+"score": {
+"30": 23
+}
+},
+{
+"id": "q124",
+"key": "zz_30_shuojian",
+"pian": "說劍",
+"vol": 32,
+"conf": "single",
+"score": {
+"32": 16
+}
+},
+{
+"id": "q125",
+"key": "zz_33_tianxia",
+"pian": "天下",
+"vol": 35,
+"conf": "single",
+"score": {
+"35": 4
+}
+},
+{
+"id": "q126",
+"key": "huainanzi_yaolue",
+"pian": "",
+"vol": null,
+"conf": "raw-window(0)",
+"score": {}
+},
+{
+"id": "q127",
+"key": "hanshan_neipian_01",
+"pian": "",
+"vol": null,
+"conf": "raw-window(0)",
+"score": {}
+},
+{
+"id": "q128",
+"key": "chuanshan_jie",
+"pian": "",
+"vol": null,
+"conf": "raw-window(0)",
+"score": {}
+},
+{
+"id": "q129",
+"key": "songshi_021",
+"pian": "",
+"vol": null,
+"conf": "raw-window(0)",
+"score": {}
+},
+{
+"id": "q130",
+"key": "zhuangzi_yi_quewu",
+"pian": "",
+"vol": null,
+"conf": "raw-window(0)",
+"score": {}
+},
+{
+"id": "q131",
+"key": "shishuo_wenxue",
+"pian": "",
+"vol": null,
+"conf": "raw-window(0)",
+"score": {}
+},
+{
+"id": "q132",
+"key": "shishuo_wenxue",
+"pian": "",
+"vol": null,
+"conf": "raw-window(0)",
+"score": {}
+}
+]

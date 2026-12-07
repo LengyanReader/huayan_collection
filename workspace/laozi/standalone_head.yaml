@@ -1,0 +1,1108 @@
+sources:
+- topic_studies
+- huayan_masters
+others:
+- id: zhougong
+  group: 儒学与经学
+  family: ruxue
+  order_in_group: 2
+  title: 周公：历史人物、周初政治与礼乐典范的形成
+  title_en: 'The Duke of Zhou: Historical Person, Early Zhou Politics, and the Formation of a Ritual Ideal'
+  title_sub: 史料层累 · 摄政东征 · 营洛还政 · 德民官刑 · 礼乐典范
+  doc: docs/宗派研究/周公：历史人物、周初政治与礼乐典范的形成.md
+  back:
+    tab: gap
+    label: 文献页 · 儒学与经学
+  updated_at: '2026-11-30'
+- id: kongzi
+  group: 儒学与经学
+  family: ruxue
+  order_in_group: 3
+  title: 孔子：史料、觀念與後世形象
+  title_en: 'Confucius: Sources, Ideas, and the Making of a Sage'
+  title_sub: 五層史料 · 論語其書 · 生平證據 · 仁禮君子 · 弟子與六經 · 後世形象
+  doc: docs/宗派研究/孔子：史料、觀念與後世形象.md
+  back:
+    tab: gap
+    label: 文献页 · 儒学与经学
+  updated_at: '2026-12-02'
+- id: mengzi
+  group: 儒学与经学
+  family: ruxue
+  order_in_group: 4
+  title: 孟子：性善、仁政與士的尊嚴
+  title_en: 'Mencius: Human Nature, Humane Government, and the Dignity of the Scholar'
+  title_sub: 四層史料 · 性善四端 · 仁政藍圖 · 義利君臣 · 修養知言 · 亞聖升格
+  doc: docs/宗派研究/孟子：性善、仁政與士的尊嚴.md
+  back:
+    tab: gap
+    label: 文献页 · 儒学与经学
+  updated_at: '2026-12-04'
+- id: daojia-origins
+  group: 道家与道教
+  family: daojia
+  order_in_group: 1
+  title: 道家溯源
+  title_en: 'Daojia and Daojiao: Intellectual Resources, Catalogue Categories, and Institutional Religion'
+  title_sub: 名相考辨 · 出土文献 · 目录分类 · 制度宗教 · 形成指标
+  doc: docs/宗派研究/道家溯源.md
+  back:
+    tab: gap
+    label: 文献页 · 道家与道教
+  updated_at: '2026-11-30'
+- id: laozi
+  group: 道家与道教
+  family: daojia
+  order_in_group: 2
+  title: 老子：道、無為與一個被神化的作者
+  title_en: 'Laozi: The Way, Non-Action, and a Deified Author'
+  title_sub: 五層老子 · 其人其書 · 道與無為 · 治與柔弱 · 宗教化 · 唐宋封號
+  doc: docs/宗派研究/老子：道、無為與一個被神化的作者.md
+  back:
+    tab: gap
+    label: 文献页 · 道家与道教
+  updated_at: '2026-12-05'
+- id: ruxue-overview
+  group: 儒学与经学
+  family: ruxue
+  order_in_group: 1
+  title: 儒学综述
+  title_en: 'Confucianism: Classics, Lineages, Institutions, and East Asian Worlds'
+  title_sub: 经典与经学 · 思想谱系 · 制度社会 · 东亚与世界
+  doc: docs/宗派研究/儒学综述.md
+  back:
+    tab: gap
+    label: 文献页 · 儒学与经学
+  updated_at: '2026-11-29'
+- id: daozang-tongkao
+  group: 道教与道藏
+  family: daozang
+  order_in_group: 1
+  icon: ☯
+  title: 道藏通考
+  title_en: 'The Daozang: Compilation, Structure, and Boundaries of a Daoist Canon'
+  title_sub: 辨名 · 编纂史 · 三洞四辅 · 十二类 · 实测分布 · 版本与藏外
+  doc: docs/道教研究/道藏通考.md
+  back:
+    tab: gap
+    label: 文献页 · 道教与道藏
+  updated_at: '2026-12-01'
+- id: mimi
+  group: 宗派与判教
+  family: sect_panjiiao
+  order_in_group: 5
+  icon: 🔐
+  title: 密宗全方位研究
+  title_sub: 不密而密 · 密教源流·汉藏法脉·史实辨正
+  doc: docs/宗派研究/密宗全方位研究.md
+  back:
+    tab: jiaoxing
+    view: mimi
+    label: 教行页 · 不密而密
+  views:
+  - mimi
+- id: faxiang
+  group: 宗派与判教
+  family: sect_panjiiao
+  order_in_group: 2
+  icon: 🔬
+  title: 法相唯识宗全方位研究
+  title_sub: 法相玄机 · 名相·渊源·法脉·式微与复兴
+  doc: docs/宗派研究/法相唯识宗全方位研究.md
+  back:
+    tab: jiaoxing
+    view: faxiang
+    label: 教行页 · 法相玄机
+  views:
+  - faxiang
+- id: yikong
+  group: 宗派与判教
+  family: sect_panjiiao
+  order_in_group: 3
+  icon: 🕳
+  title: 般若空宗·三论中观全方位研究
+  title_sub: 一空到底 · 空性义学·汉藏对勘·阐释与张力
+  doc: docs/宗派研究/般若空宗三论中观全方位研究.md
+  back:
+    tab: jiaoxing
+    view: yikong
+    label: 教行页 · 一空到底
+  views:
+  - yikong
+- id: tiantai
+  group: 宗派与判教
+  family: sect_panjiiao
+  order_in_group: 4
+  icon: 🔭
+  title: 天台宗全方位研究
+  title_sub: 天台觉景 · 法脉·教观·圆融与复兴
+  doc: docs/宗派研究/天台宗全方位研究.md
+  back:
+    tab: jiaoxing
+    view: tiantai
+    label: 教行页 · 天台觉景
+  views:
+  - tiantai
+- id: wuming-prajna
+  group: 宗派与判教
+  family: sect_panjiiao
+  order_in_group: 6
+  icon: 🕯
+  title: 无明与般若
+  title_sub: 妄无自体 · 从根本迷惑到如实智慧——佛教诸宗诸经的系统辨析（中英对照）
+  doc: docs/宗派研究/无明与般若.md
+  back:
+    tab: jiaoxing
+    label: 教行页 · 宗派与判教
+  updated_at: '2026-11-18'
+- id: yogacarabhumi-guide
+  group: 宗派与判教
+  family: sect_panjiiao
+  order_in_group: 7
+  icon: 🧭
+  title: 瑜伽师地论导读与重点阐释
+  title_sub: 百卷五分 · 十七地 · 三乘因果的读法（中英对照）
+  doc: docs/宗派研究/瑜伽师地论导读与重点阐释.md
+  back:
+    tab: jiaoxing
+    label: 教行页 · 宗派与判教
+  updated_at: '2026-11-19'
+- id: huayan-zong
+  group: 宗派与判教
+  family: sect_panjiiao
+  order_in_group: 8
+  icon: 🪷
+  title: 华严宗全方位研究
+  title_sub: 法界缘起 · 结集史·五祖法脉·五教十宗·十玄古今
+  doc: docs/宗派研究/华严宗全方位研究.md
+  back:
+    tab: jiaoxing
+    label: 教行页 · 宗派与判教
+  updated_at: '2026-11-22'
+- id: four-agamas-southern-buddhism
+  group: 宗派与判教
+  family: sect_panjiiao
+  order_in_group: 9
+  title: 何谓“小乘”：南传佛教与四阿含
+  title_en: 'What Is Meant by “Hīnayāna”? Southern Buddhism and the Four Āgamas'
+  title_sub: 从论辩标签到汉译经藏 · 四部结构 · 代表经典 · 汉巴对读
+  doc: docs/宗派研究/四阿含与南传佛教.md
+  back:
+    tab: jiaoxing
+    label: 教行页 · 宗派与判教
+  updated_at: '2026-11-26'
+- id: sanshiqi
+  group: 修学与禅门
+  family: practice_zen
+  order_in_group: 5
+  icon: 🌿
+  title: 三十七道品全方位研究
+  title_sub: 助道资粮 · 三十七道品与菩提分法
+  doc: docs/经学文献/三十七道品全方位研究.md
+  back:
+    tab: jiaoxing
+    view: system
+    label: 教行页 · 修行体系 · 助道资粮
+  views:
+  - system
+- id: vijnana-mind
+  group: 跨学科对读
+  family: cross_discipline
+  order_in_group: 1
+  icon: 🧠
+  title: 识与心灵
+  title_sub: 唯识学×意识科学·AI哲学 · 中主文·外文对读批注
+  doc: docs/跨学科对读/识与心灵_唯识学对话意识科学_多语对读.md
+  back:
+    tab: frontier
+    view: buddhist
+    label: 前沿对话 · 与佛教的对话 · 瑜伽行派
+  views:
+  - yogacara
+- id: mirror-mind
+  group: 跨学科对读
+  family: cross_discipline
+  order_in_group: 2
+  icon: 🪞
+  title: 识与心灵之镜
+  title_sub: 唯识学×西方心理学全景比较 · 中主文·外文对读批注
+  doc: docs/跨学科对读/识与心灵之镜_唯识学对话心理学_多语对读.md
+  back:
+    tab: frontier
+    view: buddhist
+    label: 前沿对话 · 与佛教的对话 · 瑜伽行派
+  views:
+  - yogacara
+- id: chan-beyond
+  group: 修学与禅门
+  family: practice_zen
+  order_in_group: 4
+  icon: 🧘
+  title: 六祖南宗禅以外的禅法传统
+  title_sub: 禅法全览 · 达摩系诸支与南宗以外诸禅法 · 中英对读
+  doc: docs/跨学科对读/禅法传统_中英对读_合并.md
+  back:
+    tab: jiaoxing
+    view: chan_traces
+    label: 教行页 · 禅门实迹
+  views:
+  - chan_traces
+- id: chan-traces
+  group: 修学与禅门
+  family: practice_zen
+  order_in_group: 3
+  icon: 🌱
+  title: 禅门实迹·全貌
+  title_sub: 全球学界·门内实修·近现代·海云·祖师传承 · 含六祖南宗禅深化 · 中英对读
+  data_source: chan_authentic_traces
+  back:
+    tab: jiaoxing
+    view: chan_traces
+    label: 教行页 · 禅门实迹
+  views:
+  - chan_traces
+- id: huayan-studies
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 1
+  icon: 📖
+  title: 华严经学·三十九品深度研究
+  title_sub: 品目·批注·版本对照 · 祖师大德与学者阐释
+  doc: docs/经学文献/华严经学_三十九品深度研究.md
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页 · 华严经学
+  views:
+  - avatamsaka-studies
+- id: huayan-series-outline
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 2
+  icon: 🗺
+  title: 华严经引读·系列总纲
+  title_sub: 三十九品品目次第·各品精读方式规划 · 单品独读/多品合读 · 完备度自陈
+  doc: docs/经学文献/华严经细读/华严经细读_系列总纲.md
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页 · 华严经学
+  views:
+  - avatamsaka-studies
+- id: shizhu-miaoyan
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 4
+  icon: 🏛
+  title: 九九华严第一品 世主妙严品之拼读
+  title_sub: 华严经首品·按品精读·卷一组群详解 · 会众名号·颂赞·震动作供 · 中英对照 · 未完备已标明
+  updated_at: '2026-11-06'
+  doc: docs/经学文献/华严经细读/第一会_菩提场_所信因果周/华严经细读_第一部_世主妙严品.md
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页 · 华严经学
+  views:
+  - avatamsaka-studies
+- id: avatamsaka-studies
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 3
+  icon: 📚
+  title: 华严经学·全卷
+  title_sub: 起源深研·逐品批注·版本对照 · 教内思想·文献学·最新研究·专著 全量
+  data_source: avatamsaka_studies
+  data_pool: gap
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页 · 华严经学
+  views:
+  - avatamsaka-studies
+- id: panjiao
+  group: 宗派与判教
+  family: sect_panjiiao
+  order_in_group: 1
+  icon: ⚖️
+  title: 判教互判·全卷
+  title_sub: 佛教各宗·藏传·日本·儒道·世界宗教·学术界·科技圈 判教与互判全量
+  data_source: panjiao_hupan
+  data_pool: gap
+  back:
+    tab: gap
+    view: panjiao
+    label: 文献页 · 判教互判
+  views:
+  - panjiao
+- id: haiyun-lectures
+  group: 修学与禅门
+  family: lectures
+  order_in_group: 1
+  icon: 🎧
+  title: 海云讲法 · 公开资料
+  title_sub: wiz 全库 645 篇全量公开 · 目录·检索·双栏全文阅读
+  data_source: haiyun_wiz_catalog
+  data_pool: practice
+  back:
+    tab: jiaoxing
+    view: haiyun_lectures
+    label: 教行页 · 讲法资源 · 海云讲法
+  views:
+  - haiyun_lectures
+- id: jj-huayan-collation
+  group: 修学与禅门
+  family: lectures
+  order_in_group: 2
+  icon: 📚
+  title: 海云法师 · 九九华严讲记校勘工作台
+  title_sub: 99 华严讲座字幕 OCR 梳理 · 三源互证 · 讲记主体 · huayanhai/外部导读参照 · Ep1-15 已校·信息无损
+  skip_html: true
+  data_source: jj_huayan_collation
+  data_pool: research
+  back:
+    tab: jiaoxing
+    view: jj_huayan_collation
+    label: 教行页 · 讲法资源 · 讲记校勘
+  views:
+  - jj_huayan_collation
+- id: nanyu
+  group: 前沿议题
+  family: frontier
+  order_in_group: 1
+  icon: 🍊
+  title: 南予其时
+  title_sub: 感悟 · 疑情（预留栏目 · 待补）
+  version: 占位 · 内容待后续补入
+  meta: 本栏目预留，用于专门收录南予的修行感悟与疑情类文章；非学术对读，而是随行随记的心得与参究之问，后续陆续补入。
+  doc: docs/随笔参考/南予其时.md
+  back:
+    tab: frontier
+    view: nanyu
+    label: 前沿对话 · 南予其时
+  views:
+  - nanyu
+- id: ai-wisdom-alignment
+  group: 前沿议题
+  family: frontier
+  order_in_group: 2
+  icon: 🧠
+  title: 沉思式 AI · 人工智慧 · 正向对齐 — 文献综述
+  title_sub: Contemplative AI × Artificial Wisdom × Positive Alignment · 84 条经核验文献
+    · 共识与争议 · 中英对照
+  doc: docs/随笔参考/ref_ai_wisdom_alignment_文献综述.md
+  back:
+    tab: frontier
+    view: others
+    label: 前沿对话 · 沉思式 AI 与正向对齐
+  views:
+  - ai-wisdom-alignment
+- id: shijie-chengjiu
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 7
+  icon: 📖
+  title: 九九华严第四品 世界成就品之拼读
+  title_sub: 华严经第四品·按品精读·承力遍观十海·世界海十事逐事长行＋一百二十颂·十因缘·无差别门·八十与六十对读·注疏四家会读·数据层L1-L4·未完备已标明
+  updated_at: '2026-11-11'
+  doc: docs/经学文献/华严经细读/第一会_菩提场_所信因果周/华严经细读_第四部_世界成就品.md
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页 · 华严经学
+  views:
+  - avatamsaka-studies
+- id: huazang-shijie
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 8
+  icon: 📖
+  title: 九九华严第五品 华藏世界品之拼读
+  title_sub: 华严经第五品·按品精读·华藏因果自体（风轮—香海—莲华—剎海）·藏海安布庄严（轮山·宝地·香海·香河·华林）·世界种十门·中央二十重·十方十海·重颂百一·八十与六十对读·注疏四家会读·数据层L1-L4·未完备已标明
+  updated_at: '2026-11-07'
+  doc: docs/经学文献/华严经细读/第一会_菩提场_所信因果周/华严经细读_第五部_华藏世界品.md
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页 · 华严经学
+  views:
+  - avatamsaka-studies
+- id: piluzhena
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 9
+  icon: 📖
+  title: 九九华严第六品 毗卢遮那品之拼读
+  title_sub: 华严经第六品·按品精读·本事之时处（九层收敛）·大威光太子历事四佛（一切功德山须弥胜云—波罗蜜善眼庄严王—最胜功德海—名称普闻莲华眼幢）·六位身份变迁·十法门与智光明·八十与六十对读（含约二十名对勘）·注疏三家会读（澄观·法藏·李通玄）·数据层L1-L4·未完备已标明
+  updated_at: '2026-11-11'
+  doc: docs/经学文献/华严经细读/第一会_菩提场_所信因果周/华严经细读_第六部_毗卢遮那品.md
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页 · 华严经学
+  views:
+  - avatamsaka-studies
+- id: rulai-minghao
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 10
+  icon: 📖
+  title: 九九华严第七品 如来名号品之拼读
+  title_sub: 华严经第七品·第二会首品·卷十二全篇·序请说三分·四十问·四天下十方名号（十方各十名）·娑婆百亿与娑婆十方名号·类通一切·名号二百一十一·八十与六十对读·藏译独有品〈如来华严品〉之辨·注疏诸家会读（澄观·法藏·李通玄·海云＋智俨·慧苑）·数据层·未完备已标明
+  updated_at: '2026-11-07'
+  doc: docs/经学文献/华严经细读/第二会_普光明殿_差别因果周/华严经细读_第七部_如来名号品.md
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页 · 华严经学
+  views:
+  - avatamsaka-studies
+- id: huayan-sidi-pin
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 11
+  icon: 📖
+  title: 九九华严第八品 四圣谛品之拼读
+  title_sub: 华严经第八品·第二会·差别因果周·卷十二末·十方十世界说四圣谛·四谛各十名共四百名·随众生心乐而异名·与六十对读·注疏诸家会读·数据层·未完备已标明
+  updated_at: '2026-11-07'
+  doc: docs/经学文献/华严经细读/第二会_普光明殿_差别因果周/华严经细读_第八部_四圣谛品.md
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页 · 华严经学
+  views:
+  - avatamsaka-studies
+- id: huayan-guangmingjue-pin
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 13
+  icon: 📖
+  title: 九九华严第九品 光明觉品之拼读
+  title_sub: 华严经第九品·第二会·差别因果周·卷十三首品·足轮放光十段遍照倍增·一切处文殊十偈叹佛果德·三业意业遍觉·金轮放光·与六十《如来光明觉品第五》对读·注疏诸家会读（澄观·法藏·智俨·慧苑·李通玄·海云）·数据层·未完备已标明
+  updated_at: '2026-11-07'
+  doc: docs/经学文献/华严经细读/第二会_普光明殿_差别因果周/华严经细读_第九部_光明觉品.md
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页 · 华严经学
+  views:
+  - avatamsaka-studies
+- id: huayan-wenming-pin
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 14
+  icon: 📖
+  title: 九九华严第十品 菩萨问明品之拼读
+  title_sub: 华严经第十品·第二会·差别因果周·卷十三次品·文殊与十首菩萨互为明难·九难九酬＋佛境界十一问＋九差别结归·诸法各各不相知·十信解门开篇·与六十《菩萨明难品第六》对读·注疏诸家会读（澄观·法藏·智俨·慧苑〔本品无记〕·李通玄·海云）·数据层·未完备已标明
+  updated_at: '2026-11-07'
+  doc: docs/经学文献/华严经细读/第二会_普光明殿_差别因果周/华严经细读_第十部_菩萨问明品.md
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页 · 华严经学
+  views:
+  - avatamsaka-studies
+- id: huayan-jingxing-pin
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 16
+  icon: 📖
+  title: 九九华严第十一品 净行品之拼读
+  title_sub: 华严经第十一品·第二会·差别因果周·八十卷十四首品·智首菩萨二十云何问·文殊答一百四十一当愿众生（善用其心）·⻑分為十十段·誓数多源对验（依八十141·澄观慧苑／依六十140·法藏智俨）·注疏五家会读（澄观·法藏·智俨·慧苑·李通玄＋海云）·与六十《淨行品第七》对读·数据层·未完备已标明
+  updated_at: '2026-11-07'
+  doc: docs/经学文献/华严经细读/第二会_普光明殿_差别因果周/华严经细读_第十一部_净行品.md
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页 · 华严经学
+  views:
+  - avatamsaka-studies
+- id: huayan-xianshou-pin
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 17
+  icon: 📖
+  title: 九九华严第十二品 贤首品之拼读
+  title_sub: 华严经第十二品·第二会·差别因果周·八十跨卷十四～十五（之一/之二二分）·文殊以偈问·贤首以偈答·宗眼「信为道元功德母」·初发心功德·十信相续链·三昧光明门·智自在譬喻·校量结叹·十方摩顶现证·偈颂数多源分歧（澄观359半·慧苑357半／依八十·智俨715半／依六十·颂偈口径别不裁）·注疏五家会读（澄观·法藏·智俨·慧苑·李通玄＋海云）·与六十《賢首菩薩品第八》对读·第二会六品收官·数据层·未完备已标明
+  updated_at: '2026-11-07'
+  doc: docs/经学文献/华严经细读/第二会_普光明殿_差别因果周/华严经细读_第十二部_贤首品.md
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页 · 华严经学
+  views:
+  - avatamsaka-studies
+- id: huayan-shengxumishanding-pin
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 18
+  icon: 📖
+  title: 九九华严第十三品 升须弥山顶品之拼读
+  title_sub: 华严经第十三品·第三会首品·差别因果周十住位之始·卷十六单品·佛不离菩提树而上昇须弥·帝释遥见佛来严殿敷普光明藏师子之座·十千庄严·善来三称请佛入殿（品界实测「善來」×3
+    一处三称·无重出·平文器幻影单元订正）·乐音自息·忆念昔佛·说颂赞十佛（十颂各「诸吉祥中最无上」「是故此處最吉祥」）·殿忽然广博宽容·十方同然·注疏诸家会读（澄观·法藏·智俨·慧苑·李通玄）·与六十《佛昇須彌頂品第九》对读·十佛名号多异（迦羅鳩馱／拘樓·毘舍浮／隨葉·然燈／錠光等）各照底本不统一·数据层实测八十正文
+    645 字（含品题 654）·未完备已标明
+  updated_at: '2026-10-28'
+  doc: docs/经学文献/华严经细读/第三会_忉利天宫_差别因果周/华严经细读_第十三部_升须弥山顶品.md
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页 · 华严经学
+  views:
+  - avatamsaka-studies
+- id: huayan-xumidingjizan-pin
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 19
+  icon: 📖
+  title: 九九华严第十四品 须弥顶上偈赞品之拼读
+  title_sub: 华严经第十四品·第三会附品·P13长行之重颂·卷十六单品·十菩萨（法慧–堅固慧）各承佛威力说十颂·每颂群恰CJK200（十颂四十五言句·通百颂四百句）·集会三列名数矩阵（菩萨-慧／世界-华／佛号-月各十·次序对应·澄观科十同三异）·足指放光与P13一光互见·结颂「說亦不能盡」·与六十《菩薩雲集妙勝殿上說偈品第十》卷七存段对读（菩萨名两译同名10/10·世界同根3·佛号同名5·善慧起跨卷未竟卷八未入库如实标）·注疏诸家会读（澄观·法藏·智俨·慧苑·李通玄两家）·数据层实测八十正文2,500字（含品题2,510）·未完备已标明
+  updated_at: '2026-10-28'
+  doc: docs/经学文献/华严经细读/第三会_忉利天宫_差别因果周/华严经细读_第十四部_须弥顶上偈赞品.md
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页 · 华严经学
+  views:
+  - avatamsaka-studies
+- id: huayan-shizhu-pin
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 20
+  icon: 📖
+  title: 九九华严第十五品 十住品之拼读
+  title_sub: 华严经第十五品·第三会正说·卷十六–十七·品界CJK5589（长行2749+重颂2800）·法慧菩萨承佛威力入无量方便三昧·千佛刹微尘数同名诸佛与十智摩顶·总标十住（发心·治地·修行·生贵·具足方便·正心·不退·童真·王子·灌顶）·各双列十法·瑞应证成（一万佛刹六动·同名菩萨来证）·重颂百颂七言·平文器19单元·与六十《菩薩十住品第十一》卷八全本对读（220段·正文CJK5659·七名全同三名小异）·注疏五家齐备（澄观四门·法藏四释·智俨五门·慧苑七分科·李通玄两家）·六要素齐备·数据层实测·未完备已标明
+  updated_at: '2026-11-07'
+  doc: docs/经学文献/华严经细读/第三会_忉利天宫_差别因果周/华严经细读_第十五部_十住品.md
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页 · 华严经学
+  views:
+  - avatamsaka-studies
+- id: huayan-fanxing-pin
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 21
+  icon: 📖
+  title: 九九华严第十六品 梵行品之拼读
+  title_en: 'Huayan Sutra Close Reading · Part Sixteen: The Practice of Purity'
+  title_sub: 华严经第十六品·第三会胜进·卷十七·品界CJK923（纯长行·无偈颂·5单元）·正念天子问·法慧推徵十法中梵行不可得·九喻遮遣·修十种法（如来十力·起大慈悲·了如幻如梦）·初发心时即得阿耨多羅三藐三菩提·与六十卷八全本对读（5行·CJK993·口/語异译）·注疏五家齐备·六要素齐备·数据层实测
+  updated_at: '2026-11-07'
+  doc: docs/经学文献/华严经细读/第三会_忉利天宫_差别因果周/华严经细读_第十六部_梵行品.md
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页 · 华严经学
+  views:
+  - avatamsaka-studies
+- id: huayan-chufaxin-gongde-pin
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 22
+  icon: 📖
+  title: 九九华严第十七品 初发心功德品之拼读
+  title_en: 'Huayan Sutra Close Reading · Part Seventeen: The Merits of the First
+    Aspiration for Awakening'
+  title_sub: 华严经第十七品·第三会十住位胜进德·跨卷十七–十八·第三会最长品·品界CJK8207（长行4785＋重颂3388·27单元）·天帝释问·法慧先叹十难·再以十一大喻层层校量（利樂眾生→供佛及生·後後過於前前）·就法略示十二句配如来十力·动地兴供·他方证成（万佛同名法慧·皆号清淨心如來）·一百二十一颂重颂·歌羅分（竖析·百分之一）／優波尼沙陀（近少）校量数释义·澄观疏窗10187（四门·释文七分）·法藏8432·慧苑10145·通玄5164·合论14624·智俨〔缺口〕·六十〈初发心菩萨功德品第十三〉在卷九〔未入库·待核〕·六要素齐备·数据层实测
+  updated_at: '2026-10-28'
+  doc: docs/经学文献/华严经细读/第三会_忉利天宫_差别因果周/华严经细读_第十七部_初发心功德品.md
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页 · 华严经学
+  views:
+  - avatamsaka-studies
+- id: huayan-mingfa-pin
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 23
+  icon: 📖
+  title: 九九华严第十八品 明法品之拼读
+  title_en: 'Huayan Sutra Close Reading · Part Eighteen: Understanding the Teaching'
+  title_sub: 华严经第十八品·第三会收束品·卷第十八整卷·品界CJK5529（长行4921＋双颂588·32单元）·精进慧问·法慧答前十问即为十段·十法矩阵（十不放逸→十種清淨→十令佛喜×2→十速入地→十行清淨→十增勝→十清淨願→十無盡藏→十波羅蜜→紹三寶種→十莊嚴）·十波罗蜜段CJK695为全品最长·善见药喻结十庄严·澄观疏窗8647（四门·科三分·疏末记第三會竟）·法藏7985·智俨1427（本品有文·异于P17缺口）·慧苑14064（诸家最长）·通玄5335·合论11255·六十〈明法品第十四〉在卷九〔未入库·待核〕·法藏智俨两疏品题直证·六要素齐备·数据层实测
+  updated_at: '2026-11-07'
+  doc: docs/经学文献/华严经细读/第三会_忉利天宫_差别因果周/华严经细读_第十八部_明法品.md
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页 · 华严经学
+  views:
+  - avatamsaka-studies
+- id: huayan-shengyemotiangong-pin
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 24
+  icon: 🌙
+  title: 九九华严第十九品 昇夜摩天宫品之拼读
+  title_en: 'Huayan Sutra Close Reading · Part Nineteen: Rising to the Yāma Heaven'
+  title_sub: 第四会首品·卷十九·品文782·6段＋十佛偈组「是故此處最吉祥」×10·不离而升第二例·善來三称与品13互见·澄观四品三分直引·六十〈佛昇夜摩天宮自在品第十五〉品名对读·藏24开篇实测·L.233核心成文·深化批L.233b预登记
+  updated_at: '2026-11-07'
+  doc: docs/经学文献/华严经细读/第四会_夜摩天宫_差别因果周/华严经细读_第十九部_昇夜摩天宫品.md
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页 · 华严经学
+  views:
+  - avatamsaka-studies
+- id: huayan-yemogongzhongjizan-pin
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 25
+  icon: 🎋
+  title: 九九华严第二十品 夜摩宫中偈赞品之拼读
+  title_en: 'Huayan Sutra Close Reading · Part Twenty: Verses in the Yāma Palace'
+  title_sub: 第四会第二品·卷十九次品·品文2543·十菩萨偈赞102偈（功德林12+9×10）·承佛威力×10·觉林工画师喻=全经名段·承佛威力齐整=十行之人事预备·L.252核心成文·深化批预登记
+  updated_at: '2026-11-07'
+  doc: docs/经学文献/华严经细读/第四会_夜摩天宫_差别因果周/华严经细读_第二十部_夜摩宫中偈赞品.md
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页 · 华严经学
+  views:
+  - avatamsaka-studies
+- id: huayan-shixing-pin
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 26
+  icon: 🌳
+  title: 九九华严第二十一品 十行品之拼读
+  title_en: 'Huayan Sutra Close Reading · Part Twenty-One: The Ten Practices'
+  title_sub: 第四会正宗·卷二十～二十一·品文11806·长行44段+重颂2828·功德林入善思惟三昧说十行（欢喜/饶益/无违逆/无屈挠/离痴乱/善现/无著/难得/善法/真实=十波罗蜜行位化）·藏26功德林开篇实测·L.253核心成文
+  updated_at: '2026-11-07'
+  doc: docs/经学文献/华严经细读/第四会_夜摩天宫_差别因果周/华严经细读_第二十一部_十行品.md
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页 · 华严经学
+  views:
+  - avatamsaka-studies
+- id: huayan-shiwujincang-pin
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 27
+  icon: 💎
+  title: 九九华严第二十二品 十无尽藏品之拼读
+  title_en: 'Huayan Sutra Close Reading · Part Twenty-Two: The Ten Inexhaustible Treasuries'
+  title_sub: 第四会终曲·卷二十二（首承卷二十一末）·品文5,348·13段·无偈组（L.355 勘正·旧16,956/83/11系跨卷合计）·功德林续说十藏（信/戒/惭/愧/闻/施/慧/念/持/辩＝十行所依体）·藏27 开篇实测·L.254 核心成文·L.355 勘正
+  updated_at: '2026-11-07'
+  doc: docs/经学文献/华严经细读/第四会_夜摩天宫_差别因果周/华严经细读_第二十二部_十无尽藏品.md
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页 · 华严经学
+  views:
+  - avatamsaka-studies
+- id: huayan-shihuiuxiang-pin
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 30
+  icon: 🏔
+  title: 九九华严第二十五品 十回向品之拼读
+  title_en: 'Huayan Sutra Close Reading · Part Twenty-Three: The Ten Dedications'
+  title_sub: 第五会首品·兜率天宫·卷二十三～三十三·品文75744（全经最大单一品·跨十一卷）·金刚幢菩萨智光三昧说十回向（救护众生→法界无量）·L.257骨架成文·深化批L.258–L.261预登记
+  updated_at: '2026-11-07'
+  doc: docs/经学文献/华严经细读/第五会_兜率天宫_回向位/华严经细读_第二十五部_十回向品.md
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页 · 华严经学
+  views:
+  - avatamsaka-studies
+- id: huayan-shidi-pin
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 31
+  icon: ⛰
+  title: 九九华严第二十六品 十地品之拼读
+  title_en: 'Huayan Sutra Close Reading · Part Twenty-Four: The Ten Stages'
+  title_sub: 第六会首品·他化自在天宫·卷三十四～四十·品文43413（跨七卷）·金刚藏菩萨说十地（欢喜→法云=十波罗蜜增上）·解脱月三请·L.266骨架成文
+  updated_at: '2026-11-07'
+  doc: docs/经学文献/华严经细读/第六会_他化自在天宫_十地位/华严经细读_第二十六部_十地品.md
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页 · 华严经学
+  views:
+  - avatamsaka-studies
+- id: huayan-shiding-pin
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 32
+  icon: 🔮
+  title: 九九华严第二十七品 十定品之拼读
+  updated_at: '2026-11-07'
+  doc: docs/经学文献/华严经细读/第七会_普光明殿_等觉/华严经细读_第二十七部_十定品.md
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页·华严经学
+  views:
+  - avatamsaka-studies
+- id: huayan-shitong-pin
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 33
+  icon: 👁
+  title: 九九华严第二十八品 十通品之拼读
+  updated_at: '2026-11-07'
+  doc: docs/经学文献/华严经细读/第七会_普光明殿_等觉/华严经细读_第二十八部_十通品.md
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页·华严经学
+  views:
+  - avatamsaka-studies
+- id: huayan-shiren-pin
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 34
+  icon: 🕊
+  title: 九九华严第二十九品 十忍品之拼读
+  updated_at: '2026-11-07'
+  doc: docs/经学文献/华严经细读/第七会_普光明殿_等觉/华严经细读_第二十九部_十忍品.md
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页·华严经学
+  views:
+  - avatamsaka-studies
+- id: huayan-asamkhya-pin
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 35
+  icon: 🔢
+  title: 九九华严第三十品 阿僧祇品之拼读
+  updated_at: '2026-11-07'
+  doc: docs/经学文献/华严经细读/第七会_普光明殿_等觉/华严经细读_第三十部_阿僧祇品.md
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页·华严经学
+  views:
+  - avatamsaka-studies
+- id: huayan-shouliang-pin
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 36
+  icon: ⏳
+  title: 九九华严第三十一品 寿量品之拼读
+  updated_at: '2026-11-07'
+  doc: docs/经学文献/华严经细读/第七会_普光明殿_等觉/华严经细读_第三十一部_寿量品.md
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页·华严经学
+  views:
+  - avatamsaka-studies
+- id: huayan-zhuchu-pin
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 37
+  icon: ⛰
+  title: 九九华严第三十二品 菩萨住处品之拼读
+  updated_at: '2026-11-07'
+  doc: docs/经学文献/华严经细读/第七会_普光明殿_等觉/华严经细读_第三十二部_菩萨住处品.md
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页·华严经学
+  views:
+  - avatamsaka-studies
+- id: huayan-fobusiyi-pin
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 38
+  icon: 🪷
+  title: 九九华严第三十三品 佛不思议法品之拼读
+  updated_at: '2026-11-07'
+  doc: docs/经学文献/华严经细读/第七会_普光明殿_等觉/华严经细读_第三十三部_佛不思议法品.md
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页·华严经学
+  views:
+  - avatamsaka-studies
+- id: huayan-shishenxiang-pin
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 39
+  icon: 🌸
+  title: 九九华严第三十四品 十身相海品之拼读
+  updated_at: '2026-11-07'
+  doc: docs/经学文献/华严经细读/第七会_普光明殿_等觉/华严经细读_第三十四部_十身相海品.md
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页·华严经学
+  views:
+  - avatamsaka-studies
+- id: huayan-suihao-pin
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 40
+  icon: ✨
+  title: 九九华严第三十五品 随好光明品之拼读
+  updated_at: '2026-11-07'
+  doc: docs/经学文献/华严经细读/第七会_普光明殿_等觉/华严经细读_第三十五部_随好光明品.md
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页·华严经学
+  views:
+  - avatamsaka-studies
+- id: huayan-putanxing-pin
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 41
+  icon: 🙏
+  title: 九九华严第三十六品 普贤行品之拼读
+  updated_at: '2026-11-07'
+  doc: docs/经学文献/华严经细读/第七会_普光明殿_等觉/华严经细读_第三十六部_普贤行品.md
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页·华严经学
+  views:
+  - avatamsaka-studies
+- id: huayan-rlchuxian-pin
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 42
+  icon: ☀️
+  title: 九九华严第三十七品 如来出现品之拼读
+  updated_at: '2026-11-07'
+  doc: docs/经学文献/华严经细读/第七会_普光明殿_等觉/华严经细读_第三十七部_如来出现品.md
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页·华严经学
+  views:
+  - avatamsaka-studies
+- id: huayan-lishijian-pin
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 43
+  icon: 🚪
+  title: 九九华严第三十八品 离世间品之拼读
+  updated_at: '2026-11-07'
+  doc: docs/经学文献/华严经细读/第八会_普光明殿_离世间/华严经细读_第三十八部_离世间品.md
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页·华严经学
+  views:
+  - avatamsaka-studies
+- id: huayan-rufajie-pin
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 44
+  icon: 🌈
+  title: 九九华严第三十九品 入法界品之拼读
+  updated_at: '2026-11-14'
+  doc: docs/经学文献/华严经细读/第九会_逝多林_证入法界/华严经细读_第三十九部_入法界品.md
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页·华严经学
+  views:
+  - avatamsaka-studies
+- id: firsthui-jiaopan
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 15
+  icon: 🏛
+  title: 华严细读·第一会 菩提场会读判教篇
+  title_en: 'Huayan Sutra Close Reading · Assembly One (Bodhimaṇḍa): Synthetic Reading
+    and Doctrinal Classification'
+  title_sub: 第一会六品之会读与判教深度篇·所信因果周回源（T1735·T1736·T1733·X0221）·六品故受之以相由链·举果劝乐生信分名目直证·法藏普庄严与八十大威光之异译考·两译初会结构实测·诸家异科对照·与细读六部互见·未完备已标明
+  updated_at: '2026-10-24'
+  doc: docs/经学文献/华严经细读/第一会_菩提场_所信因果周/华严经细读_第一会_菩提场会读判教篇.md
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页 · 华严经学
+  views:
+  - avatamsaka-studies
+- id: puxian-sanmei
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 6
+  icon: 📖
+  title: 九九华严第三品 普贤三昧品之拼读
+  title_sub: 华严经第三品·按品精读·入定受加·起定作证·光中颂与众赞颂·世界成就品第四旁参·六十对读·注疏四家会读
+  updated_at: '2026-11-11'
+  doc: docs/经学文献/华严经细读/第一会_菩提场_所信因果周/华严经细读_第三部_普贤三昧品.md
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页 · 华严经学
+  views:
+  - avatamsaka-studies
+- id: ru-lai-xian-xiang
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 5
+  icon: 📖
+  title: 九九华严第二品 如来现相品之拼读
+  title_sub: 华严经第二品·按品精读·念请四十问·现相放光·十方云奔·十四组说颂逐颂细读（一百四十偈）· 六十全量逐段对读 · 中英对照 · 未完备已标明
+  updated_at: '2026-11-11'
+  doc: docs/经学文献/华严经细读/第一会_菩提场_所信因果周/华严经细读_第二部_如来现相品.md
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页 · 华严经学
+  views:
+  - avatamsaka-studies
+- id: tibetan-avatamsaka-alignment-demo
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 24
+  icon: 📜
+  title: 藏汉英对读 · 大方广佛华严经（德格藏文本）初探
+  title_sub: v0.4 · 德格甘珠尔 Toh 44（035-038）45 品 TOC 逐字提取 · 底本 sha256 台账 · 示范对勘二例（首品开篇＋品40
+    第1参 德雲比丘·八十 卷62 p.334a09／六十 卷46 p.0689c10／德格 037 [324a.3]）· 订正八十「卷39」之误 · MITRA
+    本地试译未校对 · 逐品对勘待核
+  skip_html: true
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页 · 华严经学
+  views:
+  - avatamsaka-studies
+- id: tibetan-avatamsaka-trilingual
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 45
+  icon: 🕻
+  title: 藏译华严 · 藏汉英三语对读（德格甘珠尔 Toh 44）
+  title_en: 'Tibetan Avataṃsaka · Trilingual Reading Workbench (Tibetan / Chinese / English)'
+  title_sub: v0.4 · L.380 全章切段批 · 总目枢纽四 tab（总览/章目导航/对应研究/工程台账）＋章子页三 tab（三语对读/汉藏对应/延伸阅读）·
+    一段藏→一段汉→一段英 · 藏文德格逐字回源复验 · 句末感知全章切段（段拼接 norm 无内容缺口）· 汉/英 MITRA 9B 本地模型译〔未校订〕· 展示层句界修剪〔截断标注〕· 4 章已切 2,037 段（藏1/14/16 全章·藏15 开篇待续切）· 已试译 17 段
+  updated_at: '2026-11-10'
+  skip_html: true
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页 · 华严经学
+  views:
+  - avatamsaka-studies
+- id: huayan-rufajie-journey
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 43
+  icon: 🗺
+  title: 入法界品专题 · 五十三参行历（交互行历图）
+  title_sub: 底本四十华严 T0293 · 52卡+31B勘出补卡＝53卡口径 · 身份着色/篇幅定径/八处特殊标记 · 计数诸说辨析见 P37 §五之B
+  skip_html: true
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页 · 华严经学
+- id: huayan-80-60-matrix
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 44
+  icon: 📊
+  title: 华严三源对读 · 八十/六十品次-体量矩阵（交互双柱图）
+  title_sub: 八十39品×六十30品逐品实测CJK双柱 · 六十阙10品红标 · 性起名对位 · L.312矩阵可视化
+  skip_html: true
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页 · 华严经学
+- id: huayan-shengdoushuaitiangong-pin
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 28
+  icon: ⛩️
+  title: 九九华严第二十三品 升兜率天宫品之拼读
+  title_en: 'Huayan Sutra Close Reading · Part Twenty-Three: Rising to the Tushita Heaven'
+  title_sub: 第五会首品·卷二十二～二十三·品文8473·不离而升第三叠·知足天宫纯过渡品（无说法正文）·六十 CBETA head 〈如來昇兜率天宮一切寶殿品第十九〉全称勘定·体量比101%（十三对中六十不缩反增罕见例）·摩尼藏/如意宝藏同物两译·藏译无平行章（n23→n24→n26）·李通玄迴向膝义窗·道霈敷座表法窗·L.328成篇·L.348深化
+  updated_at: '2026-11-07'
+  doc: docs/经学文献/华严经细读/第五会_兜率天宫_回向位/华严经细读_第二十三部_升兜率天宫品.md
+  back: {tab: gap, view: avatamsaka-studies, label: 文献页·华严经学}
+  views: [avatamsaka-studies]
+
+- id: huayan-doushuaigongzhongjizan-pin
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 29
+  icon: 🎍
+  title: 九九华严第二十四品 兜率宫中偈赞品之拼读
+  title_en: 'Huayan Sutra Close Reading · Part Twenty-Four: Verses in the Tushita Palace'
+  title_sub: 第五会次品·卷二十三·品文3069·偈200·三会偈赞三叠之终（品14→20→24）·金刚幢赞主即正说者·六十 CBETA head 〈兜率天宮菩薩雲集讚佛品第二十〉·三联列次逆转（菩萨→世界→佛 vs 世界→佛→菩萨）·世界名妙×/坚固×两系统·藏译偈赞仪式在夜摩位不在兜率位·L.328成篇·L.348深化
+  updated_at: '2026-11-07'
+  doc: docs/经学文献/华严经细读/第五会_兜率天宫_回向位/华严经细读_第二十四部_兜率宫中偈赞品.md
+  back: {tab: gap, view: avatamsaka-studies, label: 文献页·华严经学}
+  views: [avatamsaka-studies]
+
+- id: huayan-dazang-mapping
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 46
+  icon: 🗺️
+  title: 华严经与大藏经对应研究
+  title_en: 'Mapping the Buddhāvataṃsaka onto the Chinese and Tibetan Canons'
+  title_sub: v4.19 · 七面×三十四算子×三判 · 五层坐标 · 32 部题录复算 · 十二簇 · 六十↔八十勘正 · 四十华严 104 窗 · 十地名五译 · 藏45章表 · 39品×六维来源拼图总表 · 三对注疏（T4/T6/T7）· 末会链式对齐 · S1 译场四本 · S2 王室诏敕八类·祀典检索空白 · S3 法难藏经有迹·护法检索空白 · T9 五十参三本译名对照 · T9 十八组梵本同指判 · T9 三本全异十七组核梵 · T9 三本同字十五组核梵（五十参全核） · T9 逐品科判（品1–品10·第二会） · T4 真拼合实例（合部金光明品级合成） · T7 以己语重述语义比对 · 丹珠尔八命中逐条定性·题记扫描 · 清凉传三书 R3/R4 一手 · P 面三格直证 · D4 教义对立（含三乘方） · T6 化用判定 · C 面 11 组实质对读 33 条 · T9 科判十批 · 十六幅信息图 · 七试点回源 · 内嵌交互图
+  updated_at: '2026-11-18'
+  doc: docs/经学文献/华严经与大藏经对应研究.md
+  back: {tab: gap, view: avatamsaka-studies, label: 文献页·华严经学}
+  views: [avatamsaka-studies]
+
+- id: lou-yulie
+  group: 人物与学人
+  family: figures
+  order_in_group: 1
+  icon: 🕯
+  title: 不苟为，唯贵当
+  title_sub: 楼宇烈先生的学问、戏缘与身后的北大中国哲学
+  title_en: 'Never Act Carelessly; Act Only as Is Fitting — Lou Yulie: Scholarship, Opera Ties, and the Fate of PKU Chinese Philosophy'
+  doc: docs/人物与学人/不苟为唯贵当_楼宇烈先生纪念综述.md
+  updated_at: '2026-11-24'
+  back: {tab: gap, view: figures, label: 文献页·人物与学人}
+  views: [lou-yulie]
+
+group_order:
+- key: 儒学与经学
+  summary: 经典与经学 · 思想谱系 · 制度社会 · 东亚与世界
+- key: 道家与道教
+  summary: 名相考辨 · 出土文献 · 目录分类 · 制度宗教 · 形成指标
+- key: 道教与道藏
+  icon: ☯
+  summary: 辨名 · 编纂史 · 三洞四辅 · 实测分布 · 版本与藏外
+- key: 经论茶歇
+  icon: 📖
+  summary: 华严经细读系列 · 3 总纲 + 17 单品（依品次第 1→17）
+- key: 入法界·五十三参
+  icon: 🧭
+  summary: 入法界品 54 参子页（总目＋53 善知识＋摄归）· 每参一页深读 · 程序汇编自主页参批与三译语料库
+- key: 华严祖师
+  icon: 🕵️
+  summary: 五祖法脉 + 李通玄/梦参 · 依 杜顺→智俨→法藏→澄观→宗密 次第
+- key: 宗派与判教
+  icon: ⚖️
+  summary: 判教总览 + 四宗（唯识 / 中观 / 天台 / 密教）
+- key: 修学与禅门
+  icon: 🧘
+  summary: 讲记·校勘（海云讲法 / 99 华严讲记）+ 禅门·道品
+- key: 跨学科对读
+  icon: 🌐
+  summary: 唯识 × 意识科学 / 心理学
+- key: 前沿议题
+  icon: 💻
+  summary: AI 对齐 · 专题研究 · 随笔
+- key: 人物与学人
+  icon: 👤
+  summary: 师友小传 · 学脉与身世
+- key: 其他
+  icon: 📂
+group_icons:
+  经论茶歇: 📖
+  入法界·五十三参: 🧭
+  华严祖师: 🕵️
+  宗派与判教: ⚖️
+  修学与禅门: 🧘
+  跨学科对读: 🌐
+  前沿议题: 💻
+  人物与学人: 👤
+  其他: 📂
+  道教与道藏: ☯
