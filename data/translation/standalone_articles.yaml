@@ -38,6 +38,18 @@ others:
     tab: gap
     label: 文献页 · 儒学与经学
   updated_at: '2026-12-04'
+- id: xunzi
+  group: 儒学与经学
+  family: ruxue
+  order_in_group: 5
+  title: 荀子：性惡、禮義與一個被重估兩千年的人
+  title_en: 'Xunzi: Bad Nature, Ritual Rightness, and a Man Revalued for Two Thousand Years'
+  title_sub: 四層史料 · 其人其書 · 性偽禮義 · 天論解蔽 · 正名性惡 · 王制議兵 · 荀學升降
+  doc: docs/宗派研究/荀子：性惡、禮義與一個被重估兩千年的人.md
+  back:
+    tab: gap
+    label: 文献页 · 儒学与经学
+  updated_at: '2026-12-07'
 - id: daojia-origins
   group: 道家与道教
   family: daojia

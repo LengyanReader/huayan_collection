@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>华严宗 · 荀子：性惡、禮義與一個被重估兩千年的人 · 独立文章</title>
+<script>try{var P=JSON.parse(localStorage.getItem('read-prefs')||'{}'),D=document.documentElement;if(P.night)D.classList.add('night');if(P.scale&&P.scale!==1)D.style.setProperty('--read-scale',String(P.scale));if(P.lh&&P.lh!==1.9)D.style.setProperty('--read-lh',String(P.lh));}catch(e){}</script>
+<link rel="stylesheet" href="../css/common.css?v=202612071019">
+</head>
+<body>
+<div id="page-top" style="position:sticky;top:0;z-index:100">
+<header id="header">
+  <a href="../index.html" class="back-link">&larr; Home</a>
+  <h1>荀子：性惡、禮義與一個被重估兩千年的人</h1>
+  <span class="art-updated">📝 最后更新：2026-12-07</span>
+  <button id="share-link" class="share-btn" onclick="copyPageLink();return false" title="复制本页独立地址，点击即可直达">🔗 分享地址</button>
+  <button id="lang-toggle" class="lang-btn" onclick="toggleSiteLang();return false" title="阅读语言：中英对照 ⇄ 仅中文">🌐 中·EN</button>
+  <span style="margin-left:auto;font-size:0.7em;color:var(--text2);text-decoration:none">📄 独立文章页</span>
+</header>
+<div style="background:rgba(196,107,93,0.08);border-bottom:1px solid rgba(196,107,93,0.25);padding:6px 16px;font-size:0.72em;color:var(--red);text-align:center">
+⚠️ 声明：本站内容尚处于初始梳理阶段，在完整性、准确度、详实度、深度等方面均有不足，仅供参考；敬请多提建议，以助完善内容。
+</div>
+<div style="padding:5px 16px;border-bottom:1px solid var(--line);font-size:0.76em;display:flex;gap:16px;align-items:center;background:rgba(94,139,158,0.06);flex-wrap:wrap">
+  <a href="javascript:history.back()" style="color:var(--blue);text-decoration:none;font-weight:600">← 返回上一步</a>
+  <span style="opacity:0.45">|</span>
+  <a href="../tabs/gap.html" style="color:var(--blue);text-decoration:none">返回到：文献页 · 儒学与经学 ›</a>
+  <span style="margin-left:auto;opacity:0.75;color:var(--text2)"><a href="../index.html" style="color:var(--text2);text-decoration:none">首页 ›</a></span>
+</div>
+</div>
+<main class="content content-article" id="article-root"></main>
+<div id="share-toast" style="position:fixed;left:50%;bottom:36px;transform:translateX(-50%);background:rgba(31,36,42,0.96);color:#fff;padding:10px 18px;border-radius:8px;font-size:0.82em;display:none;z-index:999;box-shadow:0 4px 16px rgba(0,0,0,0.3)"></div>
+
+<script src="../js/common.js?v=202612071019"></script>
+<script>
+function copyPageLink(){
+  var url = window.location.href;
+  var toast = document.getElementById('share-toast');
+  function done(msg, ok){
+    if(toast){ toast.textContent = msg; toast.style.display='block'; setTimeout(function(){ toast.style.display='none'; }, 2600); }
+    return ok;
+  }
+  function fallback(u){
+    var ta = document.createElement('textarea'); ta.value = u; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); done('✅ 本页独立地址已复制：' + u, true); }
+    catch(e){ done('📋 请手动复制地址：' + u, false); }
+    document.body.removeChild(ta);
+  }
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(url).then(function(){ done('✅ 本页独立地址已复制：' + url, true); },
+      function(){ fallback(url); });
+  } else {
+    fallback(url);
+  }
+}
+</script>
+
+<script>
+(function(){
+  var MAP = {"法显西行": "person_110", "鸠摩罗什": "person_103", "佛驮跋陀罗": "person_006", "杜顺": "person_001", "智俨": "person_002", "法藏": "person_003", "澄观": "person_004", "宗密": "person_005", "实叉难陀": "person_007", "般若": "person_008", "义天": "person_010", "净源": "person_011", "月霞": "person_012", "海云继梦": "person_042", "南亭": "person_015", "成一": "person_016", "贤度": "person_017", "智光": "person_018", "应慈": "person_031", "常惺": "person_013", "支娄迦谶": "person_007b", "审祥": "person_050", "钦因": "person_041", "真禅": "person_044", "慧光": "person_090", "元晓": "person_060", "义湘": "person_061", "慧苑": "person_070", "子璿": "person_091", "均如": "person_062", "续法": "person_080", "良弁": "person_j01", "实忠": "person_j02", "等定": "person_j03", "圣宝": "person_j04", "观贤": "person_j05", "明惠": "person_j06", "凝然": "person_j07", "思元慧三": "person_f01", "成观法师": "person_126", "体化性果": "person_f02", "了中": "person_032", "賢首": "person_003", "康藏法藏": "person_003", "雲華": "person_002", "澄觀": "person_004", "清涼": "person_004", "義天": "person_010", "義湘": "person_061", "元曉": "person_060", "審祥": "person_050", "實叉難陀": "person_007", "佛陀跋陀罗": "person_006", "應慈": "person_031", "續法": "person_080", "淨源": "person_011"};
+  var NAMES = Object.keys(MAP).sort(function(a,b){return b.length-a.length;});
+  var BASE = '../famai/shanhe.html';
+  function skip(node){
+    var p = node.parentElement;
+    while(p && p !== document.body){
+      var tag = p.tagName.toUpperCase();
+      if(tag==='A'||tag==='CODE'||tag==='PRE'||tag==='BLOCKQUOTE'||tag==='SVG') return true;
+      var cls = p.getAttribute ? (p.getAttribute('class')||'') : '';
+      if(/\b(q|quote|cite-card|lic)\b/.test(cls)) return true;
+      p = p.parentElement;
+    }
+    return false;
+  }
+  function linkify(){
+    var root = document.getElementById('article-root');
+    if(!root) return;
+    var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+    var edits = [];
+    var tn;
+    while((tn = walker.nextNode())){
+      if(skip(tn)) continue;
+      var text = tn.textContent;
+      for(var i=0;i<NAMES.length;i++){
+        var nm = NAMES[i], pos = text.indexOf(nm);
+        if(pos < 0) continue;
+        edits.push({node:tn, name:nm, pid:MAP[nm], pos:pos});
+        break;
+      }
+    }
+    for(var j=edits.length-1;j>=0;j--){
+      var e = edits[j];
+      var t = e.node.textContent;
+      var idx = t.indexOf(e.name);
+      if(idx < 0) continue;
+      var before = t.slice(0, idx), after = t.slice(idx + e.name.length);
+      var a = document.createElement('a');
+      a.href = BASE + '?master=' + e.pid;
+      a.className = 'lin-deeplink';
+      a.title = '在山河法脉地图中展开 ' + e.name;
+      a.textContent = e.name;
+      var frag = document.createDocumentFragment();
+      if(before) frag.appendChild(document.createTextNode(before));
+      frag.appendChild(a);
+      if(after) frag.appendChild(document.createTextNode(after));
+      e.node.parentNode.replaceChild(frag, e.node);
+    }
+    if(edits.length) console.log('[lin-deeplink] linked ' + edits.length + ' mentions');
+  }
+  if(document.readyState==='complete') setTimeout(linkify,100);
+  else window.addEventListener('load', function(){ setTimeout(linkify,100); });
+})();
+</script>
+<style>
+.lin-deeplink{color:var(--gold,#b8863c);text-decoration:none;border-bottom:1px dashed var(--gold,#b8863c);cursor:pointer;font-weight:600}
+.lin-deeplink:hover{color:var(--red,#a83a24);border-bottom-color:var(--red,#a83a24)}
+</style>
+
+<script>
+var ARTICLE = {"id": "xunzi", "file": "articles/xunzi.html", "title": "荀子：性惡、禮義與一個被重估兩千年的人", "title_sub": "四層史料 · 其人其書 · 性偽禮義 · 天論解蔽 · 正名性惡 · 王制議兵 · 荀學升降", "title_en": "Xunzi: Bad Nature, Ritual Rightness, and a Man Revalued for Two Thousand Years", "icon": "📄", "version": "", "meta": "", "doc": "docs/宗派研究/荀子：性惡、禮義與一個被重估兩千年的人.md", "doc_md": "# 荀子：性惡、禮義與一個被重估兩千年的人\n\n> **內容提要**：荀子是先秦儒學最後一位體系性的作者，也是被誤讀最久的一位。本文把「荀子」拆成五層：史傳裡那位趙人、三為稷下祭酒、老於蘭陵的孫卿；由劉向校定三十二篇、楊倞重編二十卷、王先謙集解而成的文本；以性、偽、禮、義、分、群、天、心為骨幹的學說；以勸學、天論、解蔽、正名、性惡、禮論、樂論、王制、富國、議兵諸篇為節點的寫作；以及從韓愈「大醇小疵」、蘇軾「喜為異說」、朱子「從頭到底皆不識」，到汪中「有功於諸經」、王先謙「以禮為宗」的解釋史。全書先辨名相與史料，次考其人其書，逐篇細讀，再及弟子傳經與歷代升降，最後指出：性惡之「偽」是「人為」而非「虛偽」；天人之分是分工而非征服；禮義生於欲望的度量，而非生於先驗的善端。基本判斷是：其人可考而多爭，其書有雜篇而主體可信；荀子的問題不是「性善還是性惡」，而是「善如何可能」；他被兩千年來重估的原因，多半不在他說錯了什麼，而在後人讀錯了他用的字。\n\n> **EN corresponding · Content Summary**\n>\n> Xunzi is the last systematic author of pre-Qin Confucianism, and the most persistently misread. This article separates five layers: the man from Zhao recorded in the Historical Records, three times libationer at the Jixia academy and finally an old man at Lanling; a text established in thirty-two chapters by Liu Xiang, re-edited into twenty scrolls by Yang Liang, and stabilised by Wang Xianqian's collected commentary; a doctrine organised around nature (xing), artifice (wei), ritual propriety (li), rightness (yi), division (fen), group (qun), Heaven (tian) and heart (xin); a body of writing running from Encouraging Learning, Discourse on Heaven, Removing Blindness, Correcting Names, Human Nature Is Bad, Discourse on Ritual, Discourse on Music, Royal Government, Enriching the State and Debating Military Affairs; and a history of interpretation running from Han Yu's \"greatly pure with a small flaw\" and Su Shi's \"fond of strange doctrines\" to Zhu Xi's \"from beginning to end he understood nothing\", Wang Zhong's \"meritorious for the classics\", and Wang Xianqian's \"ritual as the root\". Names and sources come first, then the man and the book, then close readings, then the transmission of the classics and the rise and fall of Xunzi's standing. Its argument is that wei in \"human nature is bad\" means \"human making\", not \"hypocrisy\"; that the separation of Heaven and man is a division of labour, not a conquest of nature; and that ritual arises from measuring desire, not from an innate good seed. The question Xunzi answers is not \"good or bad nature\" but \"how is goodness possible\"; and he was revalued for two thousand years largely because readers mistook his vocabulary.\n\n## 凡例\n\n- **材料分四層**：層1＝白文與經文（今本三十二篇）；層2＝史傳、敘錄與目錄（《史記》卷74、卷87，《漢書》卷30，《戰國策》卷14，劉向〈孫卿書敘錄〉，楊倞〈荀子序〉，《四庫全書總目》卷91）；層3＝注疏與校勘（楊倞注、台州本、纂圖互註本、世德堂本、盧文弨、郝懿行、王念孫、俞樾、王先謙）；層4＝接受與批評（韓愈、蘇軾、朱熹、汪中、晚清民初諸家）。**層級只表示能承擔哪一類判斷，不是可信度排名**。各層細目見第二節。\n- **來源信度四級**：A＝**影本親核**（引文逐字讀自書影，版本、卷、頁並記）；B＝**定本錄文**（所據為明確刻本或點校本，並經該版本系統逐段比對）；C＝**通行錄文**（數位錄文，底本僅大致可指）；D＝**轉引**（由他書或目錄述及而未見原篇）。四級只記「這條引文怎樣核過」，不替材料排座次：B 未必比 C 更近荀卿，只表示它被更直接地核過。\n- **影本與葉次**：清光緒十七年（1891）長沙王氏刻本《荀子集解》用 Internet Archive 所藏北京大學圖書館 CADAL 掃描（`02091525.cn`–`02091534.cn`，十冊）比對；另有《荀子考異》`02091524.cn`、四庫薈要本 `06072284.cn`／`06082259.cn`／`06082260.cn` 備查。影本版心多已裁去，故引文止於「卷次」，原刻葉碼標〔待核〕。\n- **引文照錄，字形不歸一，底本自歧照存**：白文代本用「爲」「偽」「羣」「彊」等字形，集解代本間用「為」「僞」「群」「強」，各照所據，不靜默改字。劉向敘錄作「三百二十二篇……定著三十二篇」，而《漢書·藝文志》著錄「孫卿子三十三篇」，《四庫總目》又稱劉向「定著三十三篇」；三者不合，本文兩存，只標不改〔待核〕。\n- **標記**：〔待核〕＝材料不足以判定；〔本文判斷〕＝依材料所作的推論，非原文所有；〔線索〕＝有指向而不及定案的旁證；〔未竟〕＝本文未及處理。\n- **範圍**：本文不寫完整先秦儒學史，不評價當代荀學；出土簡帛、敦煌寫本、域外譯本與現代哲學詮釋未及者，入附錄 C。\n\n## 閱讀路徑\n\n- **A · 三十分鐘速覽**：導論 → 名相 → 其人 → 其書 → 性惡 → 禮論 → 結論。此線只取骨架，略過天論、解蔽、正名與升降史。\n- **B · 思想兩小時**：名相 → 勸學 → 天論 → 解蔽 → 正名 → 性惡 → 禮論 → 樂論 → 王制 → 富國 → 議兵。此線按問題推進，不按篇序。\n- **C · 文本與解釋史兩小時**：史料地圖 → 其人 → 其書 → 非十二子 → 儒效 → 弟子與傳經 → 荀學升降 → 附錄 D。此線只問「後世如何讀荀子」，不問「荀子本來怎麼說」。\n\n> **EN corresponding · How to Read**\n>\n> Path A gives the skeleton in thirty minutes: introduction, key terms, the man, the book, human nature, ritual, conclusion. Path B follows the arguments for two hours: terms, learning, Heaven, blindness, names, human nature, ritual, music, royal government, enrichment, military debate. Path C follows the text and its readers: source map, the man, the book, the polemic against the twelve masters, the efficacy of the great Confucian, disciples and the transmission of the classics, and the long revaluation, with Appendix D for editions and facsimiles.\n\n## 導論：把「荀子」拆成五層\n\n讀《荀子》最容易犯的錯誤，是把他壓成一句口號：「人性本惡」。這四個字流傳太廣，以至於多數人對荀子的全部印象，就是一個主張人天生自私、必須用禮法管住的思想家。但只要翻開原書第一頁，讀到的卻是「學不可以已」；翻到〈天論〉，讀到的是一個要求人「制天命而用之」的剛健君子；翻到〈禮論〉，讀到的是一套極精密的欲望經濟學。性惡只是他回答「善如何可能」時所設定的一個起點，不是他的結論，更不是他的全部。\n\n因此本文先把「荀子」拆成五層，再逐層追問。\n\n**第一層，其人**。史傳留給我們的，只有一個趙人，年五十（或十五）才到齊國游學，歷經稷下盛衰，三為祭酒，遭讒而去楚，做過蘭陵令，春申君死後廢居蘭陵，最後著書數萬言而卒。他的生卒年、遊齊之年、蘭陵任期，沒有一項能定案。\n\n**第二層，其書**。今本三十二篇，是劉向從三百二十二篇中校除重複、定著而成；楊倞在唐元和十三年把它從十二卷重編為二十卷，並加上第一個完整注釋；此後台州本、纂圖互註本、世德堂本、謝墉校本、王先謙集解層層疊加。我們讀到的「荀子」，是兩千年編輯與校勘的結果。\n\n**第三層，其學**。性、偽、禮、義、分、群、天、心，八個名相構成一個閉環：人天生有欲，欲而無度量則爭，先王制禮義以分之，分而能群，群而能勝物；而能學、能積、能化的，是那顆「出令而無所受令」的心。\n\n**第四層，其文**。三十二篇不是同一種文體：〈勸學〉是格言體，〈天論〉是論說體，〈解蔽〉是學術史式的清算，〈成相〉是韻文唱辭，〈賦〉是四言隱語，〈大略〉以下則是弟子所記的雜事。文體差異直接關係到真偽與編次。\n\n**第五層，其運**。韓愈說他「大醇而小疵」，蘇軾說他「喜為異說而不讓」，朱熹說他「從頭到底皆不識」，汪中說「六藝之傳賴以不絕者荀卿也」，王先謙則說他「論學論治皆以禮為宗」。同一個人，在兩千年裡被反覆重估。\n\n五層的證據與邊界，見圖一。\n\n<figure style=\"margin:20px 0 24px\">\n<div class=\"scroll-x\" role=\"region\" aria-label=\"荀子研究的五層證據與推論邊界，窄屏可橫向滾動\">\n<svg viewBox=\"0 0 940 430\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;min-width:860px;max-width:980px;height:auto;display:block\" role=\"img\" aria-labelledby=\"xz-five-title xz-five-desc\">\n<title id=\"xz-five-title\">荀子研究的五層證據與推論邊界</title>\n<desc id=\"xz-five-desc\">五層由下而上：史傳與其人、文本與其書、學說與其學、寫作與其文、解釋與其運。每層列出代表材料，以及該層不能直接推出的內容。</desc>\n<text x=\"24\" y=\"30\" font-size=\"19\" font-weight=\"600\" fill=\"currentColor\">層累的荀子：每層各答一個問題</text>\n<text x=\"24\" y=\"52\" font-size=\"12\" opacity=\"0.6\" fill=\"currentColor\">由下而上，材料離荀卿漸遠；層級不表示可信度排名</text>\n<g font-size=\"13\">\n<rect x=\"24\" y=\"70\" width=\"892\" height=\"58\" rx=\"6\" fill=\"#7a5c3a\" opacity=\"0.10\" stroke=\"#7a5c3a\" stroke-opacity=\"0.4\"/>\n<text x=\"38\" y=\"94\" font-size=\"14\" font-weight=\"600\" fill=\"currentColor\">層5 · 其運</text>\n<text x=\"38\" y=\"114\" font-size=\"11\" opacity=\"0.7\" fill=\"currentColor\">解釋史</text>\n<text x=\"150\" y=\"94\" fill=\"currentColor\">韓愈・蘇軾・朱熹・四庫館臣・汪中・王先謙・晚清民初</text>\n<text x=\"150\" y=\"114\" font-size=\"11.5\" opacity=\"0.75\" fill=\"currentColor\">能證明：各時代如何讀荀　不能推出：荀卿自述</text>\n<rect x=\"24\" y=\"136\" width=\"892\" height=\"58\" rx=\"6\" fill=\"#7a5c3a\" opacity=\"0.10\" stroke=\"#7a5c3a\" stroke-opacity=\"0.4\"/>\n<text x=\"38\" y=\"160\" font-size=\"14\" font-weight=\"600\" fill=\"currentColor\">層4 · 其文</text>\n<text x=\"38\" y=\"180\" font-size=\"11\" opacity=\"0.7\" fill=\"currentColor\">文體與篇第</text>\n<text x=\"150\" y=\"160\" fill=\"currentColor\">勸學至堯問三十二篇・成相・賦・大略以下雜事</text>\n<text x=\"150\" y=\"180\" font-size=\"11.5\" opacity=\"0.75\" fill=\"currentColor\">能證明：今本面貌　不能推出：每篇皆親筆</text>\n<rect x=\"24\" y=\"202\" width=\"892\" height=\"58\" rx=\"6\" fill=\"#7a5c3a\" opacity=\"0.10\" stroke=\"#7a5c3a\" stroke-opacity=\"0.4\"/>\n<text x=\"38\" y=\"226\" font-size=\"14\" font-weight=\"600\" fill=\"currentColor\">層3 · 其學</text>\n<text x=\"38\" y=\"246\" font-size=\"11\" opacity=\"0.7\" fill=\"currentColor\">名相與體系</text>\n<text x=\"150\" y=\"226\" fill=\"currentColor\">性・偽・禮・義・分・群・天・心</text>\n<text x=\"150\" y=\"246\" font-size=\"11.5\" opacity=\"0.75\" fill=\"currentColor\">能證明：書中如此說　不能推出：無矛盾的封閉體系</text>\n<rect x=\"24\" y=\"268\" width=\"892\" height=\"58\" rx=\"6\" fill=\"#7a5c3a\" opacity=\"0.10\" stroke=\"#7a5c3a\" stroke-opacity=\"0.4\"/>\n<text x=\"38\" y=\"292\" font-size=\"14\" font-weight=\"600\" fill=\"currentColor\">層2 · 其書</text>\n<text x=\"38\" y=\"312\" font-size=\"11\" opacity=\"0.7\" fill=\"currentColor\">文本譜系</text>\n<text x=\"150\" y=\"292\" fill=\"currentColor\">劉向敘錄・漢志・楊倞序・台州本・集解</text>\n<text x=\"150\" y=\"312\" font-size=\"11.5\" opacity=\"0.75\" fill=\"currentColor\">能證明：篇卷如何形成　不能推出：原稿原貌</text>\n<rect x=\"24\" y=\"334\" width=\"892\" height=\"58\" rx=\"6\" fill=\"#7a5c3a\" opacity=\"0.10\" stroke=\"#7a5c3a\" stroke-opacity=\"0.4\"/>\n<text x=\"38\" y=\"358\" font-size=\"14\" font-weight=\"600\" fill=\"currentColor\">層1 · 其人</text>\n<text x=\"38\" y=\"378\" font-size=\"11\" opacity=\"0.7\" fill=\"currentColor\">史傳與行跡</text>\n<text x=\"150\" y=\"358\" fill=\"currentColor\">史記卷74・卷87・戰國策卷14・劉向敘錄・鹽鐵論</text>\n<text x=\"150\" y=\"378\" font-size=\"11.5\" opacity=\"0.75\" fill=\"currentColor\">能證明：漢人記得什麼　不能推出：生卒與遊齊之年</text>\n</g>\n<text x=\"24\" y=\"414\" font-size=\"11.5\" opacity=\"0.65\" fill=\"currentColor\">本文的次序：先辨名相（層3），再核史料（層1、2），然後逐篇（層4），最後論升降（層5）。</text>\n</svg>\n</div>\n</figure>\n\n荀子所處的，是中國思想史上最擁擠的一個市場。戰國中晚期，各國養士，稷下開館，遊士以「持之有故，言之成理」相高。荀子在〈非十二子〉裡對這個市場做了一次總清算：\n\n> 假今之世，飾邪說，文姦言，以梟亂天下，矞宇嵬瑣，使天下混然不知是非治亂之所在者有人矣。（《荀子・非十二子》，B）\n\n這段話既是批評，也是自我定位。他先把對手分成六組，逐組承認其「持之有故，其言之成理」，再指出其「不足以合文通治」。承認對手的說服力，再指出其不足以經世——這是荀子全書的論證格式，也是他與孟子最大的不同：孟子從「不忍人之心」出發，荀子從「能不能治」出發。\n\n而荀子自己的答案，可以從兩個方向看。向上看，是天：\n\n> 天行有常，不為堯存，不為桀亡。（《荀子・天論》，B）\n\n向下看，是人：\n\n> 故必將有師法之化，禮義之道，然後出於辭讓，合於文理，而歸於治。（《荀子・性惡》，B）\n\n天不因堯舜而存在，也不因桀紂而滅亡；人的善不從天性中流出，而從師法與禮義中製成。這兩句話合起來，就是荀子的全部問題：在一個沒有道德形上學保證的世界裡，秩序如何可能？他的回答不是回到天，而是把天推開，把責任交還給人。\n\n史傳給這個人留下的記載極簡：\n\n> 荀卿，趙人。年五十始來游學於齊。（《史記》卷七十四，B）\n\n十三個字，包含籍貫、姓名、遊學之年三項，而三項都有問題：「趙人」大體可信，具體邑里無考；「年五十」與「年十五」兩說並行；「始來游學」究竟在威王、宣王還是襄王時，直接影響到他與稷下諸子的先後。四庫館臣讀完這部書，給了一個相當準確的概括：\n\n> 況之著書，主於明周孔之教，崇禮而勸學。（《四庫全書總目》卷九十一，B）\n\n「明周孔之教，崇禮而勸學」——這八個字比「性惡」更能代表荀子的自我理解。全書三十二篇，開頭是〈勸學〉，壓卷是〈堯問〉，中間反覆講的，是如何用學、積、化把一個自然人做成一個禮義之人。\n\n> **EN corresponding · Five Layers**\n>\n> The article separates five layers. The first is the man: a native of Zhao who came to Qi, served three times as libationer at Jixia, was slandered, went to Chu, governed Lanling, and died there. The second is the book: thirty-two chapters established by Liu Xiang from 322 bundles, re-edited into twenty scrolls by Yang Liang in 818, and layered with commentaries down to Wang Xianqian in 1891. The third is the doctrine: nature, artifice, ritual, rightness, division, group, Heaven and heart forming a circle from desire to order. The fourth is the writing: maxims, essays, polemic, rhymed chants and riddles, and miscellaneous records, whose genres bear on authenticity and order. The fifth is the reception: Han Yu, Su Shi, Zhu Xi, the Siku editors, Wang Zhong and Wang Xianqian reading the same man differently. Xunzi's question is not whether human nature is good, but how goodness is possible in a world without metaphysical guarantee; his answer moves Heaven aside and returns the responsibility to human learning and ritual.\n\n## 一、名相：性、偽、禮、義、分、群、天、心\n\n《荀子》三十二篇，反覆申說的其實只有八個字。這八個字在先秦都是普通語詞，荀子把它們移到理論位置上，既保留日常義，又加上新的分工。不先辨這八個字，後面的爭論必然各說各話——兩千年來對荀子最大的誤解，就發生在其中一個字的訓詁上。\n\n**性**。荀子的定義極清楚：\n\n> 凡性者，天之就也，不可學，不可事；（《荀子・性惡》，B）\n\n「天之就」是天生如此，「不可學、不可事」是無法靠學習添上、靠人為造成。因此性不是「本性善良」或「本性邪惡」的價值判斷，而是一個範圍界定：凡不待學習、不待人為而然的，都歸性。感官能力、生理欲望、喜怒哀樂，都在這個範圍內。〈正名〉說得更細：\n\n> 性之好、惡、喜、怒、哀、樂謂之情。（《荀子・正名》，B）\n\n好惡喜怒哀樂是情，情的反應是性之應物，不是性之外的另一物。所以荀子講性惡，講的是「順著這些情欲無節制地發展，結果必歸於爭奪暴亂」，不是說人的本質是邪惡的實體。\n\n**偽**。這是全書最容易讀錯的字。今人一見「偽」就想到「虛偽」，於是「其善者偽也」變成「善是假的」。但荀子的「偽」是「人為」：\n\n> 性者、本始材朴也；偽者、文理隆盛也。（《荀子・禮論》，B）\n\n性是天給的素材，偽是人加工的文理。「無性則偽之無所加，無偽則性不能自美」——沒有素材，加工無處下手；沒有加工，素材不能自己變美。楊倞注〈性惡〉開篇，把這個字講死了：\n\n> 僞爲也矯也矯其本性也凡非天性而人作爲之者皆謂之僞（《荀子集解》卷十七（楊倞注），B）\n\n楊倞說「偽，為也，矯也」，又說「凡非天性而人作為之者，皆謂之偽」，並指出「偽」字從人從為，本身即會意。清人郝懿行進一步說，荀書中的「偽」都讀為「為」，不當作真偽之偽〔本文判斷：郝說可從，但《荀子》書中「偽」字是否全無「虛偽」義，尚可再議〕。無論如何，把「其善者偽也」讀成「善是虛偽的」，是把荀子用來解決問題的範疇，讀成了他想要排除的東西。\n\n**禮**。禮在荀子不是一套儀節的總稱，而是一個功能性的制度：養欲、給求、明分、止爭。所以〈禮論〉開篇不問「禮是什麼」，而問「禮起於何也」，答案是「人生而有欲」。禮的起源是欲望的衝突，不是天的啟示。而禮一旦成立，就同時是「養」與「別」：養人之欲，別貴賤之等。\n\n**義**。義是「分」之所以能行的依據。〈王制〉說「分何以能行？曰：義」。分是把人群切開，義是讓這個切法被接受的理由。因此義不是抽象的道德情感，而是公共的正當性：〈正名〉說「正義而為謂之行」，義是行為的準則，不是心裏的狀態。\n\n**分**。讀去聲，職分、名分、度量分界。荀子的「分」有三層：一是資源的分配（度量分界），二是社會角色的區分（貴賤有等、長幼有差），三是職能的劃分（君、臣、工、農、商各守其事）。三層共用一個字，因為在他看來，這三件事是同一件事的三個側面。\n\n**群**。人與禽獸的根本差別，不在於有知，而在於能群：\n\n> 力不若牛，走不若馬，而牛馬為用，何也？曰：人能群，彼不能群也。（《荀子・王制》，B）\n\n牛馬之力大於人，卻為人所用，因為人能組織成群體，而牛馬不能。但群不是烏合：「群而無分則爭，爭則亂，亂則離，離則弱，弱則不能勝物」——從組織到存亡，只差一個「分」字。\n\n**天**。荀子的天，是「不為堯存，不為桀亡」的自然總體，不是有意志的神，也不是道德秩序的保證者。天有天職、天功，人有人的職分：\n\n> 天有其時，地有其財，人有其治，夫是之謂能參。（《荀子・天論》，B）\n\n天有其時，地有其財，人有其治——三者並列，謂之「能參」。分即職分：天管生，人管治；天管常，人管應。分清職權，人就不再向天討要道德根據。\n\n**心**。心是全身的君主：\n\n> 心者，形之君也，而神明之主也，出令而無所受令。（《荀子・解蔽》，B）\n\n「出令而無所受令」——心發布命令，不接受命令。感官可以被人強迫（口可以被迫說話，身體可以被迫屈伸），心不能被迫改變判斷。正因為心是自由的，它才可能被蒙蔽，也才可能被治癒。荀子講修養，最後都落在這顆心上：虛壹而靜，然後可以知道。\n\n八個字的關係，可以畫成一張網：天給性，性發為情欲，情欲無度則爭；心能學、能積、能化，化性而起偽，偽生禮義，禮義制分，分而能群，群而勝物。左邊是天與性的必然，右邊是心與偽的自由；荀子的全部努力，就是把左邊的能量引到右邊去。\n\n<figure style=\"margin:20px 0 24px\">\n<div class=\"scroll-x\" role=\"region\" aria-label=\"荀子性偽禮義概念網，窄屏可橫向滾動\">\n<svg viewBox=\"0 0 940 452\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;min-width:860px;max-width:980px;height:auto;display:block\" role=\"img\" aria-labelledby=\"xz-net-title xz-net-desc\">\n<title id=\"xz-net-title\">性、偽、禮、義、分、群、天、心的概念網</title>\n<desc id=\"xz-net-desc\">左欄為天所給的性、情欲，順之則爭亂窮；右欄為心所主的學、積、化與偽，偽生禮義，禮義制分，分而能群。兩欄之間以化性起偽相連。</desc>\n<text x=\"24\" y=\"30\" font-size=\"19\" font-weight=\"600\" fill=\"currentColor\">八個名相的兩條因果鏈</text>\n<text x=\"24\" y=\"52\" font-size=\"12\" opacity=\"0.6\" fill=\"currentColor\">左：不可學、不可事者　右：可學而能、可事而成者</text>\n<rect x=\"30\" y=\"70\" width=\"410\" height=\"318\" rx=\"8\" fill=\"#8a6d3b\" opacity=\"0.07\" stroke=\"#8a6d3b\" stroke-opacity=\"0.3\"/>\n<rect x=\"500\" y=\"70\" width=\"410\" height=\"318\" rx=\"8\" fill=\"#4a6b8a\" opacity=\"0.07\" stroke=\"#4a6b8a\" stroke-opacity=\"0.35\"/>\n<text x=\"46\" y=\"96\" font-size=\"14\" font-weight=\"600\" fill=\"currentColor\">天 · 性 · 情欲</text>\n<text x=\"516\" y=\"96\" font-size=\"14\" font-weight=\"600\" fill=\"currentColor\">心 · 偽 · 禮義</text>\n<g font-size=\"13\">\n<rect x=\"62\" y=\"112\" width=\"346\" height=\"42\" rx=\"5\" fill=\"#fff\" opacity=\"0.55\" stroke=\"#8a6d3b\" stroke-opacity=\"0.5\"/>\n<text x=\"76\" y=\"131\" fill=\"currentColor\" font-weight=\"600\">天</text>\n<text x=\"76\" y=\"147\" font-size=\"11.5\" opacity=\"0.78\" fill=\"currentColor\">天行有常，不為堯存，不為桀亡</text>\n<rect x=\"62\" y=\"176\" width=\"346\" height=\"42\" rx=\"5\" fill=\"#fff\" opacity=\"0.55\" stroke=\"#8a6d3b\" stroke-opacity=\"0.5\"/>\n<text x=\"76\" y=\"195\" fill=\"currentColor\" font-weight=\"600\">性</text>\n<text x=\"76\" y=\"211\" font-size=\"11.5\" opacity=\"0.78\" fill=\"currentColor\">天之就也，不可學，不可事</text>\n<rect x=\"62\" y=\"240\" width=\"346\" height=\"42\" rx=\"5\" fill=\"#fff\" opacity=\"0.55\" stroke=\"#8a6d3b\" stroke-opacity=\"0.5\"/>\n<text x=\"76\" y=\"259\" fill=\"currentColor\" font-weight=\"600\">情 · 欲</text>\n<text x=\"76\" y=\"275\" font-size=\"11.5\" opacity=\"0.78\" fill=\"currentColor\">好惡喜怒哀樂，耳目之欲</text>\n<rect x=\"62\" y=\"304\" width=\"346\" height=\"42\" rx=\"5\" fill=\"#fff\" opacity=\"0.55\" stroke=\"#8a6d3b\" stroke-opacity=\"0.5\"/>\n<text x=\"76\" y=\"323\" fill=\"currentColor\" font-weight=\"600\">爭 · 亂 · 窮</text>\n<text x=\"76\" y=\"339\" font-size=\"11.5\" opacity=\"0.78\" fill=\"currentColor\">順是而無度量分界</text>\n<rect x=\"532\" y=\"112\" width=\"346\" height=\"42\" rx=\"5\" fill=\"#fff\" opacity=\"0.55\" stroke=\"#4a6b8a\" stroke-opacity=\"0.5\"/>\n<text x=\"546\" y=\"131\" fill=\"currentColor\" font-weight=\"600\">心</text>\n<text x=\"546\" y=\"147\" font-size=\"11.5\" opacity=\"0.78\" fill=\"currentColor\">形之君，出令而無所受令；虛壹而靜</text>\n<rect x=\"532\" y=\"176\" width=\"346\" height=\"42\" rx=\"5\" fill=\"#fff\" opacity=\"0.55\" stroke=\"#4a6b8a\" stroke-opacity=\"0.5\"/>\n<text x=\"546\" y=\"195\" fill=\"currentColor\" font-weight=\"600\">學 · 積 · 化</text>\n<text x=\"546\" y=\"211\" font-size=\"11.5\" opacity=\"0.78\" fill=\"currentColor\">注錯習俗，化性起偽</text>\n<rect x=\"532\" y=\"240\" width=\"346\" height=\"42\" rx=\"5\" fill=\"#fff\" opacity=\"0.55\" stroke=\"#4a6b8a\" stroke-opacity=\"0.5\"/>\n<text x=\"546\" y=\"259\" fill=\"currentColor\" font-weight=\"600\">偽</text>\n<text x=\"546\" y=\"275\" font-size=\"11.5\" opacity=\"0.78\" fill=\"currentColor\">人為也，文理隆盛也</text>\n<rect x=\"532\" y=\"304\" width=\"346\" height=\"42\" rx=\"5\" fill=\"#fff\" opacity=\"0.55\" stroke=\"#4a6b8a\" stroke-opacity=\"0.5\"/>\n<text x=\"546\" y=\"323\" fill=\"currentColor\" font-weight=\"600\">禮義 → 分 → 群</text>\n<text x=\"546\" y=\"339\" font-size=\"11.5\" opacity=\"0.78\" fill=\"currentColor\">養欲給求，明分使群，群則勝物</text>\n</g>\n<g stroke=\"#8a6d3b\" stroke-opacity=\"0.55\" stroke-width=\"1.4\" fill=\"none\">\n<path d=\"M235 154 L235 176\" marker-end=\"url(#xz-arrow-a)\"/>\n<path d=\"M235 218 L235 240\" marker-end=\"url(#xz-arrow-a)\"/>\n<path d=\"M235 282 L235 304\" marker-end=\"url(#xz-arrow-a)\"/>\n</g>\n<g stroke=\"#4a6b8a\" stroke-opacity=\"0.6\" stroke-width=\"1.4\" fill=\"none\">\n<path d=\"M705 154 L705 176\" marker-end=\"url(#xz-arrow-b)\"/>\n<path d=\"M705 218 L705 240\" marker-end=\"url(#xz-arrow-b)\"/>\n<path d=\"M705 282 L705 304\" marker-end=\"url(#xz-arrow-b)\"/>\n</g>\n<path d=\"M408 197 C448 197 492 197 532 197\" stroke=\"#6b6b6b\" stroke-opacity=\"0.7\" stroke-width=\"1.6\" fill=\"none\" marker-end=\"url(#xz-arrow-c)\"/>\n<text x=\"470\" y=\"188\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"currentColor\" opacity=\"0.8\">化性起偽</text>\n<defs>\n<marker id=\"xz-arrow-a\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0 L10 5 L0 10 z\" fill=\"#8a6d3b\" opacity=\"0.7\"/></marker>\n<marker id=\"xz-arrow-b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0 L10 5 L0 10 z\" fill=\"#4a6b8a\" opacity=\"0.75\"/></marker>\n<marker id=\"xz-arrow-c\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0 L10 5 L0 10 z\" fill=\"#6b6b6b\"/></marker>\n</defs>\n<text x=\"470\" y=\"414\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" opacity=\"0.85\">性偽合，然後成聖人之名，一天下之功於是就也。</text>\n</svg>\n</div>\n</figure>\n\n| 名相 | 主要出處 | 荀子的界定 | 常見誤讀 |\n|---|---|---|---|\n| 性 | 性惡、正名 | 天之就，不可學、不可事 | 當作「邪惡本質」 |\n| 偽 | 性惡、禮論 | 人為、矯、文理隆盛 | 當作「虛偽、造假」 |\n| 禮 | 禮論、修身 | 養欲給求、明分止爭的制度 | 當作繁文縟節 |\n| 義 | 王制、正名 | 使分得以行的正當性 | 當作內心善端 |\n| 分 | 王制、富國 | 度量分界、名分、職分 | 只當作「分別」 |\n| 群 | 王制 | 人能組織成社會 | 當作自然聚合 |\n| 天 | 天論 | 不為堯存、不為桀亡的自然 | 當作有意志的神 |\n| 心 | 解蔽、正名 | 出令而無所受令的認知主體 | 當作被動的器官 |\n\n> **EN corresponding · Key Terms**\n>\n> Eight terms carry the system. Nature (xing) is what is innate and cannot be learned or made: senses, desires, emotions. Artifice (wei) is human making, not hypocrisy: it is the shaping that culture adds to raw material. Ritual (li) is the institution that measures and satisfies desire while marking rank; rightness (yi) is the legitimacy that makes division acceptable; division (fen) covers distribution, role and function; group (qun) is the human capacity to organise, which distinguishes people from oxen and horses. Heaven (tian) is the regular natural order, indifferent to Yao and Jie; heart (xin) is the sovereign that issues orders and receives none, therefore free, therefore capable of both blindness and clarity. The two chains run from Heaven through nature and desire to conflict, and from heart through learning and artifice to ritual, division and group.\n\n## 二、史料地圖：四層材料各能證明什麼\n\n荀子的史料狀況，比莊子好，比孟子差。好的是：我們有一部基本完整的書、一篇較長的《史記》附傳、一份劉向的校書敘錄、一篇楊倞的注序，以及從唐到清的完整注本序列。差的是：沒有一篇戰國人的直接記載，沒有荀卿自述生平的材料，也沒有早期寫本。因此先列材料，再談生平。\n\n**第一類：白文與經文**。今本三十二篇，自〈勸學〉至〈堯問〉，約七萬餘字。白文能證明「今本如此」：篇題、篇第、分章、用字、對話結構，皆可直接引用。但白文不能證明「荀卿親筆」。〈大略〉以下六篇，楊倞在卷二十篇題下已注明「此以下皆荀卿及弟子所引記傳雜事」，等於告訴我們：這一部分本來就是資料彙編，不是論說文。〈成相〉、〈賦〉是韻文，文體與其他各篇迥異。〈勸學〉、〈天論〉、〈性惡〉諸篇則體系完整、術語一致，多數研究者視為可靠的核心〔本文判斷〕。\n\n**第二類：史傳、敘錄與目錄**。《史記》卷七十四〈孟子荀卿列傳〉附荀卿傳，是現存最早的荀卿傳；卷八十七〈李斯列傳〉記李斯「從荀卿學帝王之術」，是荀卿影響秦制的關鍵旁證。《戰國策》卷十四〈楚策四〉保存了「客說春申君」的兩段說辭，可與《史記》互校。《漢書》卷三十〈藝文志〉只著錄篇數。劉向〈孫卿書敘錄〉最為重要，因為它是校書者對作者生平與學術位置的直接陳述：\n\n> 所校讎中《孫卿書》凡三百二十二篇，以相校除復重二百九十篇，定著三十二篇，皆以定殺青簡，書可繕寫。（劉向〈孫卿書敘錄〉，B）\n\n「三百二十二篇」是西漢秘府所藏的竹簡篇數，「二百九十篇」是重複，「三十二篇」是劉向定著的本子。這個數字說明：荀卿的著作在漢初已經散亂重複，劉向所做的是一次大規模的整理，不是簡單的抄錄。\n\n而《漢書·藝文志》著錄的卻是另一個數字：\n\n> 孫卿子三十三篇，羋子十八篇，內業十五篇。（《漢書》卷三十，C）\n\n三十三篇。《四庫總目》引王應麟之說，謂當作三十二篇；但四庫自己的提要又說劉向「定著三十三篇」，與劉向敘錄的「三十二篇」不合。這是一處典型的史志互歧：漢志多一篇，敘錄少一篇，四庫轉述又出錯。本文兩存，只標不改〔待核〕。多出的一篇，可能是敘錄所說的「賦」另計，也可能是漢志別有所據；材料不足，不作定讞。\n\n**第三類：注疏與校勘**。楊倞〈荀子序〉是第一部完整注本的序，它把荀子放回儒學譜系：\n\n> 孟軻闡其前，荀卿振其後。（楊倞〈荀子序〉，B）\n\n「孟軻闡其前，荀卿振其後」——這是唐人的判斷，不是戰國的事實，但它決定了此後一千年的荀子形象：荀子是孟子的接力者，而不是對立面。楊倞又說：\n\n> 獨《荀子》未有注解，亦復編簡爛脫，傳寫謬誤，雖好事者時亦覽之，至於文義不通，屢掩卷焉。夫理曉則愜心，文舛則忤意，未知者謂異端不覽，覽者以脫誤不終，所以荀氏之書千載而未光焉。（楊倞〈荀子序〉，B）\n\n「千載而未光」五個字，道盡荀書在唐以前的命運：不是沒有讀者，而是沒有注本，讀者「以脫誤不終」。楊倞的工作因此不只是注解，更是把一部讀不通的書重新編定：分舊十二卷三十二篇為二十卷，改《孫卿新書》為《荀卿子》，篇第也「頗有移易，使以類相從」。今天我們讀到的篇次，就是楊倞的篇次。\n\n**第四類：接受與批評**。韓愈〈讀荀〉、蘇軾〈荀卿論〉、朱熹《朱子語類》卷一百三十七、《四庫全書總目》卷九十一、汪中《述學·荀卿子通論》，以及晚清民初的兩篇評論，構成一部荀學升降史。這些材料能證明「某一時代的人如何讀荀子」，不能證明「荀子本來怎麼說」。其中汪中的文章尤其重要，因為他第一次系統論證荀子對六經傳授的功勞；而晚清民初的批評，則把荀子與秦制、君主專制直接掛鉤，是另一個極端的讀法。\n\n| 層 | 代表材料 | 能承擔的判斷 | 不能承擔的判斷 | 信度 |\n|---|---|---|---|---|\n| 白文經文 | 三十二篇白文；楊倞注本；集解二十卷 | 今本面貌、篇第、文體差異 | 作者身分、每篇親筆 | B |\n| 史傳敘錄 | 《史記》卷74、卷87；《戰國策》卷14；劉向敘錄；《漢書》卷30；《鹽鐵論》卷4 | 漢人如何記其生平與學術位置 | 戰國現場、生卒與遊齊之年 | B／C |\n| 注疏校勘 | 楊倞注；台州本；纂圖互註本；世德堂本；盧文弨、郝懿行、王念孫、俞樾、王先謙 | 各時代的讀法、文字校勘、篇卷形成 | 荀卿本意 | B |\n| 接受批評 | 韓愈、蘇軾、朱熹、四庫館臣、汪中、晚清民初諸家 | 升降的節點與理由 | 學說本身的真偽 | B／C |\n\n信度用四級，標準見凡例。**B 並非次等材料**，而是「版本明確、已按該版本系統逐段回檢」。本文沒有一條 A：清光緒十七年刻本《荀子集解》的影本雖已下載，但未逐葉目驗，故全部止於 B，影本編號備列於附錄 D，以俟覆核〔未竟〕。\n\n〔本文判斷〕四類材料不是「越古越真」的單線，而是各答不同問題的並列：白文最早，卻是劉向、楊倞編定後的白文；《史記》最完整，卻是漢人的作品；楊倞注最系統，卻是唐人的理解；接受史最熱鬧，卻與荀卿本人隔了兩千年。用接受史的材料去證明荀子的原意，是本文極力避免的錯位。\n\n> **EN corresponding · Source Map**\n>\n> Four groups of sources answer four different questions. The thirty-two chapters show what the received text looks like, not who wrote every chapter; Yang Liang already marked the last six as records compiled by disciples. The Historical Records, the Stratagems of the Warring States, Liu Xiang's collation report and the Han Bibliography show how Han readers remembered Xun Qing and how his 322 bundles were reduced to thirty-two chapters; the Han Bibliography's thirty-three chapters conflict with Liu Xiang's thirty-two and are recorded, not resolved. Commentaries from Yang Liang to Wang Xianqian show how each era read and emended the text, and Yang Liang's re-edition into twenty scrolls fixed the order we now use. The reception from Han Yu to the late Qing shows the rise and fall of his reputation, not his original meaning. No source is simply earlier and therefore truer; each answers a different question.\n\n## 三、其人：趙人、稷下祭酒與蘭陵令\n\n荀卿的一生，可以用四個地名串起來：趙、齊、楚、蘭陵。四地之間的行跡，史傳有記載；記載之中的年份，幾乎每一項都有爭議。\n\n**趙人**。《史記》與劉向敘錄都說「荀卿，趙人」，孟荀合傳又說他「年五十始來游學於齊」：\n\n> 荀卿，趙人。年五十始來游學於齊。騶衍之術迂大而閎辯；奭也文具難施；淳于髡久與處，時有得善言。故齊人頌曰：「談天衍，雕龍奭，炙轂過髡。」田駢之屬皆已死齊襄王時，而荀卿最為老師。齊尚修列大夫之缺，而荀卿三為祭酒焉。（《史記》卷七十四，B）\n\n「趙人」大體可信，具體邑里無考。戰國趙地有荀氏，或說在今山西南部，或說在邯鄲一帶，皆無直接證據〔待核〕。至於「年五十」，四庫館臣引晁公武《郡齋讀書志》，認為是「年十五」之訛：若五十歲才去齊國游學，則到春申君死時已一百三十七歲，「於理不近」。但「年五十」也有它的道理：荀子書中對人情世故、官場積弊、賦稅兵刑的細節極為熟悉，不像一個十五歲的少年所能寫。兩說各有理據，本文兩存〔待核〕。\n\n**稷下**。齊國自威王、宣王以來，設稷下學宮，招致天下賢士，「開第康莊之衢，高門大屋，尊寵之」，號稱列大夫。荀卿到此，正值稷下最盛之時；到齊襄王時，老一輩的學者多已凋零，他成為「最為老師」，並「三為祭酒」——三次出任學宮之長。祭酒不是官職，而是學者群體推舉的主持人，類似後世的書院山長。三為祭酒，說明他在稷下的地位，也說明稷下的領袖是輪換的。\n\n**讒而適楚**。荀卿在齊遭人讒毀，於是去楚。這時楚國的令尹是春申君黃歇，正廣招天下士，便任命他為蘭陵令：\n\n> 齊人或讒荀卿，荀卿乃適楚，而春申君以為蘭陵令。春申君死而荀卿廢，因家蘭陵。（《史記》卷七十四，B）\n\n蘭陵在今山東蘭陵縣一帶（舊稱蒼山），戰國時屬楚。荀卿從學宮領袖變成地方長官，這個轉折很值得注意：他此後論「富國」、論「王制」、論「議兵」，都不再是純粹的學理推演，而帶著治理一個縣的經驗。\n\n**去而復返**。荀卿在蘭陵任上並不安穩。《戰國策》卷十四記載，有客對春申君說：\n\n> 今孫子，天下賢人也，君籍之以百里勢，臣竊以為不便於君。（《戰國策》卷十四〈楚策四〉，B）\n\n春申君聽了，便辭退荀卿。荀卿去趙，趙國以為上卿。不久又有客勸春申君：賢者所在，君尊國安，為何要把他推給別人？春申君又派人去請。荀卿寫了一封書謝絕，其中有一段著名的「癘人憐王」之喻，隨後還是回到楚國，復為蘭陵令。這一段曲折，《史記》只用了「齊人或讒荀卿，荀卿乃適楚」一句帶過，細節靠《戰國策》補足；兩書記事有出入，本文以《史記》為骨，《戰國策》為肉〔本文判斷〕。\n\n**蘭陵十八年**。清人汪中作〈荀卿子年表〉，把荀卿在蘭陵的時間算得相當具體：\n\n> 孫卿自爲蘭陵令逮春申之死凡十八年（汪中《述學・荀卿子通論》，C）\n\n又說：\n\n> 荀子趙人名況年五十始游學來齊（汪中《述學・荀卿子通論》，C）\n\n「自為蘭陵令逮春申之死凡十八年」——從初任到春申君死（前238），首尾十八年，中間雖有一次去趙，大體以蘭陵為根據地。春申君死後，荀卿廢居蘭陵，不再出仕，著書數萬言而卒：\n\n> 荀卿嫉濁世之政，亡國亂君相屬，不遂大道而營於巫祝，信禨祥，鄙儒小拘，如莊周等又猾稽亂俗，於是推儒、墨、道德之行事興壞，序列著數萬言而卒。（《史記》卷七十四，B）\n\n「序列著數萬言而卒」——這是《史記》對他一生的總結。一個曾經三為祭酒、兩任縣令的人，最後的歸宿是蘭陵的一個家，和一堆竹簡。\n\n**弟子**。荀卿的弟子中最著名的是李斯與韓非，此外還有浮丘伯。《史記》孟荀合傳說：\n\n> 李斯嘗為弟子，已而相秦。（《史記》卷七十四，B）\n\n李斯傳開篇，也把這段師承寫得很清楚：\n\n> 李斯者，楚上蔡人也。年少時，為郡小吏；見吏舍廁中鼠食不絜，近人犬，數驚恐之。斯入倉，觀倉中鼠，食積粟；居大廡之下，不見人犬之憂。於是李斯乃歎曰：「人之賢不肖譬如鼠矣，在所自處耳！」\n>\n> 乃從荀卿學帝王之術。（《史記》卷八十七，B）\n\n李斯從荀卿學「帝王之術」，後來輔佐秦始皇統一六國、廢封建、行郡縣，成為秦制的設計者。這件事在後世成了荀子最大的罪名：蘇軾說李斯「焚燒夫子之六經」，其學「皆出於荀卿」；晚清民初的評論者更直接把秦制的專制歸咎於荀學。這一層將在第十九節處理。這裡只說事實：李斯確實是荀卿弟子，荀卿確實教過他「帝王之術」；但《荀子》書中反覆主張「法後王」「隆禮義」，與李斯的嚴刑峻法並非同一路數〔本文判斷〕。\n\n**兩件待核的逸事**。劉向敘錄說荀卿曾「見秦昭王」，又說他曾「與孫臏議兵趙孝成王前」；《鹽鐵論·毀學》則記載：\n\n> 方李斯之相秦也，始皇任之，人臣無貳，然而荀卿謂之不食，睹其罹不測之禍也。（《鹽鐵論》卷四〈毀學〉，C）\n\n「荀卿謂之不食」——據說李斯相秦時，荀卿曾絕食抗議，預見其不得善終。這條記載不見於《史記》，年代也與荀卿卒年不合（荀卿約卒於前238年前後，李斯相秦在前213年之後），只能視為漢人對荀卿「不食污君之祿」形象的塑造〔待核〕。它證明的是漢人如何想像荀卿，不是荀卿本人的行為。\n\n<figure style=\"margin:20px 0 24px\">\n<div class=\"scroll-x\" role=\"region\" aria-label=\"荀子行跡年軸，窄屏可橫向滾動\">\n<svg viewBox=\"0 0 940 316\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;min-width:860px;max-width:980px;height:auto;display:block\" role=\"img\" aria-labelledby=\"xz-life-title xz-life-desc\">\n<title id=\"xz-life-title\">荀子行跡年軸：趙、稷下、蘭陵</title>\n<desc id=\"xz-life-desc\">自趙入齊游學，三為稷下祭酒，遭讒適楚為蘭陵令，一度去趙為上卿，復返蘭陵，春申君死後廢居著書，卒葬蘭陵。年份多有爭議，以虛線表示。</desc>\n<text x=\"24\" y=\"30\" font-size=\"19\" font-weight=\"600\" fill=\"currentColor\">一條可考的行跡，五個不確定的年份</text>\n<text x=\"24\" y=\"52\" font-size=\"12\" opacity=\"0.6\" fill=\"currentColor\">實線為史傳明載的次序，虛線為年份待核之處</text>\n<line x1=\"60\" y1=\"170\" x2=\"890\" y2=\"170\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"1.5\"/>\n<g font-size=\"12.5\">\n<circle cx=\"130\" cy=\"170\" r=\"6\" fill=\"#8a6d3b\"/>\n<text x=\"130\" y=\"150\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">趙</text>\n<text x=\"130\" y=\"196\" text-anchor=\"middle\" fill=\"currentColor\">生，約前四世紀末</text>\n<text x=\"130\" y=\"214\" text-anchor=\"middle\" font-size=\"11\" opacity=\"0.7\" fill=\"currentColor\">邑里無考〔待核〕</text>\n<circle cx=\"330\" cy=\"170\" r=\"6\" fill=\"#8a6d3b\"/>\n<text x=\"330\" y=\"150\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">稷下</text>\n<text x=\"330\" y=\"196\" text-anchor=\"middle\" fill=\"currentColor\">游學・三為祭酒</text>\n<text x=\"330\" y=\"214\" text-anchor=\"middle\" font-size=\"11\" opacity=\"0.7\" fill=\"currentColor\">年五十抑十五〔待核〕</text>\n<circle cx=\"530\" cy=\"170\" r=\"6\" fill=\"#4a6b8a\"/>\n<text x=\"530\" y=\"150\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">蘭陵（初任）</text>\n<text x=\"530\" y=\"196\" text-anchor=\"middle\" fill=\"currentColor\">春申君以為令</text>\n<text x=\"530\" y=\"214\" text-anchor=\"middle\" font-size=\"11\" opacity=\"0.7\" fill=\"currentColor\">前262？〔待核〕</text>\n<circle cx=\"670\" cy=\"170\" r=\"6\" fill=\"#4a6b8a\"/>\n<text x=\"670\" y=\"150\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">趙</text>\n<text x=\"670\" y=\"196\" text-anchor=\"middle\" fill=\"currentColor\">客說而去，為上卿</text>\n<text x=\"670\" y=\"214\" text-anchor=\"middle\" font-size=\"11\" opacity=\"0.7\" fill=\"currentColor\">短期，復返楚</text>\n<circle cx=\"810\" cy=\"170\" r=\"6\" fill=\"#7a5c3a\"/>\n<text x=\"810\" y=\"150\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">蘭陵（終老）</text>\n<text x=\"810\" y=\"196\" text-anchor=\"middle\" fill=\"currentColor\">廢居・著書・卒葬</text>\n<text x=\"810\" y=\"214\" text-anchor=\"middle\" font-size=\"11\" opacity=\"0.7\" fill=\"currentColor\">前238後〔待核〕</text>\n</g>\n<path d=\"M130 170 L330 170\" stroke=\"#8a6d3b\" stroke-opacity=\"0.7\" stroke-width=\"1.5\"/>\n<path d=\"M330 170 L530 170\" stroke=\"#8a6d3b\" stroke-opacity=\"0.7\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/>\n<path d=\"M530 170 L670 170\" stroke=\"#4a6b8a\" stroke-opacity=\"0.7\" stroke-width=\"1.5\"/>\n<path d=\"M670 170 L810 170\" stroke=\"#4a6b8a\" stroke-opacity=\"0.7\" stroke-width=\"1.5\"/>\n<rect x=\"60\" y=\"244\" width=\"830\" height=\"52\" rx=\"6\" fill=\"#8a6d3b\" opacity=\"0.08\" stroke=\"#8a6d3b\" stroke-opacity=\"0.3\"/>\n<text x=\"76\" y=\"264\" font-size=\"12\" fill=\"currentColor\">汪中〈荀卿子年表〉：自為蘭陵令逮春申之死凡十八年。</text>\n<text x=\"76\" y=\"284\" font-size=\"11.5\" opacity=\"0.75\" fill=\"currentColor\">《史記》記讒而適楚，《戰國策》補去趙復返一節；兩書細節有出入，本文以《史記》為骨。</text>\n</svg>\n</div>\n</figure>\n\n| 項目 | 記載 | 問題 | 本文處理 |\n|---|---|---|---|\n| 籍貫 | 「荀卿，趙人」 | 邑里無考 | 從趙人，不細分 |\n| 生卒 | 無確載 | 約前四世紀末至前三世紀中葉 | 標〔待核〕 |\n| 遊齊之年 | 「年五十始來游學」 | 晁公武謂當作「年十五」 | 兩存〔待核〕 |\n| 稷下職位 | 「三為祭酒」「最為老師」 | 祭酒非官職，為學者之長 | 從其說 |\n| 蘭陵任期 | 汪中：「凡十八年」 | 中間曾去趙，非連續 | 從汪中說 |\n| 去趙 | 《戰國策》：「趙以為上卿」 | 《史記》不載 | 兩存 |\n| 卒葬 | 「著數萬言而卒，因葬蘭陵」 | 具體年份無考 | 從其說 |\n| 弟子 | 李斯、韓非、浮丘伯 | 韓非受業僅見劉向敘錄 | 從劉向說〔待核〕 |\n\n> **EN corresponding · The Man**\n>\n> Four place names organise the life: Zhao, Qi, Chu and Lanling. The Historical Records and Liu Xiang agree that he was a man of Zhao who came to Qi at fifty — or, as Chao Gongwu argued, at fifteen, since at fifty he would have been 137 when Lord Chunshen died. At Jixia he became the senior scholar and three times libationer, an elected head of the academy rather than an office. Slandered in Qi, he went to Chu, where Lord Chunshen appointed him governor of Lanling. The Stratagems of the Warring States adds that he was dismissed, went to Zhao as a senior minister, was invited back, declined with a letter, and returned to Lanling. Wang Zhong reckoned eighteen years from his appointment to Chunshen's death in 238 BCE. After that he retired, wrote several tens of thousands of words, and died at Lanling. Li Si and Han Fei are named as his pupils; the story that he refused food when Li Si became chancellor of Qin belongs to Han imagination, not to his biography.\n\n## 四、其書：從三百二十二篇到三十二篇\n\n荀子的書，經歷了四次大改造：劉向的校定、楊倞的重編、宋元明刻本的定型、清人的集解。四次改造各有明確的年代與理由，也各有留下的問題。\n\n**第一次：劉向校定**。西漢成帝時，劉向領校秘書，把秘府所藏的《孫卿書》三百二十二篇，除去重複二百九十篇，定著三十二篇，繕寫上呈。書名當時叫《孫卿新書》，分十二卷。劉向敘錄末尾有一句很要緊的話：「其書比於記傳，可以為法。」——他認為這部書的性質接近「記傳」，可以取法，但不必當作經。這個定位影響深遠：荀子在漢代是「傳經之儒」，不是「經師」。\n\n**第二次：楊倞重編**。唐元和十三年（818），楊倞在「末宦之暇」完成了第一部完整注本。他做的三件事，序裡說得很清楚：分舊十二卷三十二篇為二十卷；改《孫卿新書》為《荀卿子》；篇第「頗有移易，使以類相從」。也就是說，今天我們讀到的篇次，是楊倞按類重新編排的結果，不是劉向的原第。\n\n兩套篇第的差異，見下表。可以看出楊倞的調整思路：把〈成相〉從第八降到第二十五，把〈儒效〉從第九升到第八，把〈禮論〉從第二十三提前到第十九、置於〈樂論〉之前，把〈性惡〉從第二十六升到第二十三、緊接〈正名〉，又把〈君子〉從第三十一提到第二十四。調整之後，論說性與禮的核心篇章集中在前半，韻文與雜事退到後半，全書的「體系感」大大增強。\n\n| 劉向舊第 | 篇 | 楊倞新第 | 篇 |\n|---|---|---|---|\n| 一 | 勸學 | 一 | 勸學 |\n| 二 | 修身 | 二 | 修身 |\n| 三 | 不苟 | 三 | 不苟 |\n| 四 | 榮辱 | 四 | 榮辱 |\n| 五 | 非相 | 五 | 非相 |\n| 六 | 非十二子 | 六 | 非十二子 |\n| 七 | 仲尼 | 七 | 仲尼 |\n| 八 | 成相 | 八 | 儒效 |\n| 九 | 儒效 | 九 | 王制 |\n| 十 | 王制 | 十 | 富國 |\n| 十一 | 富國 | 十一 | 王霸 |\n| 十二 | 王霸 | 十二 | 君道 |\n| 十三 | 君道 | 十三 | 臣道 |\n| 十四 | 臣道 | 十四 | 致士 |\n| 十五 | 致士 | 十五 | 議兵 |\n| 十六 | 議兵 | 十六 | 彊國 |\n| 十七 | 彊國 | 十七 | 天論 |\n| 十八 | 天論 | 十八 | 正論 |\n| 十九 | 正論 | 十九 | 禮論 |\n| 二十 | 樂論 | 二十 | 樂論 |\n| 二十一 | 解蔽 | 二十一 | 解蔽 |\n| 二十二 | 正名 | 二十二 | 正名 |\n| 二十三 | 禮論 | 二十三 | 性惡 |\n| 二十四 | 宥坐 | 二十四 | 君子 |\n| 二十五 | 子道 | 二十五 | 成相 |\n| 二十六 | 性惡 | 二十六 | 賦 |\n| 二十七 | 法行 | 二十七 | 大略 |\n| 二十八 | 哀公 | 二十八 | 宥坐 |\n| 二十九 | 大略 | 二十九 | 子道 |\n| 三十 | 堯問 | 三十 | 法行 |\n| 三十一 | 君子 | 三十一 | 哀公 |\n| 三十二 | 賦 | 三十二 | 堯問 |\n\n這張表本身就是一份證據：如果荀卿親手編定了全書，就不會有兩套差異如此之大的篇第。篇第是編輯的產物，而編輯有兩次〔本文判斷〕。\n\n<figure style=\"margin:20px 0 24px\">\n<div class=\"scroll-x\" role=\"region\" aria-label=\"荀子文本譜系，窄屏可橫向滾動\">\n<svg viewBox=\"0 0 940 344\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;min-width:860px;max-width:980px;height:auto;display:block\" role=\"img\" aria-labelledby=\"xz-text-title xz-text-desc\">\n<title id=\"xz-text-title\">荀子文本譜系</title>\n<desc id=\"xz-text-desc\">由西漢秘府三百二十二篇，經劉向校定為三十二篇十二卷，漢志著錄三十三篇，唐楊倞重編二十卷並加注，宋元明刻本層出，至清王先謙集解。</desc>\n<text x=\"24\" y=\"30\" font-size=\"19\" font-weight=\"600\" fill=\"currentColor\">一本書的五次轉手</text>\n<text x=\"24\" y=\"52\" font-size=\"12\" opacity=\"0.6\" fill=\"currentColor\">篇數與卷數的每一次變動，都對應一次編輯決定</text>\n<rect x=\"30\" y=\"80\" width=\"168\" height=\"66\" rx=\"6\" fill=\"#8a6d3b\" opacity=\"0.12\" stroke=\"#8a6d3b\" stroke-opacity=\"0.45\"/>\n<text x=\"44\" y=\"104\" font-size=\"13\" font-weight=\"600\" fill=\"currentColor\">西漢秘府</text>\n<text x=\"44\" y=\"124\" font-size=\"12\" fill=\"currentColor\">《孫卿書》322篇</text>\n<text x=\"44\" y=\"140\" font-size=\"11\" opacity=\"0.7\" fill=\"currentColor\">重複290篇</text>\n<rect x=\"240\" y=\"80\" width=\"168\" height=\"66\" rx=\"6\" fill=\"#8a6d3b\" opacity=\"0.12\" stroke=\"#8a6d3b\" stroke-opacity=\"0.45\"/>\n<text x=\"254\" y=\"104\" font-size=\"13\" font-weight=\"600\" fill=\"currentColor\">劉向校定</text>\n<text x=\"254\" y=\"124\" font-size=\"12\" fill=\"currentColor\">32篇・12卷</text>\n<text x=\"254\" y=\"140\" font-size=\"11\" opacity=\"0.7\" fill=\"currentColor\">《孫卿新書》</text>\n<rect x=\"450\" y=\"80\" width=\"168\" height=\"66\" rx=\"6\" fill=\"#8a6d3b\" opacity=\"0.12\" stroke=\"#8a6d3b\" stroke-opacity=\"0.45\"/>\n<text x=\"464\" y=\"104\" font-size=\"13\" font-weight=\"600\" fill=\"currentColor\">楊倞重編</text>\n<text x=\"464\" y=\"124\" font-size=\"12\" fill=\"currentColor\">20卷・首注</text>\n<text x=\"464\" y=\"140\" font-size=\"11\" opacity=\"0.7\" fill=\"currentColor\">元和十三年（818）</text>\n<rect x=\"660\" y=\"80\" width=\"250\" height=\"66\" rx=\"6\" fill=\"#4a6b8a\" opacity=\"0.12\" stroke=\"#4a6b8a\" stroke-opacity=\"0.45\"/>\n<text x=\"674\" y=\"104\" font-size=\"13\" font-weight=\"600\" fill=\"currentColor\">宋元明刻本</text>\n<text x=\"674\" y=\"124\" font-size=\"12\" fill=\"currentColor\">台州本・纂圖互註本・世德堂本</text>\n<text x=\"674\" y=\"140\" font-size=\"11\" opacity=\"0.7\" fill=\"currentColor\">影鈔大字宋本・虞王合校本</text>\n<rect x=\"360\" y=\"200\" width=\"250\" height=\"70\" rx=\"6\" fill=\"#7a5c3a\" opacity=\"0.14\" stroke=\"#7a5c3a\" stroke-opacity=\"0.5\"/>\n<text x=\"374\" y=\"224\" font-size=\"13\" font-weight=\"600\" fill=\"currentColor\">清人校注</text>\n<text x=\"374\" y=\"244\" font-size=\"12\" fill=\"currentColor\">盧文弨・謝墉・郝懿行</text>\n<text x=\"374\" y=\"260\" font-size=\"12\" fill=\"currentColor\">王念孫・俞樾</text>\n<rect x=\"680\" y=\"200\" width=\"230\" height=\"70\" rx=\"6\" fill=\"#7a5c3a\" opacity=\"0.18\" stroke=\"#7a5c3a\" stroke-opacity=\"0.55\"/>\n<text x=\"694\" y=\"224\" font-size=\"13\" font-weight=\"600\" fill=\"currentColor\">王先謙《荀子集解》</text>\n<text x=\"694\" y=\"244\" font-size=\"12\" fill=\"currentColor\">光緒十七年（1891）</text>\n<text x=\"694\" y=\"260\" font-size=\"11\" opacity=\"0.7\" fill=\"currentColor\">二十卷，今最通行</text>\n<g stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1.5\" fill=\"none\">\n<path d=\"M198 113 L240 113\" marker-end=\"url(#xz-ar1)\"/>\n<path d=\"M408 113 L450 113\" marker-end=\"url(#xz-ar1)\"/>\n<path d=\"M618 113 L660 113\" marker-end=\"url(#xz-ar1)\"/>\n<path d=\"M785 146 L785 200\" marker-end=\"url(#xz-ar1)\"/>\n<path d=\"M610 235 L680 235\" marker-end=\"url(#xz-ar1)\"/>\n</g>\n<path d=\"M300 146 C300 190 340 216 360 232\" stroke=\"#7a5c3a\" stroke-opacity=\"0.5\" stroke-width=\"1.4\" fill=\"none\" stroke-dasharray=\"5 4\" marker-end=\"url(#xz-ar1)\"/>\n<defs><marker id=\"xz-ar1\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0 L10 5 L0 10 z\" fill=\"currentColor\" opacity=\"0.55\"/></marker></defs>\n<text x=\"30\" y=\"306\" font-size=\"11.5\" opacity=\"0.75\" fill=\"currentColor\">旁支：漢志著錄「孫卿子三十三篇」，與劉向敘錄「三十二篇」不合；四庫轉述又作「定著三十三篇」。</text>\n<text x=\"30\" y=\"326\" font-size=\"11.5\" opacity=\"0.75\" fill=\"currentColor\">楊倞以下，正文與注文合刻；清人校語又疊加於楊注之上，故今本一卷之內，可見三層文字。</text>\n</svg>\n</div>\n</figure>\n\n**篇數的異說**。劉向說三十二篇，漢志說三十三篇，四庫提要說劉向「定著三十三篇」，王應麟說當作三十二篇。四說相纏，誰也無法說服誰。本文的處理是：以今本三十二篇為討論對象，篇數異說列表存疑。\n\n| 來源 | 篇數 | 說明 |\n|---|---|---|\n| 劉向〈孫卿書敘錄〉 | 32 | 322篇除重290篇，定著32篇，12卷 |\n| 《漢書·藝文志》 | 33 | 著錄「孫卿子三十三篇」 |\n| 《四庫全書總目》卷91 | 33（述劉向） | 稱劉向「定著三十三篇」，與敘錄不合 |\n| 王應麟《漢書藝文志考證》 | 32 | 謂漢志當作32篇 |\n\n**第三次：宋元明的刻本**。楊倞注本在唐代並不流行，宋以後才陸續刊刻。今可考的重要版本有：北宋呂夏卿熙寧元年（1068）校定本（今不存，僅存校記與劄子）；宋唐仲友淳熙八年（1181）台州刻本，即依呂本重刻。台州本在中國久佚，清光緒間黎庶昌從日本得影摹本，收入《古逸叢書》，才重新回來：\n\n> 宋台州本宋唐仲友與政刊於台州卽依呂本重刻遵義黎庶昌蒓齋於日本得影摹本重刊爲古逸樷書之一（王先謙〈荀子集解例略〉，B）\n\n元刻纂圖互註本，附圖附注，是坊刻的普及本。明代的世德堂本、虞九章王震亨合校本、鍾人傑本，各有優劣。王先謙在集解例略中，把所據舊本一一列出：\n\n> 影鈔大字宋本元刻纂圖互註本〈此乃高明坊□□□□義差□不一而足然正以未經校攺之故其本眞□未盡失□中□多□用〉明虞氏王氏合校刻本明世徳堂本明鍾人傑本（王先謙〈荀子集解例略〉，B）\n\n這份名單本身就是一部小型的版本史：影鈔大字宋本、元刻纂圖互註本、明虞王合校本、明世德堂本、明鍾人傑本，再加盧文弨、謝墉以下十餘家的校語。清人的工作，是在楊倞注的基礎上再加一層校勘與訓詁，把「正文—楊注—清人校語」三層文字疊在同一頁上。\n\n**第四次：王先謙集解**。光緒十七年（1891），長沙王先謙刻成《荀子集解》二十卷。此書以盧文弨、謝墉校本為主，採郝懿行、王念孫、俞樾諸家之說，散入注文，是清代荀學的總結。王先謙在序中提出兩個判斷，都很值得注意。第一，他為性惡辯護：\n\n> 性惡之說非荀子本意也（王先謙〈荀子集解序〉，B）\n\n第二，他給荀子一個比「性惡」更根本的定位：\n\n> 荀子論學論治皆以禮爲宗反復推詳務明其指趣爲千古脩道立教所莫能外（王先謙〈荀子集解序〉，B）\n\n「以禮為宗」——這是清代學者對荀子最準確的一句概括。性惡是起點，禮義是方案，勸學是方法；三者合起來，才是一部完整的《荀子》。\n\n**文體的分層**。三十二篇不是同一種文體，這一點關係到真偽與讀法。〈勸學〉、〈修身〉是格言體，句短而密，近於語錄；〈天論〉、〈解蔽〉、〈正名〉、〈性惡〉是長篇論說，有明確的論敵與論證結構；〈王制〉、〈富國〉、〈王霸〉、〈議兵〉是政論，帶有對具體國君的回答；〈成相〉是韻文唱辭，以「請成相」開篇，句法整齊，便於傳唱：\n\n> 請成相，世之殃，愚闇愚闇墮賢良。人主無賢，如瞽無相何倀倀！（《荀子・成相》，B）\n\n〈成相〉又說：\n\n> 治之經，禮與刑，君子以修百姓寧。（《荀子・成相》，B）\n\n「治之經，禮與刑」——六個字，把荀子的政治學說壓成一句。〈賦〉則是四言隱語，以「爰有大物」起，層層設問，最後點出「禮」：\n\n> 爰有大物，非絲非帛，文理成章。（《荀子・賦》，B）\n\n至於〈大略〉以下六篇，楊倞在卷二十篇題下注云「此以下皆荀卿及弟子所引記傳雜事」，等於承認這一部分是資料彙編。其中〈宥坐〉記孔子觀欹器，〈子道〉記孔子與弟子問答，〈哀公〉記魯哀公問政，〈堯問〉記堯舜問答：\n\n> 堯問於舜曰：「我欲致天下，爲之奈何？（《荀子・堯問》，B）\n\n〈君子〉一篇則雜論天子諸侯之禮，其中「天子無妻」一節，講的是至尊無對：\n\n> 天子無妻，告人無匹也。（《荀子・君子》，B）\n\n這些篇章的文體與核心諸篇明顯不同，學界多認為出於弟子或後學之手，但其中保存的史料與言論，仍可能反映荀卿一系的面貌〔本文判斷〕。\n\n> **EN corresponding · The Book**\n>\n> The book passed through three major reconstructions. Liu Xiang reduced 322 bundles in the imperial library to thirty-two chapters in twelve scrolls, calling it the New Book of Sun Qing and describing it as comparable to records rather than to a classic. In 818 Yang Liang produced the first complete commentary, reorganised the twelve scrolls into twenty, renamed the work Xunzi, and rearranged the chapters by topic; the order we read today is his. The Han Bibliography lists thirty-three chapters, the Siku catalogue repeats thirty-three while quoting Liu Xiang's thirty-two, and Wang Yinglin argues for thirty-two; the discrepancy is recorded, not resolved. Song, Yuan and Ming editions — the Taizhou print of 1181, the illustrated interlinear edition, the Shidetang edition — each added layers, and Qing scholars from Lu Wenzhao and Xie Yong to Hao Yixing, Wang Niansun and Yu Yue added collation and gloss. Wang Xianqian's Collected Commentary of 1891, with its preface arguing that the doctrine of bad nature was not Xunzi's real intent and that ritual is the root of his thought, remains the standard edition. The genres differ: maxims, essays, political counsel, rhymed chants, riddles, and miscellaneous records that Yang Liang himself marked as compiled by disciples.\n\n## 五、勸學：學不可以已\n\n《荀子》以〈勸學〉開篇，不是偶然。三十二篇之中，這一篇最像入口：它不談性惡，不談天人之分，只談一件事——人如何透過學習改變自己。但正是這一件簡單的事，撐起了後面全部的理論。\n\n開篇六個字，是全書的調子：\n\n> 君子曰：學不可以已。靑，取之於藍而靑於藍；冰，水爲之而寒於水。木直中繩，輮以爲輪，其曲中規，雖有槁暴，不復挺者，輮使之然也。故木受繩則直，金就礪則利（《荀子・勸學》，B）\n\n青取之於藍而青於藍，冰水為之而寒於水——兩個比喻都指向同一個結論：後天的產物可以超過先天的素材。這不是說素材不重要，而是說素材不是終點。荀子緊接著說「木直中繩，輮以為輪，其曲中規」，木頭本來直，烘烤彎曲之後，它的曲度就固定下來，不再回復。這一句是性惡說的伏筆：性可以改變，而且改變之後可以定型。\n\n**環境**。荀子極重視所處的環境。南方有一種蒙鳩，用羽毛築巢，再用髮絲編緊，繫在蘆葦的穗上；風一來，葦穗折斷，卵破子死。巢不是不完整，問題出在它所繫的地方。人也是如此：「故君子居必擇鄉，遊必就士，所以防邪僻而近中正也。」\n\n**假物**。學習的一個重要作用，是借助外物：\n\n> 君子生非異也，善假於物也。（《荀子・勸學》，B）\n\n君子的本性與常人沒有不同，差別在於善於借助外物。這一句把「學」從內在修養擴展到工具理性：登高而招，臂非加長，而見者遠；順風而呼，聲非加疾，而聞者彰。荀子不說「求諸己」就夠了，他說要「善假於物」。\n\n**思與學**。荀子並不否定思考，但他認為純思不如學：\n\n> 吾嘗終日而思矣，不如須臾之所學也，吾嘗跂而望矣，不如登髙之博見也。（《荀子・勸學》，B）\n\n終日而思，不如須臾之學；跂而望，不如登高之博見。這是戰國思想中極為罕見的經驗主義宣言：認知的提升，主要不靠內省，而靠接觸更高更廣的對象。\n\n**積累**。學的方法是積：\n\n> 積善成德，而神明自得，聖心備焉。（《荀子・勸學》，B）\n\n積善成德，神明自得，聖心備焉。荀子的「積」不是數量的堆疊，而是質變的條件：「積土成山，風雨興焉；積水成淵，蛟龍生焉；積善成德，而神明自得，聖心備焉。」土積到山的厚度，風雨就來了；水積到淵的深度，蛟龍就生了。量變到質變，中間沒有捷徑。\n\n而積的關鍵在於不放棄：\n\n> 鍥而舍之，朽木不折；鍥而不舍，金石可鏤。（《荀子・勸學》，B）\n\n鍥而舍之，朽木不折；鍥而不舍，金石可鏤。這一句後來成為中國最流行的勵志格言，但它的原意不是「努力就會成功」，而是「持續才是改變的必要條件」。荀子接著用蚯蚓與螃蟹對比：蚯蚓沒有爪牙之利、筋骨之強，卻能上食埃土、下飲黃泉，因為「用心一也」；螃蟹六跪而二螯，卻只能寄居蛇鱔之穴，因為「用心躁也」。\n\n**專一**。所以〈勸學〉的結論是：\n\n> 君子結於一也。（《荀子・勸學》，B）\n\n君子結於一。這個「一」不是一個具體的對象，而是「不二」：不三心二意，不半途而廢，不被雜學干擾。〈儒效〉說「幷一而不二則通於神明，參於天地」，同一道理。\n\n**學的流程**。學到最後，不只是知識的增加，而是整個人的改變：\n\n> 君子之學也，入乎耳，箸乎心，布乎四體（《荀子・勸學》，B）\n\n入乎耳，箸乎心，布乎四體，形乎動靜——學習要從耳朵進到心裏，再從心裏分布到全身，最後表現在舉止動靜上。只入耳、只出口，是「小人之學」：「口耳之間則四寸耳，曷足以美七尺之軀哉！」這句話極辛辣：從耳朵到嘴巴只有四寸，學問如果只走這四寸，怎麼可能改變七尺之軀？\n\n**學的終點**。〈勸學〉後半，荀子給出一個明確的排序：「學至乎《禮》而止矣。」《書》是政事之紀，《詩》是中聲之所止，《禮》是法之大分、類之綱紀。所以學的終點是禮，不是博聞。又說「學莫便乎近其人」：書本上的《禮》《樂》法而不說，《詩》《書》故而不切，《春秋》約而不速，最好的辦法是親近活著的老師，跟著他學。這一句話，把荀子的「學」與後世的「讀書」區別開來：學是從人學，不只是從書學。\n\n| 段落 | 主題 | 關鍵句 |\n|---|---|---|\n| 開篇 | 學不可以已 | 青取之於藍而青於藍 |\n| 環境 | 居必擇鄉，游必就士 | 巢非不完也，所繫者然也 |\n| 假物 | 善假於物 | 君子生非異也，善假於物也 |\n| 思學 | 思不如學 | 吾嘗終日而思矣，不如須臾之所學也 |\n| 積累 | 積善成德 | 鍥而不舍，金石可鏤 |\n| 專一 | 用心一也 | 君子結於一也 |\n| 流程 | 入耳箸心布四體 | 口耳之間則四寸耳 |\n| 終點 | 學至乎禮而止 | 學莫便乎近其人 |\n\n<figure style=\"margin:20px 0 24px\">\n<div class=\"scroll-x\" role=\"region\" aria-label=\"荀子修養鏈示意，窄屏可橫向滾動\">\n<svg viewBox=\"0 0 940 232\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;min-width:860px;max-width:980px;height:auto;display:block\" role=\"img\" aria-labelledby=\"xz-xiu-title xz-xiu-desc\">\n<title id=\"xz-xiu-title\">學—積—專—化—成人：修養鏈</title>\n<desc id=\"xz-xiu-desc\">由學假於物，經鍥而不舍之積、結於一之專，到布乎四體的化，最後成為能定能應的成人。</desc>\n<text x=\"24\" y=\"30\" font-size=\"18\" font-weight=\"600\" fill=\"currentColor\">五個環節，一條不可跳過的鏈</text>\n<g font-size=\"13\" fill=\"currentColor\">\n<rect x=\"30\" y=\"62\" width=\"150\" height=\"70\" rx=\"8\" fill=\"#8a6d3b\" opacity=\"0.1\" stroke=\"#8a6d3b\" stroke-opacity=\"0.45\"/>\n<text x=\"105\" y=\"90\" text-anchor=\"middle\" font-weight=\"600\">學</text>\n<text x=\"105\" y=\"114\" text-anchor=\"middle\" font-size=\"11.5\">善假於物</text>\n<rect x=\"212\" y=\"62\" width=\"150\" height=\"70\" rx=\"8\" fill=\"#8a6d3b\" opacity=\"0.1\" stroke=\"#8a6d3b\" stroke-opacity=\"0.45\"/>\n<text x=\"287\" y=\"90\" text-anchor=\"middle\" font-weight=\"600\">積</text>\n<text x=\"287\" y=\"114\" text-anchor=\"middle\" font-size=\"11.5\">鍥而不舍</text>\n<rect x=\"394\" y=\"62\" width=\"150\" height=\"70\" rx=\"8\" fill=\"#8a6d3b\" opacity=\"0.1\" stroke=\"#8a6d3b\" stroke-opacity=\"0.45\"/>\n<text x=\"469\" y=\"90\" text-anchor=\"middle\" font-weight=\"600\">專</text>\n<text x=\"469\" y=\"114\" text-anchor=\"middle\" font-size=\"11.5\">結於一</text>\n<rect x=\"576\" y=\"62\" width=\"150\" height=\"70\" rx=\"8\" fill=\"#4a6b8a\" opacity=\"0.1\" stroke=\"#4a6b8a\" stroke-opacity=\"0.45\"/>\n<text x=\"651\" y=\"90\" text-anchor=\"middle\" font-weight=\"600\">化</text>\n<text x=\"651\" y=\"114\" text-anchor=\"middle\" font-size=\"11.5\">布乎四體</text>\n<rect x=\"758\" y=\"62\" width=\"150\" height=\"70\" rx=\"8\" fill=\"#7a5c3a\" opacity=\"0.16\" stroke=\"#7a5c3a\" stroke-opacity=\"0.55\"/>\n<text x=\"833\" y=\"90\" text-anchor=\"middle\" font-weight=\"600\">成人</text>\n<text x=\"833\" y=\"114\" text-anchor=\"middle\" font-size=\"11.5\">能定能應</text>\n</g>\n<g stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1.5\" fill=\"none\">\n<path d=\"M180 97 L212 97\" marker-end=\"url(#xz-ar4)\"/>\n<path d=\"M362 97 L394 97\" marker-end=\"url(#xz-ar4)\"/>\n<path d=\"M544 97 L576 97\" marker-end=\"url(#xz-ar4)\"/>\n<path d=\"M726 97 L758 97\" marker-end=\"url(#xz-ar4)\"/>\n</g>\n<defs><marker id=\"xz-ar4\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0 L10 5 L0 10 z\" fill=\"currentColor\" opacity=\"0.5\"/></marker></defs>\n<text x=\"30\" y=\"168\" font-size=\"12\" fill=\"currentColor\" opacity=\"0.85\">積土成山，風雨興焉；積水成淵，蛟龍生焉；積善成德，而神明自得，聖心備焉。</text>\n<text x=\"30\" y=\"192\" font-size=\"11.5\" fill=\"currentColor\" opacity=\"0.7\">鏈的起點是「學」，鏈的終點不是知識，而是「能定能應」的人；中間沒有頓悟的捷徑。</text>\n<text x=\"30\" y=\"214\" font-size=\"11.5\" fill=\"currentColor\" opacity=\"0.7\">故曰：學不可以已。</text>\n</svg>\n</div>\n</figure>\n\n〔本文判斷〕〈勸學〉是《荀子》全書的方法論宣言。它先確立「人可變」這個前提，後面的性惡、化性起偽、塗之人可以為禹，才有立足之地。若沒有〈勸學〉，性惡就只是一個悲觀的診斷；有了〈勸學〉，性惡才成為一個可以治療的診斷。\n\n> **EN corresponding · Encouraging Learning**\n>\n> The book opens with learning, not with human nature. Its first claim — that blue comes from indigo but is bluer, that ice is made of water but colder — establishes that acquired form can surpass raw material. Xunzi stresses environment (a well-built nest on a reed perishes in the wind), the use of tools (the gentleman is not different by birth but good at borrowing things), and the superiority of learning over pure thought (standing on tiptoe is not as good as climbing high). Learning proceeds by accumulation: earth piled into a mountain brings wind and rain, water gathered into a pool breeds dragons, and persistence wears through metal and stone. Its unity is singleness of purpose, like the earthworm with neither claws nor teeth that drinks from the Yellow Spring. The process runs from ear to heart to body and only then into conduct; learning that stops between ear and mouth travels four inches and cannot transform a seven-foot body. The end of learning is ritual, and the best way to learn it is to be near a living teacher.\n\n## 六、修身與不苟：士的自我技術\n\n如果〈勸學〉回答「為什麼要學」，〈修身〉回答的是「學在自己身上怎麼落實」。這一篇沒有性惡、沒有天論，全是極具體的自我要求，讀起來像一部士人的操作手冊。\n\n開篇兩句，是整篇的總綱：\n\n> 見善，修然必以自存也；見不善，愀然必以自省也。（《荀子・修身》，B）\n\n見善，恭敬地想著如何把它存於自身；見不善，憂懼地想著如何反省自己。注意方向：荀子的修身不是向內挖掘一個善端，而是向外觀摩一個榜樣，再回頭檢查自己。善是從外面學來的，不是從裏面長出來的。這與孟子的「反求諸己」形成微妙對照：孟子相信心裏有種子，荀子相信外面有標準。\n\n**治氣養心**。〈修身〉中段有一份極精細的「治氣養心之術」，按人的氣質偏失，逐一給出矯正之法：\n\n| 偏失 | 矯正 |\n|---|---|\n| 血氣剛強 | 柔之以調和 |\n| 知慮漸深 | 一之以易良 |\n| 勇膽猛戾 | 輔之以道順 |\n| 齊給便利 | 節之以動止 |\n| 狹隘褊小 | 廓之以廣大 |\n| 卑溼、重遲、貪利 | 抗之以高志 |\n| 庸眾駑散 | 劫之以師友 |\n| 怠慢僄棄 | 炤之以禍災 |\n| 愚款端愨 | 合之以禮樂，通之以思索 |\n\n這張表的方法論意義，比它的內容更重要。荀子不問「人的本性是什麼」，而問「這個人的偏失在哪裡，用什麼方法矯正」。九種偏失，九種對治，沒有一種是靠頓悟解決的。而全部方法的最後一句是：「莫徑由禮，莫要得師，莫神一好。」——最直的路是禮，最要緊的是師，最神妙的是專一。\n\n**役物**。修身的目標，是讓人主宰外物，而不是被外物主宰：\n\n> 君子役物，小人役於物。（《荀子・修身》，B）\n\n「君子役物，小人役於物」——這八個字，是荀子倫理學的底線。役物不是征服自然，而是不讓財富、地位、名聲反過來支配自己。〈修身〉接著說：「志意修則驕富貴，道義重則輕王公，內省而外物輕矣。」內省愈深，外物愈輕；不是外物變輕了，是秤上的自己變重了。\n\n**不苟**。〈不苟〉一篇，專講「當」：\n\n> 君子行不貴苟難，說不貴苟察，名不貴苟傳，唯其當之爲貴。（《荀子・不苟》，B）\n\n君子的行為不貴在勉強做難事，學說不貴在勉強求深刻，名聲不貴在勉強求流傳，只貴在恰當。這個「當」字，是荀子倫理學的核心：不是愈難愈好，不是愈高愈好，而是合不合宜。同一件事，在此時此地為善，在彼時彼地可能為惡；所以荀子不給抽象的道德律，而給判斷的能力。\n\n「當」的標準是什麼？是禮義。〈不苟〉說：「君子行不貴苟難……唯其當之為貴。」又說：「君子寬而不僈，廉而不劌，辯而不争，察而不激，直立而不勝，堅彊而不曓，柔從而不流。」一連七個「而不」，全是分寸：寬容而不怠慢，廉潔而不傷人，善辯而不爭勝，明察而不偏激。這種寫法，正是「當」的具體化。\n\n〔本文判斷〕〈修身〉與〈不苟〉合起來，構成荀子的「士的自我技術」：透過禮、師、一，把氣質的偏失一點一點磨平；透過「當」，把道德判斷從抽象原則拉回具體情境。這一套技術不需要性善作前提，只需要一個可以學習、可以矯正的人。而它的底線，是禮：\n\n> 故人無禮則不生，事無禮則不成，國家無禮則不寧。（《荀子・修身》，B）\n\n人無禮則不生，事無禮則不成，國家無禮則不寧。修身從個人的氣質開始，最後仍然落回禮——這正是荀子與後世「心學」最大的差別。\n\n> **EN corresponding · Self-Cultivation**\n>\n> Encouraging Learning explains why to learn; Self-Cultivation explains how learning lands on the person. It opens with seeing the good and earnestly preserving it in oneself, seeing the bad and anxiously examining oneself — the model is external, not an innate seed. Its central table lists nine temperamental faults and their corrections: a strong temper is softened by harmony, deep calculation unified by simplicity, boldness guided by compliance, cleverness restrained by propriety, narrowness enlarged, meanness lifted by high aims, slackness corrected by teachers and friends, negligence warned by disaster, and simple honesty completed by ritual and music. The method is always ritual, teachers and singleness, never sudden insight. Its aim is that the gentleman uses things while the petty man is used by them; the more he examines himself, the lighter external things become. In the chapter \"Nothing Indecorous\", the standard is fitness: not the hardest deed, the deepest doctrine or the widest fame, but what is appropriate here and now, measured by ritual and rightness, and expressed in a string of \"but not\" — tolerant but not slack, upright but not wounding, eloquent but not contentious.\n\n## 七、天論：天人之分與制天命\n\n〈天論〉是《荀子》中最具現代感的一篇，也是最容易被現代讀者過度認同的一篇。說它有現代感，因為它明確區分自然與人事，反對災異迷信；說它容易被過度認同，因為「制天命而用之」常被讀成「征服自然」，而荀子的原意比這複雜。\n\n開篇三句，是全篇的基石：\n\n> 天行有常，不為堯存，不為桀亡。（《荀子・天論》，B）\n\n天行有常：天的運行有固定的規律，不因為堯聖而存在，也不因為桀暴而消失。這一句同時否定了兩種天：一種是賞善罰惡的道德天，一種是感應人事的神靈天。天只是「常」，只是規律。\n\n接著，荀子把吉凶的責任交還給人：\n\n> 應之以治則吉，應之以亂則凶。（《荀子・天論》，B）\n\n應之以治則吉，應之以亂則凶。天不變，變的是人的應對。所以水旱不能使人饑，寒暑不能使人疾，妖怪不能使人凶——除非人自己「本荒而用侈」「養略而動罕」「倍道而妄行」。這是一句極嚴厲的話：災難的責任不在天，在人的治理方式。\n\n> 彊本而節用，則天不能貧；養備而動時，則天不能病；脩道而不貳，則天不能禍。（《荀子・天論》，B）\n\n彊本節用，則天不能貧；養備動時，則天不能病；修道不貳，則天不能禍。三個「不能」，把天從主宰降為條件：天提供材料與限制，人決定結果。\n\n**天人之分**。全篇的樞紐，是這一句：\n\n> 故明於天人之分，則可謂至人矣。（《荀子・天論》，B）\n\n「分」讀去聲，職分。天有天的職分，人有人的職分，兩者不爭：\n\n> 天職既立，天功既成，形具而神生，好惡喜怒哀樂臧焉，夫是之謂天情。耳目鼻口形能各有接而不相能也，夫是之謂天官。心居中虛，以治五官，夫是之謂天君。（《荀子・天論》，B）\n\n這一段把人的身心拆成七個帶「天」字的概念：天職（不為而成、不求而得的自然功能）、天功（不見其事而見其功的生成）、天情（好惡喜怒哀樂）、天官（耳目鼻口的感官）、天君（居中虛以治五官的心）、天養（以同類養同類）、天政（順類則福、逆類則禍）。七者都是「天」所給，但如何處置，取決於人：「暗其天君，亂其天官，棄其天養，逆其天政，背其天情，以喪天功，夫是之謂大凶；聖人清其天君，正其天官，備其天養，順其天政，養其天情，以全其天功。」\n\n注意這個結構：天給了七樣東西，人可以把七樣都弄壞，也可以把七樣都養好。這就是「天人之分」的真正含義——不是天與人對立，而是天負責給，人負責治。\n\n**星隊木鳴**。荀子對災異的態度，最集中地表現於這一段：\n\n> 星隊木鳴，國人皆恐。曰：是何也？曰：無何也！是天地之變，陰陽之化，物之罕至者也。怪之，可也；而畏之，非也。（《荀子・天論》，B）\n\n星墜、木鳴，國人皆恐。荀子的回答是：「無何也！是天地之變，陰陽之化，物之罕至者也。」怪之可也，畏之非也。奇怪是可以的，恐懼是不必要的。為什麼？因為這類現象與人事吉凶沒有因果關係：「夫日月之有蝕，風雨之不時，怪星之黨見，是無世而不常有之。上明而政平，則是雖並世起，無傷也；上闇而政險，則是雖無一至者，無益也。」\n\n同一篇還有一段更精彩的宗教社會學：\n\n> 雩而雨，何也？曰：無何也，猶不雩而雨也。日月食而救之，天旱而雩，卜筮然後決大事，非以為得求也，以文之也。故君子以為文，而百姓以為神。以為文則吉，以為神則凶也。（《荀子・天論》，B）\n\n求雨而下雨，荀子說「無何也」——跟不求雨而下雨一樣，沒有因果。但祭祀、救日、卜筮這些儀式不必廢除，因為它們的功能是「文之」：把重大決定儀式化、莊嚴化。君子把它當作文化形式，百姓把它當作神靈感應。當作形式則吉，當作神靈則凶。這一段的洞見，比單純的「無神論」深刻得多：荀子不是要消滅宗教，而是要给宗教一個正確的位置。\n\n**制天命**。全篇最著名的一段，是一連六個反問：\n\n> 大天而思之，孰與物畜而制之！從天而頌之，孰與制天命而用之！（《荀子・天論》，B）\n\n大天而思之，不如把它當作物來畜養而控制；從天而頌之，不如制天命而用之；望時而待之，不如應時而使之；因物而多之，不如騁能而化之；思物而物之，不如理物而勿失之；願於物之所以生，不如有物之所以成。六句的句式完全一樣：「與其……孰與……」。荀子把被動的崇拜、等待、順從，逐項換成主動的畜、制、使、化、理、成。\n\n但「制天命而用之」不能讀成征服自然。荀子緊接著說：「故錯人而思天，則失萬物之情。」——放棄人的作為而空想天，才會失去萬物的實情。他反對的是「錯人」（放棄人事），不是主張「宰制」（無限掠奪）。「制」在古漢語中是「裁斷」「規定」，如「制禮作樂」之制；「制天命」是掌握天命運行的法則而加以利用，不是把天當作敵人來征服〔本文判斷〕。\n\n**不求知天**。〈天論〉有一個容易被忽略的轉折：「唯聖人為不求知天。」聖人不追求知天。但同一篇又說「其行曲治，其養曲適，其生不傷，夫是之謂知天」。既不求知，又謂之知天，如何統一？關鍵在「知」的層次：聖人不追問天為什麼這樣運行（那是「不與天爭職」），只掌握天呈現出來的規律並加以利用（那是「知天」）。用現代的話說：不問形上學的為什麼，只問可操作的如何。\n\n<figure style=\"margin:20px 0 24px\">\n<div class=\"scroll-x\" role=\"region\" aria-label=\"荀子天人之分示意，窄屏可橫向滾動\">\n<svg viewBox=\"0 0 940 372\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;min-width:860px;max-width:980px;height:auto;display:block\" role=\"img\" aria-labelledby=\"xz-tian-title xz-tian-desc\">\n<title id=\"xz-tian-title\">天人之分：天負責給，人負責治</title>\n<desc id=\"xz-tian-desc\">左側為天職與天功，生萬物而不與人事；右側為人，以天君治天官，備天養、順天政、養天情，以全天功。中間以不與天爭職與制天命而用之相連。</desc>\n<text x=\"24\" y=\"30\" font-size=\"19\" font-weight=\"600\" fill=\"currentColor\">天人之分：不是對立，是分工</text>\n<text x=\"24\" y=\"52\" font-size=\"12\" opacity=\"0.6\" fill=\"currentColor\">天行有常，不為堯存，不為桀亡；應之以治則吉，應之以亂則凶</text>\n<rect x=\"30\" y=\"76\" width=\"360\" height=\"230\" rx=\"8\" fill=\"#4a6b8a\" opacity=\"0.08\" stroke=\"#4a6b8a\" stroke-opacity=\"0.4\"/>\n<text x=\"48\" y=\"102\" font-size=\"14\" font-weight=\"600\" fill=\"currentColor\">天 · 所給</text>\n<g font-size=\"12.5\" fill=\"currentColor\">\n<text x=\"48\" y=\"130\">天職　不為而成，不求而得</text>\n<text x=\"48\" y=\"156\">天功　不見其事，而見其功</text>\n<text x=\"48\" y=\"182\">列星隨旋・日月遞炤</text>\n<text x=\"48\" y=\"208\">四時代御・陰陽大化</text>\n<text x=\"48\" y=\"234\">風雨博施・萬物各得其養</text>\n<text x=\"48\" y=\"268\" font-size=\"11.5\" opacity=\"0.75\">天有其時，地有其財</text>\n</g>\n<rect x=\"550\" y=\"76\" width=\"360\" height=\"230\" rx=\"8\" fill=\"#8a6d3b\" opacity=\"0.09\" stroke=\"#8a6d3b\" stroke-opacity=\"0.45\"/>\n<text x=\"568\" y=\"102\" font-size=\"14\" font-weight=\"600\" fill=\"currentColor\">人 · 所治</text>\n<g font-size=\"12.5\" fill=\"currentColor\">\n<text x=\"568\" y=\"130\">天君　心居中虛，以治五官</text>\n<text x=\"568\" y=\"156\">天官　耳目鼻口，各有接而不相能</text>\n<text x=\"568\" y=\"182\">天情　好惡喜怒哀樂</text>\n<text x=\"568\" y=\"208\">天養　財非其類以養其類</text>\n<text x=\"568\" y=\"234\">天政　順其類者福，逆其類者禍</text>\n<text x=\"568\" y=\"268\" font-size=\"11.5\" opacity=\"0.75\">人有其治，夫是之謂能參</text>\n</g>\n<line x1=\"470\" y1=\"76\" x2=\"470\" y2=\"306\" stroke=\"currentColor\" stroke-opacity=\"0.3\" stroke-dasharray=\"6 5\"/>\n<text x=\"470\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" opacity=\"0.8\">天人之分</text>\n<path d=\"M390 150 L550 150\" stroke=\"#4a6b8a\" stroke-opacity=\"0.6\" stroke-width=\"1.6\" fill=\"none\" marker-end=\"url(#xz-ar2)\"/>\n<text x=\"470\" y=\"140\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" opacity=\"0.8\">生</text>\n<path d=\"M550 230 L390 230\" stroke=\"#8a6d3b\" stroke-opacity=\"0.7\" stroke-width=\"1.6\" fill=\"none\" marker-end=\"url(#xz-ar3)\"/>\n<text x=\"470\" y=\"220\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" opacity=\"0.8\">制而用之</text>\n<defs>\n<marker id=\"xz-ar2\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0 L10 5 L0 10 z\" fill=\"#4a6b8a\" opacity=\"0.7\"/></marker>\n<marker id=\"xz-ar3\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0 L10 5 L0 10 z\" fill=\"#8a6d3b\" opacity=\"0.8\"/></marker>\n</defs>\n<text x=\"30\" y=\"330\" font-size=\"12\" fill=\"currentColor\" opacity=\"0.85\">故明於天人之分，則可謂至人矣。</text>\n<text x=\"30\" y=\"352\" font-size=\"11.5\" opacity=\"0.7\" fill=\"currentColor\">不與天爭職：不問天為何如此；制天命而用之：掌握其常而裁用之。</text>\n</svg>\n</div>\n</figure>\n\n| 名 | 原文界定 | 今日解 |\n|---|---|---|\n| 天職 | 不為而成，不求而得 | 自然的自發功能 |\n| 天功 | 不見其事，而見其功 | 自然的生成結果 |\n| 天情 | 好惡喜怒哀樂臧焉 | 天生的情感 |\n| 天官 | 耳目鼻口形能各有接而不相能 | 感官各司其職 |\n| 天君 | 心居中虛，以治五官 | 心的統攝作用 |\n| 天養 | 財非其類以養其類 | 以萬物養人 |\n| 天政 | 順其類者謂之福，逆其類者謂之禍 | 自然的賞罰機制 |\n\n> **EN corresponding · Discourse on Heaven**\n>\n> Heaven's course is constant: it does not survive for Yao or perish for Jie. Good and bad fortune depend on how men respond, so flood, drought, cold and heat cannot by themselves impoverish or sicken a people. The pivot of the essay is the separation of Heaven and man: Heaven has its office and its achievement, man has his governance, and the two together are called \"forming a triad\". Xunzi lists seven things Heaven gives — natural function, natural achievement, emotions, senses, heart, nourishment and natural government — and insists that man may ruin all seven or cultivate all seven. He treats falling stars and creaking trees as rare natural events: strange, but not fearful; praying for rain works no differently from not praying, and ritual is a civil form for the gentleman and a divine power only for the common people. The famous \"control Heaven's mandate and use it\" is not a charter for conquering nature: it contrasts active use with passive worship, and it is followed by the warning that abandoning human effort while brooding on Heaven loses the truth of things.\n\n## 八、解蔽：虛壹而靜\n\n〈解蔽〉是《荀子》中最像「認識論」的一篇。它要回答的問題是：人為什麼會看錯？怎樣才能看對？\n\n開篇一句，把病根說盡：\n\n> 凡人之患，蔽於一曲，而闇於大理。（《荀子・解蔽》，B）\n\n「蔽於一曲」——被一個局部遮住；「闇於大理」——對整體昏暗不明。荀子不認為錯誤來自邪惡，而認為錯誤來自視野的限制。這一判斷非常重要：如果錯誤來自邪惡，治療的方法就是懲罰；如果錯誤來自遮蔽，治療的方法就是解蔽。\n\n**十蔽**。荀子列舉了十種遮蔽：欲、惡、始、終、遠、近、博、淺、古、今。想要的東西會遮蔽判斷，厭惡的東西也會；只看到開端會蔽，只看到終局也會；看得太遠會蔽，看得太近也會；知識太博會蔽，太淺也會；崇古會蔽，趨今也會。十種之中，沒有一種是道德上的惡，全部是認知上的偏。這是荀子對人性的一個深刻觀察：我們看錯，多半不是因為我們壞，而是因為我們只看到一部分。\n\n**虛壹而靜**。解蔽的方法是「虛壹而靜」。荀子先立論：\n\n> 人何以知道？曰：心。心何以知？曰：虛壹而靜。（《荀子・解蔽》，B）\n\n人怎麼知道道？靠心。心怎麼知道？靠虛、壹、靜。這三個字，荀子逐一界定：\n\n> 心未嘗不臧也（《荀子・解蔽》，B）\n\n心未曾不藏，但可以有「虛」：不拿已經藏著的東西去妨礙即將接受的新知。心未曾不兼知兩者，但可以有「壹」：不拿這一邊去妨害那一邊。心未曾不動，但可以有「靜」：不讓夢幻與雜念擾亂認知。\n\n這三個界定，今天讀來仍然精確。「虛」不是空無所有，而是不讓成見擋住新信息；「壹」不是只知一事，而是不讓同時兼知變成互相干擾；「靜」不是停止思考，而是不讓情緒與幻覺扭曲判斷。三者合起來，荀子稱為「大清明」：「萬物莫形而不見，莫見而不論，莫論而失位。坐於室而見四海，處於今而論久遠。」\n\n**槃水之喻**。荀子用一個極美的比喻說明心與物的關係：\n\n> 人心譬如槃水，正錯而勿動，則湛濁在下，而清明在上，則足以見鬒眉而察理矣。微風過之，湛濁動乎下，清明亂於上，則不可以得大形之正也。心亦如是矣。故導之以理，養之以清，物莫之傾，則足以定是非決嫌疑矣。小物引之，則其正外易，其心內傾，則不足以決麤理矣。（《荀子・解蔽》，B）\n\n人心像一盆水，端正放置而不攪動，濁者下沉，清者在上，就足以照見眉目、辨察紋理。微風一過，濁動於下，清亂於上，就不能得到正確的影像。心也是這樣：用理來引導，用清來涵養，外物不能傾動它，就能「定是非、決嫌疑」。\n\n這個比喻的重點在「正錯而勿動」：水本身有澄清的能力，但需要不被攪動。荀子不認為心自然會明，他認為心需要「導之以理，養之以清」的工夫。這與〈勸學〉的積、〈修身〉的治氣養心，是同一套方法的不同側面。\n\n**諸子之蔽**。〈解蔽〉最著名的部分，是對戰國諸子的點名批評。荀子先說「昔賓孟之蔽者，亂家是也」，然後逐一列舉：\n\n> 墨子蔽於用而不知文。（《荀子・解蔽》，B）\n\n接著是宋子蔽於欲而不知得，慎子蔽於法而不知賢，申子蔽於埶而不知知，惠子蔽於辭而不知實，最後：\n\n> 莊子蔽於天而不知人。（《荀子・解蔽》，B）\n\n每一家都「有見於」某一面，也都「蔽於」某一面。墨子見到實用，見不到文飾；宋子見到寡欲，見不到得當；慎子見到法治，見不到賢人；申子見到權勢，見不到智慧；惠子見到言辭，見不到實質；莊子見到天，見不到人。荀子的批評不是否定他們，而是把他們放回「道的一隅」：各家所見都是道的一部分，但把一部分當作全體，就成了蔽。\n\n而正面的例子是孔子：\n\n> 孔子仁知且不蔽，故學亂術足以為先王者也。一家得周道，舉而用之，不蔽於成積也。故德與周公齊，名與三王並，此不蔽之福也。（《荀子・解蔽》，B）\n\n孔子仁智且不蔽，所以能「一家得周道，舉而用之」。荀子對孔子的推崇，不是宗教式的崇拜，而是認識論上的範例：孔子之所以為孔子，因為他不被任何一曲遮蔽。\n\n| 學派 | 所見 | 所蔽 |\n|---|---|---|\n| 墨子 | 用（實用） | 不知文（文飾） |\n| 宋子 | 欲（寡欲） | 不知得（得當） |\n| 慎子 | 法（法治） | 不知賢（賢人） |\n| 申子 | 埶（權勢） | 不知知（智慧） |\n| 惠子 | 辭（言辭） | 不知實（實質） |\n| 莊子 | 天（自然） | 不知人（人事） |\n| 孔子 | 周道 | 無所蔽 |\n\n**衡**。解蔽的標準是什麼？荀子說：\n\n> 何謂衡？曰：道。故心不可以不知道；心不知道，則不可道，而可非道。（《荀子・解蔽》，B）\n\n「衡」是秤，是判斷的標準。心不知道，就無法肯定道，反而會肯定非道。所以「治之要在於知道」。而知道的方法，就是前面說的虛壹而靜。認知的問題，最後落在修養上：不是找到一個外在的標準就夠了，而是要把心訓練到能夠準確地使用標準。\n\n〔本文判斷〕〈解蔽〉的價值，在於它提供了一個「非道德化的錯誤理論」。多數先秦思想家把錯誤歸因於私欲、氣質或壞的教育；荀子則指出，錯誤常常來自認知的結構性限制——每個人都只能從某個角度觀看，而角度本身就是遮蔽。這個洞見，使他對諸子的批評顯得格外寬厚：他批評的不是別人的惡，而是別人的「一隅」。\n\n> **EN corresponding · Removing Blindness**\n>\n> The chapter opens with the diagnosis: people are blinded by one corner and darkened to the great pattern. Xunzi lists ten blinds — desire, aversion, beginning, end, distance, nearness, breadth, shallowness, antiquity, the present — none of them moral vices, all of them cognitive limits. The cure is emptiness, unity and stillness: not letting what is already stored obstruct what is to come, not letting one thing harm another, not letting dreams and distractions disorder knowledge. The heart is like a bowl of water: set upright and unstirred, the mud sinks and the clear surface reflects; a breeze muddies it and the image is lost. His survey of the schools applies the same measure: Mozi saw utility but not form, Songzi saw few desires but not fitness, Shenzi saw law but not worth, Shen Buhai saw power but not wisdom, Huizi saw words but not substance, Zhuangzi saw Heaven but not man. Each saw one corner of the Way and mistook it for the whole; Confucius, unblinded, held the whole. The standard is the Way, and the heart must be trained to use it.\n\n## 九、正名：名實、約定與三惑\n\n〈正名〉是《荀子》中最技術性的一篇，也是中國古代語言哲學的高峰。它要處理的問題很實際：名稱混亂，政令就不通，是非就無法判定。所以正名不是文字學的遊戲，而是政治與認知秩序的基礎工程。\n\n**為什麼要正名**。荀子說，王者制名，然後：\n\n> 名定而實辨，道行而志通，則慎率民而一焉。（《荀子・正名》，B）\n\n名稱一旦確定，實物就能分辨；標準一旦通行，意志就能溝通；這樣才能謹慎地率領民眾，使他們一致。反之：\n\n> 故析辭擅作名，以亂正名，使民疑惑，人多辨訟，則謂之大姦。（《荀子・正名》，B）\n\n擅自造名、以亂正名，使民疑惑、爭訟繁多，荀子稱之為「大姦」，其罪等同於偽造符節度量。這個類比很有意思：名是社會的度量衡，亂名就像亂了尺斗，是對公共秩序的破壞。\n\n**制名的原則**。荀子給出一套相當完整的命名理論：\n\n> 凡同類同情者，其天官之意物也同。（《荀子・正名》，B）\n\n同一類、同一情狀的事物，人的感官對它們的反應相同，所以可以「比方之疑似而通」，共同約定名稱來互相期待。這是一個經驗論的命名基礎：名不是天啟，也不是本質的映照，而是基於人類感官的共通性。\n\n具體操作是：「同則同之，異則異之。單足以喻則單，單不足以喻則兼。」同類就給同名，異類就給異名；單名足以指稱就用單名，不夠就用兼名。又區分「大共名」（如「物」）與「大別名」（如「鳥獸」）：往上推，推到無所共則止；往下推，推到無所別則止。\n\n**約定俗成**。最著名的一句是：\n\n> 約定俗成謂之宜，異於約則謂之不宜。（《荀子・正名》，B）\n\n名沒有本來就合適的，約定之後才成為合適；約定成俗，就稱為「宜」；違反約定，就稱為「不宜」。名也沒有本來就對應的實，約定之後才對應，約定成俗，就稱為「實名」。這幾句話，是中國古代關於語言約定性最明確的表述。名不是自然的分類，而是社會的契約；契約一旦成立，就有約束力。\n\n但荀子並不因此認為所有約定都一樣好：\n\n> 名有固善，徑易而不拂，謂之善名。（《荀子・正名》，B）\n\n名有本來就好的：直接、簡易、不違背事理，稱為「善名」。所以荀子同時主張「約定」與「優劣」：名的成立靠約定，名的好壞靠是否簡易而不拂。這是約定論與理性主義的結合，不是相對主義。\n\n**心有徵知**。命名的心理機制，荀子講得很細：\n\n> 心有徵知。徵知，則緣耳而知聲可也，緣目而知形可也。（《荀子・正名》，B）\n\n心有「徵知」的能力：憑耳朵可以知聲，憑眼睛可以知形。但徵知必須等待感官「當簿其類」——感官接觸到相應的對象，然後才能發生。感官接觸了而心不知，或心徵知了而無法說明，人們都會說這個人「不知」。這一段把認知分解為三層：感官的接收、心的徵知、名的表述。三層缺一不可。\n\n**三惑**。〈正名〉後半，荀子列舉三種混亂名實的典型：\n\n| 類型 | 例證 | 病理 |\n|---|---|---|\n| 用名以亂名 | 「見侮不辱」「聖人不愛己」「殺盜非殺人」 | 把名的通俗義抽掉，另造一套 |\n| 用實以亂名 | 「山淵平」「情欲寡」「芻豢不加甘，大鐘不加樂」 | 以特殊感受代替普遍事實 |\n| 用名以亂實 | 「非而謁楹」「有牛馬非馬」 | 用名辭的拆合混淆實物 |\n\n這三組例子，多數是戰國名家與墨家的命題。荀子的糾正方法不是逐條反駁，而是回到「所為有名」與「所緣以同異」：先問這個名為什麼要有，再問人憑什麼分辨同異。回到起源與官能，許多詭辯自然解消。\n\n值得注意的是「殺盜非殺人」一條。這是墨家的命題：殺盜不是殺人。荀子把它列為「用名以亂名」，因為「盜」是人的一種，「殺盜」當然是殺人。但墨家的原意可能是「殺盜不算殺無辜」，是價值判斷，不是事實判斷。荀子在此把價值與事實分開，堅持名必須對應實；這個堅持，使他的正名學說帶有強烈的邏輯傾向〔本文判斷〕。\n\n〔本文判斷〕〈正名〉的貢獻，在於同時說明了名的「約定性」與「可批判性」：名是約定的，所以可以改；名有善惡，所以要改得合理。這一雙重結構，使他既能反對復古的「正名」（以古名糾今實），又能反對任意的「造名」（以私意亂公共）。在戰國名辯之學中，這是最平衡的一種立場。\n\n> **EN corresponding · Correcting Names**\n>\n> Correcting Names treats naming as public infrastructure: once names are fixed, things are distinguished and orders can be communicated; when names are privately invented, the people are confused and litigation multiplies, a crime equal to falsifying weights and measures. Xunzi grounds naming in the senses: because human sense organs respond similarly to like kinds, names can be agreed upon and used to coordinate expectation. Things of the same kind get the same name; single names suffice where possible, compound names where not; the chain runs from the great common name \"thing\" down to the great distinguishing names. Names have no innate fitness: agreement makes them fit, and custom makes the agreement right. Yet some names are inherently good — direct, simple, not contrary to reason. Cognition runs from the senses through the heart's \"verification\" to names, and all three are needed. He ends with three confusions: using names to disorder names, using facts to disorder names, and using names to disorder facts, each illustrated from the sophists and Mohists, and each cured by returning to why names exist and how likeness is discerned.\n\n## 十、性惡：性偽之分與塗之人可為禹\n\n〈性惡〉是荀子最著名的一篇，也是被誤讀最多的一篇。誤讀的核心在一個字：偽。第一節已經辨明，偽是「人為」而非「虛偽」。本節要處理的是：在「人為」的意義上，性惡說到底主張什麼，又能否成立。\n\n開篇即斷言：\n\n> 人之性惡，其善者僞也。（《荀子・性惡》，B）\n\n「人之性惡，其善者偽也」——人的天性是惡的，人的善是做出來的。注意「其善者偽也」不是「善是假的」，而是「善是人為的結果」。整篇〈性惡〉，就是為這一句提供論證。\n\n**順性之弊**。第一個論證是後果論：\n\n> 今人之性，生而有好利焉，順是，故争奪生而辭讓亡焉；（《荀子・性惡》，B）\n\n人生而有好利之心，順著它發展，爭奪就產生，辭讓就消亡；生而有嫉妒憎惡之心，順著它發展，殘賊就產生，忠信就消亡；生而有耳目之欲、好聲色，順著它發展，淫亂就產生，禮義文理就消亡。三個「順是」，三個「亡焉」。荀子的論證是：如果放任天性，結果必然是爭奪、殘賊、淫亂；既然結果是惡，那麼天性就是惡。\n\n這個論證有一個明顯的跳躍：從「順性會導致惡」推不出「性本身是惡」。荀子並非不知道這一點，他接著用「枸木」與「鈍金」的比喻來補強：\n\n> 枸木必將待檃栝、烝、矯然後直，鈍金必將待礱、厲然後利。（《荀子・性惡》，B）\n\n枸木必須待檃栝、蒸、矯然後直，鈍金必須待礱、厲然後利。木與金的本性是「不直」「不利」，所以需要加工；人的本性是「惡」，所以需要師法禮義。這個比喻的力量在於：它把「惡」界定為「未加工」，而不是「邪惡」。未加工的木不是壞木，只是還不是器具；未加工的人不是壞人，只是還不是君子〔本文判斷〕。\n\n**性偽之分**。〈性惡〉給出一個形式定義：「凡性者，天之就也，不可學，不可事；禮義者，聖人之所生也，人之所學而能，所事而成者也。不可學、不可事而在人者謂之性，可學而能、可事而成之在人者謂之偽。」（此段第一節已引，此處不重複。）性是天給的、不可學的；偽是人做的、可學的。兩者的界線，是「可學」與「不可學」。\n\n| 性 | 偽 |\n|---|---|\n| 天之就 | 人之所作 |\n| 不可學、不可事 | 可學而能、可事而成 |\n| 目明耳聰、飢欲飽、寒欲煖 | 辭讓、禮義、文理 |\n| 堯舜與桀跖所同 | 君子與小人所異 |\n| 順之則爭奪 | 化之則治 |\n\n**禮義從哪裡來**。反對者問：人性既惡，禮義從哪裡生？荀子答：生於聖人之偽，不是生於人之性。就像陶人埏埴而為器，器生於陶人之偽，不是生於土之性；工人斲木而成器，器生於工人之偽，不是生於木之性。聖人「積思慮，習偽故，以生禮義而起法度」。所以：\n\n> 化性而起僞，僞起而生禮義，禮義生而制法度。（《荀子・性惡》，B）\n\n化性而起偽，偽起而生禮義，禮義生而制法度。這是一條從人到制度的生成鏈：聖人化自己的性，做出偽；偽生出禮義；禮義生出法度。制度不是天降的，也不是人性中固有的，而是人做出來的。\n\n這裡有一個著名的困難：聖人也是人，聖人的性也是惡的，那麼聖人最初的「偽」從哪裡來？如果偽從性來，性就不是全惡；如果偽不從性來，它又從哪裡來？荀子的回答是「積」：聖人「積思慮，習偽故」，靠長期的思慮與習慣累積，逐漸生出禮義。但「積」的起點是什麼，他沒有正面交代。這個循環，後世批評者屢屢指出〔本文判斷〕；本文不替荀子補這個缺口，只標〔未竟〕。\n\n**塗之人可以為禹**。性惡說最積極的一面，是它同時主張人人可以成聖：\n\n> 「塗之人可以爲禹」（《荀子・性惡》，B）\n\n「塗之人」即路上的人，普通人。為什麼普通人可以成為禹？\n\n> 凡禹之所以爲禹者，以其爲仁義法正也。然則仁義法正有可知可能之理，然而塗之人也，皆有可以知仁義法正之質，皆有可以能仁義法正之具，然則其可以爲禹明矣。（《荀子・性惡》，B）\n\n禹之所以為禹，因為他行仁義法正；仁義法正有可知可能之理；而普通人都有可以知仁義法正的質、可以能仁義法正的具。所以「其可以為禹明矣」。這是一個徹底的平等主義論證：成聖的根據不在出身、不在天賦，而在人人都有的認知能力與實踐能力。\n\n但「可以為」不等於「實際為」。荀子說得很清楚：「可以為，未必能也；雖不能，無害可以為。」（〈性惡〉）可以做到，不等於一定能做到；即使做不到，也不妨礙「可以做到」。這個區分，把「可能性」與「現實性」分開，避免了廉價的樂觀主義。\n\n**性惡說的真正問題**。性惡說最容易被誤解的地方，是把它當作一個關於「人性本質」的形上學命題。但荀子的論證幾乎全是功能性的：性惡是為了說明「為什麼需要師法禮義」，而不是為了說明「人是什麼」。他自己說：「凡人之欲為善者，為性惡也。」——人之所以想要為善，正因為性是惡的。如果性已經善，就不需要「欲為善」了。這句話把性惡說的目的講得很清楚：它不是對人的貶低，而是對教育的必要性的說明。\n\n〔本文判斷〕性惡說的力量，在於它拒絕任何先驗的善的保證；它的弱點，在於「性」的界定過於形式化，以至於「惡」幾乎等於「未完成」。若把「惡」理解為道德上的邪惡，則荀子的論證不成立；若理解為「未經禮義加工的原料」，則論證成立，但「性惡」這個詞就顯得過重。兩千年來的爭論，多半起於這個詞的歧義。\n\n> **EN corresponding · Human Nature Is Bad**\n>\n> The chapter's claim is that human nature is bad and goodness is made. The argument is consequential: if you follow the love of profit, envy and the desires of the senses, contention, cruelty and licence follow, and deference, trust and ritual form perish. Xunzi compares man to a crooked log that needs steaming and straightening, or blunt metal that needs whetting: the point is that nature is unworked, not that it is evil as a substance. His formal definition separates what is innate and unlearnable from what is made and learnable; the former is shared by Yao and Jie, the latter distinguishes the gentleman from the petty man. Ritual and rightness arise from the sage's artifice, as pottery arises from the potter and not from the clay; the sage accumulates thought and habit until ritual is born. The famous claim that \"anyone on the road can become Yu\" rests on the universal human capacity to know and to practise rightness, though \"can\" does not imply \"will\". The chapter's real point is functional: only because nature is bad is teaching necessary; and the weakness of the formula lies in the ambiguity between \"unfinished\" and \"evil\".\n\n## 十一、禮論：欲望的度量與三本\n\n如果說〈性惡〉是診斷，〈禮論〉就是處方。荀子講性惡，不是為了讓人絕望，而是為了說明禮的必要；講禮，才是他真正的目的。\n\n**禮起於何也**。〈禮論〉開篇即問：\n\n> 禮起於何也？曰：人生而有欲，欲而不得，則不能無求。求而無度量分界，則不能不爭；爭則亂，亂則窮。先王惡其亂也，故制禮義以分之，以養人之欲，給人之求。（《荀子・禮論》，B）\n\n這個開頭值得細讀。荀子不問「禮是什麼」，不問「禮是誰制定的」，而問「禮從哪裡興起」。起源問題，在他這裡就是功能問題：一樣東西為什麼會被發明，說明它要解決什麼問題。\n\n答案是慾望的經濟學：\n\n> 人生而有欲，欲而不得，則不能無求。求而無度量分界，則不能不爭；（《荀子・禮論》，B）\n\n人生而有欲，欲而不得則求，求而無度量分界則爭，爭則亂，亂則窮。四步：欲、求、爭、窮。這是一條自然狀態的崩潰鏈。而解決的辦法不是滅欲，是給欲一個度量：\n\n> 先王惡其亂也，故制禮義以分之，以養人之欲，給人之求。（《荀子・禮論》，B）\n\n「制禮義以分之，以養人之欲，給人之求」——注意「養」與「給」兩個字。禮不是壓抑欲望，而是供養欲望；不是取消需求，而是滿足需求。但供養與滿足必須有「分」，否則物與欲相屈，兩敗俱傷。所以禮的定義是「養」與「別」的統一：養人之欲，別貴賤之等。\n\n**禮者養也**。〈禮論〉有一段極具體的說明：芻豢稻梁、五味調香，養口；椒蘭芬苾，養鼻；雕琢刻鏤、黼黻文章，養目；鐘鼓管磬、琴瑟竽笙，養耳；疏房檖貌、越席床笫几筵，養體。所以「禮者養也」。這一段把禮從道德訓誡拉回感官層面：禮首先是一套讓人活得舒服、活得有尊嚴的物質安排，然後才是等級秩序。\n\n但荀子立刻補上另一半：「君子既得其養，又好其別。」別是什麼？「貴賤有等，長幼有差，貧富輕重皆有稱者也。」養與別，是禮的兩面：沒有養，禮是空話；沒有別，禮是混亂。而二者的統一，靠的是「稱」：德必稱位，位必稱祿，祿必稱用。稱，就是比例，就是度量。\n\n**三本**。〈禮論〉給出禮的三個根源：\n\n> 天地者，生之本也；先祖者，類之本也；君師者，治之本也。（《荀子・禮論》，B）\n\n天地是生之本，先祖是類之本，君師是治之本。三者偏亡，則無安人。所以禮上事天、下事地、尊先祖、隆君師。這一段把禮的範圍從社會擴展到宇宙：禮不只是人與人的秩序，也是人與天地、人與祖先、人與君師的秩序。\n\n| 本 | 所本 | 所事 |\n|---|---|---|\n| 天地 | 生之本 | 上事天，下事地 |\n| 先祖 | 類之本 | 尊先祖 |\n| 君師 | 治之本 | 隆君師 |\n\n**三年之喪**。〈禮論〉中最能顯示荀子「稱情而立文」方法的，是對三年之喪的辯護：\n\n> 三年之喪，何也？曰：稱情而立文，因以飾群，別親疏貴賤之節，而不可益損也。（《荀子・禮論》，B）\n\n三年之喪，何也？稱情而立文。稱情，是根據人的情感；立文，是制定儀節。兩者必須相稱：情重則文重，情輕則文輕。所以三年之喪不是任意規定的，而是「因以飾群，別親疏貴賤之節」——用最重的喪期，標記最親的關係。\n\n荀子進一步說：「三年之喪，二十五月而畢，哀痛未盡，思慕未忘，然而禮以是斷之者，豈不以送死有已，復生有節也哉！」哀痛未盡而必須結束，因為生者還要活下去。這就是「稱」：不是情的無限延長，而是情與生的平衡。\n\n**治生死**。〈禮論〉對喪禮的總判斷是：\n\n> 禮者，謹於治生死者也。（《荀子・禮論》，B）\n\n禮者，謹於治生死者也。生，人之始；死，人之終。終始俱善，人道畢矣。所以喪禮不是為死者，而是為生者：「喪禮者，以生者飾死者也，大象其生以送其死也。故事死如生，事亡如存，終始一也。」\n\n這一句「事死如生，事亡如存」，常被讀作宗教性的祖先崇拜。但在荀子的系統裡，它的重點在「象」：喪禮是象徵，是把生者的情感投射到死者身上，使生者得以完成哀悼。所以荀子既反對墨家的薄葬（因為它違背人情），也反對過度的厚葬（因為它浪費資源）。他的標準始終是「稱」：稱情，稱分，稱財。\n\n**性偽合**。〈禮論〉有一句與〈性惡〉互相發明的話：\n\n> 性者、本始材朴也；偽者、文理隆盛也。（《荀子・禮論》，B）\n\n性是本始材朴，偽是文理隆盛。無性，則偽無所加；無偽，則性不能自美。性偽合，然後成聖人之名，一天下之功於是就也。這一句是對性惡說最好的補充：性惡不是說性無用，而是說性需要偽；偽也不是說性可廢，而是說偽需要性。二者合，才有聖人。\n\n〔本文判斷〕〈禮論〉是《荀子》一書的樞紐。向前，它接上〈性惡〉的診斷；向後，它開出〈王制〉〈富國〉〈議兵〉的制度設計。理解了「養欲給求」與「稱情立文」，就理解了荀子為什麼既反對縱欲，也反對滅欲；既反對墨家的節用，也反對貴族的奢靡。他的立場始終是中間那條線：有度量，有分別，有節文。\n\n> **EN corresponding · Discourse on Ritual**\n>\n> Ritual is the prescription for the diagnosis of bad nature. Xunzi asks not what ritual is but where it arises: people have desires, desires unmet lead to seeking, seeking without measure leads to contention, contention to disorder, disorder to exhaustion. The remedy is not to extinguish desire but to give it measure: the former kings instituted ritual and rightness to divide, to nourish desire and to supply its seeking. Hence ritual is both nourishment and distinction: it feeds the mouth, nose, eye, ear and body, and it marks noble and base, elder and younger, rich and poor. Its three roots are Heaven and earth as the root of life, ancestors as the root of kind, and ruler and teacher as the root of order. The three-year mourning is justified by \"weighing feeling and establishing form\": the heaviest mourning marks the closest bond, yet it must end so that the living may continue. Ritual governs life and death, and the funeral treats the dead as if alive because it is a form made by the living for the living. Nature is the raw material, artifice the finished pattern; neither is complete without the other.\n\n## 十二、樂論：合同別異\n\n〈樂論〉是《荀子》中爭論對象最明確的一篇：整篇都在回應墨子「非樂」的主張。但它的意義不止於此，因為荀子在這裡提出了禮樂互補的完整理論。\n\n**樂者樂也**。開篇即定義：\n\n> 夫樂者，樂也，人情之所必不免也，故人不能無樂。（《荀子・樂論》，B）\n\n樂就是快樂，是人的情感所不能免除的。所以人不能沒有樂；有樂就一定會表現出來；表現出來而不加引導，就會混亂。先王厭惡這種混亂，於是製作《雅》《頌》之聲來引導它，使聲音足以感動人的善心，使邪污之氣不能接近。\n\n這一段的邏輯與〈禮論〉完全同構：欲不可滅，只能導；樂不可禁，只能正。墨子主張非樂，因為他只看見音樂耗費財力、耽誤生產；荀子則認為，問題不在樂，而在樂的內容。禁止音樂，等於禁止人的情感表現，既不可能，也不必要。真正的辦法是「制雅頌之聲以道之」。\n\n**合同別異**。〈樂論〉最有名的一句是：\n\n> 樂合同，禮別異。（《荀子・樂論》，B）\n\n樂的功能是合同，禮的功能是別異。樂把人聚在一起，使他們同心；禮把人分開，使他們有序。兩者一合一分，看似相反，其實互補：「樂合同，禮別異，禮樂之統，管乎人心矣。」\n\n為什麼樂能合同？因為聲音是共同的媒介：「夫聲樂之入人也深，其化人也速。」一段音樂響起，無論貴賤賢愚，都同時聽見同樣的旋律、同樣的節奏，於是「君臣上下同聽之，則莫不和敬；閨門之內，父子兄弟同聽之，則莫不和親；鄉里族長之中，長少同聽之，則莫不和順」。樂在不知不覺中，把不同位置的人調到同一個頻率上。\n\n而禮為什麼要別異？因為社會必須有分工與等級，否則「群而無分則爭」。所以禮用服飾、儀節、稱號，把每個人的位置標示出來，使「貴賤有等，長幼有差」。樂合同，禮別異，一個負責凝聚力，一個負責秩序；缺了任何一個，社會不是散，就是亂。\n\n**樂行志清**。荀子對音樂的心理效果，有一段很美的描述：\n\n> 故樂行而志清，禮脩而行成，耳目聰明（《荀子・樂論》，B）\n\n樂行而志清，禮修而行成，耳目聰明，血氣和平，移風易俗，天下皆寧。音樂使人的志向清明，禮儀使人的行為有成；耳目聰明，血氣和平，風俗因此改變，天下因此安寧。這一段把音樂從娛樂提升為教化：樂不是消遣，而是塑造人的感官與情緒的技術。\n\n**墨子的挑戰**。〈樂論〉的論戰對象，在篇中反覆出現：\n\n> 是先王立樂之方也，而墨子非之，奈何！（《荀子・樂論》，B）\n\n「是先王立樂之方也，而墨子非之，奈何！」——先王立樂的方法就是這樣，墨子卻要非難它，怎麼辦？荀子的回答集中在兩點：第一，樂是人的情感所必需，非樂違背人情；第二，樂有教化功能，非樂等於放棄一種最有效的治理工具。他並不否認墨子所說的浪費，但他認為那是「樂」的濫用，不是「樂」本身。\n\n| | 樂 | 禮 |\n|---|---|---|\n| 功能 | 合同 | 別異 |\n| 作用 | 統一同心 | 區分秩序 |\n| 媒介 | 聲音、節奏 | 服飾、儀節、稱號 |\n| 效果 | 和敬、和親、和順 | 貴賤有等、長幼有差 |\n| 病理 | 流（無節） | 離（無情） |\n| 對治 | 雅頌之聲 | 稱情立文 |\n\n〔本文判斷〕〈樂論〉的價值，在於它把「和」與「別」設為一對互補概念，而不是對立概念。後世儒者談禮樂，多偏於禮的秩序功能，把樂當作裝飾；荀子則認為樂與禮同等重要，因為沒有樂的合同，禮的別異就會變成冷漠的隔離。這一洞見，在先秦儒學中是相當獨特的。\n\n> **EN corresponding · Discourse on Music**\n>\n> Music is joy, and joy is an emotion no one can avoid; since people cannot be without joy, and joy will show itself, and expression without guidance leads to disorder, the former kings made the Odes and Hymns to guide it. The famous formula is that music unites and ritual distinguishes. Music works through sound, which enters deeply and transforms quickly: ruler and minister, father and son, elder and youth who hear it together become harmonious and reverent. Ritual works through dress, ceremony and title, marking rank and duty so that the group does not fall into contention. The two are complementary, not opposed: without music's union, ritual's distinctions turn cold; without ritual's distinctions, music's union turns formless. Xunzi answers Mozi directly: Mozi condemned music for its cost, but the fault lies in excess, not in music itself, and prohibition would deny an unavoidable human emotion while abandoning the most effective instrument of moral transformation.\n\n## 十三、王制：群、分、義\n\n〈王制〉是《荀子》政治學的總綱。篇名「王制」，即王者之制；但它不先講制度，而先講人為什麼需要制度。\n\n**人禽之別**。荀子用四層存在者，界定人的位置：\n\n> 水火有氣而無生，草木有生而無知，禽獸有知而無義，人有氣、有生、有知，亦且有義，故最為天下貴也。（《荀子・王制》，B）\n\n水火有氣而無生，草木有生而無知，禽獸有知而無義，人有氣、有生、有知，亦且有義，故最為天下貴。這個序列不是進化論，而是價值論：氣、生、知、義四層，一層高於一層。人之所以貴，不在有氣有生有知（禽獸也有），而在有義。\n\n**能群**。但人之所以能勝過牛馬，還有另一個原因：「力不若牛，走不若馬，而牛馬為用，何也？曰：人能群，彼不能群也。」（語見第一節。）然而群不是簡單的聚集：\n\n> 人何以能群？曰：分。（《荀子・王制》，B）\n\n人為什麼能群？因為有分。分為什麼能行？因為有義。所以三者的關係是：義 → 分 → 群 → 勝物。\n\n> 義以分則和，和則一（《荀子・王制》，B）\n\n義以分則和，和則一，一則多力，多力則強，強則勝物。這是一條從倫理到力量的鏈條：義不是抽象的道德，而是群體能否凝聚、能否生存的關鍵。荀子的政治學，從這裡開始就與道德哲學合為一體。\n\n| 層 | 有氣 | 有生 | 有知 | 有義 | 荀子的判斷 |\n|---|---|---|---|---|---|\n| 水火 | ○ | － | － | － | 有氣而無生 |\n| 草木 | ○ | ○ | － | － | 有生而無知 |\n| 禽獸 | ○ | ○ | ○ | － | 有知而無義 |\n| 人 | ○ | ○ | ○ | ○ | 最為天下貴 |\n\n**君者舟也**。〈王制〉有一段極著名的比喻：\n\n> 君者、舟也，庶人者、水也；水則載舟，水則覆舟。（《荀子・王制》，B）\n\n君者舟也，庶人者水也；水則載舟，水則覆舟。這個比喻在後世常被引用，但荀子的原意不是警告君主「小心百姓造反」，而是說明君主的安危取決於政治的好壞。他接著說：\n\n> 君人者，欲安、則莫若平政愛民矣；（《荀子・王制》，B）\n\n君人者欲安，則莫若平政愛民；欲榮，則莫若隆禮敬士；欲立功名，則莫若尚賢使能。三件事：平政愛民、隆禮敬士、尚賢使能。荀子稱為「人君之大節」。三節得當，其餘自然得當；三節不當，其餘再怎麼補救也無益。\n\n**君者善群**。〈王制〉給君主下的定義，不是「掌握權力的人」，而是「善於組織群體的人」：「君者，善群也。群道當，則萬物皆得其宜，六畜皆得其長，群生皆得其命。」君主的職能是「善群」：把人群組織好，使萬物各得其宜。這個定義把政治從權力關係拉回功能關係：君主的正當性，在於他能否使群體運轉。\n\n**制度**。〈王制〉的後半，是一套相當具體的制度設計：序官分職，明分使群；量地而立國，計利而畜民；度人力而授事，使民必勝事；輕田野之賦，平關市之征，省商賈之數，罕興力役，無奪農時。這些措施與〈富國〉互相補充，構成荀子的政治經濟學。\n\n〔本文判斷〕〈王制〉的核心，是把政治建立在「群」與「分」的自然事實上：人必須群居，群居必須有分，分必須有義。這套論證不需要契約論，也不需要君權神授，而是從人的存在方式直接推出制度的需要。它的力量在於樸素，它的弱點在於：誰來制定「義」？荀子的答案是聖王，而聖王又從哪裡來，仍是〈性惡〉留下的那個缺口〔未竟〕。\n\n> **EN corresponding · Royal Government**\n>\n> Royal Government begins with a scale of being: water and fire have energy but no life, plants have life but no awareness, animals have awareness but no rightness, and humans have all four, which makes them the noblest. What also separates humans from oxen and horses is the capacity to form groups, but a group without division dissolves into contention; division works only through rightness, and rightness makes the group harmonious, unified, strong and able to master things. The ruler is defined functionally as one good at grouping, and the famous image follows: the ruler is the boat, the common people the water, which carries or overturns it. Hence the three great joints of rulership are fair government and love of the people, honouring ritual and respecting scholars, and promoting the worthy and employing the able. The chapter closes with concrete institutions — offices, land, taxation, corvée — and with the triad of polity: rightness establishes kingship, trust establishes hegemony, expediency brings ruin.\n\n## 十四、富國與王霸：節用裕民與三種立國\n\n〈富國〉講經濟，〈王霸〉講政體，兩篇合起來，是荀子的治國方案。它們的共同前提是〈王制〉的「群」與「分」：國不是君的私產，而是群的組織；治國不是斂財，而是養民。\n\n**足國之道**。〈富國〉開篇提出一個命題，然後用一個字回答：\n\n> 足國之道：節用裕民，而善臧其餘。（《荀子・富國》，B）\n\n足國之道，在「節用裕民」四個字。節用，是減少支出；裕民，是使民富裕。兩者不是並列的口號，而是有先後：\n\n> 節用以禮，裕民以政。彼裕民，故多餘。裕民則民富，民富則田肥以易，田肥以易則出實百倍。（《荀子・富國》，B）\n\n節用要按照禮，裕民要透過政。民富了，田就肥熟；田肥熟了，產量就百倍。這是一條從民生到生產的良性循環。反之，「不知節用裕民則民貧，民貧則田瘠以穢，田瘠以穢則出實不半」——民貧則田瘠，田瘠則產量減半，這是惡性循環。\n\n**財之本**。〈富國〉對財富來源的判斷，非常明確：\n\n> 故田野縣鄙者，財之本也；（《荀子・富國》，B）\n\n田野縣鄙，是財富的根本。所以治國者不能只在朝廷上打算盤，要回到土地與生產。又說：「故禹十年水，湯七年旱，而天下無菜色者，十年之後，年穀復熟，而陳積有餘，是無它故焉，知本末源流之謂也。」禹十年水災、湯七年旱災，天下卻沒有饑色，因為他們懂得本末源流。\n\n**上下貧富**。〈富國〉中最能顯示荀子立場的，是這一句：\n\n> 下貧則上貧，下富則上富。（《荀子・富國》，B）\n\n下貧則上貧，下富則上富。這一句打破了「國富」與「民富」的對立：民貧則國無所取，民富則國自然足。所以荀子反對「府庫實而百姓貧」的財政，主張「藏富於民」。他又說：「故明主必謹養其和，節其流，開其源，而時斟酌焉。」養其和，是調節生產與消費的平衡；節其流，是減少浪費；開其源，是增加生產；時斟酌，是根據時機調節。\n\n具體措施，〈富國〉列得很清楚：「輕田野之賦，平關市之征，省商賈之數，罕興力役，無奪農時。」減輕田賦，平均關市之稅，減少商賈的數量，少興力役，不奪農時。這五條，是「裕民以政」的內容。\n\n| 面向 | 節用 | 裕民 |\n|---|---|---|\n| 原則 | 節用以禮 | 裕民以政 |\n| 具體 | 減少浪費、按禮制消費 | 輕賦、平征、省商賈、罕力役、無奪農時 |\n| 效果 | 餘若丘山 | 民富則田肥以易，出實百倍 |\n| 反面 | 無禮節用，則貪利糾譑 | 不知裕民，則民貧田瘠 |\n\n**王霸**。〈王霸〉開篇，把國家定義為一種工具：\n\n> 國者，天下之利用也；（《荀子・王霸》，B）\n\n國者，天下之利用也；人主者，天下之利埶也。國家是天下最有力的工具，君位是天下最有力的位置。但工具本身不能保證結果：「得道以持之，則大安也，大榮也；不得道以持之，則大危也，大累也，有之不如無之。」所以問題不在有沒有國，而在用什麼道來持國。\n\n〈王霸〉給出三種持國之道：\n\n> 故用國者，義立而王，信立而霸，權謀立而亡。三者明主之所謹擇也，仁人之所務白也。（《荀子・王霸》，B）\n\n義立而王，信立而霸，權謀立而亡。以義立國者王天下，以信立國者霸諸侯，以權謀立國者亡。三者不是程度之差，而是性質之差。荀子對「霸」的態度值得注意：他並不否定霸，五霸之中，齊桓公有「天下之大節」，所以能霸；但他認為霸只是「信」的層次，還未到「義」的層次。義與信的差別在哪裡？信是「言必信，行必果」，義是「行一不義，殺一無罪，而得天下，仁者不為也」。信可以靠契約維持，義必須靠原則維持。\n\n**王霸之辨的意義**。荀子的三種立國，其實是一個道德遞減的序列：義 → 信 → 權謀。這與孟子的「王霸之辨」有相似之處，但重點不同。孟子從「不忍人之心」出發，認為王霸之別在動機；荀子從「群」與「分」出發，認為王霸之別在維持秩序的原則。孟子要君主成為聖人，荀子要君主建立制度。這一個差別，使荀子的政治學比孟子更具操作性，也更接近後世法家的問題意識〔本文判斷〕。\n\n〔本文判斷〕〈富國〉與〈王霸〉合起來，是荀子對「國富兵強」問題的回答：富國不是聚斂，而是裕民；強兵不是詐力，而是仁義（詳下節）。他既不同於墨家的節用（因為他承認等級消費），也不同於法家的利出一孔（因為他主張藏富於民）。他的位置，是儒家內部最重視制度與經濟的一個。\n\n> **EN corresponding · Enriching the State and Hegemony**\n>\n> The way to enrich a state is to economise and to enrich the people. Economy follows ritual; enrichment follows government. When the people are rich, fields are fertile and yields multiply; when they are poor, fields deteriorate and yields halve. The root of wealth is the countryside, not the treasury, and the formula is blunt: when the lower are poor the upper are poor, when the lower are rich the upper are rich. The concrete measures are light field taxes, fair market dues, fewer merchants, little corvée and no stealing of farming seasons. The chapter on hegemony defines the state as the most powerful tool in the world, but a tool that ruins whoever holds it without the Way. Three ways of holding it are distinguished: rightness establishes kingship, trust establishes hegemony, expediency brings ruin. Xunzi does not reject the hegemon, but places him on the level of trust rather than rightness: trust keeps promises, rightness refuses to do one unjust deed or kill one innocent man even to gain the world.\n\n## 十五、議兵：仁義之兵與四等軍制\n\n〈議兵〉是《荀子》中最像兵書的一篇，但它給出的答案卻不是兵法，而是政治。全篇以荀卿與臨武君在趙孝成王前的問答展開，主線只有一句：戰爭的勝負，決定於政治的好壞，而不是戰術的高下。\n\n值得一提：劉向〈孫卿書敘錄〉記此事作「與孫臏議兵趙孝成王前」，而今本〈議兵〉的對話者是「臨武君」，二者不合〔待核〕。孫臏是齊國兵家，臨武君不知何人；若劉向所記屬實，則荀卿所駁的是孫臏一系的「變詐之兵」，這與篇中反覆批評「權謀」「詐」的立場正好相合。材料不足，兩存。\n\n**將率末事**。臨武君先提出「上得天時，下得地利，觀敵之變動，後之發，先之至」，這是典型的兵家語言。荀卿的回答是：\n\n> 凡在大王，將率末事也。（《荀子・議兵》，B）\n\n「凡在大王，將率末事也」——戰爭的根本在君主，將帥只是末節。這句話在兵家聽來近乎狂妄，但荀子有他的理由：軍隊是國家的延伸，國家的政治若腐敗，再好的將帥也無法取勝。\n\n**四等軍制**。〈議兵〉最著名的段落，是把當時各國的軍制排出一個高下：\n\n> 齊之技擊，不可以遇魏氏之武卒；（《荀子・議兵》，B）\n\n完整的序列是：齊之技擊，不可以遇魏氏之武卒；魏氏之武卒，不可以遇秦之銳士；秦之銳士，不可以當桓文之節制；桓文之節制，不可以敵湯武之仁義。五等：技擊、武卒、銳士、節制、仁義。\n\n這個序列的標準不是戰鬥力，而是「凝聚的原理」。齊之技擊靠個人勇力與賞金，是「亡國之兵」；魏之武卒靠選拔與待遇，士兵為利而戰；秦之銳士靠嚴刑與軍功，最為強悍持久，但仍是「干賞蹈利之兵」；桓文之節制靠禮義教化，能使軍隊有節制；湯武之仁義則根本不用詐力，「拱挹指麾，而強暴之國莫不趨使」。\n\n| 軍制 | 凝聚原理 | 荀子的評語 |\n|---|---|---|\n| 齊之技擊 | 個人勇力、賞金 | 亡國之兵 |\n| 魏氏之武卒 | 選拔、免賦、利其田宅 | 危國之兵，數年而衰 |\n| 秦之銳士 | 嚴刑、軍功、五甲首而隸五家 | 最為眾強長久，然皆干賞蹈利 |\n| 桓文之節制 | 禮義教化、節制 | 可霸而未可王 |\n| 湯武之仁義 | 仁義 | 拱挹指麾，強暴莫不趨使 |\n\n**善附民**。既然仁義最高，那麼具體的兵法是什麼？荀子的回答極簡單：\n\n> 故兵要在乎善附民而已。（《荀子・議兵》，B）\n\n兵要，在乎善於親附人民而已。這一句把兵書的全部技術問題，化約為一個政治問題：人民親附，軍隊就有根源；人民離散，軍隊就是無根之木。所以他說：「故善附民者，是乃善用兵者也。故兵要在乎善附民而已。」\n\n**仁義修政**。有人問：仁義既然不能用於戰爭，為什麼還要講仁義？荀子答：\n\n> 彼仁義者，所以脩政者也；（《荀子・議兵》，B）\n\n仁義者，所以修政者也。政治修明，人民親附，軍隊自然強大；這不是空談，而是最實際的國防。他又說：「故君賢者其國治，君不能者其國亂；隆禮貴義者其國治，簡禮賤義者其國亂。」治亂的根源在君主的禮義，不在將帥的智勇。\n\n**為將之道**。〈議兵〉後半，荀子講為將的具體修養：「知莫大乎棄疑，行莫大乎無過，事莫大乎無悔。」又提出「六術」「五權」「三至」：制號政令欲嚴以威，慶賞刑罰欲必以信，處舍收藏欲周以固，徙舉進退欲安以重、欲疾以速，窺敵觀變欲潛以深、欲伍以參，遇敵決戰必道吾所明、無道吾所疑——這是六術。無欲將而惡廢，無急勝而忘敗，無威內而輕外，無見利而不顧其害，凡慮事欲孰而用財欲泰——這是五權。可殺而不可使處不完，可殺而不可使擊不勝，可殺而不可使欺百姓——這是三至。\n\n這一段的內容，與專業兵書無異；但荀子把它放在「仁義」的框架下：六術五權三至，都是「仁義之兵」的具體操作，不是與仁義對立的權謀。\n\n〔本文判斷〕〈議兵〉的價值，在於它把戰國軍備競賽的邏輯，逆轉為政治競賽的邏輯。當各國都在追求更強的技擊、更厚的賞格、更嚴的刑罰時，荀子說：這些都是「末事」，真正的強兵之道是「善附民」。這個判斷在當時也許迂闊，但秦國二世而亡，恰恰印證了他的話：最強的銳士，救不了最壞的政治。\n\n> **EN corresponding · Debating Military Affairs**\n>\n> The debate with Lord Linwu before King Xiaocheng of Zhao turns on one claim: the root of war lies with the ruler, and generalship is secondary. Xunzi ranks the military systems of the age not by fighting power but by the principle that holds them together: Qi's wrestlers, Wei's picked troops, Qin's sharp soldiers, the discipline of Huan and Wen, and the rightness of Tang and Wu. Each surpasses the one below, yet all but the last are soldiers who fight for reward and profit; the highest wins without battle, directing the strong and violent as one directs the fingers. The essence of war is therefore to attach the people: a ruler whose government is fair has roots, and a general without roots cannot win. Rightness is what cultivates government, and the chapter ends with concrete maxims for generals — six techniques, five balances, three ultimate limits — all set within, not against, the framework of rightness.\n\n## 十六、非十二子：一次思想史的清算\n\n〈非十二子〉是中國最早的一篇學術史論文，也是荀子最具爭議的一篇。它把當時最有影響的十二位思想家分成六組，逐組批評，最後提出自己的正面主張。\n\n開篇先描述這個思想市場的狀況：\n\n> 假今之世，飾邪說，文姦言，以梟亂天下，矞宇嵬瑣，使天下混然不知是非治亂之所在者有人矣。（《荀子・非十二子》，B）\n\n「假今之世，飾邪說，文姦言，以梟亂天下」——這是荀子對戰國思想界的總判斷：不是沒有學說，而是學說太多、太巧、太能惑人。所以他要用一個標準來清算：這些學說能不能「合文通治」。\n\n**六組十二子**。荀子的批評格式非常整齊：先描述這一派的主張，再承認它「持之有故，其言之成理，足以欺惑愚眾」，最後指出它「不足以合文通治」。六組如下：\n\n| 組 | 代表 | 主張 | 荀子的批評 |\n|---|---|---|---|\n| 一 | 它囂、魏牟 | 縱情性，安恣睢，禽獸行 | 不足以合文通治 |\n| 二 | 陳仲、史鰌 | 忍情性，綦谿利跂，以分異人為高 | 不足以合大眾，明大分 |\n| 三 | 墨翟、宋銒 | 上功用，大儉約，僈差等 | 不足以容辨異，縣君臣 |\n| 四 | 慎到、田駢 | 尚法而無法，下修而好作 | 不可以經國定分 |\n| 五 | 惠施、鄧析 | 不法先王，好治怪說，玩琦辭 | 不可以為治綱紀 |\n| 六 | 子思、孟軻 | 略法先王而不知其統 | 僻違無類，幽隱無說 |\n\n第一組縱欲，第二組忍欲，第三組尚儉，第四組尚法，第五組尚辯，第六組尚古。六組涵蓋了戰國思想的主要方向：縱欲主義、苦行主義、功利主義、法治主義、名辯主義、復古主義。荀子把它們排成一個譜系，不是為了表彰多元，而是為了指出：每一種都只見到一面，都不能「合文通治」。\n\n**子思孟軻之罪**。六組之中，第六組的批評最嚴厲，也最引起後世爭議：\n\n> 略法先王而不知其統，猶然而材劇志大，聞見雜博。案往舊造說，謂之五行，甚僻違而無類，幽隱而無說，閉約而無解。案飾其辭而祗敬之曰：此真先君子之言也。子思唱之，孟軻和之，世俗之溝猶瞀儒，嚾嚾然不知其所非也，遂受而傳之，以爲仲尼、子游爲茲厚於後世，是則子思、孟軻之罪也。（《荀子・非十二子》，B）\n\n「略法先王而不知其統，猶然而材劇志大，聞見雜博。案往舊造說，謂之五行，甚僻違而無類，幽隱而無說，閉約而無解。案飾其辭而祗敬之曰：此真先君子之言也。子思唱之，孟軻和之。」——荀子指責子思、孟軻「略法先王而不知其統」，又指責他們「案往舊造說，謂之五行」。這是先秦文獻中最早提到「五行」與思孟學派關係的一段，也是後世爭論的焦點。\n\n四庫提要引王應麟《困學紀聞》之說：今本《韓詩外傳》引〈非十二子〉，只非十子，沒有子思、孟軻，因而懷疑這一段是「其徒李斯等所增」。四庫館臣不同意，說：「子思、孟子後來論定為聖賢耳，其在當時，固亦卿之曹偶，是猶朱、陸之相非，不足訝也。」——子思、孟子是後來才被論定為聖賢的，在當時與荀卿只是同輩，互相批評，不足為奇。\n\n這個判斷很有分寸。荀子批評子思、孟軻，不是因為他不知道二人是儒家，而是因為他認為二人的「五行」之說「僻違而無類」——違背類例，無法歸類。至於「五行」具體指什麼，是金木水火土，還是仁義禮智信，還是別的，材料不足，學界爭論至今〔待核〕。本文不替荀子補這個概念，只指出：他的批評標準始終是「統」與「類」，即能否納入一個可操作的體系。\n\n**正面主張**。批評完十二子，荀子提出自己的正面主張：\n\n> 上則法舜、禹之制，下則法仲尼、子弓之義（《荀子・非十二子》，B）\n\n上則法舜、禹之制，下則法仲尼、子弓之義。舜、禹是「聖人之得埶者」，有權位而能一天下；仲尼、子弓是「聖人之不得埶者」，無權位而能成名。荀子把這兩種聖人並列，等於說：聖人不必有權位，但必須有「義」。而「義」的具體內容，就是「總方略，齊言行，壹統類」——把分散的方略總合起來，把分歧的言行統一起來，把混亂的類例統一進來。\n\n**與莊子〈天下〉的比較**。〈非十二子〉常被拿來與《莊子·天下》比較。兩篇都是學術史，但態度不同：〈天下〉說「天下大亂，賢聖不明，道德不一」，然後把各家都描述為「古之道術」的一偏，語氣是惋惜與寬容；〈非十二子〉則說「飾邪說，文姦言」，語氣是批判與清算。莊子要保存多元，荀子要確立一統。這個差別，正是戰國末期兩種思想氣候的縮影〔本文判斷〕。\n\n〔本文判斷〕〈非十二子〉的價值，不在它的結論（誰對誰錯），而在它的方法：先承認對手的說服力，再指出其不足以經世。這種「先立後破」的批評方式，比單純的謾罵高明得多。而它的危險，也在這裡：一旦「合文通治」成為唯一標準，那些不直接服務於治國的學說，就會被排除在外。荀子對名家、墨家、道家的批評，多少有這個傾向。\n\n> **EN corresponding · Against the Twelve Masters**\n>\n> This is the earliest surviving history of philosophy in China, and the most polemical. Xunzi describes an age flooded with clever doctrines that confuse the world, then groups twelve thinkers into six pairs: the indulgence of Tuo Xiao and Wei Mou; the asceticism of Chen Zhong and Shi Qiu; the utility and frugality of Mozi and Song Xing; the law without law of Shen Dao and Tian Pian; the paradoxes of Huizi and Deng Xi; and the \"roughly following the former kings without knowing their system\" of Zisi and Mencius. Each pair is granted coherence and persuasive power, and each is faulted for failing to harmonise culture and order government. The attack on Zisi and Mencius, and its mention of the \"five phases\", became the centre of later controversy; Wang Yinglin suspected the passage was added by Li Si and others, while the Siku editors replied that in their own time Zisi and Mencius were merely Xunzi's peers. The positive programme is to model on Shun and Yu in institutions and on Confucius and Zhonggong in rightness, unifying methods, conduct and categories.\n\n## 十七、儒效：大儒之效與知行\n\n〈儒效〉要回答的是一個很現實的問題：儒者對國家到底有什麼用？這個問題在戰國末年問得很尖銳，因為各國要的是富強之術，不是仁義空談。荀子在篇中借秦昭王之口提出這個質疑，然後用周公與孔子的例子作答。\n\n**大儒之效**。〈儒效〉開篇即說「大儒之效」：大儒在朝廷上，則「天子諸侯莫不願以為臣」；在民間，則「窮則獨立貴名，天不能死，地不能埋」。這種話聽起來誇張，但荀子接著給出一個具體的歷史案例：周公。\n\n周公輔佐成王，履天子之籍，聽天下之斷，誅管叔，殺武庚，遷殷民，制禮作樂，天下大定。荀子說，這就是「大儒之效」：不是空談仁義，而是能把混亂的局面收拾成秩序。周公之後，孔子沒有權位，但「一家得周道，舉而用之」，也是大儒之效。所以大儒的標準不是有無權位，而是能否「齊言行，壹統類」。\n\n**四等儒**。〈儒效〉區分四種人：\n\n> 故有俗人者，有俗儒者，有雅儒者，有大儒者。（《荀子・儒效》，B）\n\n俗人、俗儒、雅儒、大儒。四者的差別，荀子講得很細：\n\n- **俗人**：「不學問，無正義，以富利為隆。」不學無術，以財利為最高。\n- **俗儒**：「逢衣淺帶，略法先王而足亂世術，繆學雜舉，不知法後王而一制度，不知隆禮義而殺《詩》《書》。」穿儒服、學儒言，但不知法後王、不知隆禮義，只會「呼先王以欺愚者而求衣食」。\n- **雅儒**：「法後王，一制度，隆禮義而殺《詩》《書》，其言行已有大法矣，然而明不能齊法教之所不及，聞見之所未至，則知不能類也。」守法度、隆禮義，但遇到法教未及、聞見未至的情況，無法類推。\n- **大儒**：「法先王，統禮義，一制度，以淺持博，以古持今，以一持萬，苟仁義之類也，雖在鳥獸之中，若別白黑。」不僅守法度，而且能「統類」：遇到未曾聞見的突發情況，能「舉統類而應之」，像合符節一樣準確。\n\n| 等第 | 特徵 | 政治效果 |\n|---|---|---|\n| 俗人 | 不學問，以富利為隆 | 用俗人則萬乘之國亡 |\n| 俗儒 | 略法先王，不知法後王 | 用俗儒則萬乘之國存 |\n| 雅儒 | 法後王，隆禮義，知不能類 | 用雅儒則千乘之國安 |\n| 大儒 | 法先王，統禮義，以一持萬 | 用大儒則百里之地久而後三年，天下為一 |\n\n這張表的關鍵在「法後王」與「法先王」的張力。俗儒「略法先王而不知其統」，雅儒「法後王」而「知不能類」，大儒則「法先王，統禮義」而能「以一持萬」。荀子不是要回到先王，也不是要拋棄先王；他要的是「統類」——把先王的原則抽象出來，應用到後王的情境。所以他既批評復古，也批評趨時，標準是「類」。\n\n**學至於行**。〈儒效〉有一段論學習層次的話，是全書最常被引用的段落之一：\n\n> 不聞不若聞之，聞之不若見之，見之不若知之，知之不若行之，學至於行之而止矣。（《荀子・儒效》，B）\n\n不聞不若聞之，聞之不若見之，見之不若知之，知之不若行之，學至於行之而止矣。五個層次：聞、見、知、行，而行是終點。荀子接著說：「行之，明也。明之為聖人。」行不是盲動，而是「明」的表現；能行，才算是真明白。\n\n這一段與〈勸學〉的「入乎耳，箸乎心，布乎四體」互相發明：學不是知識的堆積，而是從感官到心再到行動的完整過程。只聞不行，雖博必謬；只見不知，雖識必妄；只知不行，雖敦必困。三個「雖」，把「不行」的後果說盡了。而能行不能行，關鍵在師法：\n\n> 故有師法者，人之大寶也；無師法者，人之大殃也。（《荀子・儒效》，B）\n\n有師法，則所學有標準、所行有分寸；無師法，則「知則必為盜，勇則必為賊」，才具愈大，為害愈深。所以荀子說「學至於行之而止矣」——這句話常被誤讀為「學習到行動就結束了」，其實是「學習到能行動才算完成」。行是學的完成，不是學的取消。\n\n**積**。〈儒效〉對「積」的說明，比〈勸學〉更進一步：「故積土而為山，積水而為海，旦暮積謂之歲。至高謂之天，至下謂之地，宇中六指謂之極；塗之人百姓積善而全盡謂之聖人。」聖人不是天生的，是「積」出來的：「故聖人也者，人之所積也。」（此句在結論中再引。）\n\n〔本文判斷〕〈儒效〉是《荀子》中最能回應「儒有何用」的一篇。它的答案不是道德感化，而是「統類」：大儒的價值，在於能在複雜、突發、無先例的情況下，作出合乎原則的判斷。這種能力，既不是死守先王，也不是投機趨時，而是把原則內化到可以類推的程度。這正是荀子心目中「學」的最高目標。\n\n> **EN corresponding · The Efficacy of the Great Confucian**\n>\n> The chapter answers the question of what use Confucians are to a state, put bluntly by King Zhao of Qin. Xunzi's answer is the example of the Duke of Zhou, who took charge of a disordered realm, suppressed rebellion, resettled the Shang people and established ritual and music: that is the efficacy of the great Confucian, not empty talk of benevolence. He then grades four types: the vulgar man, who studies nothing and prizes profit; the vulgar Confucian, who wears the robe and invokes the former kings to beg a living; the refined Confucian, who follows the later kings, honours ritual and rightness, but cannot extend his knowledge by analogy; and the great Confucian, who holds the whole system and can respond to what he has never seen or heard as surely as matching halves of a tally. The chapter's account of learning runs from hearing to seeing to knowing to acting, and stops only at acting: to act is to be clear, and to be clear is to be sage. The sage, finally, is what men accumulate.\n\n## 十八、弟子與傳經：李斯、浮丘伯與六藝\n\n荀子的歷史影響，走的是兩條完全不同的路：一條通向秦制，一條通向漢代經學。前者以李斯為代表，後者以浮丘伯與汪中所論的傳經譜系為代表。兩條路徑，恰好把荀子的兩面都顯露出來。\n\n**李斯**。荀子最著名的弟子是李斯。《史記》孟荀合傳說：\n\n> 李斯嘗為弟子，已而相秦。（《史記》卷七十四，B）\n\n李斯列傳又說：\n\n> 乃從荀卿學帝王之術。（《史記》卷八十七，B）\n\n「帝王之術」四個字，值得細究。荀子教給李斯的，不是陰謀權術，而是治國平天下的方法——也就是〈王制〉〈富國〉〈王霸〉〈議兵〉所講的那一套。李斯後來把這套方法帶到秦國，助秦始皇統一六國、廢封建、行郡縣、書同文、車同軌。從制度史看，這是荀學的一種實現；從道德史看，這也是荀學的一種背叛。因為荀子反覆強調「隆禮義」，而李斯主張「焚詩書」；荀子說「行一不義，殺一無罪，而得天下，仁者不為」，李斯卻輔佐始皇坑儒生、行嚴刑。師徒之間的距離，正是理想與現實的距離。\n\n**韓非與浮丘伯**。劉向敘錄說：「及韓非號韓子，又浮丘伯，皆受業，為名儒。」韓非是法家的集大成者，浮丘伯則是漢初儒學傳承的關鍵人物。同一個師門，走出法家與儒家兩條路，這本身說明荀學的內部張力：它既有「隆禮義」的一面，也有「法後王」「明分使群」的一面，後者可以被法家吸收，前者則被漢儒繼承。\n\n**傳經**。浮丘伯的弟子申公，是漢初《魯詩》的開創者。這條線索，清人汪中在《述學·荀卿子通論》中做了系統的論證：\n\n> 毛詩荀卿子之傳也（汪中《述學・荀卿子通論》，C）\n\n> 魯詩荀卿子之傳也（汪中《述學・荀卿子通論》，C）\n\n> 左氏春秋荀卿子之傳也（汪中《述學・荀卿子通論》，C）\n\n> 穀梁春秋荀卿子之傳也（汪中《述學・荀卿子通論》，C）\n\n最後總結：\n\n> 六藝之傳賴以不絶者荀卿也（汪中《述學・荀卿子通論》，C）\n\n汪中的論證方法，是從漢代經學的傳承譜系往上推：毛詩、魯詩、左氏春秋、穀梁春秋，其傳授源頭都指向荀卿；《韓詩外傳》引荀子說詩者四十有四條；《荀子》書中又善為《詩》《禮》《易》《春秋》。所以他說「六藝之傳賴以不絕者荀卿也」。\n\n| 經 | 汪中所說 | 漢代傳承 | 本文判斷 |\n|---|---|---|---|\n| 毛詩 | 荀卿子之傳 | 荀卿→毛亨→毛萇 | 譜系可考，細節待核 |\n| 魯詩 | 荀卿子之傳 | 荀卿→浮丘伯→申公 | 較可信 |\n| 左氏春秋 | 荀卿子之傳 | 荀卿→張蒼→賈誼 | 有旁證，待核 |\n| 穀梁春秋 | 荀卿子之傳 | 荀卿→申公→瑕丘江公 | 待核 |\n| 禮 | 曲臺之禮，荀卿之支與裔 | 后蒼→戴德・戴聖 | 可從 |\n\n**評估**。汪中的論證，有堅實的一面，也有過度的一面。堅實的是：荀子書中大量引《詩》，且劉向明確說他「善為《詩》《禮》《易》《春秋》」，他作為戰國末年的儒學大師，傳經是極自然的事。過度的是：漢代經學的傳承譜系，很多是東漢以後追述的，中間環節未必可靠；把某經的源頭單獨歸給荀卿，可能忽略了其他傳經者〔本文判斷〕。\n\n但即使打個折扣，汪中的結論仍然成立：在「七十子之徒既沒，漢諸儒未興」的那段空白裡，荀卿是少數能承接六藝的人物。如果沒有他，漢初的經學不會是現在這個樣子。\n\n〔本文判斷〕荀子的雙重遺產，是理解他的關鍵。李斯代表「制度」的一路：把荀學的「分」「群」「法後王」推到極端，成為秦制的意識形態。浮丘伯、申公代表「經典」的一路：把荀學的「勸學」「隆禮」帶進漢代經學。兩條路都從荀子出發，卻通向相反的方向。這說明荀學本身不是一個封閉的體系，而是一個充滿張力的結構；後人取其一端，都能自成一說。\n\n> **EN corresponding · Disciples and the Classics**\n>\n> Xunzi's influence ran along two opposite tracks. The first leads to Qin through Li Si, who studied \"the art of emperors\" with him and then helped Qin Shi Huang unify the empire, abolish fiefs, establish commanderies and standardise writing. That is Xunzi's doctrine of division and group pushed to an extreme — and also a betrayal of his insistence on ritual and rightness. The second track leads to Han classical scholarship through Han Fei's fellow student Fu Qiubo, whose pupil Shen Gong founded the Lu recension of the Odes. Wang Zhong argued that the Mao and Lu Odes, the Zuo and Guliang commentaries on the Spring and Autumn, and the ritual tradition all descend from Xunzi, and that \"the transmission of the Six Arts depended on Xun Qing for not being cut off\". The genealogies are partly later reconstructions and should be discounted, but the core claim holds: in the gap between the disciples of Confucius and the rise of Han Confucians, Xunzi was one of the few who could carry the classics forward.\n\n## 十九、荀學升降：從大醇小疵到「孔教之罪」\n\n荀子在漢代是傳經之儒，在唐代是荀孟並稱的接力者，在宋代開始被貶，到明清變成「異端」的同義詞，到清代中葉又被校勘學重新扶起，到晚清民初則被當作秦制專制的思想源頭，同時又被革命者與啟蒙者重新估價。這條曲線，比任何一個哲學命題都更能說明：荀子的形象，是被後人塑造的。\n\n**漢唐：傳經與並稱**。漢代目錄把《孫卿子》列在儒家，劉向說它「比於記傳，可以為法」。唐代楊倞作注，序中說「孟軻闡其前，荀卿振其後」，把二人並列為儒學的兩個環節。韓愈〈讀荀〉是這條並稱線的總結，也是第一次明確的貶抑：\n\n> 及得荀氏書，於是又知有荀氏者也。考其辭，時若不粹；要其歸，與孔子異者鮮矣。抑猶在軻、雄之間乎？孔子刪《詩》《書》，筆削《春秋》，合於道者著之，離於道者黜去之，故《詩》《書》《春秋》無疵。余欲削荀氏之不合者，附於聖人之籍，亦孔子之志歟！孟氏，醇乎醇者也。荀與揚，大醇而小疵。（韓愈〈讀荀〉，C）\n\n「大醇而小疵」——孟子是「醇乎醇」，荀子與揚雄是「大醇而小疵」。這個評價看似寬厚，實則把荀子從「並稱」降為「次一等」。韓愈又說「余欲削荀氏之不合者，附於聖人之籍」，等於主張對荀書做一次刪削，只留合於孔子者。後世的荀學升降，大體沿著這條「刪削」的思路走：不是不讀荀子，而是讀的時候先把他切成兩半。\n\n**宋：性惡成為口實**。宋代道學興起，孟子升格，荀子降格。蘇軾〈荀卿論〉把矛頭從性惡轉向李斯：\n\n> 荀卿者，喜為異說而不讓，敢為高論而不顧者也。（蘇軾〈荀卿論〉，C）\n\n「喜為異說而不讓，敢為高論而不顧」——蘇軾不談性惡的理論對錯，而談荀子的性格與後果：正因為他敢為高論，才有李斯的焚書坑儒。這個論證在邏輯上並不成立（弟子的行為不能直接歸罪於老師），但在傳播上極為成功：此後批評荀子的人，幾乎都要提李斯。朱熹的批評更徹底：\n\n> 荀揚不惟說性不是，從頭到底皆不識。（《朱子語類》卷一百三十七，C）\n\n「荀揚不惟說性不是，從頭到底皆不識。」——不是某一點說錯，而是整個系統都不對。朱熹的判詞，把荀子從「小疵」降為「不識」，這是最重的一種否定：不是說你錯，而是說你連問題都沒看懂。\n\n為什麼宋人如此嚴厲？因為性善是道學的基石。孟子說性善，所以人可以「盡心知性知天」；荀子說性惡，所以人必須靠外在的禮義。這一分歧，在宋人看來不是學派之爭，而是方向之爭：性善指向內在的修養，性惡指向外在的規範。道學選擇了前者，荀子就必須被排除。\n\n**明清：異端的定型**。《四庫全書總目》卷九十一給了一個相當公道的概述，但也記錄了荀子的罪名：\n\n> 其中最為口實者，莫過於非十二子及性惡兩篇。（《四庫全書總目》卷九十一，B）\n\n「最為口實者，莫過於非十二子及性惡兩篇」——四庫館臣很清楚：攻擊荀子的人，來來去去就是這兩篇。〈非十二子〉罵了子思、孟軻，〈性惡〉主張人性本惡，一篇得罪了道統，一篇得罪了性善。其餘三十篇，反而少有人細讀。這一句話，是對整個批評史的精準概括。\n\n**清中葉：校勘學的復興**。清代樸學興起，學者從義理轉向文本。盧文弨、謝墉校刊，郝懿行補注，王念孫、俞樾訂正，一批最優秀的語文學者投入《荀子》。他們不一定同意性惡，但他們把書讀通了。汪中在《述學》中作〈荀卿子通論〉，第一次系統論證荀子的傳經之功：\n\n> 荀卿之學出於孔氏而尤有功於諸經（汪中《述學・荀卿子通論》，C）\n\n「出於孔氏而尤有功於諸經」——這是一個雙重判斷：荀子出於孔門（所以是儒家），且對諸經的傳授有功（所以不可廢）。汪中的論證，把荀子從「異端」拉回「功臣」，為清代的荀學復興提供了學理基礎。\n\n**王先謙的辯護**。光緒十七年，王先謙刻成《荀子集解》。他的序有兩層：一是為性惡辯護，二是為荀子的整體定位。關於前者，他說「性惡之說非荀子本意也」（語見第四節）。那麼本意是什麼？是亂世中的感激之論：\n\n> 荀子遭世大亂民胥泯棼感激而出此也（王先謙〈荀子集解序〉，B）\n\n這是一種歷史化的辯護：把性惡放回戰國末年的亂世，說它是一個救世的診斷，而不是一個形上學的主張。關於後者，他說荀子「論學論治皆以禮爲宗」（語見第四節）。\n\n「以禮為宗」——這四個字，是清代學者對荀子最準確的概括，也是對「性惡」標籤的一種解毒：如果荀子的核心是禮，那麼性惡只是禮的理論前提，不是他的全部。\n\n王先謙還有一段感慨，道盡兩千年來荀子的命運：\n\n> 余又以悲荀子術不用於當時而名滅裂於後世流俗人之口爲重屈也（王先謙〈荀子集解序〉，B）\n\n「術不用於當時，名滅裂於後世」——荀子的學說沒有在當時實行，名聲又在後世被撕裂。這一句，比任何辯護都更有力量。\n\n**晚清民初：兩種極端的重估**。晚清民初，荀子被重新閱讀，但讀法分歧極大。一邊是啟蒙與革命的讀者，把荀子看作「孔學的功臣」：\n\n> 《荀子》書三十三篇，其始於《勸學》、《修身》，本諸仲尼而言。（〈辨荀子〉，C）\n\n〈辨荀子〉開篇即說《荀子》三十三篇「本諸仲尼而言」，強調荀子與孔子的連續性。另一邊是批評專制的讀者，把荀子看作「孔教之禍」的責任人：\n\n> 孔學之流傳於後世，荀卿之力居多，孔教之遺禍於後世，亦荀卿之罪為大。（〈讀荀子書後〉，C）\n\n「孔學之流傳於後世，荀卿之力居多；孔教之遺禍於後世，亦荀卿之罪為大。」——同一個荀子，既是傳經的功臣，又是專制的幫兇。這兩句話出自同一篇〈讀荀子書後〉，作者把兩面都說了出來，卻沒有解決其中的矛盾。這正是晚清荀學的特徵：荀子被當作一面鏡子，照出的是讀者自己對傳統的態度〔本文判斷〕。\n\n| 時代 | 代表 | 對荀子的判斷 | 緣由 |\n|---|---|---|---|\n| 漢 | 劉向、班固 | 傳經之儒，比於記傳 | 校書與目錄 |\n| 唐 | 楊倞 | 孟軻闡前，荀卿振後 | 為注本建立譜系 |\n| 唐 | 韓愈 | 大醇小疵 | 以孔子為唯一標準 |\n| 宋 | 蘇軾 | 喜為異說，李斯之禍 | 以弟子罪師 |\n| 宋 | 朱熹 | 從頭到底皆不識 | 性善為道學基石 |\n| 清 | 四庫館臣 | 口實在非十二子與性惡 | 總結批評史 |\n| 清 | 汪中 | 有功於諸經 | 傳經譜系 |\n| 清 | 王先謙 | 以禮為宗，性惡非本意 | 集解與歷史化辯護 |\n| 晚清民初 | 〈辨荀子〉 | 本諸仲尼 | 肯定孔學連續性 |\n| 晚清民初 | 〈讀荀子書後〉 | 功居多，罪亦大 | 批判專制 |\n\n<figure style=\"margin:20px 0 24px\">\n<div class=\"scroll-x\" role=\"region\" aria-label=\"荀學升降時間軸，窄屏可橫向滾動\">\n<svg viewBox=\"0 0 940 360\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;min-width:860px;max-width:980px;height:auto;display:block\" role=\"img\" aria-labelledby=\"xz-fame-title xz-fame-desc\">\n<title id=\"xz-fame-title\">荀學升降時間軸</title>\n<desc id=\"xz-fame-desc\">漢代列為傳經之儒，唐代與孟子並稱，韓愈評為大醇小疵；宋代蘇軾、朱熹貶抑；清代四庫總結罪名，汪中、王先謙重新扶起；晚清民初兩極重估。</desc>\n<text x=\"24\" y=\"30\" font-size=\"19\" font-weight=\"600\" fill=\"currentColor\">一條兩千年的曲線：從並稱到異端，再從異端到功臣</text>\n<text x=\"24\" y=\"52\" font-size=\"12\" opacity=\"0.6\" fill=\"currentColor\">縱軸為評價高低，橫軸為時代；折點皆附代表文獻</text>\n<line x1=\"70\" y1=\"300\" x2=\"890\" y2=\"300\" stroke=\"currentColor\" stroke-opacity=\"0.3\"/>\n<line x1=\"70\" y1=\"90\" x2=\"70\" y2=\"300\" stroke=\"currentColor\" stroke-opacity=\"0.3\"/>\n<text x=\"58\" y=\"100\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" opacity=\"0.65\">高</text>\n<text x=\"58\" y=\"296\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" opacity=\"0.65\">低</text>\n<polyline points=\"140,150 300,130 440,215 560,250 700,205 800,170 860,140\" fill=\"none\" stroke=\"#8a6d3b\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/>\n<g fill=\"#8a6d3b\">\n<circle cx=\"140\" cy=\"150\" r=\"5\"/><circle cx=\"300\" cy=\"130\" r=\"5\"/><circle cx=\"440\" cy=\"215\" r=\"5\"/>\n<circle cx=\"560\" cy=\"250\" r=\"5\"/><circle cx=\"700\" cy=\"205\" r=\"5\"/><circle cx=\"800\" cy=\"170\" r=\"5\"/><circle cx=\"860\" cy=\"140\" r=\"5\"/>\n</g>\n<g font-size=\"11.5\" fill=\"currentColor\">\n<text x=\"140\" y=\"128\" text-anchor=\"middle\" font-weight=\"600\">漢</text>\n<text x=\"140\" y=\"322\" text-anchor=\"middle\">傳經之儒</text>\n<text x=\"300\" y=\"108\" text-anchor=\"middle\" font-weight=\"600\">唐</text>\n<text x=\"300\" y=\"322\" text-anchor=\"middle\">楊倞・韓愈</text>\n<text x=\"440\" y=\"193\" text-anchor=\"middle\" font-weight=\"600\">宋</text>\n<text x=\"440\" y=\"322\" text-anchor=\"middle\">蘇軾・朱熹</text>\n<text x=\"560\" y=\"228\" text-anchor=\"middle\" font-weight=\"600\">明清</text>\n<text x=\"560\" y=\"322\" text-anchor=\"middle\">四庫・異端</text>\n<text x=\"700\" y=\"183\" text-anchor=\"middle\" font-weight=\"600\">清中葉</text>\n<text x=\"700\" y=\"322\" text-anchor=\"middle\">汪中・校勘</text>\n<text x=\"800\" y=\"148\" text-anchor=\"middle\" font-weight=\"600\">清末</text>\n<text x=\"800\" y=\"322\" text-anchor=\"middle\">王先謙</text>\n<text x=\"860\" y=\"118\" text-anchor=\"middle\" font-weight=\"600\">民初</text>\n<text x=\"860\" y=\"322\" text-anchor=\"middle\">兩極重估</text>\n</g>\n<g font-size=\"10.5\" opacity=\"0.75\" fill=\"currentColor\">\n<text x=\"140\" y=\"176\" text-anchor=\"middle\">比於記傳</text>\n<text x=\"300\" y=\"120\" text-anchor=\"middle\">大醇小疵</text>\n<text x=\"440\" y=\"240\" text-anchor=\"middle\">從頭到底皆不識</text>\n<text x=\"560\" y=\"272\" text-anchor=\"middle\">非十二子・性惡</text>\n<text x=\"700\" y=\"230\" text-anchor=\"middle\">有功於諸經</text>\n<text x=\"800\" y=\"196\" text-anchor=\"middle\">以禮為宗</text>\n<text x=\"858\" y=\"166\" text-anchor=\"middle\">功臣／罪人</text>\n</g>\n<text x=\"70\" y=\"348\" font-size=\"11.5\" opacity=\"0.7\" fill=\"currentColor\">曲線為示意，非量化；升降的每一次轉折，都對應一次道統、性善論或政治需要的變化。</text>\n</svg>\n</div>\n</figure>\n\n**升降的機制**。這條曲線為什麼是這個形狀？有三個機制。\n\n第一，**道統的建立**。韓愈倡道統，以孟子接孔子，荀子被排除在道統之外。宋人強化這個譜系，荀子就從「並稱」變成「異端」。這不是學理判斷，而是譜系安排：誰被寫進道統，誰就是正統。\n\n第二，**性善論的霸權**。宋以後，性善成為不可質疑的前提。荀子的性惡，因此不是一個可以討論的學說，而是一個必須被駁倒的錯誤。四庫所說的「口實」，正是這個意思：不是荀子其他部分不好，而是這兩篇太刺眼。\n\n第三，**政治需要的變化**。晚清批評專制，荀子被當作秦制的思想源頭；同時提倡啟蒙，荀子又被當作「制天命而用之」的先行者。同一個荀子，可以服務於相反的議程。這說明：荀學的升降，與其說是荀子本身的變化，不如說是讀者需要的變化。\n\n〔本文判斷〕荀子被低估的兩千年，本質上是一場「标签戰爭」：性惡、非十二子、李斯，三個標籤蓋過了其餘三十篇。而清代校勘學的貢獻，正在於把書重新讀通，讓標籤之外的內容重新可見。今天讀荀子，最大的好處也許是：可以越過標籤，直接看他怎麼論證。\n\n> **EN corresponding · The Rise and Fall of Xunzi's Reputation**\n>\n> In Han times Xunzi was a transmitter of the classics, listed among the Confucians and described by Liu Xiang as comparable to records. In Tang, Yang Liang placed him after Mencius, and Han Yu summed up the era's verdict: Mencius is pure, Xunzi and Yang Xiong are \"largely pure with small flaws\". Song Neo-Confucianism reversed this. Su Shi blamed Li Si's book-burning on his master's love of strange doctrines, and Zhu Xi delivered the harshest verdict of all: Xunzi and Yang Xiong did not merely get human nature wrong, they understood nothing from beginning to end. The Siku catalogue observed that the standing charges were always the same two chapters, \"Against the Twelve Masters\" and \"Human Nature Is Bad\". Qing philology revived the text without necessarily accepting the doctrine: Lu Wenzhao, Hao Yixing, Wang Niansun and Yu Yue collated it, Wang Zhong argued that the transmission of the Six Arts depended on Xunzi, and Wang Xianqian's preface historicised the doctrine of bad nature as a response to a disordered age and defined the whole system as centred on ritual. In the late Qing and early Republic the estimates split: one essay insists that the thirty-three chapters \"root themselves in Confucius\", another that \"the spread of Confucian learning owes much to Xun Qing, and the disaster of Confucian religion is also chiefly his crime\". The curve is driven less by Xunzi than by the changing needs of lineage-building, the supremacy of the doctrine of good nature, and political polemic.\n\n## 二十、結論：三個荀子，一個未解的問題\n\n兩千年來，荀子被切成三個人。\n\n**性惡的荀子**，是宋以後的標籤。提起荀子，先想到「人之性惡，其善者偽也」；提起性惡，先想到李斯與焚書。這個荀子最流行，也最單薄：他只是一個命題，一個被反覆駁倒的命題。四庫所說的「口實」，就是這個荀子。\n\n**禮義的荀子**，是清人的發現。王先謙說「論學論治皆以禮為宗」，汪中說他「有功於諸經」。這個荀子不談性惡的對錯，只談禮如何養欲、如何別異、如何制度化。他是〈禮論〉〈王制〉〈富國〉的作者，是那個把儒家從道德感化推進到制度設計的人。\n\n**傳經的荀子**，是漢代的事實。浮丘伯、申公、毛亨、張蒼，一條條譜系往上推，最後都指向蘭陵。這個荀子沒有哲學，只有傳承；沒有體系，只有文本。兩千年的經學，有一半從他手裡過。\n\n三個荀子，其實是一條線：性惡是診斷，禮義是處方，勸學是服藥的方法，傳經是把藥方留給後人。切開來看，每一個都不完整；合起來，才是《荀子》三十二篇。\n\n**一個未解的問題**。這條線有一個缺口，本文從第一節到現在，始終沒有替荀子補上：偽從哪裡來？\n\n性惡說斷言，人的善是「偽」，是人為的產物。偽從聖人來，聖人「積思慮，習偽故」而生禮義。但聖人也是人，聖人的性也是惡的；如果偽從性來，性就不是全惡；如果偽不從性來，它又從哪裡來？荀子的答案是「積」：\n\n> 故聖人也者，人之所積也。（《荀子・儒效》，B）\n\n聖人是人累積而成的。但「積」需要一個起點：第一塊土從哪裡來？第一念思慮從哪裡來？荀子沒有正面回答。他說「塗之人可以為禹」，說「可以為，未必能也」，把可能性與現實性分開；但可能性的根據，仍然是一個未經證明的預設〔本文判斷〕。\n\n這個缺口，後來被兩條路填補。一條是孟子的路：性本善，所以人人有善端，擴而充之即可。一條是荀子自己的路：性本惡，所以需要聖王制禮；但聖王從哪裡來，仍然要回到「積」。第一條路把善放在性裡，第二條路把善放在歷史裡。荀子選了第二條，卻沒有說明歷史的第一頁是怎麼寫的。\n\n**天人之分的另一面**。同樣的缺口，也出現在天人關係上。荀子說「天行有常」，說「制天命而用之」，把天從主宰降為條件。但「制」的依據是什麼？人憑什麼知道天的規律？他的答案是「知天」：聖人不求知天，卻能「其行曲治，其養曲適」。這等於說：人與天的契合，是一個既成的事實，而不是一個需要證明的命題。荀子把認識論的困難，轉化為修養論的任務：不是先問「我怎麼知道」，而是先問「我有沒有把心修到能知道」。這個轉化很聰明，卻也把問題推遲了。\n\n**為什麼今天還讀荀子**。不是因為他對了，也不是因為他錯了。而是因為他把儒家從「應該如何」推到「如何可能」：性惡問的是「人為什麼需要禮」，禮論問的是「禮如何養人」，王制問的是「群如何不爭」，天論問的是「人如何不靠天」。這些問題，孟子沒有問，莊子不屑問，法家問了卻給出另一種答案。荀子是那個把問題問到底的人。\n\n而他的答案，有一半是失敗的：性惡的論證有跳躍，偽的起源有循環，聖人的出現有預設。但失敗的答案，往往比成功的口號更有用，因為它把困難留在原地，讓後來的人看得見。\n\n〔本文判斷〕讀荀子的方法，也許是這樣：先讀〈勸學〉，看他如何相信人可以改變；再讀〈性惡〉，看他如何論證人必須改變；再讀〈禮論〉，看他如何設計改變的辦法；最後讀〈天論〉與〈王制〉，看他如何把改變推到社會與自然。四步走完，性惡就不再是一個標籤，而是一個起點。\n\n> **EN corresponding · Conclusion: Three Xunzis, One Open Question**\n>\n> Xunzi has been cut into three figures. The Xunzi of bad nature is the Song dynasty label, a single thesis endlessly refuted; the Xunzi of ritual and rightness is the Qing discovery, the author of the chapters on ritual, royal government and enriching the state; the Xunzi of classical transmission is the Han fact, the teacher behind the Mao and Lu Odes and the commentaries on the Spring and Autumn. They are one line: bad nature is the diagnosis, ritual is the prescription, learning is how the medicine is taken, and transmission is how the prescription reaches later generations. The line has a gap that this essay has not filled: where does artifice come from? If it comes from nature, nature is not wholly bad; if not, its origin is unexplained. Xunzi's answer is accumulation — the sage is what men accumulate — but the first accumulation needs a starting point he never supplies. The same gap appears in the separation of Heaven and man: the warrant for \"controlling Heaven's mandate\" is a harmony assumed rather than proved. We read Xunzi today not because he was right or wrong, but because he pushed Confucianism from \"what should be\" to \"how is it possible\", and because a failed answer that leaves the difficulty visible is often more useful than a successful slogan.\n\n## 附錄 A　荀子年表（有爭議者兩存）\n\n荀卿生卒無確證，《史記》只說「年五十始來游學」，未記年月。下表所繫年份，凡屬後人推定者，均標〔待核〕；事件以材料所載為據，材料不能定年者，繫於朝代而不強繫年。\n\n| 年代 | 事件 | 材料 | 信度 |\n|---|---|---|---|\n| 約前四世紀末 | 荀卿生於趙；邑里無考 | 《史記》卷七十四；劉向敘錄 | B〔待核〕 |\n| 約前四世紀末—前三世紀中葉 | 通行推定之生卒年 | 後人推算 | 〔待核〕 |\n| 齊宣王、襄王間 | 游學稷下；襄王時最為老師，三為祭酒 | 《史記》卷七十四 | B |\n| 約前265—前245 | 與臨武君議兵於趙孝成王前（劉向作「與孫臏議兵」） | 《荀子・議兵》；劉向敘錄 | B〔待核〕 |\n| 約前262 | 春申君以為蘭陵令 | 《史記》卷七十四 | B〔待核〕 |\n| 其間 | 客說春申君，荀卿去趙為上卿，復返楚 | 《戰國策》卷十四 | B |\n| 前238 | 春申君死，荀卿廢，因家蘭陵 | 《史記》卷七十四 | B |\n| 前238後 | 著書數萬言而卒，葬蘭陵 | 《史記》卷七十四 | B |\n| 前213後 | 《鹽鐵論》記李斯相秦，荀卿謂之不食 | 《鹽鐵論》卷四 | C〔待核〕 |\n| 西漢成帝時 | 劉向校書，定著三十二篇、十二卷 | 劉向敘錄 | B |\n| 東漢 | 班固著錄「孫卿子三十三篇」 | 《漢書》卷三十 | C |\n| 唐元和十三年（818） | 楊倞注成，分二十卷，改題《荀卿子》 | 楊倞〈荀子序〉 | B |\n| 北宋熙寧元年（1068） | 呂夏卿校定 | 王先謙〈例略〉 | B |\n| 南宋淳熙八年（1181） | 唐仲友台州刻本 | 王先謙〈例略〉 | B |\n| 清光緒十七年（1891） | 王先謙《荀子集解》二十卷刻成 | 集解序 | B |\n\n〔本文判斷〕年表的用處，不在給荀卿一個確定的生平，而在把「史傳明載的次序」與「後人推定的年份」分開。前者如「三為祭酒」「春申君死而廢」，次序清楚；後者如生卒、遊齊之年、蘭陵任期，皆靠推算。兩類混在同一張表裡，必須靠標記區分，否則讀者會把汪中的推算當作《史記》的記載。\n\n## 附錄 C　未竟書目\n\n- **生卒與遊齊之年**：本文兩存「年五十」與「年十五」二說，未及深考晁公武以下諸家的論證〔未竟〕。\n- **〈性惡〉與〈禮論〉的先後**：二篇互相發明，孰為初稿、孰為定論，本文未及判定〔未竟〕。\n- **〈非十二子〉的「五行」**：所斥子思、孟軻之「五行」究竟何指，聚訟千年，本文只列異說，不作定讞〔未竟〕。\n- **〈大略〉以下六篇的真偽**：楊倞已注為「弟子所引記傳雜事」，其中多少反映荀卿，本文未及逐篇比對〔未竟〕。\n- **楊倞改名的依據**：由《孫卿新書》改題《荀卿子》，是否因避漢宣帝諱，本文未及考〔未竟〕。\n- **蘭陵令的任期**：汪中「十八年」之說，中間去趙一段如何計入，本文從其說而未覆核〔未竟〕。\n- **漢志三十三篇**：與劉向敘錄三十三篇之差，本文兩存，未及比對隋唐志與宋人目錄〔未竟〕。\n- **早期寫本**：戰國秦漢簡帛未見《荀子》；敦煌殘卷、日本古寫本，本文未取得影印〔未竟〕。\n- **唐以前注家**：楊倞以前的《荀子》注釋，今皆不存，僅可由楊注引述窺其一二〔未竟〕。\n- **現代研究**：本文不評價當代荀學的理論建構，亦不介入英語學界關於「性惡」是否誤譯的爭論〔未竟〕。\n- **域外接受**：日本、朝鮮對《荀子》的接受與刊刻，本文未及〔未竟〕。\n\n〔本文判斷〕未竟書目不是免責聲明，而是把「本文沒做」與「本文做了但證據不足」分開。前者是範圍，後者是缺口；兩者都不應藏起來。\n\n## 附錄 D　版本、藏地與影本\n\n本附錄分三表：一、清光緒十七年刻本《荀子集解》的卷篇對照（本文引文定位的依據）；二、已下載或已見錄之影本清單；三、注家與版本名錄。信度字母依凡例四級，標的是「本文怎樣核對」，不是「這本書有多可信」。\n\n### 一、集解二十卷與三十二篇對照\n\n下表卷次依清光緒十七年刻本《荀子集解》各卷卷首題名與篇題，非據目錄推排。卷十七兼收〈性惡〉〈君子〉，卷十八兼收〈成相〉〈賦〉，卷二十兼收五篇，故二十卷而納三十二篇。\n\n| 卷 | 篇 | 卷 | 篇 |\n|---|---|---|---|\n| 一 | 勸學・修身 | 十一 | 彊國・天論 |\n| 二 | 不苟・榮辱 | 十二 | 正論 |\n| 三 | 非相・非十二子・仲尼 | 十三 | 禮論 |\n| 四 | 儒效 | 十四 | 樂論 |\n| 五 | 王制 | 十五 | 解蔽 |\n| 六 | 富國 | 十六 | 正名 |\n| 七 | 王霸 | 十七 | 性惡・君子 |\n| 八 | 君道 | 十八 | 成相・賦 |\n| 九 | 臣道・致士 | 十九 | 大略 |\n| 十 | 議兵 | 二十 | 宥坐・子道・法行・哀公・堯問 |\n\n### 二、影本清單\n\n| 書 | 冊數 | Internet Archive identifier | 本文用途 |\n|---|---:|---|---|\n| 清光緒十七年刻本《荀子集解》（北京大學圖書館藏 CADAL 掃描） | 10 | `02091525.cn`–`02091534.cn` | 卷首序、例略、卷十七已抽驗；其餘備列待核〔未竟〕 |\n| 《荀子考異》 | 1 | `02091524.cn` | 備列，未引〔未竟〕 |\n| 《摛藻堂四庫全書薈要》本《荀子》 | 3 | `06072284.cn`／`06082259.cn`／`06082260.cn` | 備列，未引〔未竟〕 |\n\n本文未逐葉目驗影本，故全部引文止於 B 級；影本編號備列於此，以俟覆核。白文代本用維基文庫楊倞注本錄文（注文已刪），王先謙《集解》各卷取同一網站所錄清光緒刻本文字；兩者皆非影本親核，不列 A。\n\n### 三、注家與版本名錄\n\n| 名 | 時代 | 書 | 本文所據 |\n|---|---|---|---|\n| 劉向 | 西漢 | 〈孫卿書敘錄〉 | 集解卷首附錄 |\n| 楊倞 | 唐 | 《荀子注》二十卷 | 序、篇題 |\n| 呂夏卿 | 北宋 | 校定本（今不存） | 王先謙〈例略〉轉述 |\n| 唐仲友 | 南宋 | 台州刻本 | 王先謙〈例略〉轉述 |\n| 黎庶昌 | 清 | 《古逸叢書》影摹台州本 | 王先謙〈例略〉轉述 |\n| 盧文弨・謝墉 | 清 | 校本 | 集解所採 |\n| 郝懿行 | 清 | 《荀子補注》 | 集解所採 |\n| 王念孫 | 清 | 《讀書雜志》 | 集解所採 |\n| 俞樾 | 清 | 《諸子平議》 | 集解所採 |\n| 王先謙 | 清 | 《荀子集解》二十卷 | 全書底本 |\n\n〔本文判斷〕把注家排成一表，可以看出一個現象：唐以前的注家幾乎全部失傳，今天能讀到的《荀子》注解，是楊倞一家獨傳、清人百家補苴的結果。這意味著我們對《荀子》的理解，從一開始就經過楊倞的篩選；他所分的卷、所定的篇第、所刪的重复，都是我们今天所謂「荀子」的一部分。\n\n> **EN corresponding · Appendices**\n>\n> The chronology separates events the sources state in order — three times libationer at Jixia, dismissal after Lord Chunshen's death — from dates later scholars inferred, such as his birth and death, the age at which he came to Qi, and the length of his tenure at Lanling. The list of unfinished work records what this essay did not do or could not prove: the relation between the chapters on bad nature and ritual, the meaning of the \"five phases\" attacked in \"Against the Twelve Masters\", the authenticity of the last six chapters, Yang Liang's reasons for renaming the book, the discrepancy between thirty-two and thirty-three chapters, early manuscripts, lost pre-Tang commentaries, and modern scholarship. The version appendix maps the twenty scrolls of the 1891 Collected Commentary onto the thirty-two chapters, lists the facsimiles consulted or reserved (the CADAL scan of the Guangxu edition, the textual variorum, the Siku Qieshuo edition), and names the commentators from Liu Xiang and Yang Liang to Lu Wenzhao, Hao Yixing, Wang Niansun, Yu Yue and Wang Xianqian. No facsimile was collated leaf by leaf, so every quotation stops at grade B.\n\n## 附錄 B　引文索引\n\n下表按引文編號排列，列出所據版本與篇目、在本文中所屬的節、以及引文字數。引文全文見正文各節；逐檔雜湊、版本與訪問日期見 `workspace/xunzi/manifest.json`。白文代本用「為」「說」等字形，清刻本錄文間用「爲」「説」等字形，各照所據，不靜默改字。\n\n| 版本・篇 | 卷・段校 | 所在節 | 字數 | 信度 |\n|---|---|---|---:|---|\n| 《荀子・非十二子》 | 卷三・3/4 | 導論：把「荀子」拆成五層 | 43 | B |\n| 《荀子・天論》 | 卷十一・1/3 | 導論：把「荀子」拆成五層 | 15 | B |\n| 《荀子・性惡》 | 卷十七・5/5 | 導論：把「荀子」拆成五層 | 31 | B |\n| 《史記》卷七十四 | － | 導論：把「荀子」拆成五層 | 16 | B |\n| 《四庫全書總目》卷九十一 | － | 導論：把「荀子」拆成五層 | 19 | B |\n| 《荀子・性惡》 | 卷十七・1/1 | 一、名相：性、偽、禮、義、分、群、天、心 | 17 | B |\n| 《荀子・禮論》 | 卷十三・1/2 | 一、名相：性、偽、禮、義、分、群、天、心 | 18 | B |\n| 《荀子・修身》 | 卷一・2/3 | 六、修身與不苟：士的自我技術 | 23 | B |\n| 《荀子・正名》 | 卷十六・2/3 | 九、正名：名實、約定與三惑 | 20 | B |\n| 《荀子・王制》 | 卷五・2/4 | 一、名相：性、偽、禮、義、分、群、天、心 | 31 | B |\n| 《荀子・天論》 | 卷十一・2/2 | 七、天論：天人之分與制天命 | 15 | B |\n| 《荀子・解蔽》 | 卷十五・3/3 | 一、名相：性、偽、禮、義、分、群、天、心 | 23 | B |\n| 《荀子・正名》 | 卷十六・1/1 | 一、名相：性、偽、禮、義、分、群、天、心 | 17 | B |\n| 劉向〈孫卿書敘錄〉 | － | 二、史料地圖：四層材料各能證明什麼 | 48 | B |\n| 楊倞〈荀子序〉 | － | 二、史料地圖：四層材料各能證明什麼 | 12 | B |\n| 楊倞〈荀子序〉 | － | 二、史料地圖：四層材料各能證明什麼 | 86 | B |\n| 《漢書》卷三十 | － | 二、史料地圖：四層材料各能證明什麼 | 20 | C |\n| 王先謙〈荀子集解例略〉 | － | 四、其書：從三百二十二篇到三十二篇 | 72 | B |\n| 王先謙〈荀子集解例略〉 | － | 四、其書：從三百二十二篇到三十二篇 | 43 | B |\n| 王先謙〈荀子集解序〉 | － | 四、其書：從三百二十二篇到三十二篇 | 10 | B |\n| 王先謙〈荀子集解序〉 | － | 四、其書：從三百二十二篇到三十二篇 | 31 | B |\n| 《史記》卷七十四 | － | 三、其人：趙人、稷下祭酒與蘭陵令 | 105 | B |\n| 《史記》卷七十四 | － | 三、其人：趙人、稷下祭酒與蘭陵令 | 37 | B |\n| 《史記》卷七十四 | － | 三、其人：趙人、稷下祭酒與蘭陵令 | 12 | B |\n| 《史記》卷七十四 | － | 三、其人：趙人、稷下祭酒與蘭陵令 | 68 | B |\n| 《史記》卷八十七 | － | 三、其人：趙人、稷下祭酒與蘭陵令 | 102 | B |\n| 《戰國策》卷十四〈楚策四〉 | － | 三、其人：趙人、稷下祭酒與蘭陵令 | 27 | B |\n| 《鹽鐵論》卷四〈毀學〉 | － | 三、其人：趙人、稷下祭酒與蘭陵令 | 36 | C |\n| 汪中《述學・荀卿子通論》 | － | 三、其人：趙人、稷下祭酒與蘭陵令 | 16 | C |\n| 汪中《述學・荀卿子通論》 | － | 三、其人：趙人、稷下祭酒與蘭陵令 | 14 | C |\n| 《荀子・勸學》 | 卷一・10/11 | 五、勸學：學不可以已 | 74 | B |\n| 《荀子・勸學》 | 卷一・3/3 | 五、勸學：學不可以已 | 16 | B |\n| 《荀子・勸學》 | 卷一・4/4 | 五、勸學：學不可以已 | 20 | B |\n| 《荀子・勸學》 | 卷一・2/2 | 五、勸學：學不可以已 | 13 | B |\n| 《荀子・勸學》 | 卷一・1/1 | 五、勸學：學不可以已 | 7 | B |\n| 《荀子・修身》 | 卷一・2/2 | 六、修身與不苟：士的自我技術 | 23 | B |\n| 《荀子・修身》 | 卷一・2/2 | 六、修身與不苟：士的自我技術 | 11 | B |\n| 《荀子・不苟》 | 卷二・4/4 | 六、修身與不苟：士的自我技術 | 27 | B |\n| 《荀子・勸學》 | 卷一・3/4 | 五、勸學：學不可以已 | 33 | B |\n| 《荀子・天論》 | 卷十一・1/3 | 七、天論：天人之分與制天命 | 15 | B |\n| 《荀子・天論》 | 卷十一・2/2 | 七、天論：天人之分與制天命 | 14 | B |\n| 《荀子・天論》 | 卷十一・6/6 | 七、天論：天人之分與制天命 | 36 | B |\n| 《荀子・天論》 | 卷十一・5/5 | 七、天論：天人之分與制天命 | 53 | B |\n| 《荀子・天論》 | 卷十一・4/4 | 七、天論：天人之分與制天命 | 29 | B |\n| 《荀子・天論》 | 卷十一・8/10 | 七、天論：天人之分與制天命 | 71 | B |\n| 《荀子・解蔽》 | 卷十五・3/3 | 八、解蔽：虛壹而靜 | 16 | B |\n| 《荀子・解蔽》 | 卷十五・3/3 | 八、解蔽：虛壹而靜 | 22 | B |\n| 《荀子・解蔽》 | 卷十五・1/1 | 八、解蔽：虛壹而靜 | 6 | B |\n| 《荀子・解蔽》 | 卷十五・15/18 | 八、解蔽：虛壹而靜 | 122 | B |\n| 《荀子・解蔽》 | 卷十五・5/8 | 八、解蔽：虛壹而靜 | 58 | B |\n| 《荀子・解蔽》 | 卷十五・1/1 | 八、解蔽：虛壹而靜 | 10 | B |\n| 《荀子・正名》 | 卷十六・4/5 | 九、正名：名實、約定與三惑 | 28 | B |\n| 《荀子・正名》 | 卷十六・2/2 | 九、正名：名實、約定與三惑 | 17 | B |\n| 《荀子・正名》 | 卷十六・2/2 | 九、正名：名實、約定與三惑 | 16 | B |\n| 《荀子・正名》 | 卷十六・3/3 | 九、正名：名實、約定與三惑 | 25 | B |\n| 《荀子・正名》 | 卷十六・2/3 | 九、正名：名實、約定與三惑 | 16 | B |\n| 《荀子・性惡》 | 卷十七・2/2 | 十、性惡：性偽之分與塗之人可為禹 | 11 | B |\n| 《荀子・性惡》 | 卷十七・2/3 | 十、性惡：性偽之分與塗之人可為禹 | 25 | B |\n| 《荀子・性惡》 | 卷十七・2/2 | 十、性惡：性偽之分與塗之人可為禹 | 27 | B |\n| 《荀子・性惡》 | 卷十七・1/1 | 十、性惡：性偽之分與塗之人可為禹 | 9 | B |\n| 《荀子・性惡》 | 卷十七・7/7 | 十、性惡：性偽之分與塗之人可為禹 | 73 | B |\n| 《荀子・性惡》 | 卷十七・3/3 | 十、性惡：性偽之分與塗之人可為禹 | 21 | B |\n| 《荀子・禮論》 | 卷十三・1/2 | 十一、禮論：欲望的度量與三本 | 18 | B |\n| 《荀子集解》卷十七（楊倞注） | － | 一、名相：性、偽、禮、義、分、群、天、心 | 24 | B |\n| 《荀子・禮論》 | 卷十三・10/10 | 十一、禮論：欲望的度量與三本 | 73 | B |\n| 《荀子・禮論》 | 卷十三・5/5 | 十一、禮論：欲望的度量與三本 | 31 | B |\n| 《荀子・禮論》 | 卷十三・4/4 | 十一、禮論：欲望的度量與三本 | 26 | B |\n| 《荀子・禮論》 | 卷十三・4/5 | 十一、禮論：欲望的度量與三本 | 36 | B |\n| 《荀子・禮論》 | 卷十三・1/1 | 十一、禮論：欲望的度量與三本 | 11 | B |\n| 《荀子・禮論》 | 卷十三・2/3 | 十一、禮論：欲望的度量與三本 | 27 | B |\n| 《荀子・樂論》 | 卷十四・2/2 | 十二、樂論：合同別異 | 23 | B |\n| 《荀子・樂論》 | 卷十四・0/0 | 十二、樂論：合同別異 | 8 | B |\n| 《荀子・樂論》 | 卷十四・3/3 | 十二、樂論：合同別異 | 17 | B |\n| 《荀子・樂論》 | 卷十四・2/2 | 十二、樂論：合同別異 | 18 | B |\n| 《荀子・王制》 | 卷五・5/6 | 十三、王制：群、分、義 | 47 | B |\n| 《荀子・王制》 | 卷五・4/4 | 十三、王制：群、分、義 | 23 | B |\n| 《荀子・王制》 | 卷五・1/1 | 十三、王制：群、分、義 | 16 | B |\n| 《荀子・富國》 | 卷六・3/3 | 十四、富國與王霸：節用裕民與三種立國 | 16 | B |\n| 《荀子・富國》 | 卷六・2/2 | 十四、富國與王霸：節用裕民與三種立國 | 12 | B |\n| 《荀子・富國》 | 卷六・2/2 | 十四、富國與王霸：節用裕民與三種立國 | 12 | B |\n| 《荀子・王霸》 | 卷七・0/1 | 十四、富國與王霸：節用裕民與三種立國 | 10 | B |\n| 《荀子・王制》 | 卷五・0/1 | 十三、王制：群、分、義 | 10 | B |\n| 《荀子・王制》 | 卷五・1/1 | 十三、王制：群、分、義 | 9 | B |\n| 《荀子・議兵》 | 卷十・2/2 | 十五、議兵：仁義之兵與四等軍制 | 11 | B |\n| 《荀子・議兵》 | 卷十・2/2 | 十五、議兵：仁義之兵與四等軍制 | 15 | B |\n| 《荀子・議兵》 | 卷十・1/1 | 十五、議兵：仁義之兵與四等軍制 | 11 | B |\n| 《荀子・議兵》 | 卷十・2/2 | 十五、議兵：仁義之兵與四等軍制 | 12 | B |\n| 《荀子・非十二子》 | 卷三・3/4 | 十六、非十二子：一次思想史的清算 | 43 | B |\n| 《荀子・非十二子》 | 卷三・14/17 | 十六、非十二子：一次思想史的清算 | 131 | B |\n| 《荀子・非十二子》 | 卷三・2/2 | 十六、非十二子：一次思想史的清算 | 19 | B |\n| 《荀子・儒效》 | 卷四・5/5 | 十七、儒效：大儒之效與知行 | 37 | B |\n| 《荀子・儒效》 | 卷四・4/4 | 十七、儒效：大儒之效與知行 | 21 | B |\n| 《荀子・儒效》 | 卷四・4/4 | 十七、儒效：大儒之效與知行 | 23 | B |\n| 《荀子・成相》 | 卷十八・3/3 | 四、其書：從三百二十二篇到三十二篇 | 29 | B |\n| 《荀子・成相》 | 卷十八・0/1 | 四、其書：從三百二十二篇到三十二篇 | 16 | B |\n| 《荀子・賦》 | 卷十八・3/3 | 四、其書：從三百二十二篇到三十二篇 | 15 | B |\n| 《荀子・堯問》 | 卷二十・3/3 | 四、其書：從三百二十二篇到三十二篇 | 18 | B |\n| 《荀子・君子》 | 卷十七・1/2 | 四、其書：從三百二十二篇到三十二篇 | 11 | B |\n| 《史記》卷七十四 | － | 十八、弟子與傳經：李斯、浮丘伯與六藝 | 12 | B |\n| 《史記》卷八十七 | － | 十八、弟子與傳經：李斯、浮丘伯與六藝 | 10 | B |\n| 汪中《述學・荀卿子通論》 | － | 十八、弟子與傳經：李斯、浮丘伯與六藝 | 8 | C |\n| 汪中《述學・荀卿子通論》 | － | 十八、弟子與傳經：李斯、浮丘伯與六藝 | 8 | C |\n| 汪中《述學・荀卿子通論》 | － | 十八、弟子與傳經：李斯、浮丘伯與六藝 | 10 | C |\n| 汪中《述學・荀卿子通論》 | － | 十八、弟子與傳經：李斯、浮丘伯與六藝 | 10 | C |\n| 汪中《述學・荀卿子通論》 | － | 十八、弟子與傳經：李斯、浮丘伯與六藝 | 12 | C |\n| 韓愈〈讀荀〉 | － | 十九、荀學升降：從大醇小疵到「孔教之罪」 | 136 | C |\n| 蘇軾〈荀卿論〉 | － | 十九、荀學升降：從大醇小疵到「孔教之罪」 | 22 | C |\n| 《朱子語類》卷一百三十七 | － | 十九、荀學升降：從大醇小疵到「孔教之罪」 | 17 | C |\n| 《四庫全書總目》卷九十一 | － | 十九、荀學升降：從大醇小疵到「孔教之罪」 | 21 | B |\n| 〈辨荀子〉 | － | 十九、荀學升降：從大醇小疵到「孔教之罪」 | 30 | C |\n| 〈讀荀子書後〉 | － | 十九、荀學升降：從大醇小疵到「孔教之罪」 | 33 | C |\n| 汪中《述學・荀卿子通論》 | － | 十九、荀學升降：從大醇小疵到「孔教之罪」 | 15 | C |\n| 王先謙〈荀子集解序〉 | － | 十九、荀學升降：從大醇小疵到「孔教之罪」 | 16 | B |\n| 王先謙〈荀子集解序〉 | － | 十九、荀學升降：從大醇小疵到「孔教之罪」 | 28 | B |\n| 《荀子・解蔽》 | 卷十五・1/1 | 八、解蔽：虛壹而靜 | 10 | B |\n| 《荀子・勸學》 | 卷一・2/2 | 五、勸學：學不可以已 | 18 | B |\n| 《荀子・儒效》 | 卷四・2/2 | 二十、結論：三個荀子，一個未解的問題 | 12 | B |\n| 《荀子・天論》 | 卷十一・3/4 | 一、名相：性、偽、禮、義、分、群、天、心 | 22 | B |\n\n**統計**：引文 118 條，其中 A（影本親核）0、B（定本錄文）103、C（通行錄文）15、D（轉引）0。「段校」欄為該條引文按句讀切分後，能在清光緒十七年刻本《荀子集解》相應卷次中逐段找到的比例；因集解經文每句下即附楊倞注，長句被注文隔斷，故未達 100% 者，多因字形小異或跨注切分，非必異文〔待核〕。\n\n\n## 參考來源與版本說明\n\n本文材料分四組，信度依凡例四級。所有網頁材料訪問日期均為 2026-12-07（+08:00），逐條 revid 與雜湊見 `workspace/xunzi/manifest.json`。\n\n**一、白文與經文（B）**\n\n- 《荀子》三十二篇白文：維基文庫楊倞注本錄文，注文已刪，底本未署；本文用作引文代本，並以清光緒十七年刻本《集解》各卷覆核。\n- 王先謙《荀子集解》：維基文庫所錄清光緒十七年刻本，含卷首王先謙序、楊倞序、例略、劉向敘錄、新目錄、攷證上下及二十卷正文。\n\n**二、史傳、敘錄與目錄（B／C）**\n\n- 《史記》卷七十四〈孟子荀卿列傳〉、卷八十七〈李斯列傳〉（B）。\n- 《戰國策》卷十四〈楚策四〉（B）。\n- 劉向〈孫卿書敘錄〉（B，集解卷首附錄）。\n- 《漢書》卷三十〈藝文志〉（C）。\n- 《鹽鐵論》卷四〈毀學〉（C）。\n\n**三、注疏與校勘（B）**\n\n- 楊倞〈荀子序〉（B）。\n- 《欽定四庫全書總目》卷九十一〈子部・儒家類〉浙本（B）。\n- 王先謙〈荀子集解序〉〈例略〉（B）。\n- 清光緒十七年刻本《荀子集解》影本：Internet Archive `02091525.cn`–`02091534.cn`（北京大學圖書館藏 CADAL 掃描，十冊）；《荀子考異》`02091524.cn`；《摛藻堂四庫全書薈要》本《荀子》`06072284.cn`／`06082259.cn`／`06082260.cn`。以上影本已下載，未逐葉目驗，故不列 A〔未竟〕。\n\n**四、接受與批評（C）**\n\n- 韓愈〈讀荀〉、蘇軾〈荀卿論〉、《朱子語類》卷一百三十七、汪中《述學・荀卿子通論》、〈辨荀子〉、〈讀荀子書後〉。\n\n**版本說明**。本文引文一律照所據錄文逐字過錄，異體字、古今字、通假字各仍其舊，不歸一、不靜默改字；同一篇在不同來源中字形有異者（如「為／爲」「說／説」「強／彊」），以該條所據之本為準，並於附錄 B 標明卷次與信度。維基文庫錄文未署底本者，只能作定本錄文使用（B），不能充當影本親核（A）。清刻本經每句下附楊倞注，長句被注文隔斷，故「段校」未達百分之百者，多因跨注切分或字形小異，非必異文〔待核〕。\n\n〔本文判斷〕把來源分四組，不是為了排出高下，而是為了標明每一條材料「能證明什麼」。白文能證明今本面貌，史傳能證明漢人的記憶，注疏能證明各時代的讀法，接受史能證明升降的曲線。四者各有其用，也各有其界；越界使用，才是真正的失真。\n", "data_source": "", "data_pool": "practice", "back": {"tab": "gap", "label": "文献页 · 儒学与经学"}, "updated_at": "2026-12-07"};
+</script>
+<script>
+// ═══ 独立文章页渲染器 (articles/<id>.html) ═══
+// ARTICLE 已由 build.py 内嵌；依赖 common.js 中的 _mdFullToHTML/_mdInline/_mdDocEmbed。
+function renderArticle(){
+  var a=(typeof ARTICLE!=='undefined')?ARTICLE:null;
+  var root=document.getElementById('article-root');
+  if(!root){return;}
+  if(!a){root.innerHTML='<p style=font-size:0.85em;color:var(--red)>文章数据缺失（ARTICLE 未定义）。</p>';return;}
+
+  var embed=(typeof _mdDocEmbed==='function')?_mdDocEmbed(a.doc_md||''):{html:'',toc:[]};
+  var h='';
+
+  // ── 面包屑 ──
+  h+='<div style="font-size:0.74em;color:var(--text2);margin-bottom:12px;">';
+  h+='<a href="../index.html" style="color:var(--blue);text-decoration:none">主页</a> › ';
+  h+='<a href="index.html" style="color:var(--blue);text-decoration:none">独立文章目录</a>';
+  if(a.back && a.back.tab){
+    h+=' › <a href="../tabs/'+a.back.tab+'.html" style="color:var(--blue);text-decoration:none">'+a.back.label+'</a>';
+  }
+  h+='</div>';
+
+  // ── 页头横幅 ──
+  h+='<div style="background:linear-gradient(120deg,rgba(184,134,60,0.12),rgba(94,139,158,0.08));border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin-bottom:16px;">';
+  h+='  <div style="font-size:0.76em;color:var(--text2);letter-spacing:0.5px">📄 独立文章页</div>';
+  h+='  <h2 data-skip-toc="1" style="color:var(--gold);margin:6px 0 4px">'+(a.icon?a.icon+' ':'')+a.title+'</h2>';
+  if(a.title_sub)h+='  <div style="font-size:0.85em;color:var(--text2)">'+a.title_sub+'</div>';
+  if(a.title_en)h+='  <div class="en-line" style="font-size:0.8em;color:var(--text2);font-style:italic">'+a.title_en+'</div>';
+  if(a.version)h+='  <div style="font-size:0.78em;color:var(--text2);margin-top:6px">'+a.version+'</div>';
+  if(a.back && a.back.tab){
+    h+='  <a href="../tabs/'+a.back.tab+'.html" style="font-size:0.75em;color:var(--blue);margin-top:10px;display:inline-block">← 返回 '+a.back.label+'</a>';
+  }
+  h+='</div>';
+
+  // ── 导览 ──
+  if(a.meta){
+    h+='<div class="section" style="border-left:4px solid var(--gold)" data-chrome="1"><h2>📌 导览</h2>';
+    h+='<p style="font-size:0.8em;line-height:1.9;white-space:pre-line">'+_mdInline(a.meta)+'</p></div>';
+  }
+
+  // ── 自动目录 ──
+  if(embed.toc.length){
+    h+='<div class="section" data-chrome="1"><h2>🧭 本文目录</h2>';
+    h+='<div style="column-width:250px;column-gap:26px;font-size:0.8em;line-height:1.75">';
+    embed.toc.forEach(function(t){
+      var pad=(t.lv>2?'padding-left:'+((t.lv-2)*16)+'px;':'');
+      h+='<div style="'+pad+'"><a href="#'+t.id+'" style="color:'+(t.lv===2?'var(--gold)':'var(--text2)')+';text-decoration:none">'+t.text+'</a></div>';
+    });
+    h+='</div></div>';
+  }
+
+  // ── 会众全景流程图（MiaoyanFlow；简明结构流程图；置于目录之后、全文之前）──
+  if((typeof renderMiaoyanFlow==='function')&&(typeof ARTICLE_ASSEMBLY!=='undefined')&&ARTICLE_ASSEMBLY&&(ARTICLE_ASSEMBLY.classes||[]).length){
+    h+='<div class="section" data-chrome="1" id="article-flow" style="border-left:4px solid var(--gold)"></div>';
+  }
+
+  // ── 全文 ──
+  h+='<div class="section" style="border-left:4px solid var(--gold)" id="article-full">';
+  h+='<h2 data-skip-toc="1" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px"><span>📄 '+a.title+' · 全文</span>';
+  h+='<span style="display:flex;gap:6px;flex-wrap:wrap">';
+  // 名相会处知识图谱：仅当 build.py 内嵌了 ARTICLE_GRAPH（即 SQLite 中有本文名相表）时出现
+  if((typeof ARTICLE_GRAPH!=='undefined')&&ARTICLE_GRAPH&&(ARTICLE_GRAPH.terms||[]).length){
+    var _n=(ARTICLE_GRAPH.terms||[]).length,_e=(ARTICLE_GRAPH.links||[]).length;
+    h+='<button class="f-nav-btn" onclick="openGraphPanel()" title="查看本文名相节点、边与信度分级">🕸 名相会处（'+_n+' 节点／'+_e+' 边）</button>';
+  }
+  // 会众名号数据剖面：仅当 build.py 内嵌了 ARTICLE_EDA（SQLite 中有本文 EDA 表）时出现
+  if((typeof ARTICLE_EDA!=='undefined')&&ARTICLE_EDA&&ARTICLE_EDA.payload){
+    var _m=ARTICLE_EDA.metrics||{};
+    h+='<button class="f-nav-btn" onclick="edaGo()" title="查看会众名号的词素切分、语义域、群组剖面与共现网络">🔬 会众名号剖面（'+(_m.tokens_total||0)+' 词素位／'+(_m.distinct_tokens||0)+' 词素）</button>';
+  }
+  // 数据科学层：仅当 build.py 内嵌 ARTICLE_BI（本文有 miaoyan_bi.yaml 分析）时出现
+  if((typeof ARTICLE_BI!=='undefined')&&ARTICLE_BI&&(typeof renderArticleBI==='function')){
+    var _b=(ARTICLE_BI.scorecard&&ARTICLE_BI.scorecard.items)||[];
+    h+='<button class="f-nav-btn" onclick="biGo()" title="跳至数据科学分析层：漏斗、语义域、交叉表、相似度、聚类、PCA、网络与稳健性">📊 数据科学（'+_b.length+' 项）</button>';
+  }
+  // 数据科学层（四视角）：仅当 build.py 内嵌 ARTICLE_DS（本文有 *_studies.yaml）时出现
+  if((typeof ARTICLE_DS!=='undefined')&&ARTICLE_DS&&ARTICLE_DS.linguistic){
+    h+='<button class="f-nav-btn" onclick="dsGo()" title="跳至数据科学层：语言统计·代数组合·拓扑·几何（同调·谱几何）四视角">📐 数据科学（四视角）</button>';
+  }
+  // 连环画 · 分镜信息图：仅当 build.py 内嵌 MIAOYAN_NARR / MIAOYAN_SB 任一时出现
+  // （静态版面 + 维度信息图，取代原两套 Canvas 播放器）
+  if((typeof renderStoryComic==='function')&&
+     (((typeof MIAOYAN_NARR!=='undefined')&&MIAOYAN_NARR&&(MIAOYAN_NARR.beats||[]).length)||
+      ((typeof MIAOYAN_SB!=='undefined')&&MIAOYAN_SB&&(MIAOYAN_SB.acts||[]).length))){
+    var _parts=[];
+    if((typeof MIAOYAN_SB!=='undefined')&&MIAOYAN_SB&&(MIAOYAN_SB.acts||[]).length){
+      var _sbn=0;(MIAOYAN_SB.acts||[]).forEach(function(x){_sbn+=((x.shots)||[]).length;});
+      _parts.push(MIAOYAN_SB.acts.length+' 幕 '+_sbn+' 镜');
+    }
+    if((typeof MIAOYAN_NARR!=='undefined')&&MIAOYAN_NARR&&(MIAOYAN_NARR.beats||[]).length){
+      _parts.push(MIAOYAN_NARR.beats.length+' 拍');
+    }
+    h+='<button class="f-nav-btn" onclick="comicGo()" title="跳至连环画式分镜总览与各维度信息图（静态·可检索可打印）">🎞 连环画·信息图（'+_parts.join(' · ')+'）</button>';
+  }
+  // 会众全景流程：仅当 build.py 内嵌了 ARTICLE_ASSEMBLY 且已加载 renderMiaoyanFlow 时出现
+  if((typeof renderMiaoyanFlow==='function')&&(typeof ARTICLE_ASSEMBLY!=='undefined')&&ARTICLE_ASSEMBLY&&(ARTICLE_ASSEMBLY.classes||[]).length){
+    var _afc=(ARTICLE_ASSEMBLY.classes||[]),_afn=0;_afc.forEach(function(c){_afn+=(c.members||[]).length;});
+    h+='<button class="f-nav-btn" onclick="flowGo()" title="跳至会众全景流程图：依经文列次四十类五环之结构流程图">🗺️ 全景流程（'+_afc.length+' 类／'+_afn+' 名）</button>';
+  }
+  h+='<button id="article-en-toggle" class="f-nav-btn" onclick="toggleArticleEN()" title="在「含英文批注」与「仅中文正文」之间切换显示">🌐 英文批注：显示</button>';
+  h+='</span></h2>';
+  h+=embed.html;
+  h+='</div>';
+
+  // ── 会众名号数据剖面（EDA；仅当 build.py 内嵌 ARTICLE_EDA 时出现，由 common.js renderArticleEDA 填充）──
+  // 交互面板一律纳入默认折叠壳（panel-fold），点开方显；内容渲染入壳内 #article-eda-inner。
+  if((typeof ARTICLE_EDA!=='undefined')&&ARTICLE_EDA&&ARTICLE_EDA.payload){
+    h+='<div class="section" data-chrome="1" id="article-eda" style="border-left:4px solid var(--gold);padding:0">';
+    h+=(typeof _foldShellHtml==='function')?_foldShellHtml('article-eda-inner','🔬 会众名号 · 数据剖面（交互）'):'';
+    h+='</div>';
+  }
+
+  // ── 相关艺术品 · 文物 · 壁画 · 考古（renderArticleArtifacts 自带 <details> 折叠，无需再包）──
+  if((typeof ARTICLE_ARTIFACTS!=='undefined')&&ARTICLE_ARTIFACTS&&(ARTICLE_ARTIFACTS.items||[]).length){
+    h+='<div class="section" data-chrome="1" id="article-artifacts" style="border-left:4px solid var(--gold)"></div>';
+  }
+
+  // ── 数据科学层（miaoyan_bi.yaml 解释层；置于页脚之前）──
+  // 面板自带 h2，恒展开会成附录十一后之独立一节；今包进折叠壳，内容渲染入 #bi-report-inner。
+  if(typeof renderArticleBI==='function'){
+    try{
+      var _biHtml=renderArticleBI();
+      if(_biHtml){
+        h+='<div class="section" data-chrome="1" style="border-left:4px solid var(--gold);padding:0">';
+        h+=(typeof _foldShellHtml==='function')?_foldShellHtml('bi-report-inner','📊 数据科学（解释·交互）'):_biHtml;
+        h+='</div>';
+      }
+    }catch(e){}
+  }
+
+  // ── 数据科学层（四视角）面板：仅当内嵌 ARTICLE_DS 时出现（内容渲染入壳内 #ds-inner）──
+  if((typeof ARTICLE_DS!=='undefined')&&ARTICLE_DS&&ARTICLE_DS.linguistic){
+    h+='<div class="section" data-chrome="1" id="article-ds" style="border-left:4px solid var(--gold);padding:0">';
+    h+=(typeof _foldShellHtml==='function')?_foldShellHtml('ds-inner','📐 数据科学 · 四视角（语言统计·代数组合·拓扑·几何（同调·谱））'):'';
+    h+='</div>';
+  }
+
+  // ── 连环画式分镜总览 + 维度信息图（story_comic.js；静态零 Canvas）──
+  // 仅当内嵌 MIAOYAN_NARR 或 MIAOYAN_SB 时出现；内容渲染入壳内 #story-comic-inner。
+  if((typeof renderStoryComic==='function')&&
+     (((typeof MIAOYAN_NARR!=='undefined')&&MIAOYAN_NARR&&(MIAOYAN_NARR.beats||[]).length)||
+      ((typeof MIAOYAN_SB!=='undefined')&&MIAOYAN_SB&&(MIAOYAN_SB.acts||[]).length))){
+    h+='<div class="section" data-chrome="1" id="story-comic" style="border-left:4px solid var(--gold);padding:0">';
+    h+=(typeof _foldShellHtml==='function')?_foldShellHtml('story-comic-inner','🎞 连环画 · 分镜信息图'):'';
+    h+='</div>';
+  }
+
+  // ── 页脚 ──
+  h+='<div style="margin-top:18px;padding-top:10px;border-top:1px solid var(--line);font-size:0.74em;color:var(--text2)">';
+  h+='<a href="index.html" style="color:var(--blue);text-decoration:none">📚 返回独立文章目录</a>';
+  if(a.back && a.back.tab){
+    h+=' · <a href="../tabs/'+a.back.tab+'.html" style="color:var(--blue);text-decoration:none">'+a.back.label+'</a>';
+  }
+  h+='</div>';
+
+  root.innerHTML=h;
+
+  function revealArticleTarget(el) {
+    if (window._reveal) window._reveal(el);
+    if (el.classList && el.classList.contains('secfold')) {
+      el.classList.remove('is-folded');
+      el.setAttribute('aria-expanded', 'true');
+    }
+    return el;
+  }
+
+  // 目录和文内引用须先展开折叠祖先，再避开顶部 sticky 页头。
+  root.addEventListener('click', function (e) {
+    if (e.defaultPrevented || e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    var a = e.target.closest ? e.target.closest('a[href^="#"]') : null;
+    if (!a) return;
+    var el = document.getElementById(a.getAttribute('href').slice(1));
+    if (!el) return;
+    e.preventDefault();
+    revealArticleTarget(el);
+    var sticky = document.getElementById('page-top');
+    var gap = sticky ? sticky.getBoundingClientRect().height + 8 : 0;
+    window.scrollTo({ top: Math.max(0, el.getBoundingClientRect().top + window.scrollY - gap), behavior: 'smooth' });
+    if (history.replaceState) history.replaceState(null, '', '#' + el.id);
+  });
+
+  // ── 命中文档名相（自动扫描＋显式标记）──
+  if(typeof _markTermRefs==='function' && document.getElementById('article-full')){
+    _markTermRefs('#article-full');
+  }
+  // ── 正文配图收为缩略图，点击看原图 ──
+  if(typeof initDocImages==='function' && document.getElementById('article-full')){
+    initDocImages('#article-full');
+  }
+  // ── 相关艺术品/文物/壁画/考古（默认折叠）──
+  if(typeof renderArticleArtifacts==='function' && document.getElementById('article-artifacts')){
+    renderArticleArtifacts('#article-artifacts');
+  }
+  // ── 会众名号数据剖面（EDA）：渲染入折叠壳内 ──
+  if(typeof renderArticleEDA==='function' && document.getElementById('article-eda-inner')){
+    renderArticleEDA('#article-eda-inner');
+  }
+  // ── 数据科学层（BI）：渲染入折叠壳内 #bi-report-inner（此前只发空壳，面板恒为空，2026-10-08 修复）──
+  if(typeof renderArticleBI==='function' && document.getElementById('bi-report-inner')){
+    try{ document.getElementById('bi-report-inner').innerHTML=renderArticleBI(); }catch(e){ console.warn('bi', e); }
+  }
+  // ── 数据科学层（四视角）：渲染入折叠壳内 #ds-inner ──
+  if(typeof renderDataScience==='function' && document.getElementById('ds-inner')){
+    try{ renderDataScience('#ds-inner'); }catch(e){ console.warn('ds', e); }
+  }
+
+  // ── 会众全景流程图（MiaoyanFlow；简明结构流程图）──
+  if(typeof renderMiaoyanFlow==='function' && document.getElementById('article-flow')){
+    try{ renderMiaoyanFlow('#article-flow'); }catch(e){ console.warn('flow', e); }
+  }
+
+  // ── 连环画 · 分镜信息图（静态）：渲染入折叠壳内 #story-comic-inner ──
+  if(typeof renderStoryComic==='function' && document.getElementById('story-comic-inner')){
+    try{ renderStoryComic('#story-comic-inner'); }catch(e){ console.warn('story-comic', e); }
+  }
+
+  // ── 阅读模式：识别「英文/术语批注」块，支持仅中文正文切换 ──
+  _initArticleENMode();
+
+  // ── 章节级折叠：h2/h3/h4/h5 分级折叠（默认全部折叠；标题 ▾ 号点击可单独收展）──
+  // 依站点设置：正文（含附录）所有标题层次默认折叠。
+  // 惟 EDA/数据科学/连环画·信息图 三面板已各自纳入 <details class="panel-fold"> 折叠壳，
+  // 若再施 _foldDoc 便会「壳折叠＋内层节折叠」双重套叠，点开壳仍见其内复折——故此处不再对
+  // 该三者施折叠；仅正文 #article-full 与页首会众流程 #article-flow 仍按 h2–h5 分级折叠。
+  // 各节工具栏一概不生成（noBar），改由页首「一套」页面级控件统管全页折叠/展开。
+  if(typeof _foldDoc==='function'){
+    try{ _foldDoc('#article-full', {noBar:true}); }catch(e){}
+    try{ _foldDoc('#article-flow .miaoyan-flow', {label:'会众全景流程', noBar:true}); }catch(e){}
+  }
+  // ── 页面级统一控件：整页仅此一对「全部折叠／全部展开」，兼管章节折叠与 <details>（表·图）──
+  if(typeof _installPageBar==='function'){
+    try{ _installPageBar({mountSel:'#article-full', rootSel:'#article-root'}); }catch(e){}
+  }
+
+  // ── 支持 #锚点 直达（目录跳转用真实 id 锚点；先展开折叠祖先节）──
+  if(location.hash){
+    setTimeout(function(){
+      var el=document.getElementById(location.hash.slice(1));
+      if (el) {
+        revealArticleTarget(el);
+        var sticky = document.getElementById('page-top');
+        var gap = sticky ? sticky.getBoundingClientRect().height + 8 : 0;
+        window.scrollTo({ top: Math.max(0, el.getBoundingClientRect().top + window.scrollY - gap), behavior: 'auto' });
+      }
+    },80);
+  }
+  // ── Mermaid 图表渲染（已禁用，使用 HTML/CSS 可视化） ──
+}
+
+if(document.readyState!=='loading'){renderArticle();}
+else{document.addEventListener('DOMContentLoaded',renderArticle);}
+
+// 会众名号数据剖面：自页头按钮跳至该节。三面板（EDA/数据科学/叙事）现默认折叠，
+// 故须经 _scrollReveal 先展开其折叠壳再滚动，否则滚至一处空白折叠条。
+function edaGo(){
+  if(typeof _scrollReveal==='function' && _scrollReveal('article-eda')) return;
+  var el=document.getElementById('article-eda'); if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
+}
+function biGo(){ // scroll to data-science layer
+  if(typeof _scrollReveal==='function' && _scrollReveal('bi-report')){ if(history.replaceState) history.replaceState(null,'','#bi-report'); return; }
+  var el=document.getElementById('bi-report');
+  if(!el)return;
+  el.scrollIntoView({behavior:'smooth',block:'start'});
+  if(history.replaceState) history.replaceState(null,'','#bi-report');
+}
+
+function comicGo(){ // scroll to storyboard-strip + information graphics panel
+  if(typeof _scrollReveal==='function' && _scrollReveal('story-comic')){ if(history.replaceState) history.replaceState(null,'','#story-comic'); return; }
+  var el=document.getElementById('story-comic');
+  if(!el)return;
+  el.scrollIntoView({behavior:'smooth',block:'start'});
+  if(history.replaceState) history.replaceState(null,'','#story-comic');
+}
+
+function flowGo(){ // scroll to assembly panorama flow diagram
+  var el=document.getElementById('article-flow');
+  if(!el)return;
+  el.scrollIntoView({behavior:'smooth',block:'start'});
+  if(history.replaceState) history.replaceState(null,'','#article-flow');
+}
+
+function dsGo(){ // scroll to data-science (four lenses) panel
+  if(typeof _scrollReveal==='function' && _scrollReveal('article-ds')){ if(history.replaceState) history.replaceState(null,'','#article-ds'); return; }
+  var el=document.getElementById('article-ds');
+  if(!el)return;
+  el.scrollIntoView({behavior:'smooth',block:'start'});
+  if(history.replaceState) history.replaceState(null,'','#article-ds');
+}
+
+// ═══ 多语对读阅读模式：折叠/展开英文批注块 ═══
+// 批注块特征：以「英译对读 / 节级英译要义 / 术语格义 / 主题对读注 / 卷末批注」开头的 blockquote 视作「外文批注」，
+// 可一键切换「仅中文正文」阅读；页头「源文本/对读体例」等研究说明块不受影响。
+function _initArticleENMode(){
+  var s=document.getElementById('article-en-style');
+  if(!s){
+    s=document.createElement('style');
+    s.id='article-en-style';
+    s.textContent='#article-full.en-hidden blockquote.en-block{display:none}';
+    document.head.appendChild(s);
+  }
+  var full=document.getElementById('article-full');
+  if(full&&!full.dataset.enMarked){
+    full.dataset.enMarked='1';
+    full.querySelectorAll('blockquote').forEach(function(bq){
+      var txt=(bq.textContent||'').replace(/\s+/g,' ').trim();
+      if(/^(英译对读|EN对应|EN\s*corresponding|EN\s*note|EN\s*register|EN\s*block|🔑|术语格义|主题对读注|卷末批注)/i.test(txt)) bq.classList.add('en-block');
+    });
+  }
+  _applyArticleENMode();
+}
+function toggleArticleEN(){
+  var cur=(sessionStorage.getItem('article_en_hide')||'')==='1';
+  sessionStorage.setItem('article_en_hide', cur?'0':'1');
+  localStorage.removeItem('article_en_hide');
+  _applyArticleENMode();
+  var block=document.getElementById('article-full');
+  if(block){
+    block.scrollIntoView({behavior:'smooth',block:'start'});
+    setTimeout(function(){window.scrollBy(0,-140);},200);
+  }
+}
+function _applyArticleENMode(){
+  var full=document.getElementById('article-full');
+  var btn=document.getElementById('article-en-toggle');
+  var hide=(sessionStorage.getItem('article_en_hide')||'')==='1';
+  if(full) full.classList.toggle('en-hidden', hide);
+  if(btn) btn.textContent=hide?'🌐 英文批注：展开':'🌐 英文批注：显示';
+}/* ============================================================================
+ * renderArticleBI —— 世主妙严品数据科学层渲染
+ *
+ * 守「严禁假信息」四条：
+ *  1. 一切数字与文字皆来自注入的 ARTICLE_BI（源自 data/translation/miaoyan_bi.yaml），
+ *     前端零硬编码数值；无数据即不渲染该节，绝不补空猜测。
+ *  2. 方法（method）、口径（note）、限制（caveat）与网络截断（truncation）原样呈现，
+ *     不得省略改写——省了限制，结论就会被误读为「经文事实」。
+ *  3. 三层不得混同：经文事实(assembly) → 编辑析构(EDA) → 解释判断(数据科学层)。
+ *     故本层各节标题皆标 [数据科学]，且 scorecard 刻意不给综合总分。
+ *  4. 图表仅绘制既有矩阵，不外推、不插值、不跨轴比较（归一后尤忌）。
+ * ==========================================================================*/
+function renderArticleBI(){
+  var bi = (typeof ARTICLE_BI !== 'undefined') ? ARTICLE_BI : null;
+  if(!bi) return '';
+
+  /* ---------- 小工具 ---------- */
+  function esc(t){return String(t==null?'':t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+  function md(t){return esc(t).replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>');}
+  function zhEn(zh,en){var s='';if(zh)s+='<div>'+md(zh)+'</div>';if(en)s+='<div class="en-line" style="color:var(--text2)">📖 '+md(en)+'</div>';return s;}
+  function num(v,d){
+    if(v===null||v===undefined||v==='')return '—';
+    var x=Number(v); if(!isFinite(x))return '—';
+    if(Math.abs(x)>=10000)return x.toFixed(0).replace(/\B(?=(\d{3})+(?!\d))/g,',');
+    if(Number.isInteger(x))return String(x);
+    return x.toFixed(d===undefined?4:d).replace(/0+$/,'').replace(/\.$/,'');
+  }
+  function pct(v,d){return (v===null||v===undefined)?'—':(num(v*100,d===undefined?2:d)+'%');}
+  function tbl(head,rows){
+    var s='<table class="bi-tbl">';
+    if(head)s+='<tr>'+head.map(function(x){return '<th>'+esc(x)+'</th>';}).join('')+'</tr>';
+    rows.forEach(function(r){s+='<tr>'+r.map(function(c){return '<td>'+(c==null?'':c)+'</td>';}).join('')+'</tr>';});
+    return s+'</table>';
+  }
+  function kv(k,v){return tbl(null,[[esc(k),'<span style="text-align:right;font-family:var(--mono,monospace)">'+v+'</span>']]);}
+  function note(zh,en){return '<div class="bi-note">'+zhEn(zh,en)+'</div>';}
+  function caveat(zh,en){
+    if(!zh&&!en)return '';
+    return '<div class="bi-caveat">⚠️ '+zhEn(zh,en)+'</div>';
+  }
+  /* 分节：折叠门，首节默认展开 */
+  var secState={};
+  function sec(id,icon,title,titleEn,body,openByDefault){
+    var open = secState[id]!==undefined ? secState[id] : !!openByDefault;
+    return '<div class="wu-door'+(open?' open':'')+'" id="'+id+'" onclick="this.classList.toggle(\'open\')">'
+      +'<span class="arrow">▶</span><span class="ttl">'+icon+' '+esc(title)+'</span>'
+      +(titleEn?'<div class="en-line" style="font-size:0.62em;color:var(--text2);margin-left:18px;margin-bottom:4px">📖 '+esc(titleEn)+'</div>':'')
+      +'<div class="body">'+body+'</div></div>';
+  }
+
+  var h='';
+  h+='<section id="bi-report">';
+  h+='<h2>📊 数据科学</h2>';
+  h+='<div class="en-line" style="font-size:0.66em;color:var(--text2);margin:-6px 0 10px">📖 Data Science</div>';
+
+  /* ---------- 0. 分层声明与总则 ---------- */
+  var head='';
+  if(bi.disclaimer&&(bi.disclaimer.zh||bi.disclaimer.en)) head+=note(bi.disclaimer.zh,bi.disclaimer.en);
+  var m=bi.method||{};
+  if(m.pipeline_zh)    head+='<div class="bi-li"><b>三层分源</b>：'+zhEn(m.pipeline_zh,m.pipeline_en)+'</div>';
+  if(m.determinism_zh) head+='<div class="bi-li"><b>可复现</b>：'+zhEn(m.determinism_zh,m.determinism_en)+'</div>';
+  if(m.deps_zh)        head+='<div class="bi-li"><b>零新增依赖</b>：'+zhEn(m.deps_zh,m.deps_en)+'</div>';
+  if(m.integrity_zh)   head+='<div class="bi-li"><b>不改动 EDA</b>：'+zhEn(m.integrity_zh,m.integrity_en)+'</div>';
+  h+=sec('bi-method','🔬','读法总则（分层 · 可复现 · 不改动上游）','How to Read This Report (Layers · Reproducibility)',head,true);
+
+  /* ---------- 1. 网络截断声明（置于一切中心性结论之前）---------- */
+  var nw=bi.network||{};
+  var tr=nw.truncation;
+  if(tr){
+    var tb='';
+    tb+='<div class="bi-caveat bi-caveat-warn">🔻 '+zhEn(tr.zh,tr.en)+'</div>';
+    tb+=tbl(['共现对之计量','数值'],[
+      ['全部相邻共现对',num(tr.n_all_pairs)],
+      ['实际入网之边（权重最高前 N）',num(tr.n_used_edges)],
+      ['被截断之对',num(tr.n_dropped_pairs)],
+      ['截断比例',pct(tr.dropped_pct,2)]
+    ]);
+    if(tr.pair_counting_zh) tb+=note(tr.pair_counting_zh,tr.pair_counting_en);
+    h+=sec('bi-truncation','🔻','网络截断声明（中心性之适用范围）','Network Truncation: Scope of Centrality Claims',tb,true);
+  }
+
+  /* ---------- 2. 记分卡 ---------- */
+  var sc=bi.scorecard;
+  if(sc&&sc.items&&sc.items.length){
+    var b='';
+    b+=note(sc.note,sc.note_en);
+    b+='<div class="bi-kpis">';
+    sc.items.forEach(function(it){
+      b+='<div class="bi-kpi"><div class="bi-kpi-v">'+esc(it.display!==undefined?it.display:num(it.value))+'</div>'
+        +'<div class="bi-kpi-k">'+esc(it.zh)+'</div>'
+        +(it.definition?'<div class="bi-kpi-d">'+esc(it.definition)+'</div>':'')
+        +(it.en?'<div class="en-line bi-kpi-d">📖 '+esc(it.en)+'</div>':'')+'</div>';
+    });
+    b+='</div>';
+    h+=sec('bi-scorecard','🪧','记分卡（分项列示 · 刻意不给综合总分）','Scorecard (Components Only — No Composite Score)',b,true);
+  }
+
+  /* ---------- 3. 漏斗（两轨不可连读）---------- */
+  var fn=bi.funnel;
+  if(fn){
+    var b=note(fn.note,fn.note_en);
+    function track(title,zh,en){
+      var s='<h4>'+esc(zh)+(en?'<span class="en-line" style="font-size:0.7em;color:var(--text2)"> 📖 '+esc(en)+'</span>':'')+'</h4>';
+      var st=zh&&zh.stages||[];
+      var mx=0; st.forEach(function(x){if(Number(x.n)>mx)mx=Number(x.n);});
+      st.forEach(function(x){
+        var w=mx?Number(x.n)/mx*100:0;
+        s+='<div class="bi-stage"><div class="bi-stage-h">'
+          +'<span class="bi-stage-zh">'+esc(x.zh)+'</span>'
+          +'<span class="bi-stage-n">'+num(x.n)+'　<span style="color:var(--text2)">'+pct(x.pct_of_track,1)+'</span></span></div>'
+          +'<div class="bi-bar"><span style="width:'+w.toFixed(1)+'%"></span></div>'
+          +(x.definition?'<div class="bi-stage-d">'+esc(x.definition)+(x.en?'<div class="en-line">📖 '+esc(x.en)+'</div>':'')+'</div>':'')
+          +'</div>';
+      });
+      return s;
+    }
+    if(fn.track_names)  b+=track('names',fn.track_names.zh,fn.track_names.en);
+    if(fn.track_tokens) b+=track('tokens',fn.track_tokens.zh,fn.track_tokens.en);
+    if(fn.conversion){
+      b+='<table class="bi-tbl" style="margin-top:8px"><tr><th>换算</th><th>值</th></tr>'
+        +'<tr><td>每名平均析为几位词素</td><td style="text-align:right">'+num(fn.conversion.tokens_per_name,4)+'</td></tr>'
+        +'<tr><td>无核名（记 ∅）</td><td style="text-align:right">'+num(fn.conversion.no_core)+'</td></tr></table>';
+    }
+    var g=fn.grades||{};
+    if(Object.keys(g).length){
+      var grows=[];
+      ['high','medium','low'].forEach(function(k){
+        var x=g[k]; if(!x)return;
+        grows.push([esc(k),num(x.n),pct(x.pct,2),esc(x.zh)+(x.duty?'<div style="font-size:0.85em;color:var(--text2)">'+esc(x.duty)+'</div>':'')
+          +(x.en?'<div class="en-line" style="font-size:0.9em;color:var(--text2)">📖 '+esc(x.en)+(x.duty_en?' · '+esc(x.duty_en):'')+'</div>':'')]);
+      });
+      b+=tbl(['判读等级','词素位','占比','说明 · 义务'],grows);
+    }
+    if(fn.reconciliation){
+      b+=note(fn.reconciliation.zh,fn.reconciliation.en);
+      b+=caveat(fn.reconciliation.caveat_zh,fn.reconciliation.caveat_en);
+    }
+    h+=sec('bi-funnel','📉','转换漏斗（一名析为多位 · 属扩张非流失）','Conversion Funnel (Expansion, Not Attrition)',b,false);
+  }
+
+  /* ---------- 4. 语义域景观 ---------- */
+  var dl=bi.domain_landscape;
+  if(dl&&dl.rows&&dl.rows.length){
+    var b=note(dl.note,dl.note_en);
+    var mx=0; dl.rows.forEach(function(r){if(Number(r.n)>mx)mx=Number(r.n);});
+    var rows=dl.rows.map(function(r){
+      var w=mx?Number(r.n)/mx*100:0;
+      return [ '<span style="display:inline-block;width:9px;height:9px;border-radius:2px;background:'+esc(r.color||'var(--gold)')+';margin-right:5px"></span>'+esc(r.zh||r.key),
+        String(r.rank),num(r.n),pct(r.pct,2),pct(r.cum_pct,2),
+        '<div class="bi-bar" style="min-width:70px"><span style="width:'+w.toFixed(1)+'%;background:'+esc(r.color||'var(--gold)')+'"></span></div>' ];
+    });
+    b+=tbl(['语义域','#','词素位','占比','累计','分布'],rows);
+    var c=dl.concentration||{};
+    if(c.hhi!==undefined){
+      b+=tbl(['集中度量','值','读法'],[
+        ['HHI（Σp²）',num(c.hhi,6),c.hhi_note+(c.hhi_note_en?'<div class="en-line" style="font-size:0.9em;color:var(--text2)">📖 '+esc(c.hhi_note_en)+'</div>':'')],
+        ['归一化熵',num(c.normalized_entropy,4),'0＝全聚于一项，1＝完全均布'],
+        ['有效域数 e^H',num(c.effective_domains,3),c.effective_note+(c.effective_note_en?'<div class="en-line" style="font-size:0.9em;color:var(--text2)">📖 '+esc(c.effective_note_en)+'</div>':'')]
+      ]);
+    }
+    h+=sec('bi-domain','🧭','语义域景观（构词层面貌 · 非教义权重）','Semantic-Domain Landscape (Morphemic Surface, Not Doctrinal Weight)',b,false);
+  }
+
+  /* ---------- 5. 群组 × 域 交叉表 ---------- */
+  var ct=bi.crosstab;
+  if(ct&&ct.matrix&&ct.groups&&ct.domains){
+    var b=note(ct.note,ct.note_en);
+    /* 行为语义域(17)，列为群组(5) */
+    var G=ct.groups,D=ct.domains;
+    var CW=Math.max(52,Math.min(74,Math.floor(820/Math.max(1,G.length))));
+    var LW=Math.max(92,Math.min(150,Math.floor(260/Math.max(1,D.length))*3));
+    var W=LW+G.length*CW+16, H=D.length*19+40;
+    var mx=0; ct.matrix.forEach(function(r){r.forEach(function(v){if(Number(v)>mx)mx=Number(v);});});
+    var svg='<svg viewBox="0 0 '+W+' '+H+'" style="width:100%;min-width:'+Math.min(W,900)+'px;height:auto" role="img" aria-label="group by domain heatmap">';
+    svg+='<text x="4" y="12" font-size="10" fill="currentColor">域 ＼ 群</text>';
+    G.forEach(function(g,j){
+      var cx=LW+j*CW+CW/2;
+      svg+='<text x="'+cx+'" y="12" font-size="9.5" fill="currentColor" text-anchor="end" transform="rotate(-42 '+cx+' 12)">'+esc(g.zh)+'</text>';
+    });
+    D.forEach(function(dm,i){
+      var y=22+i*19;
+      svg+='<text x="'+(LW-6)+'" y="'+(y+12)+'" font-size="9.5" text-anchor="end" fill="currentColor">'+esc(dm.zh||dm.key)+'</text>';
+      for(var j=0;j<G.length;j++){
+        var v=Number(ct.matrix[i][j]||0), t=mx?v/mx:0;
+        svg+='<rect x="'+(LW+j*CW)+'" y="'+y+'" width="'+(CW-2)+'" height="17" fill="var(--gold)" opacity="'+(0.05+0.62*t).toFixed(3)+'"><title>'+esc(dm.zh)+' / '+esc(G[j].zh)+': '+v+'</title></rect>';
+        if(v>0) svg+='<text x="'+(LW+j*CW+CW/2-1)+'" y="'+(y+12)+'" font-size="9" text-anchor="middle" fill="'+(t>0.55?'#1a1410':'currentColor')+'">'+v+'</text>';
+      }
+    });
+    svg+='</svg>';
+    b+='<div style="overflow-x:auto">'+svg+'</div>';
+    if(ct.chi2!==undefined){
+      b+=tbl(['统计量','值'],[
+        ['χ²',num(ct.chi2,4)],
+        ['自由度 df',num(ct.df)],
+        ['Cramér’s V',num(ct.cramers_v,4)],
+        ['p 值',esc(ct.p_approx_txt||num(ct.p_approx))+(ct.p_approx_txt_en?'<div class="en-line" style="font-size:0.9em;color:var(--text2)">📖 '+esc(ct.p_approx_txt_en)+'</div>':'')],
+        ['Wilson–Hilferty z',num(ct.p_wh_z,4)]
+      ]);
+    }
+    if(ct.df_note_zh)    b+=note(ct.df_note_zh,ct.df_note_en);
+    if(ct.v_strength_zh) b+=note(ct.v_strength_zh,ct.v_strength_en);
+    if(ct.p_note)        b+=note(ct.p_note,ct.p_note_en);
+    function liftTable(title,arr,color){
+      if(!arr||!arr.length)return '';
+      var s='<h4>'+esc(title)+'</h4>';
+      s+=tbl(['语义域','群组','观测','期望','lift'],arr.slice(0,12).map(function(r){
+        var hi=Number(r.lift)>1;
+        return [esc(r.domain_zh),esc(r.group_zh),num(r.obs),num(r.exp,2),
+          '<b style="color:'+(hi?'var(--gold)':'var(--text2)')+'">'+num(r.lift,3)+'</b>'];
+      }));
+      return s;
+    }
+    b+=liftTable('偏好此域之组合（lift > 1）· 前 12',ct.top_over);
+    b+=liftTable('回避此域之组合（lift < 1）· 前 12',ct.top_under);
+    h+=sec('bi-crosstab','🧮','群组 × 语义域 交叉表与独立性检验','Group × Domain Crosstab & Test of Independence',b,false);
+  }
+
+  /* ---------- 6. 相似度 ---------- */
+  var sm=bi.similarity;
+  if(sm){
+    var b=note((sm.space_zh||'')+'<br>'+(sm.caveat_zh||''),'');
+    if(sm.space_en) b+='<div class="en-line" style="color:var(--text2);font-size:0.9em">📖 '+esc(sm.space_en)+(sm.caveat_en?'<br>'+esc(sm.caveat_en):'')+'</div>';
+    if(sm.matrix&&sm.names&&sm.names.length){
+      var N=Math.min(sm.names.length,30);
+      var SZ=Math.max(360,Math.min(600,N*17));
+      var cell=SZ/N, LW2=Math.max(70,Math.min(130,SZ*0.22));
+      var W2=LW2+SZ+8, H2=22+SZ+8;
+      var mx3=0; for(var i=0;i<N;i++)for(var j=0;j<N;j++){var vv=Number(sm.matrix[i][j]||0);if(vv>mx3)mx3=vv;}
+      var svg2='<svg viewBox="0 0 '+W2+' '+H2+'" style="width:100%;max-width:780px;height:auto" role="img" aria-label="similarity heatmap">';
+      for(var i=0;i<N;i++)for(var j=0;j<N;j++){
+        var v=Number(sm.matrix[i][j]||0), t=mx3?v/mx3:0;
+        svg2+='<rect x="'+(LW2+j*cell)+'" y="'+(22+i*cell)+'" width="'+Math.max(1,cell-1)+'" height="'+Math.max(1,cell-1)+'" fill="var(--gold)" opacity="'+(0.05+0.6*t).toFixed(3)+'"><title>'+esc(sm.names[i])+' ↔ '+esc(sm.names[j])+': '+num(v,4)+'</title></rect>';
+      }
+      for(var i=0;i<N;i++){
+        svg2+='<text x="'+(LW2-4)+'" y="'+(28+i*cell)+'" font-size="8.5" text-anchor="end" fill="currentColor">'+esc(sm.names[i])+'</text>';
+        svg2+='<text x="'+(LW2+i*cell+2)+'" y="17" font-size="8.5" fill="currentColor" transform="rotate(-60 '+(LW2+i*cell+2)+' 17)">'+esc(sm.names[i])+'</text>';
+      }
+      svg2+='</svg>';
+      b+='<div style="overflow-x:auto">'+svg2+'</div>';
+      b+='<div style="font-size:0.74em;color:var(--text2);margin-top:4px">'+N+' / '+sm.names.length+' 类（按相似度矩阵前 '+N+' 类绘制；完整 40×40 见 YAML）</div>';
+    }
+    if(sm.within_mean!==undefined){
+      b+=tbl(['平均相似度','值','n'],[
+        ['同群组内',num(sm.within_mean,4),num(sm.within_n)],
+        ['跨群组',num(sm.across_mean,4),num(sm.across_n)]
+      ]);
+    }
+    if(sm.verdict_zh) b+=note(sm.verdict_zh,sm.verdict_en);
+    var cf=sm.confound;
+    if(cf){
+      if(cf.adj_same_template_mean!==undefined){
+        b+=tbl(['去混淆（同为类尾同字者 vs 不同）','值'],[
+          ['相邻且同类尾',num(cf.adj_same_template_mean,4)],
+          ['相邻但类尾不同',num(cf.adj_diff_template_mean,4)],
+          ['差（同−异）',num(cf.same_minus_diff,4)]
+        ]);
+      }
+      if(cf.tail_of_class) b+=note('类尾（模板代理）为：'+(cf.tail_of_class||[]).slice(0,12).map(function(t){return esc(t.cat)+'→'+esc(t.tail);}).join('、')+' …（共 '+(cf.tail_of_class||[]).length+' 类）','');
+    }
+    h+=sec('bi-sim','🔗','类间相似度（构词层语汇 · 非词义向量）','Inter-Class Similarity (Lexical Composition, Not Semantic Embedding)',b,false);
+  }
+
+  /* ---------- 7. 聚类 ---------- */
+  var cl=bi.clustering;
+  if(cl){
+    var b='';
+    b+=caveat(cl.caveat_zh,cl.caveat_en);
+    if(cl.method_zh) b+=note(cl.method_zh,cl.method_en);
+    if(cl.stability_method_zh) b+=note(cl.stability_method_zh,cl.stability_method_en);
+    b+=tbl(['选定项','值'],[
+      ['最佳簇数 k',num(cl.best_k)],
+      ['平均轮廓系数',num(cl.best_silhouette,4)],
+      ['扫描区间','k = '+(cl.k_range||[]).join(' … ')],
+      ['共形相关系数',num(cl.cophenetic_corr,4)]
+    ]);
+    if(cl.k_boundary_note_zh) b+=note(cl.k_boundary_note_zh,cl.k_boundary_note_en);
+    if(cl.weak_structure_zh)   b+=note(cl.weak_structure_zh,cl.weak_structure_en);
+    if(cl.cophenetic_note_zh)  b+=note(cl.cophenetic_note_zh,cl.cophenetic_note_en);
+    /* k–轮廓曲线 */
+    if(cl.curve&&cl.curve.length){
+      var W4=560,H4=200,P4=38;
+      var xs=cl.curve.map(function(c){return Number(c.k);});
+      var ys=cl.curve.map(function(c){return Number(c.silhouette);});
+      var x0=Math.min.apply(null,xs),x1=Math.max.apply(null,xs);
+      var y0=Math.min.apply(null,ys),y1=Math.max.apply(null,ys);
+      var sx=function(v){return P4+(x1===x0?0:(v-x0)/(x1-x0)*(W4-2*P4));};
+      var sy=function(v){return H4-P4-(y1===y0?0:(v-y0)/(y1-y0)*(H4-2*P4));};
+      var pts=cl.curve.map(function(c){return sx(Number(c.k)).toFixed(1)+','+sy(Number(c.silhouette)).toFixed(1);}).join(' ');
+      var svg4='<svg viewBox="0 0 '+W4+' '+H4+'" style="width:100%;max-width:600px;height:auto" role="img" aria-label="silhouette curve">';
+      svg4+='<line x1="'+P4+'" y1="'+(H4-P4)+'" x2="'+(W4-P4)+'" y2="'+(H4-P4)+'" stroke="currentColor" opacity="0.35"/>';
+      svg4+='<polyline points="'+pts+'" fill="none" stroke="var(--gold)" stroke-width="1.6"/>';
+      cl.curve.forEach(function(c){
+        var bk=Number(c.k)===Number(cl.best_k);
+        svg4+='<circle cx="'+sx(Number(c.k)).toFixed(1)+'" cy="'+sy(Number(c.silhouette)).toFixed(1)+'" r="'+(bk?4.5:2.4)+'" fill="'+(bk?'var(--gold)':'currentColor')+'" opacity="'+(bk?1:0.6)+'"><title>k='+c.k+': '+num(c.silhouette,4)+'</title></circle>';
+        svg4+='<text x="'+sx(Number(c.k)).toFixed(1)+'" y="'+(H4-P4+12)+'" font-size="8.5" text-anchor="middle" fill="currentColor">'+c.k+'</text>';
+      });
+      svg4+='<text x="4" y="12" font-size="9.5" fill="currentColor">轮廓系数</text><text x="'+(W4-4)+'" y="'+(H4-6)+'" font-size="9.5" text-anchor="end" fill="currentColor">k</text>';
+      svg4+='</svg>';
+      b+='<div style="overflow-x:auto">'+svg4+'</div>';
+    }
+    /* 簇成员 */
+    if(cl.clusters&&cl.clusters.length){
+      var rows=cl.clusters.map(function(c,ci){
+        var mem=c.members||[];
+        var gmap={}; mem.forEach(function(m){gmap[m.group_zh||m.group]=(gmap[m.group_zh||m.group]||0)+1;});
+        var memTxt=mem.map(function(m){return esc(m.cat);}).join('、');
+        return ['C'+(ci+1),String(mem.length),
+          mem.length?esc(Object.keys(gmap).map(function(k){return k+'×'+gmap[k];}).join('　')):'—',
+          '<span style="font-size:0.86em">'+memTxt+'</span>'];
+      });
+      b+=tbl(['簇','规模','群组构成','成员类'],rows);
+    }
+    h+=sec('bi-cluster','🌿','聚类结构（探索性切分 · 非经文自有类别）','Cluster Structure (Exploratory Partition, Not Sutra-given)',b,false);
+  }
+
+  /* ---------- 8. PCA ---------- */
+  var pc=bi.pca;
+  if(pc){
+    var b=caveat(pc.caveat_zh,pc.caveat_en);
+    if(pc.method_zh) b+=note(pc.method_zh,pc.method_en);
+    if(pc.explained&&pc.explained.length){
+      var W5=560,H5=170,P5=36;
+      var mx5=0; pc.explained.forEach(function(e){if(Number(e.pct)>mx5)mx5=Number(e.pct);});
+      var svg5='<svg viewBox="0 0 '+W5+' '+H5+'" style="width:100%;max-width:600px;height:auto" role="img" aria-label="explained variance">';
+      var bw=W5/(pc.explained.length*1.7);
+      pc.explained.forEach(function(e,i){
+        var v=Number(e.pct), hgt=mx5?v/mx5*(H5-2*P5):0;
+        var x=P5+i*bw*1.7,y=H5-P5-hgt;
+        svg5+='<rect x="'+x.toFixed(1)+'" y="'+y.toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+hgt.toFixed(1)+'" fill="var(--gold)" opacity="0.75"><title>PC'+e.pc+': '+pct(v,2)+'</title></rect>';
+        svg5+='<text x="'+(x+bw/2).toFixed(1)+'" y="'+(y-4).toFixed(1)+'" font-size="9" text-anchor="middle" fill="currentColor">'+pct(v,1)+'</text>';
+        svg5+='<text x="'+(x+bw/2).toFixed(1)+'" y="'+(H5-P5+12)+'" font-size="9" text-anchor="middle" fill="currentColor">PC'+e.pc+'</text>';
+      });
+      svg5+='<line x1="'+P5+'" y1="'+(H5-P5)+'" x2="'+(W5-P5)+'" y2="'+(H5-P5)+'" stroke="currentColor" opacity="0.35"/>';
+      svg5+='</svg>';
+      b+='<div style="overflow-x:auto">'+svg5+'</div>';
+    }
+    if(pc.points&&pc.points.length){
+      var xs=pc.points.map(function(p){return Number(p.x);});
+      var ys=pc.points.map(function(p){return Number(p.y);});
+      var xa=Math.min.apply(null,xs),xb=Math.max.apply(null,xs);
+      var ya=Math.min.apply(null,ys),yb=Math.max.apply(null,ys);
+      var W6=640,H6=440,P6=46;
+      var sx=function(v){return P6+(xb===xa?0:(v-xa)/(xb-xa)*(W6-2*P6));};
+      var sy=function(v){return H6-P6-(yb===ya?0:(v-ya)/(yb-ya)*(H6-2*P6));};
+      var gc=pc.group_centroids||{};
+      var gcol={}; var pal=['#b8863c','#5e8b9e','#8b5e8b','#6b8b3c','#a05e3c'];
+      Object.keys(gc||{}).forEach(function(g,i){gcol[g]=pal[i%pal.length];});
+      var svg6='<svg viewBox="0 0 '+W6+' '+H6+'" style="width:100%;max-width:660px;height:auto" role="img" aria-label="PCA scatter">';
+      svg6+='<line x1="'+P6+'" y1="'+(H6-P6)+'" x2="'+(W6-P6)+'" y2="'+(H6-P6)+'" stroke="currentColor" opacity="0.35"/>';
+      svg6+='<line x1="'+P6+'" y1="'+P6+'" x2="'+P6+'" y2="'+(H6-P6)+'" stroke="currentColor" opacity="0.35"/>';
+      svg6+='<line x1="'+P6+'" y1="'+(sy(0).toFixed(1))+'" x2="'+(W6-P6)+'" y2="'+(sy(0).toFixed(1))+'" stroke="currentColor" opacity="0.16" stroke-dasharray="3 3"/>';
+      svg6+='<line x1="'+sx(0).toFixed(1)+'" y1="'+P6+'" x2="'+sx(0).toFixed(1)+'" y2="'+(H6-P6)+'" stroke="currentColor" opacity="0.16" stroke-dasharray="3 3"/>';
+      pc.points.forEach(function(p){
+        var cx=sx(Number(p.x)),cy=sy(Number(p.y));
+        var r=Math.max(3,Math.min(9,Math.sqrt(Number(p.n_named||1))*1.5));
+        svg6+='<circle cx="'+cx.toFixed(1)+'" cy="'+cy.toFixed(1)+'" r="'+r.toFixed(1)+'" fill="'+(gcol[p.group]||'var(--gold)')+'" opacity="0.8"><title>'+esc(p.cat)+' ('+esc(p.group_zh)+'): n_named='+num(p.n_named)+'</title></circle>';
+      });
+      Object.keys(gc||{}).forEach(function(g){
+        var c0=gc[g]; if(!c0)return;
+        var cx=sx(Number(c0.x!==undefined?c0.x:c0.cx)),cy=sy(Number(c0.y!==undefined?c0.y:c0.cy));
+        svg6+='<path d="M'+(cx-6)+','+cy+'L'+(cx+6)+','+cy+'M'+cx+','+(cy-6)+'L'+cx+','+(cy+6)+'" stroke="'+(gcol[g]||'currentColor')+'" stroke-width="1.8"/>';
+      });
+      svg6+='<text x="'+(W6/2)+'" y="'+(H6-8)+'" font-size="10" text-anchor="middle" fill="currentColor">PC1</text>';
+      svg6+='<text x="12" y="'+(H6/2)+'" font-size="10" text-anchor="middle" fill="currentColor" transform="rotate(-90 12 '+(H6/2)+')">PC2</text>';
+      svg6+='</svg>';
+      b+='<div style="overflow-x:auto">'+svg6+'</div>';
+      var leg='<div class="bi-legend">';
+      Object.keys(gc||{}).forEach(function(g){
+        leg+='<span class="bi-lg"><i style="background:'+(gcol[g]||'var(--gold)')+'"></i>'+esc((gc[g]&&(gc[g].zh||gc[g].group_zh))||g)+'</span>';
+      });
+      b+=leg+'</div>';
+      b+='<div style="font-size:0.74em;color:var(--text2)">气泡大小＝该类名号数；十字＝群组重心（40 类逐类实点，未作任何外推）</div>';
+    }
+    h+=sec('bi-pca','📐','主成分分析（降维观察 · 投影有损）','PCA (Dimension Reduction; Projection Is Lossy)',b,false);
+  }
+
+  /* ---------- 9. 帕累托 ---------- */
+  var pa=bi.pareto;
+  if(pa&&pa.series&&pa.series.length){
+    var b=note(pa.note_zh,pa.note_en);
+    var rows=pa.series.map(function(s){
+      return [esc(s.label)+(s.label_en?'<div class="en-line" style="font-size:0.9em;color:var(--text2)">📖 '+esc(s.label_en)+'</div>':''),
+        num(s.total),num(s.n_items),num(s.k80),pct(s.k80_pct_items,2)];
+    });
+    b+=tbl(['量度','总频次','项数','k80','k80 占项数比'],rows);
+    /* 首项累计曲线（取第一组之 points） */
+    var s0=pa.series[0];
+    if(s0&&s0.points&&s0.points.length){
+      var pts=s0.points.slice(0,40);
+      var W7=600,H7=220,P7=40;
+      var xs7=pts.map(function(p){return Number(p.rank);});
+      var ys7=pts.map(function(p){return Number(p.cum_pct);});
+      var x7a=Math.min.apply(null,xs7),x7b=Math.max.apply(null,xs7);
+      var y7a=Math.min.apply(null,ys7),y7b=Math.max.apply(null,ys7);
+      var sx7=function(v){return P7+(x7b===x7a?0:(v-x7a)/(x7b-x7a)*(W7-2*P7));};
+      var sy7=function(v){return H7-P7-(y7b===y7a?0:(v-y7a)/(y7b-y7a)*(H7-2*P7));};
+      var svg7='<svg viewBox="0 0 '+W7+' '+H7+'" style="width:100%;max-width:640px;height:auto" role="img" aria-label="cumulative curve">';
+      /* 80% 参考线 */
+      var y80=sy7(0.8);
+      svg7+='<line x1="'+P7+'" y1="'+y80.toFixed(1)+'" x2="'+(W7-P7)+'" y2="'+y80.toFixed(1)+'" stroke="var(--red)" stroke-width="1" stroke-dasharray="4 3" opacity="0.8"/>';
+      svg7+='<text x="'+(W7-P7)+'" y="'+(y80-4).toFixed(1)+'" font-size="9" text-anchor="end" fill="var(--red)">80% 线</text>';
+      svg7+='<line x1="'+P7+'" y1="'+(H7-P7)+'" x2="'+(W7-P7)+'" y2="'+(H7-P7)+'" stroke="currentColor" opacity="0.35"/>';
+      svg7+='<polyline points="'+pts.map(function(p){return sx7(Number(p.rank)).toFixed(1)+','+sy7(Number(p.cum_pct)).toFixed(1);}).join(' ')+'" fill="none" stroke="var(--gold)" stroke-width="1.8"/>';
+      pts.forEach(function(p){
+        svg7+='<circle cx="'+sx7(Number(p.rank)).toFixed(1)+'" cy="'+sy7(Number(p.cum_pct)).toFixed(1)+'" r="2.2" fill="var(--gold)"><title>#'+p.rank+' '+esc(p.key)+' n='+num(p.n)+' 累计 '+pct(p.cum_pct,2)+'</title></circle>';
+      });
+      svg7+='<text x="4" y="12" font-size="9.5" fill="currentColor">'+esc(s0.label)+' · 累计占比（前 '+pts.length+' 项）</text>';
+      svg7+='<text x="'+(W7/2)+'" y="'+(H7-6)+'" font-size="9.5" text-anchor="middle" fill="currentColor">位次 rank</text>';
+      svg7+='</svg>';
+      b+='<div style="overflow-x:auto">'+svg7+'</div>';
+    }
+    h+=sec('bi-pareto','📊','帕累托与集中度（语汇集中于少数词素）','Pareto & Concentration',b,false);
+  }
+
+  /* ---------- 10. 网络中心性（必置于截断声明之后）---------- */
+  if(nw&&(nw.n_nodes!==undefined)){
+    var b=note(nw.note_zh,nw.note_en);
+    b+=caveat('本页以下中心性数值仅为**强共现子图**上之中心性，'+num(tr?tr.n_used_edges:0)+' 边（自全部 '+num(tr?tr.n_all_pairs:0)+' 对截断而来），**非全网之中心性**。','All centrality figures below are computed on the strong-co-occurrence subgraph, not on the full network.');
+    b+=tbl(['网络规模','值'],[
+      ['节点数（不同词素）',num(nw.n_nodes)],
+      ['入网边数',num(nw.n_edges)],
+      ['活跃节点（入网者）',num(nw.n_active)],
+      ['孤立节点（零共现）',num(nw.isolated)]
+    ]);
+    if(nw.isolated_note_zh) b+=note(nw.isolated_note_zh,nw.isolated_note_en);
+    if(nw.top_pagerank&&nw.top_pagerank.length){
+      b+='<h4>PageRank（前 12）</h4>';
+      b+=tbl(['词素','语义域','出现次数','PageRank','度'],[
+        nw.top_pagerank.slice(0,12).map(function(r){
+          return [esc(r.zh||r.id),esc(r.domain||''),num(r.n),num(r.pagerank,6),num(r.degree)];
+        })
+      ]);
+    }
+    if(nw.top_betweenness&&nw.top_betweenness.length){
+      b+='<h4>介数中心性（前 10）</h4>';
+      b+=tbl(['词素','语义域','介数'],[
+        nw.top_betweenness.slice(0,10).map(function(r){
+          return [esc(r.zh||r.id),esc(r.domain||''),num(r.betweenness!==undefined?r.betweenness:r.value,6)];
+        })
+      ]);
+    }
+    if(nw.communities&&nw.communities.length){
+      b+='<h4>社群（'+(nw.communities||[]).length+' 个 · 覆盖 '+pct(nw.community_coverage,1)+'）</h4>';
+      b+=tbl(['社群','规模','代表词素（前 8）'],[
+        nw.communities.slice(0,12).map(function(c,i){
+          var mem=c.members||[];
+          return ['G'+(i+1),num(c.size!==undefined?c.size:mem.length),
+            '<span style="font-size:0.86em">'+mem.slice(0,8).map(function(m){return esc(m.zh||m.id);}).join('、')+'</span>'];
+        })
+      ]);
+    }
+    if(nw.method_zh) b+=note(nw.method_zh,nw.method_en);
+    h+=sec('bi-network','🕸️','词素共现网络中心性（限强共现子图）','Morpheme Co-occurrence Centrality (Strong Subgraph Only)',b,false);
+  }
+
+  /* ---------- 11. 序位置换检验 ---------- */
+  var od=bi.ordinal;
+  if(od){
+    var b=note(od.note_zh,od.note_en);
+    if(od.method_zh) b+=note(od.method_zh,od.method_en);
+    b+=tbl(['观测量','值'],[
+      ['相邻类平均相似度（观测）',num(od.adjacent_mean,4)],
+      ['零分布均值（随机置换）',num(od.null_mean,4)],
+      ['零分布标准差',num(od.null_sd,4)],
+      ['z 值',num(od.z,4)],
+      ['p 值（正态近似）',od.p===0?'< 1e-9':num(od.p,6)],
+      ['全部两两平均相似度',num(od.all_pairs_mean,4)],
+      ['同群组相邻对',num(od.same_group_adjacent,4)],
+      ['跨群组相邻对',num(od.cross_group_adjacent,4)]
+    ]);
+    var cf2=od.confound;
+    if(cf2&&cf2.adj_same_template_mean!==undefined){
+      b+=tbl(['去混淆（模板代理＝类尾）','值'],[
+        ['相邻且同类尾',num(cf2.adj_same_template_mean,4)],
+        ['相邻但类尾不同',num(cf2.adj_diff_template_mean,4)],
+        ['差（同−异）',num(cf2.same_minus_diff,4)]
+      ]);
+      b+=caveat('模板标签为**类首名末字之代理**（如「主城神」「主地神」皆以「神」为类尾），系分析层之代理变量，非经文所定之语义类。','Template labels are a proxy derived from the last character of each class name, not a sutra-given semantic class.');
+    }
+    if(od.segments&&od.segments.length){
+      b+=tbl(['分段','类次范围','类数','段内相邻平均相似度'],[
+        od.segments.map(function(s){
+          return [esc(s.zh||s.group),(s.from_idx!==undefined?(s.from_idx+'–'+s.to_idx):'—'),num(s.n_classes),num(s.mean_sim_internal,4)];
+        })
+      ]);
+    }
+    if(od.conclusion_zh) b+='<div class="bi-find">'+zhEn(od.conclusion_zh,od.conclusion_en)+'</div>';
+    h+=sec('bi-ordinal','🔢','序位结构检验（类次编排含语义梯度？）','Ordinal Structure Test: Is Sutra Order Semantic?',b,false);
+  }
+
+  /* ---------- 12. 质量与稳健性 ---------- */
+  var q=bi.quality;
+  if(q){
+    var b=note(q.note_zh,q.note_en);
+    if(q.grade_policy_zh) b+='<div class="bi-caveat">'+zhEn(q.grade_policy_zh,q.grade_policy_en)+'</div>';
+    if(q.robustness&&q.robustness.length){
+      var rows=q.robustness.map(function(r){
+        return [esc(r.id||''),'<b>'+md(r.claim_zh||r.zh||'')+'</b>'+(r.claim_en?'<div class="en-line" style="font-size:0.9em;color:var(--text2)">📖 '+esc(r.claim_en||r.en)+'</div>':'')
+          ,md(r.finding_zh||r.result_zh||r.result||'')+(r.finding_en||r.result_en?'<div class="en-line" style="font-size:0.9em;color:var(--text2)">📖 '+esc(r.finding_en||r.result_en)+'</div>':'')];
+      });
+      b+=tbl(['#','稳健性检验','结果'],rows);
+    }
+    if(q.worst_classes&&q.worst_classes.length){
+      b+='<h4>判读存疑率最高之群</h4>';
+      b+=tbl(['群组','判读存疑率'],[
+        q.worst_classes.slice(0,8).map(function(r){
+          return [esc(r.zh||r.key||r.group_zh),pct(r.rate!==undefined?r.rate:r.pct,2)];
+        })
+      ]);
+    }
+    if(q.outliers&&q.outliers.length){
+      b+='<h4>离群类（语汇面貌与他类皆不相近）</h4>';
+      b+=tbl(['类','群组','与他类平均相似度'],[
+        q.outliers.map(function(r){return [esc(r.cat),esc(r.group_zh),num(r.mean_sim,4)];})
+      ]);
+      if(q.outlier_note_zh) b+=note(q.outlier_note_zh,q.outlier_note_en);
+    }
+    h+=sec('bi-quality','✅','数据质量与稳健性（度量分析自身之可信度）','Data Quality & Robustness (Reliability of This Analysis)',b,false);
+  }
+
+  /* ---------- 13. 结论摘要 ---------- */
+  var ex=bi.executive;
+  if(ex&&ex.findings&&ex.findings.length){
+    var b=note(ex.note_zh,ex.note_en);
+    b+='<ol class="bi-findings">';
+    ex.findings.forEach(function(f){
+      b+='<li>'+(f.id?'<b>'+esc(f.id)+'</b>　':'')+md(f.zh||f.text_zh||'')
+        +(f.en||f.text_en?'<div class="en-line" style="color:var(--text2);font-size:0.94em">📖 '+md(f.en||f.text_en)+'</div>':'')
+        +(f.evidence?'<div style="font-size:0.78em;color:var(--text2);margin-top:2px">🔎 证据：'+esc(f.evidence)+'</div>':'')+'</li>';
+    });
+    b+='</ol>';
+    h+=sec('bi-exec','📌','分析结论（解释层 · 非经文）','Findings (Interpretive Layer, Not Sutra Text)',b,false);
+  }
+
+  h+='</section>';
+  return h;
+}
+
+</script>
+<script src="../js/reading_pos.js?v=202612071019"></script>
+
+</body>
+</html>

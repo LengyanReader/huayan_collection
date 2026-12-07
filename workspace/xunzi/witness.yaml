@@ -1,0 +1,435 @@
+tiers:
+  A: 影本親核：引文逐字讀自影本，記版本、卷、頁。
+  B: 定本錄文：所據為明確刻本或點校本，並經該版本系統比對。
+  C: 通行錄文：數位錄文，底本僅大致可指，作索引而不作定讞。
+  D: 轉引：由他書或前人論述轉引，未見原篇。
+note: 本批未目驗影本，故最高為 B；影本編號備列，以俟覆核。
+sources:
+- id: bianxunzi
+  title: 〈辨荀子〉
+  edition: 〈辨荀子〉
+  facsimile: []
+  grade: C
+  grade_note: 通行錄文；撰者與出處待核，篇首有「50%」字樣，係底本殘痕。
+  vol: null
+  quotes:
+  - q110
+- id: du_xunzi_shuhou
+  title: 〈讀荀子書後〉
+  edition: 〈讀荀子書後〉
+  facsimile: []
+  grade: C
+  grade_note: 通行錄文；撰者與出處待核，文中稱引汪中、章太炎、嚴復。
+  vol: null
+  quotes:
+  - q111
+- id: hanshu_030
+  title: 《漢書》卷三十〈藝文志〉
+  edition: 《漢書》卷三十〈藝文志〉
+  facsimile: []
+  grade: C
+  grade_note: 通行錄文。
+  vol: null
+  quotes:
+  - q017
+- id: hanyu_duxun
+  title: 韓愈〈讀荀〉
+  edition: 韓愈〈讀荀〉
+  facsimile: []
+  grade: C
+  grade_note: 通行錄文。
+  vol: null
+  quotes:
+  - q106
+- id: jj_00_lilue
+  title: 清光緒十七年刻本《荀子集解》例略
+  edition: 清光緒十七年刻本《荀子集解》例略
+  facsimile:
+  - 02091525.cn
+  grade: B
+  grade_note: 例略詳列所據舊本；影本冊次待核〔待核〕。
+  vol: null
+  quotes:
+  - q018
+  - q019
+- id: jj_00_xu
+  title: 清光緒十七年刻本《荀子集解》卷首王先謙序
+  edition: 清光緒十七年刻本《荀子集解》卷首王先謙序
+  facsimile:
+  - 02091525.cn
+  grade: B
+  grade_note: 影本為 IA 清光緒十七年刻本十冊之一；序文未逐葉目驗。
+  vol: null
+  quotes:
+  - q020
+  - q021
+  - q113
+  - q114
+- id: jj_17
+  title: 清光緒十七年刻本《荀子集解》卷十七（性惡、君子）
+  edition: 清光緒十七年刻本《荀子集解》卷十七（性惡、君子）
+  facsimile:
+  - 02091532.cn
+  grade: B
+  grade_note: 楊倞注文；影本冊次待核〔待核〕。
+  vol: null
+  quotes:
+  - q064
+- id: liuxiang_xulu
+  title: 劉向《孫卿書敘錄》
+  edition: 劉向《孫卿書敘錄》，附《荀子集解》卷首
+  facsimile: []
+  grade: B
+  grade_note: 錄文底本未署；與集解所附劉向敘錄對讀。
+  vol: null
+  quotes:
+  - q014
+- id: shiji_074
+  title: 《史記》卷七十四〈孟子荀卿列傳〉
+  edition: 《史記》卷七十四〈孟子荀卿列傳〉，中華書局點校本
+  facsimile: []
+  grade: B
+  grade_note: 點校本錄文；明刻本影印另存 IA，未逐葉對校。
+  vol: null
+  quotes:
+  - q004
+  - q022
+  - q023
+  - q024
+  - q025
+  - q099
+- id: shiji_087
+  title: 《史記》卷八十七〈李斯列傳〉
+  edition: 《史記》卷八十七〈李斯列傳〉，中華書局點校本
+  facsimile: []
+  grade: B
+  grade_note: 點校本錄文。
+  vol: null
+  quotes:
+  - q026
+  - q100
+- id: shuxue
+  title: 汪中《述學・荀卿子通論》
+  edition: 汪中《述學・荀卿子通論》
+  facsimile: []
+  grade: C
+  grade_note: 通行錄文；《述學》為汪中文集，底本未署。
+  vol: null
+  quotes:
+  - q029
+  - q030
+  - q101
+  - q102
+  - q103
+  - q104
+  - q105
+  - q112
+- id: siku_091
+  title: 《欽定四庫全書總目》卷九十一〈子部・儒家類〉（浙本）
+  edition: 《欽定四庫全書總目》卷九十一〈子部・儒家類〉（浙本）
+  facsimile: []
+  grade: B
+  grade_note: 浙本錄文。
+  vol: null
+  quotes:
+  - q005
+  - q109
+- id: sushi_xunqinglun
+  title: 蘇軾〈荀卿論〉
+  edition: 蘇軾〈荀卿論〉
+  facsimile: []
+  grade: C
+  grade_note: 通行錄文。
+  vol: null
+  quotes:
+  - q107
+- id: xz_01_quanxue
+  title: 《荀子・勸學》
+  edition: 楊倞注本《荀子》卷一〈勸學〉（維基文庫錄文，注文已刪；底本未署）
+  facsimile: []
+  grade: B
+  grade_note: 錄文底本未署，故不列 A；已按句讀切分與清光緒十七年刻本《荀子集解》卷一 對讀（25/27 段見）。影本：IA 02091525.cn–02091534.cn
+    十冊，冊次待核〔待核〕。
+  vol: 1
+  quotes:
+  - q031
+  - q032
+  - q033
+  - q034
+  - q035
+  - q039
+  - q116
+- id: xz_02_xiushen
+  title: 《荀子・修身》
+  edition: 楊倞注本《荀子》卷一〈修身〉（維基文庫錄文，注文已刪；底本未署）
+  facsimile: []
+  grade: B
+  grade_note: 錄文底本未署，故不列 A；已按句讀切分與清光緒十七年刻本《荀子集解》卷一 對讀（6/7 段見）。影本：IA 02091525.cn–02091534.cn
+    十冊，冊次待核〔待核〕。
+  vol: 1
+  quotes:
+  - q008
+  - q036
+  - q037
+- id: xz_03_bugou
+  title: 《荀子・不苟》
+  edition: 楊倞注本《荀子》卷二〈不苟〉（維基文庫錄文，注文已刪；底本未署）
+  facsimile: []
+  grade: B
+  grade_note: 錄文底本未署，故不列 A；已按句讀切分與清光緒十七年刻本《荀子集解》卷二 對讀（4/4 段見）。影本：IA 02091525.cn–02091534.cn
+    十冊，冊次待核〔待核〕。
+  vol: 2
+  quotes:
+  - q038
+- id: xz_06_feishierzi
+  title: 《荀子・非十二子》
+  edition: 楊倞注本《荀子》卷三〈非十二子〉（維基文庫錄文，注文已刪；底本未署）
+  facsimile: []
+  grade: B
+  grade_note: 錄文底本未署，故不列 A；已按句讀切分與清光緒十七年刻本《荀子集解》卷三 對讀（22/27 段見）。影本：IA 02091525.cn–02091534.cn
+    十冊，冊次待核〔待核〕。
+  vol: 3
+  quotes:
+  - q001
+  - q088
+  - q089
+  - q090
+- id: xz_08_chengxiang
+  title: 《荀子・成相》
+  edition: 楊倞注本《荀子》卷十八〈成相〉（維基文庫錄文，注文已刪；底本未署）
+  facsimile: []
+  grade: B
+  grade_note: 錄文底本未署，故不列 A；已按句讀切分與清光緒十七年刻本《荀子集解》卷十八 對讀（3/4 段見）。影本：IA 02091525.cn–02091534.cn
+    十冊，冊次待核〔待核〕。
+  vol: 18
+  quotes:
+  - q094
+  - q095
+- id: xz_09_ruxiao
+  title: 《荀子・儒效》
+  edition: 楊倞注本《荀子》卷四〈儒效〉（維基文庫錄文，注文已刪；底本未署）
+  facsimile: []
+  grade: B
+  grade_note: 錄文底本未署，故不列 A；已按句讀切分與清光緒十七年刻本《荀子集解》卷四 對讀（15/15 段見）。影本：IA 02091525.cn–02091534.cn
+    十冊，冊次待核〔待核〕。
+  vol: 4
+  quotes:
+  - q091
+  - q092
+  - q093
+  - q117
+- id: xz_10_wangzhi
+  title: 《荀子・王制》
+  edition: 楊倞注本《荀子》卷五〈王制〉（維基文庫錄文，注文已刪；底本未署）
+  facsimile: []
+  grade: B
+  grade_note: 錄文底本未署，故不列 A；已按句讀切分與清光緒十七年刻本《荀子集解》卷五 對讀（13/17 段見）。影本：IA 02091525.cn–02091534.cn
+    十冊，冊次待核〔待核〕。
+  vol: 5
+  quotes:
+  - q010
+  - q075
+  - q076
+  - q077
+  - q082
+  - q083
+- id: xz_11_fuguo
+  title: 《荀子・富國》
+  edition: 楊倞注本《荀子》卷六〈富國〉（維基文庫錄文，注文已刪；底本未署）
+  facsimile: []
+  grade: B
+  grade_note: 錄文底本未署，故不列 A；已按句讀切分與清光緒十七年刻本《荀子集解》卷六 對讀（7/7 段見）。影本：IA 02091525.cn–02091534.cn
+    十冊，冊次待核〔待核〕。
+  vol: 6
+  quotes:
+  - q078
+  - q079
+  - q080
+- id: xz_12_wangba
+  title: 《荀子・王霸》
+  edition: 楊倞注本《荀子》卷七〈王霸〉（維基文庫錄文，注文已刪；底本未署）
+  facsimile: []
+  grade: B
+  grade_note: 錄文底本未署，故不列 A；已按句讀切分與清光緒十七年刻本《荀子集解》卷七 對讀（0/1 段見）。影本：IA 02091525.cn–02091534.cn
+    十冊，冊次待核〔待核〕。
+  vol: 7
+  quotes:
+  - q081
+- id: xz_16_yibing
+  title: 《荀子・議兵》
+  edition: 楊倞注本《荀子》卷十〈議兵〉（維基文庫錄文，注文已刪；底本未署）
+  facsimile: []
+  grade: B
+  grade_note: 錄文底本未署，故不列 A；已按句讀切分與清光緒十七年刻本《荀子集解》卷十 對讀（7/7 段見）。影本：IA 02091525.cn–02091534.cn
+    十冊，冊次待核〔待核〕。
+  vol: 10
+  quotes:
+  - q084
+  - q085
+  - q086
+  - q087
+- id: xz_18_tianlun
+  title: 《荀子・天論》
+  edition: 楊倞注本《荀子》卷十一〈天論〉（維基文庫錄文，注文已刪；底本未署）
+  facsimile: []
+  grade: B
+  grade_note: 錄文底本未署，故不列 A；已按句讀切分與清光緒十七年刻本《荀子集解》卷十一 對讀（32/39 段見）。影本：IA 02091525.cn–02091534.cn
+    十冊，冊次待核〔待核〕。
+  vol: 11
+  quotes:
+  - q002
+  - q011
+  - q040
+  - q041
+  - q042
+  - q043
+  - q044
+  - q045
+  - q118
+- id: xz_20_yuelun
+  title: 《荀子・樂論》
+  edition: 楊倞注本《荀子》卷十四〈樂論〉（維基文庫錄文，注文已刪；底本未署）
+  facsimile: []
+  grade: B
+  grade_note: 錄文底本未署，故不列 A；已按句讀切分與清光緒十七年刻本《荀子集解》卷十四 對讀（7/7 段見）。影本：IA 02091525.cn–02091534.cn
+    十冊，冊次待核〔待核〕。
+  vol: 14
+  quotes:
+  - q071
+  - q072
+  - q073
+  - q074
+- id: xz_21_jiebi
+  title: 《荀子・解蔽》
+  edition: 楊倞注本《荀子》卷十五〈解蔽〉（維基文庫錄文，注文已刪；底本未署）
+  facsimile: []
+  grade: B
+  grade_note: 錄文底本未署，故不列 A；已按句讀切分與清光緒十七年刻本《荀子集解》卷十五 對讀（32/38 段見）。影本：IA 02091525.cn–02091534.cn
+    十冊，冊次待核〔待核〕。
+  vol: 15
+  quotes:
+  - q012
+  - q046
+  - q047
+  - q048
+  - q049
+  - q050
+  - q051
+  - q115
+- id: xz_22_zhengming
+  title: 《荀子・正名》
+  edition: 楊倞注本《荀子》卷十六〈正名〉（維基文庫錄文，注文已刪；底本未署）
+  facsimile: []
+  grade: B
+  grade_note: 錄文底本未署，故不列 A；已按句讀切分與清光緒十七年刻本《荀子集解》卷十六 對讀（16/19 段見）。影本：IA 02091525.cn–02091534.cn
+    十冊，冊次待核〔待核〕。
+  vol: 16
+  quotes:
+  - q009
+  - q013
+  - q052
+  - q053
+  - q054
+  - q055
+  - q056
+- id: xz_23_lilun
+  title: 《荀子・禮論》
+  edition: 楊倞注本《荀子》卷十三〈禮論〉（維基文庫錄文，注文已刪；底本未署）
+  facsimile: []
+  grade: B
+  grade_note: 錄文底本未署，故不列 A；已按句讀切分與清光緒十七年刻本《荀子集解》卷十三 對讀（28/32 段見）。影本：IA 02091525.cn–02091534.cn
+    十冊，冊次待核〔待核〕。
+  vol: 13
+  quotes:
+  - q007
+  - q063
+  - q065
+  - q066
+  - q067
+  - q068
+  - q069
+  - q070
+- id: xz_26_xinge
+  title: 《荀子・性惡》
+  edition: 楊倞注本《荀子》卷十七〈性惡〉（維基文庫錄文，注文已刪；底本未署）
+  facsimile: []
+  grade: B
+  grade_note: 錄文底本未署，故不列 A；已按句讀切分與清光緒十七年刻本《荀子集解》卷十七 對讀（23/24 段見）。影本：IA 02091525.cn–02091534.cn
+    十冊，冊次待核〔待核〕。
+  vol: 17
+  quotes:
+  - q003
+  - q006
+  - q057
+  - q058
+  - q059
+  - q060
+  - q061
+  - q062
+- id: xz_30_yaowen
+  title: 《荀子・堯問》
+  edition: 楊倞注本《荀子》卷二十〈堯問〉（維基文庫錄文，注文已刪；底本未署）
+  facsimile: []
+  grade: B
+  grade_note: 錄文底本未署，故不列 A；已按句讀切分與清光緒十七年刻本《荀子集解》卷二十 對讀（3/3 段見）。影本：IA 02091525.cn–02091534.cn
+    十冊，冊次待核〔待核〕。
+  vol: 20
+  quotes:
+  - q097
+- id: xz_31_junzi
+  title: 《荀子・君子》
+  edition: 楊倞注本《荀子》卷十七〈君子〉（維基文庫錄文，注文已刪；底本未署）
+  facsimile: []
+  grade: B
+  grade_note: 錄文底本未署，故不列 A；已按句讀切分與清光緒十七年刻本《荀子集解》卷十七 對讀（1/2 段見）。影本：IA 02091525.cn–02091534.cn
+    十冊，冊次待核〔待核〕。
+  vol: 17
+  quotes:
+  - q098
+- id: xz_32_fu
+  title: 《荀子・賦》
+  edition: 楊倞注本《荀子》卷十八〈賦〉（維基文庫錄文，注文已刪；底本未署）
+  facsimile: []
+  grade: B
+  grade_note: 錄文底本未署，故不列 A；已按句讀切分與清光緒十七年刻本《荀子集解》卷十八 對讀（3/3 段見）。影本：IA 02091525.cn–02091534.cn
+    十冊，冊次待核〔待核〕。
+  vol: 18
+  quotes:
+  - q096
+- id: xz_yangxu
+  title: 楊倞《荀子序》
+  edition: 楊倞《荀子序》，楊倞注本卷首
+  facsimile: []
+  grade: B
+  grade_note: 錄文底本未署；與《荀子集解》卷首楊序對讀，文同。
+  vol: null
+  quotes:
+  - q015
+  - q016
+- id: yantielun_04
+  title: 《鹽鐵論》卷四〈毀學〉
+  edition: 《鹽鐵論》卷四〈毀學〉
+  facsimile: []
+  grade: C
+  grade_note: 通行錄文。
+  vol: null
+  quotes:
+  - q028
+- id: zhanguoce_chu4
+  title: 《戰國策》卷十四〈楚策四〉
+  edition: 《戰國策》卷十四〈楚策四〉，士禮居叢書本
+  facsimile: []
+  grade: B
+  grade_note: 士禮居叢書本錄文；影本待核。
+  vol: null
+  quotes:
+  - q027
+- id: zhuzi_yulei_137
+  title: 《朱子語類》卷一百三十七〈戰國漢唐諸子〉
+  edition: 《朱子語類》卷一百三十七〈戰國漢唐諸子〉
+  facsimile: []
+  grade: C
+  grade_note: 通行錄文。
+  vol: null
+  quotes:
+  - q108

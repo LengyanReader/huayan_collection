@@ -4833,3 +4833,17 @@ done(
 - **門禁**：`python .harness/check.py .` → OK；`verify_quotes.py` → ALL CHECKS PASSED；390px 量測 `docSW=390 / innerWidth=390`、0 溢出、console 無 error；`verify_demo.py` 對 `articles/zhuangzi.html` 報 all checks。
 - **待核**：莊周生卒與國別、蒙之宋梁、郭象刪篇動機、篇卷分合、道藏原刻葉次、影本冊次（卷一、十、二十二以外）、王闓運與章炳麟底本（詳正文與附錄 A、C）。
 - **授權邊界**：本地 commit；push 未授權。
+
+
+---
+
+2026-12-07 · 《荀子》篇交付記錄
+
+- **成篇**：`docs/宗派研究/荀子：性惡、禮義與一個被重估兩千年的人.md`，凡例＋閱讀路徑＋導論（五層）＋二十節＋結論＋附錄 A–D 與參考來源；全文 37,544 CJK、103,542 字元、7 圖、25 表、24 段 EN；正文（不含附錄）約 32,760 CJK，在 3.5 萬上限內。
+- **引文**：118 條（q001–q118），全由 `workspace/xunzi/mkquotes.py` 自 73 個代本快照切片，未手打；`verify_quotes.py` 五段 ALL CHECKS PASSED（manifest 完整性與 SHA／校驗器自測／三十二篇篇題篇第與首句／逐字回源／正文使用 118 條）；分級 B=103／C=15。
+- **信度**：`witness.yaml` 逐來源記版本・影本・信度，已核 36 條（B=28／C=8）；段校覆蓋 247／283；`volmap.py` 把《集解》二十卷映射到三十二篇並寫入附錄 D。影本（清光緒十七年刻本 IA `02091525`–`02091534`、《荀子考異》`02091524`、四庫薈要三冊）已下載未逐葉目驗，故本批無 A 級。
+- **版本**：白文用楊倞注本（注文已刪）；《集解》各卷以 `action=parse` 取渲染文字；劉向舊第與楊倞今本次序做成對照表；異文、避諱與底本自歧各照底本，不歸一。
+- **入站**：`standalone_articles.yaml` 增 `xunzi`（儒學與經學、`ruxue`、`order_in_group: 5`、`back: gap`）；重建 `articles/xunzi.html`（260 KB）／`articles/index.html`（141 篇）／`tabs/gap.html`；建站以 HEAD 登記表暫換，完後還原工作區版本，避開他批修訂。
+- **門禁**：`python .harness/check.py .` → OK；390px 量測 `docSW=390 / innerWidth=390`、0 溢出、console 無 error、25 張表。
+- **待核**：生卒與遊齊之年（五十／十五）、〈性惡〉與〈禮論〉先後、〈非十二子〉「五行」實指、〈大略〉以下真偽、楊倞改名與卷次、蘭陵令任期、漢志三十三篇與劉向三十二篇之異、〈辨荀子〉與〈讀荀子書後〉撰者（詳正文與附錄 A）。
+- **授權邊界**：本地 commit；push 未授權。

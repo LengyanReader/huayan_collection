@@ -185,6 +185,8 @@ navigation:
         action: {type: link, href: ../articles/kongzi.html}
       - label: 孟子：性善、仁政與士的尊嚴
         action: {type: link, href: ../articles/mengzi.html}
+      - label: 荀子：性惡、禮義與一個被重估兩千年的人
+        action: {type: link, href: ../articles/xunzi.html}
       - label: 道家与道教
         action: {type: link, href: ../articles/daojia-origins.html}
       - label: 老子：道、無為與一個被神化的作者

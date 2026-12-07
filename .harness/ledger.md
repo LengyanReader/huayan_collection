@@ -1490,3 +1490,6 @@ L.194 · P14《须弥顶上偈赞品》充实批 成篇（2026-10-26）：附品
 - **獨立文章·L.560《老子》成篇入站**（2026-12-05）：`workspace/laozi/` 50 代本快照；122 條引文全由切片生成並逐字回源（verify_quotes 五段 PASS，A=107／B=15）；正文 16 節＋7 圖＋16 段 EN、34,996 CJK；附錄 A 年表／B 引文索引 122 列／C 未竟書目／D 版本與注家名錄。帛書甲乙正文缺失、憨山 stub、襄楷奏疏空、宋史禮志八誤配，均隔離並記 edition_note。`standalone_articles.yaml` 增 `laozi`（daojia／2）、`navigation.yaml` 增子目；390px 0 溢出、console 無 error。待核：生卒籍貫、問禮之年、關名、太史儋年代、世系、北大簡分章、傅奕本源、避諱推論、道教經典年代。push 未授權。
 
 - **獨立文章·L.561《莊子》成篇入站**（2026-12-06）：`workspace/zhuangzi/` 98 快照；132 條引文全由切片生成並逐字回源（verify_quotes 五段 PASS）；正文 18 節＋7 圖＋23 表＋20 段 EN、34,999 CJK（全文 42,063）。來源升級：`witness.yaml` 逐條記版本・影本・信度，道藏本《南華真經註疏》以 IA 二十二冊影本親核卷首與卷一（A 2 條）、其餘以分段回檢三十五卷（B 108／C 22）。影本裁版心，葉碼〔待核〕。`standalone_articles.yaml` 增 `zhuangzi`（daojia／3）、`navigation.yaml` 增子目；390px 0 溢出、console 無 error。待核：生卒國別、蒙之宋梁、刪篇動機、篇卷分合、道藏葉次、影本冊次。push 未授權。
+
+
+- **獨立文章·L.562《荀子》成篇入站**（2026-12-07）：`workspace/xunzi/` 73 快照；118 條引文全由切片生成並逐字回源（verify_quotes 五段 PASS，B=103／C=15）；正文 20 節＋7 圖＋25 表＋24 段 EN、全文 37,544 CJK（正文約 32,760）。來源分級承莊子四級：witness 已核 36 條（B=28／C=8）、段校 247／283、`volmap.py` 集解二十卷↔三十二篇入附錄 D；影本（光緒十七年刻本 IA 02091525–34、考異、四庫薈要）未逐葉目驗，故無 A 級。`standalone_articles.yaml` 增 `xunzi`（ruxue／5）、重建文章頁／目錄頁（141 篇）／gap 頁；390px 0 溢出、console 無 error；`.harness/check.py` OK。待核：生卒與遊齊之年、性惡與禮論先後、非十二子「五行」、大略以下真偽、楊倞改名卷次、蘭陵令任期、漢志三十三篇之異、兩篇跋文撰者。push 未授權。

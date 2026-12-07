@@ -102,3 +102,13 @@ Files in this harness: - `.harness/PROVENANCE.md`
 | verification-gate | 完成=门禁实测：build/verify_demo/test_pipeline/node --check ＋ **Playwright 真机渲染 16/16**（补历批「浏览器实测缺位」之账） | `tasks/PROGRESS.md` L.536 |
 | cross-language | EN 逐节全译依「重实质不逐字」＋固定人名表（Lou Yulie/Feng Youlan/…）；9 块 `> **EN对应**` 全部经 `_markEnBlocks` 打标、zh-only 实测隐藏 | 渲染实测 en-block=9/hidden=9 |
 | expression-design | 追忆体谋篇：生平/人格/师道/艺道/著作/身后/结语＋附录四件；趣事（拆表/朱砂/粉蝶儿）不害考证体例 | 文档 §一–§七 |
+
+## 2026-12-07 · L.562 人物线（荀子）— 本次触发与落地
+
+| capability | 本次落地（concretisation） | evidence |
+|---|---|---|
+| source-criticism（史源批判） | 四層史料地圖：白文・集解・敘錄／序／史志・影本分列；劉向舊第與楊倞今本做成對照；「五十／十五」「漢志三十三篇」等八項爭點兩存並標〔待核〕 | 正文第二、三、四節＋附錄 A |
+| traceable-sources | 118 條引文全由 73 個快照切片（不手打），`verify_quotes.py` 五段逐字回源＋正文使用；`witness.yaml` 逐來源記版本・影本・信度（B 28／C 8），段校 247／283 | `workspace/xunzi/` 全套脚本與 YAML |
+| verification-gate | 完成＝實測：`verify_quotes.py` ALL CHECKS PASSED、390px `docSW=390`／0 越界／0 console error、`.harness/check.py` OK，三者皆留輸出 | `tasks/PROGRESS.md` L.562 |
+| resumable-memory | 24 個 parts 分寫＋`assemble.py` 裝配；引文 SPECS 與 `quotes.yaml` 可重生成；PLAN／PROGRESS／ledger 記批次、待核與授權邊界 | `workspace/xunzi/parts/p00–p23.md` |
+| human-review-gate | 大綱經用戶確認「照此大綱動筆」才動筆；影本已下載未逐葉目驗，故本批不給 A 級、不假稱親核；push／發布留待另行授權 | 對話紀錄＋附錄 D |
