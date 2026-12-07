@@ -62,6 +62,18 @@ others:
     tab: gap
     label: 文献页 · 道家与道教
   updated_at: '2026-12-05'
+- id: zhuangzi
+  group: 道家与道教
+  family: daojia
+  order_in_group: 3
+  title: 莊子：逍遙、齊物與一個被註疏了兩千年的人
+  title_en: 'Zhuangzi: Free and Easy Wandering, Equalising Things, and a Man Commentated for Two Thousand Years'
+  title_sub: 五層史料 · 其人其書 · 內七篇 · 道與天 · 死生語言 · 魏晉至明清詮釋
+  doc: docs/宗派研究/莊子：逍遙、齊物與一個被註疏了兩千年的人.md
+  back:
+    tab: gap
+    label: 文献页 · 道家与道教
+  updated_at: '2026-12-06'
 - id: ruxue-overview
   group: 儒学与经学
   family: ruxue

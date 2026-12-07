@@ -1,0 +1,641 @@
+tiers:
+  A: 影本親核：引文逐字讀自影本，記版本、卷、頁。
+  B: 定本錄文：錄文所據為明確刻本或點校本，並經該版本系統比對。
+  C: 通行錄文：數位錄文，底本僅大致可指，作索引而不作定讞。
+  D: 轉引：由他書、目錄或前人論著述及，未見原篇。
+sources:
+- id: chengxuanying_xu
+  title: 正統道藏本《南華真經註疏》卷首〈南華真經疏序〉
+  edition: 正統道藏本《南華真經註疏》卷首〈南華真經疏序〉
+  facsimile:
+  - 02092062.cn
+  grade: A
+  grade_note: 疏序已親核：IA 02092062.cn 頁3（序首）、頁5–6（三釋、支遁義）。影本作「玄感不疾而速」，錄文作「元感」，本文兩存。
+  vol: null
+  quotes:
+  - q073
+  - q074
+- id: chuanshan_jie
+  title: 王夫之《莊子解》序跋
+  edition: 王夫之《莊子解》序跋，《船山遺書》本
+  facsimile: []
+  grade: C
+  grade_note: 未見影本；錄文底本為船山遺書排印本。
+  vol: null
+  quotes:
+  - q128
+- id: chuanshan_tong
+  title: 王夫之《莊子通敘》
+  edition: 王夫之《莊子通敘》，《船山遺書》本
+  facsimile: []
+  grade: C
+  grade_note: 未見影本；錄文底本為船山遺書排印本。
+  vol: null
+  quotes:
+  - q085
+- id: hanshan_neipian_01
+  title: 明憨山德清《莊子內篇註》卷一
+  edition: 明憨山德清《莊子內篇註》卷一
+  facsimile: []
+  grade: C
+  grade_note: 代本為簡體錄文，照錄不轉寫；影本未得。
+  vol: null
+  quotes:
+  - q127
+- id: hanshu_030
+  title: 《漢書》卷三十〈藝文志〉
+  edition: 《漢書》卷三十〈藝文志〉
+  facsimile: []
+  grade: C
+  grade_note: 通行錄文；明刻本影印存於 IA（nlc-892-cbm0502 等），未逐葉對校。
+  vol: null
+  quotes:
+  - q089
+- id: huainanzi_yaolue
+  title: 《淮南子・要略》
+  edition: 《淮南子・要略》
+  facsimile: []
+  grade: C
+  grade_note: 通行錄文；明刻本影印存於 IA（nlc-892-cbm1568），未逐葉對校。
+  vol: null
+  quotes:
+  - q126
+- id: jiutangshu_009
+  title: 《舊唐書》卷九〈玄宗紀下〉
+  edition: 《舊唐書》卷九〈玄宗紀下〉
+  facsimile: []
+  grade: C
+  grade_note: 通行錄文。
+  vol: null
+  quotes:
+  - q099
+- id: lisshi_zhenxian_6
+  title: 元趙道一《歷世真仙體道通鑑》卷六
+  edition: 元趙道一《歷世真仙體道通鑑》卷六，正統道藏本
+  facsimile: []
+  grade: C
+  grade_note: 道藏本錄文；影本在 IA 正統道藏全帙內，未定位到冊葉。
+  vol: null
+  quotes:
+  - q101
+- id: nanzhua_zhushu_01
+  title: 正統道藏本《南華真經註疏》卷一（郭象註・成玄英疏）
+  edition: 正統道藏本《南華真經註疏》卷一（郭象註・成玄英疏）
+  facsimile:
+  - 02092062.cn
+  grade: B
+  grade_note: 影本卷一卷首（題「南華真經注疏卷之一・內篇逍遙遊第一」，經文大字、郭象註雙行、成玄英疏低一格）已見：IA 02092062.cn 頁12；該條注文未逐字回核，故不列
+    A。
+  vol: null
+  quotes:
+  - q075
+  - q076
+- id: nanzhua_zhushu_19
+  title: 正統道藏本《南華真經註疏》卷十九（郭象註・成玄英疏）
+  edition: 正統道藏本《南華真經註疏》卷十九（郭象註・成玄英疏）
+  facsimile: []
+  grade: B
+  grade_note: 影本在 IA 02092062.cn–02092083.cn 二十二冊內；冊十始卷十四（已核），卷十九所在冊次待核〔待核〕。
+  vol: null
+  quotes:
+  - q077
+- id: nanzhua_zhushu_35
+  title: 正統道藏本《南華真經註疏》卷三十五（郭象註・成玄英疏）
+  edition: 正統道藏本《南華真經註疏》卷三十五（郭象註・成玄英疏）
+  facsimile: []
+  grade: B
+  grade_note: 影本在 IA 二十二冊內；末冊 02092083.cn 始卷三十四（頁1 已核），卷三十五當在該冊後半，頁序待核〔待核〕。
+  vol: null
+  quotes:
+  - q078
+- id: ruanji_daren
+  title: 阮籍《大人先生傳》
+  edition: 阮籍《大人先生傳》
+  facsimile: []
+  grade: C
+  grade_note: 通行錄文；影本待核。
+  vol: null
+  quotes:
+  - q097
+- id: shiji_063
+  title: 《史記》卷六十三〈老子韓非列傳〉
+  edition: 《史記》卷六十三〈老子韓非列傳〉，中華書局點校本
+  facsimile: []
+  grade: B
+  grade_note: 錄文底本為點校本；明正德刻本影印另存（IA nlc-892-cbm0473 諸冊），未逐葉對校。
+  vol: null
+  quotes:
+  - q086
+  - q087
+  - q088
+- id: shishuo_wenxue
+  title: 《世說新語・文學》
+  edition: 《世說新語・文學》
+  facsimile: []
+  grade: C
+  grade_note: 通行錄文；明刻本影印存於 IA（06081641.cn 等），未逐葉對校。
+  vol: null
+  quotes:
+  - q095
+  - q131
+  - q132
+- id: songshi_021
+  title: 《宋史》卷二十一〈徽宗紀三〉
+  edition: 《宋史》卷二十一〈徽宗紀三〉
+  facsimile: []
+  grade: C
+  grade_note: 通行錄文。
+  vol: null
+  quotes:
+  - q129
+- id: songshi_022
+  title: 《宋史》卷二十二〈徽宗紀四〉
+  edition: 《宋史》卷二十二〈徽宗紀四〉
+  facsimile: []
+  grade: C
+  grade_note: 通行錄文。
+  vol: null
+  quotes:
+  - q100
+- id: songshi_205
+  title: 《宋史》卷二〇五〈藝文志〉
+  edition: 《宋史》卷二〇五〈藝文志〉
+  facsimile: []
+  grade: C
+  grade_note: 通行錄文；清刻本影印存於 IA（06075476.cn 等），未逐葉對校。
+  vol: null
+  quotes:
+  - q092
+- id: suishu_34
+  title: 《隋書》卷三十四〈經籍志〉
+  edition: 《隋書》卷三十四〈經籍志〉，四庫全書本
+  facsimile: []
+  grade: B
+  grade_note: 四庫本錄文；元大德刻本影印另存（IA nlc-892-cbm0359），未逐葉對校。
+  vol: null
+  quotes:
+  - q090
+- id: tanghuiyao_050
+  title: 《唐會要》卷五十〈尊崇道教〉
+  edition: 《唐會要》卷五十〈尊崇道教〉
+  facsimile: []
+  grade: C
+  grade_note: 通行錄文；清刻本影印存於 IA（nlc-892-cbm0527），未逐葉對校。
+  vol: null
+  quotes:
+  - q098
+- id: tongzhi_067
+  title: 《通志》卷六十七〈藝文略〉
+  edition: 《通志》卷六十七〈藝文略〉，四庫全書本
+  facsimile: []
+  grade: B
+  grade_note: 四庫本錄文。
+  vol: null
+  quotes:
+  - q093
+- id: wangkaiyun_xu
+  title: 王闓運《莊子注敘》
+  edition: 王闓運《莊子注敘》，《湘綺樓文集》卷三，清末刻本
+  facsimile: []
+  grade: C
+  grade_note: 未見影本；錄文底本待核。
+  vol: null
+  quotes:
+  - q079
+  - q080
+- id: xintangshu_059
+  title: 《新唐書》卷五十九〈藝文志〉
+  edition: 《新唐書》卷五十九〈藝文志〉
+  facsimile: []
+  grade: C
+  grade_note: 通行錄文；影本待核。
+  vol: null
+  quotes:
+  - q091
+- id: xunzi_jiebi
+  title: 《荀子・解蔽》
+  edition: 《荀子・解蔽》
+  facsimile: []
+  grade: C
+  grade_note: 通行錄文；影本待核。
+  vol: null
+  quotes:
+  - q094
+- id: zhuangzi_jiegu
+  title: 章炳麟《莊子解故》序
+  edition: 章炳麟《莊子解故》序，民國排印本
+  facsimile: []
+  grade: C
+  grade_note: 未見早期影本；錄文底本為民國排印本〔待核〕。
+  vol: null
+  quotes:
+  - q084
+- id: zhuangzi_kouyi_01
+  title: 宋林希逸《莊子口義》卷一
+  edition: 宋林希逸《莊子口義》卷一，欽定四庫全書本
+  facsimile:
+  - 06048970.cn
+  grade: B
+  grade_note: 四庫本影印存，未逐葉親核。
+  vol: null
+  quotes:
+  - q083
+- id: zhuangzi_yi_quewu
+  title: 陳景元《莊子闕誤》
+  edition: 陳景元《莊子闕誤》，附《莊子翼》卷末，四庫全書本
+  facsimile:
+  - 06048979.cn
+  grade: B
+  grade_note: 四庫本影印存，未逐葉親核。
+  vol: null
+  quotes:
+  - q130
+- id: zhuangzi_yi_siku
+  title: 明焦竑《莊子翼》卷首
+  edition: 明焦竑《莊子翼》卷首，欽定四庫全書本
+  facsimile:
+  - 06048979.cn
+  grade: B
+  grade_note: 四庫本影印存（莊子翼卷一），未逐葉親核。
+  vol: null
+  quotes:
+  - q082
+- id: zhuangzi_zhangyi_xu
+  title: 《莊子章義》序
+  edition: 《莊子章義》序
+  facsimile: []
+  grade: C
+  grade_note: 撰者未署，錄文出處待核。
+  vol: null
+  quotes:
+  - q081
+- id: zhuzi_yulei_125
+  title: 《朱子語類》卷一二五
+  edition: 《朱子語類》卷一二五
+  facsimile: []
+  grade: C
+  grade_note: 通行錄文；明刻本影印存於 IA（06049759.cn 等），未逐葉對校。
+  vol: null
+  quotes:
+  - q096
+- id: zz_01_xiaoyao
+  title: 《莊子・逍遙遊》
+  edition: 維基文庫白文（底本未署）；道藏本《南華真經註疏》卷一 經文
+  facsimile:
+  - 02092062.cn
+  grade: B
+  grade_note: 代本底本未署；已按分段與道藏本卷一 經文比對（69/69 段見）。影本在 IA 02092062.cn–02092083.cn 二十二冊內，冊次待核〔待核〕。
+  vol: 1
+  quotes:
+  - q001
+  - q002
+  - q003
+  - q004
+  - q005
+  - q006
+  - q007
+  - q008
+  - q009
+  - q102
+- id: zz_02_qiwu
+  title: 《莊子・齊物論》
+  edition: 維基文庫白文（底本未署）；道藏本《南華真經註疏》卷二 經文
+  facsimile: []
+  grade: B
+  grade_note: 代本底本未署；已按分段與道藏本卷二 經文比對（73/80 段見）。影本在 IA 02092062.cn–02092083.cn 二十二冊內，冊次待核〔待核〕。
+  vol: 2
+  quotes:
+  - q010
+  - q011
+  - q012
+  - q013
+  - q014
+  - q015
+  - q016
+  - q017
+  - q018
+  - q019
+  - q103
+  - q104
+- id: zz_03_yangsheng
+  title: 《莊子・養生主》
+  edition: 維基文庫白文（底本未署）；道藏本《南華真經註疏》卷四 經文
+  facsimile: []
+  grade: B
+  grade_note: 代本底本未署；已按分段與道藏本卷四 經文比對（37/38 段見）。影本在 IA 02092062.cn–02092083.cn 二十二冊內，冊次待核〔待核〕。
+  vol: 4
+  quotes:
+  - q020
+  - q021
+  - q022
+  - q023
+  - q024
+  - q025
+  - q105
+- id: zz_04_renjianshi
+  title: 《莊子・人間世》
+  edition: 維基文庫白文（底本未署）；道藏本《南華真經註疏》卷五 經文
+  facsimile: []
+  grade: B
+  grade_note: 代本底本未署；已按分段與道藏本卷五 經文比對（26/27 段見）。影本在 IA 02092062.cn–02092083.cn 二十二冊內，冊次待核〔待核〕。
+  vol: 5
+  quotes:
+  - q026
+  - q027
+  - q028
+  - q029
+  - q106
+- id: zz_05_dechongfu
+  title: 《莊子・德充符》
+  edition: 維基文庫白文（底本未署）；道藏本《南華真經註疏》卷六 經文
+  facsimile: []
+  grade: B
+  grade_note: 代本底本未署；已按分段與道藏本卷六 經文比對（21/22 段見）。影本在 IA 02092062.cn–02092083.cn 二十二冊內，冊次待核〔待核〕。
+  vol: 6
+  quotes:
+  - q030
+  - q031
+  - q032
+  - q107
+- id: zz_06_dazongshi
+  title: 《莊子・大宗師》
+  edition: 維基文庫白文（底本未署）；道藏本《南華真經註疏》卷七 經文
+  facsimile: []
+  grade: B
+  grade_note: 代本底本未署；已按分段與道藏本卷七 經文比對（36/37 段見）。影本在 IA 02092062.cn–02092083.cn 二十二冊內，冊次待核〔待核〕。
+  vol: 7
+  quotes:
+  - q033
+  - q034
+  - q035
+  - q036
+  - q037
+  - q038
+  - q108
+- id: zz_07_yingdiwang
+  title: 《莊子・應帝王》
+  edition: 維基文庫白文（底本未署）；道藏本《南華真經註疏》卷九 經文
+  facsimile: []
+  grade: B
+  grade_note: 代本底本未署；已按分段與道藏本卷九 經文比對（21/21 段見）。影本在 IA 02092062.cn–02092083.cn 二十二冊內，冊次待核〔待核〕。
+  vol: 9
+  quotes:
+  - q039
+  - q040
+  - q109
+- id: zz_08_pianmu
+  title: 《莊子・駢拇》
+  edition: 維基文庫白文（底本未署）；道藏本《南華真經註疏》卷十 經文
+  facsimile: []
+  grade: B
+  grade_note: 代本底本未署；已按分段與道藏本卷十 經文比對（3/3 段見）。影本在 IA 02092062.cn–02092083.cn 二十二冊內，冊次待核〔待核〕。
+  vol: 10
+  quotes:
+  - q041
+- id: zz_09_mati
+  title: 《莊子・馬蹄》
+  edition: 維基文庫白文（底本未署）；道藏本《南華真經註疏》卷十一 經文
+  facsimile: []
+  grade: B
+  grade_note: 代本底本未署；已按分段與道藏本卷十一 經文比對（5/9 段見）。影本在 IA 02092062.cn–02092083.cn 二十二冊內，冊次待核〔待核〕。
+  vol: 11
+  quotes:
+  - q042
+  - q110
+- id: zz_10_quqie
+  title: 《莊子・胠篋》
+  edition: 維基文庫白文（底本未署）；道藏本《南華真經註疏》卷十二 經文
+  facsimile: []
+  grade: B
+  grade_note: 代本底本未署；已按分段與道藏本卷十二 經文比對（12/13 段見）。影本在 IA 02092062.cn–02092083.cn 二十二冊內，冊次待核〔待核〕。
+  vol: 12
+  quotes:
+  - q043
+  - q044
+  - q111
+- id: zz_11_zaiyou
+  title: 《莊子・在宥》
+  edition: 維基文庫白文（底本未署）；道藏本《南華真經註疏》卷十三 經文
+  facsimile: []
+  grade: B
+  grade_note: 代本底本未署；已按分段與道藏本卷十三 經文比對（13/13 段見）。影本在 IA 02092062.cn–02092083.cn 二十二冊內，冊次待核〔待核〕。
+  vol: 13
+  quotes:
+  - q045
+  - q112
+- id: zz_12_tiandi
+  title: 《莊子・天地》
+  edition: 維基文庫白文（底本未署）；道藏本《南華真經註疏》卷十四 經文
+  facsimile: []
+  grade: B
+  grade_note: 代本底本未署；已按分段與道藏本卷十四 經文比對（12/13 段見）。影本在 IA 02092062.cn–02092083.cn 二十二冊內，冊次待核〔待核〕。
+  vol: 14
+  quotes:
+  - q046
+  - q113
+- id: zz_13_tiandao
+  title: 《莊子・天道》
+  edition: 維基文庫白文（底本未署）；道藏本《南華真經註疏》卷十五 經文
+  facsimile: []
+  grade: B
+  grade_note: 代本底本未署；已按分段與道藏本卷十五 經文比對（13/13 段見）。影本在 IA 02092062.cn–02092083.cn 二十二冊內，冊次待核〔待核〕。
+  vol: 15
+  quotes:
+  - q047
+  - q114
+- id: zz_14_tianyun
+  title: 《莊子・天運》
+  edition: 維基文庫白文（底本未署）；道藏本《南華真經註疏》卷十六 經文
+  facsimile: []
+  grade: B
+  grade_note: 代本底本未署；已按分段與道藏本卷十六 經文比對（2/2 段見）。影本在 IA 02092062.cn–02092083.cn 二十二冊內，冊次待核〔待核〕。
+  vol: 16
+  quotes:
+  - q048
+- id: zz_15_keyi
+  title: 《莊子・刻意》
+  edition: 維基文庫白文（底本未署）；道藏本《南華真經註疏》卷十七 經文
+  facsimile: []
+  grade: B
+  grade_note: 代本底本未署；已按分段與道藏本卷十七 經文比對（7/7 段見）。影本在 IA 02092062.cn–02092083.cn 二十二冊內，冊次待核〔待核〕。
+  vol: 17
+  quotes:
+  - q049
+- id: zz_16_shanxing
+  title: 《莊子・繕性》
+  edition: 維基文庫白文（底本未署）；道藏本《南華真經註疏》卷十八 經文
+  facsimile: []
+  grade: B
+  grade_note: 代本底本未署；已按分段與道藏本卷十八 經文比對（5/5 段見）。影本在 IA 02092062.cn–02092083.cn 二十二冊內，冊次待核〔待核〕。
+  vol: 18
+  quotes:
+  - q050
+- id: zz_17_qiushui
+  title: 《莊子・秋水》
+  edition: 維基文庫白文（底本未署）；道藏本《南華真經註疏》卷十九 經文
+  facsimile: []
+  grade: B
+  grade_note: 代本底本未署；已按分段與道藏本卷十九 經文比對（34/39 段見）。影本在 IA 02092062.cn–02092083.cn 二十二冊內，冊次待核〔待核〕。
+  vol: 19
+  quotes:
+  - q051
+  - q052
+  - q053
+  - q054
+  - q055
+  - q056
+  - q115
+- id: zz_18_zhile
+  title: 《莊子・至樂》
+  edition: 維基文庫白文（底本未署）；道藏本《南華真經註疏》卷二十 經文
+  facsimile: []
+  grade: B
+  grade_note: 代本底本未署；已按分段與道藏本卷二十 經文比對（22/27 段見）。影本在 IA 02092062.cn–02092083.cn 二十二冊內，冊次待核〔待核〕。
+  vol: 20
+  quotes:
+  - q057
+  - q116
+- id: zz_19_dasheng
+  title: 《莊子・達生》
+  edition: 維基文庫白文（底本未署）；道藏本《南華真經註疏》卷二十一 經文
+  facsimile: []
+  grade: B
+  grade_note: 代本底本未署；已按分段與道藏本卷二十一 經文比對（53/54 段見）。影本在 IA 02092062.cn–02092083.cn 二十二冊內，冊次待核〔待核〕。
+  vol: 21
+  quotes:
+  - q058
+  - q117
+- id: zz_20_shanmu
+  title: 《莊子・山木》
+  edition: 維基文庫白文（底本未署）；道藏本《南華真經註疏》卷二十二 經文
+  facsimile: []
+  grade: B
+  grade_note: 代本底本未署；已按分段與道藏本卷二十二 經文比對（15/15 段見）。影本在 IA 02092062.cn–02092083.cn 二十二冊內，冊次待核〔待核〕。
+  vol: 22
+  quotes:
+  - q059
+  - q118
+- id: zz_21_tianzifang
+  title: 《莊子・田子方》
+  edition: 維基文庫白文（底本未署）；道藏本《南華真經註疏》卷二十三 經文
+  facsimile: []
+  grade: B
+  grade_note: 代本底本未署；已按分段與道藏本卷二十三 經文比對（2/3 段見）。影本在 IA 02092062.cn–02092083.cn 二十二冊內，冊次待核〔待核〕。
+  vol: 23
+  quotes:
+  - q119
+- id: zz_22_zhibeiyou
+  title: 《莊子・知北遊》
+  edition: 維基文庫白文（底本未署）；道藏本《南華真經註疏》卷二十四 經文
+  facsimile: []
+  grade: B
+  grade_note: 代本底本未署；已按分段與道藏本卷二十四 經文比對（15/15 段見）。影本在 IA 02092062.cn–02092083.cn 二十二冊內，冊次待核〔待核〕。
+  vol: 24
+  quotes:
+  - q061
+- id: zz_23_gengsangchu
+  title: 《莊子・庚桑楚》
+  edition: 維基文庫白文（底本未署）；道藏本《南華真經註疏》卷二十五 經文
+  facsimile: []
+  grade: B
+  grade_note: 代本底本未署；已按分段與道藏本卷二十五 經文比對（2/2 段見）。影本在 IA 02092062.cn–02092083.cn 二十二冊內，冊次待核〔待核〕。
+  vol: 25
+  quotes:
+  - q062
+- id: zz_24_xuwugui
+  title: 《莊子・徐無鬼》
+  edition: 維基文庫白文（底本未署）；道藏本《南華真經註疏》卷二十六 經文
+  facsimile: []
+  grade: B
+  grade_note: 代本底本未署；已按分段與道藏本卷二十六 經文比對（17/18 段見）。影本在 IA 02092062.cn–02092083.cn 二十二冊內，冊次待核〔待核〕。
+  vol: 26
+  quotes:
+  - q120
+- id: zz_25_zeyang
+  title: 《莊子・則陽》
+  edition: 維基文庫白文（底本未署）；道藏本《南華真經註疏》卷二十七 經文
+  facsimile: []
+  grade: B
+  grade_note: 代本底本未署；已按分段與道藏本卷二十七 經文比對（5/5 段見）。影本在 IA 02092062.cn–02092083.cn 二十二冊內，冊次待核〔待核〕。
+  vol: 27
+  quotes:
+  - q121
+- id: zz_26_waiwu
+  title: 《莊子・外物》
+  edition: 維基文庫白文（底本未署）；道藏本《南華真經註疏》卷二十八 經文
+  facsimile: []
+  grade: B
+  grade_note: 代本底本未署；已按分段與道藏本卷二十八 經文比對（25/25 段見）。影本在 IA 02092062.cn–02092083.cn 二十二冊內，冊次待核〔待核〕。
+  vol: 28
+  quotes:
+  - q063
+  - q122
+- id: zz_27_yuyan
+  title: 《莊子・寓言》
+  edition: 維基文庫白文（底本未署）；道藏本《南華真經註疏》卷二十九 經文
+  facsimile: []
+  grade: B
+  grade_note: 代本底本未署；已按分段與道藏本卷二十九 經文比對（4/4 段見）。影本在 IA 02092062.cn–02092083.cn 二十二冊內，冊次待核〔待核〕。
+  vol: 29
+  quotes:
+  - q064
+- id: zz_28_rangwang
+  title: 《莊子・讓王》
+  edition: 維基文庫白文（底本未署）；道藏本《南華真經註疏》卷三十 經文
+  facsimile: []
+  grade: B
+  grade_note: 代本底本未署；已按分段與道藏本卷三十 經文比對（26/28 段見）。影本在 IA 02092062.cn–02092083.cn 二十二冊內，冊次待核〔待核〕。
+  vol: 30
+  quotes:
+  - q060
+  - q065
+  - q123
+- id: zz_29_daozhi
+  title: 《莊子・盜跖》
+  edition: 維基文庫白文（底本未署）；道藏本《南華真經註疏》卷三十一 經文
+  facsimile: []
+  grade: B
+  grade_note: 代本底本未署；已按分段與道藏本卷三十一 經文比對（1/2 段見）。影本在 IA 02092062.cn–02092083.cn 二十二冊內，冊次待核〔待核〕。
+  vol: 31
+  quotes:
+  - q066
+- id: zz_30_shuojian
+  title: 《莊子・說劍》
+  edition: 維基文庫白文（底本未署）；道藏本《南華真經註疏》卷三十二 經文
+  facsimile: []
+  grade: B
+  grade_note: 代本底本未署；已按分段與道藏本卷三十二 經文比對（20/26 段見）。影本在 IA 02092062.cn–02092083.cn 二十二冊內，冊次待核〔待核〕。
+  vol: 32
+  quotes:
+  - q124
+- id: zz_31_yufu
+  title: 《莊子・漁父》
+  edition: 維基文庫白文（底本未署）；道藏本《南華真經註疏》卷三十三 經文
+  facsimile: []
+  grade: B
+  grade_note: 代本底本未署；已按分段與道藏本卷三十三 經文比對（2/2 段見）。影本在 IA 02092062.cn–02092083.cn 二十二冊內，冊次待核〔待核〕。
+  vol: 33
+  quotes:
+  - q067
+- id: zz_32_lieyukou
+  title: 《莊子・列禦寇》
+  edition: 維基文庫白文（底本未署）；道藏本《南華真經註疏》卷三十四 經文
+  facsimile: []
+  grade: B
+  grade_note: 代本底本未署；已按分段與道藏本卷三十四 經文比對（6/6 段見）。影本在 IA 02092062.cn–02092083.cn 二十二冊內，冊次待核〔待核〕。
+  vol: 34
+  quotes:
+  - q068
+- id: zz_33_tianxia
+  title: 《莊子・天下》
+  edition: 維基文庫白文（底本未署）；道藏本《南華真經註疏》卷三十五 經文
+  facsimile: []
+  grade: B
+  grade_note: 代本底本未署；已按分段與道藏本卷三十五 經文比對（53/58 段見）。影本在 IA 02092062.cn–02092083.cn 二十二冊內，冊次待核〔待核〕。
+  vol: 35
+  quotes:
+  - q069
+  - q070
+  - q071
+  - q072
+  - q125
