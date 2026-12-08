@@ -1628,4 +1628,13 @@ P0 收尾：T300/T301↔Toh 187、T298↔藏 32、T281 三章、T309 归属；�
 - **v1**：ch19 seg1 已纳入 reprocess（繁体/术语/confidence/zh_compose/zh_pre_v1）；v1 verifier 36 译/21 注/C35+D1/0 error。
 - **G2.2**：b3 ch19 bo_open 为旧偏移 off=698684 半词错切，登记〔订正〕（证据≥2，folio 240a.1）→ PASS。
 - **门禁**：G2.2/G2.3/G2.5 PASS；G2.1 FAIL=1（18 5/6、19 1/6＋20–31）；G2.4 manual；全局 verify_demo 4 项跨线既有失败仍在。
-- **next**：ch19 seg2（614 字符/22 shad，必须 3 子段）→ seg3–6；M5 seg5 并行；M6 字形；ch17 祖本。
+- **next**：ch19 seg2（614 字符/22 shad，必须 3 子段）→ seg3–6；M5 seg5 并行；M6 字形；ch17 祖本。### L.563（獨立文章）· 2026-12-08 · 《列子》篇完成
+
+- **成品**：docs/宗派研究/列子：貴虛、寓言與一個被疑了千年的書.md，24 節（凡例／路徑／導論／名相／史料地圖／其人／其書／八篇細讀／貴虛與玄學／佛教／辨偽史／道教化／版本注家／現代研究／莊列關係／結論／附錄 A–D）。
+- **規模**：全篇 45,404 CJK；正文（不含引文、圖、附錄索引）約 3.05 萬 CJK，守 Elevated 2.5–3.5 萬區間；7 幅自繪 SVG；11 張表；25 段 EN 對照。
+- **引文**：138 條，B 114／C 24；以白文八篇為底本，逐字與四庫本無注經文對校，去句讀與異體正規化後相合記 B，出入記 C；erify_quotes.py 五段全綠。
+- **來源**：54 條快照，B 44／C 10，可用 53；manifest.json 已補齊 sha256 與莊子旁證 revid。
+- **入站**：standalone_articles.yaml 增 liezi（daojia／4）、
+avigation.yaml、rticles/index.html、	abs/gap.html、rticles/liezi.html；390px 0 溢出、console 0 error。
+- **未竟**：盧重玄注全本、高守元《四解》、敦煌殘卷、馬敘倫《列子偽書考》全文、楊伯峻《列子集釋》正文、姚際恆條；列子生卒、鄭繆公／繻公、八篇與二十篇、佛教影響方向均存目〔待核〕。
+- **授權邊界**：本地 commit；push 與發布未授權。

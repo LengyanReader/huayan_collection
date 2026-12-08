@@ -1,0 +1,377 @@
+tiers:
+  A: 影本親核：引文逐字讀自影本，記版本、卷、頁。
+  B: 定本錄文：所據為明確刻本或點校本，並經該版本系統比對。
+  C: 通行錄文：數位錄文，底本僅大致可指，作索引而不作定讞。
+  D: 轉引：由他書或前人論述轉引，未見原篇。
+note: 本批未目驗影本，故最高為 B。經文引文以有句讀之白文為底本，逐字與四庫本無注經文對校：去句讀、異體字正規化後相合者記 B，有字面出入者記 C，並於 grade_note 說明。
+sources:
+- id: bian_liezi
+  title: 柳宗元〈辯列子〉
+  edition: 柳宗元《辯列子》（《柳河東集》卷四）
+  facsimile: []
+  grade: B
+  grade_note: 維基文庫錄《柳河東集》卷四；底本未署，據通行刻本系統。
+  url: https://zh.wikisource.org/wiki/%E8%BE%AF%E5%88%97%E5%AD%90
+  revid: 2080729
+  vol: null
+  quotes:
+  - q003
+  - q018
+  - q108
+  - q109
+  - q110
+  - q130
+  - q135
+  - q137
+- id: hanshu_030
+  title: 《漢書・藝文志》
+  edition: 《漢書》卷三十·藝文志
+  facsimile: []
+  grade: B
+  grade_note: 維基文庫錄《漢書》卷三十；底本未署，據中華書局點校本系統。
+  url: https://zh.wikisource.org/wiki/%E6%BC%A2%E6%9B%B8/%E5%8D%B7030
+  revid: 7908197
+  vol: null
+  quotes:
+  - q012
+- id: junzhai_11
+  title: 晁公武《郡齋讀書志》卷十一
+  edition: 晁公武《郡齋讀書志》卷十一·道家類
+  facsimile: []
+  grade: B
+  grade_note: 維基文庫錄衢州本卷十一；底本未署。
+  url: https://zh.wikisource.org/wiki/%E9%83%A1%E9%BD%8B%E8%AE%80%E6%9B%B8%E5%BF%97/%E5%8D%B7%E5%8D%81%E4%B8%80
+  revid: 2693180
+  vol: null
+  quotes:
+  - q114
+  - q116
+  - q121
+- id: lz_01_tianrui
+  title: 《列子・天瑞》
+  edition: 《列子》卷一〈天瑞〉（《四庫全書》本，張湛注、殷敬順釋文；維基文庫錄文，注文已刪）
+  facsimile: []
+  grade: B
+  grade_note: 白文與四庫本經文錄文對校：B 12 條、C 2 條；C 者字面有出入，多為異文、譌字或轉錄差異，仍屬通行錄文。底本未目驗影本〔待核〕。
+  vol: 1
+  quotes:
+  - q001
+  - q006
+  - q007
+  - q016
+  - q028
+  - q029
+  - q030
+  - q031
+  - q032
+  - q033
+  - q034
+  - q035
+  - q098
+  - q138
+- id: lz_02_huangdi
+  title: 《列子・黃帝》
+  edition: 《列子》卷二〈黃帝〉（《四庫全書》本，張湛注、殷敬順釋文；維基文庫錄文，注文已刪）
+  facsimile: []
+  grade: B
+  grade_note: 白文與四庫本經文錄文對校：B 6 條、C 5 條；C 者字面有出入，多為異文、譌字或轉錄差異，仍屬通行錄文。底本未目驗影本〔待核〕。
+  vol: 2
+  quotes:
+  - q020
+  - q036
+  - q037
+  - q038
+  - q039
+  - q040
+  - q041
+  - q042
+  - q043
+  - q044
+  - q045
+- id: lz_03_zhoumuwang
+  title: 《列子・周穆王》
+  edition: 《列子》卷三〈周穆王〉（《四庫全書》本，張湛注、殷敬順釋文；維基文庫錄文，注文已刪）
+  facsimile: []
+  grade: B
+  grade_note: 白文與四庫本經文錄文對校：B 7 條、C 3 條；C 者字面有出入，多為異文、譌字或轉錄差異，仍屬通行錄文。底本未目驗影本〔待核〕。
+  vol: 3
+  quotes:
+  - q010
+  - q046
+  - q047
+  - q048
+  - q049
+  - q050
+  - q051
+  - q052
+  - q053
+  - q054
+- id: lz_04_zhongni
+  title: 《列子・仲尼》
+  edition: 《列子》卷四〈仲尼〉（《四庫全書》本，張湛注、殷敬順釋文；維基文庫錄文，注文已刪）
+  facsimile: []
+  grade: B
+  grade_note: 白文與四庫本經文錄文對校：B 5 條、C 3 條；C 者字面有出入，多為異文、譌字或轉錄差異，仍屬通行錄文。底本未目驗影本〔待核〕。
+  vol: 4
+  quotes:
+  - q021
+  - q055
+  - q056
+  - q057
+  - q058
+  - q059
+  - q060
+  - q107
+- id: lz_05_tangwen
+  title: 《列子・湯問》
+  edition: 《列子》卷五〈湯問〉（《四庫全書》本，張湛注、殷敬順釋文；維基文庫錄文，注文已刪）
+  facsimile: []
+  grade: B
+  grade_note: 白文與四庫本經文錄文對校：B 7 條、C 3 條；C 者字面有出入，多為異文、譌字或轉錄差異，仍屬通行錄文。底本未目驗影本〔待核〕。
+  vol: 5
+  quotes:
+  - q061
+  - q062
+  - q063
+  - q064
+  - q065
+  - q066
+  - q067
+  - q068
+  - q069
+  - q070
+- id: lz_06_liming
+  title: 《列子・力命》
+  edition: 《列子》卷六〈力命〉（《四庫全書》本，張湛注、殷敬順釋文；維基文庫錄文，注文已刪）
+  facsimile: []
+  grade: B
+  grade_note: 白文與四庫本經文錄文對校：B 8 條、C 2 條；C 者字面有出入，多為異文、譌字或轉錄差異，仍屬通行錄文。底本未目驗影本〔待核〕。
+  vol: 6
+  quotes:
+  - q008
+  - q009
+  - q071
+  - q072
+  - q073
+  - q074
+  - q075
+  - q076
+  - q077
+  - q078
+- id: lz_07_yangzhu
+  title: 《列子・楊朱》
+  edition: 《列子》卷七〈楊朱〉（《四庫全書》本，張湛注、殷敬順釋文；維基文庫錄文，注文已刪）
+  facsimile: []
+  grade: B
+  grade_note: 白文與四庫本經文錄文對校：B 7 條、C 2 條；C 者字面有出入，多為異文、譌字或轉錄差異，仍屬通行錄文。底本未目驗影本〔待核〕。
+  vol: 7
+  quotes:
+  - q079
+  - q080
+  - q081
+  - q082
+  - q083
+  - q084
+  - q085
+  - q086
+  - q087
+- id: lz_08_shuofu
+  title: 《列子・說符》
+  edition: 《列子》卷八〈說符〉（《四庫全書》本，張湛注、殷敬順釋文；維基文庫錄文，注文已刪）
+  facsimile: []
+  grade: B
+  grade_note: 白文與四庫本經文錄文對校：B 8 條、C 3 條；C 者字面有出入，多為異文、譌字或轉錄差異，仍屬通行錄文。底本未目驗影本〔待核〕。
+  vol: 8
+  quotes:
+  - q011
+  - q019
+  - q088
+  - q089
+  - q090
+  - q091
+  - q092
+  - q093
+  - q094
+  - q095
+  - q096
+- id: shizi_01
+  title: 《尸子・廣澤》
+  edition: 《尸子》卷上（通行輯本）
+  facsimile: []
+  grade: C
+  grade_note: 維基文庫輯本錄文；輯佚來源待核〔待核〕。
+  url: https://zh.wikisource.org/wiki/%E5%B0%B8%E5%AD%90/%E5%8D%B7%E4%B8%8A
+  revid: 2355016
+  vol: null
+  quotes:
+  - q099
+- id: siku_front
+  title: 《列子》卷首（四庫提要、張湛序、劉向目錄）
+  edition: 《列子》卷首（《四庫全書》本；維基文庫錄文）
+  facsimile: []
+  grade: B
+  grade_note: 卷首三篇同出一本；提要與序、目錄分引，各按篇題標注。底本未目驗影本〔待核〕。
+  vol: null
+  quotes:
+  - q002
+  - q004
+  - q005
+  - q015
+  - q017
+  - q022
+  - q023
+  - q024
+  - q027
+  - q097
+  - q100
+  - q102
+  - q103
+  - q106
+  - q111
+  - q112
+  - q113
+  - q122
+  - q126
+  - q127
+- id: songshi_007
+  title: 《宋史・真宗紀》
+  edition: 《宋史》卷七·真宗紀二
+  facsimile: []
+  grade: B
+  grade_note: 維基文庫錄《宋史》卷七；底本未署，據中華書局點校本系統。
+  url: https://zh.wikisource.org/wiki/%E5%AE%8B%E5%8F%B2/%E5%8D%B7007
+  revid: 7908329
+  vol: null
+  quotes:
+  - q120
+- id: songshi_205
+  title: 《宋史・藝文志》
+  edition: 《宋史》卷二百五·藝文志四
+  facsimile: []
+  grade: B
+  grade_note: 維基文庫錄《宋史》卷二〇五；底本未署，據中華書局點校本系統。
+  url: https://zh.wikisource.org/wiki/%E5%AE%8B%E5%8F%B2/%E5%8D%B7205
+  revid: 2568734
+  vol: null
+  quotes:
+  - q125
+- id: suishu_034
+  title: 《隋書・經籍志》
+  edition: 《隋書》卷三十四·經籍志三
+  facsimile: []
+  grade: B
+  grade_note: 維基文庫錄《隋書》卷三十四；底本未署，據中華書局點校本系統。
+  url: https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8/%E5%8D%B734
+  revid: 2180349
+  vol: null
+  quotes:
+  - q013
+- id: tanghuiyao_050
+  title: 《唐會要》卷五十
+  edition: 《唐會要》卷五十·尊崇道教
+  facsimile: []
+  grade: B
+  grade_note: 維基文庫錄《唐會要》卷五十；底本未署，據武英殿聚珍本系統。
+  url: https://zh.wikisource.org/wiki/%E5%94%90%E6%9C%83%E8%A6%81/%E5%8D%B7050
+  revid: 1485278
+  vol: null
+  quotes:
+  - q117
+- id: tianbao_zou
+  title: 〈天寶元年奏〉
+  edition: 《全唐文》所收天寶元年三月中書門下奏（維基文庫錄文）
+  facsimile: []
+  grade: B
+  grade_note: 維基文庫錄《全唐文》所收奏文；底本未署，據清編《全唐文》系統。
+  url: https://zh.wikisource.org/wiki/%E8%AD%B0%E5%8A%A0%E6%96%87%E5%88%97%E5%BA%9A%E6%A1%91%E7%82%BA%E7%9C%9F%E4%BA%BA%E5%A5%8F%EF%BC%88%E5%A4%A9%E5%AF%B6%E5%85%83%E5%B9%B4%E4%B8%89%E6%9C%88%E4%B8%AD%E6%9B%B8%E9%96%80%E4%B8%8B%EF%BC%89
+  revid: 2068374
+  vol: null
+  quotes:
+  - q118
+- id: xintangshu_059
+  title: 《新唐書・藝文志》
+  edition: 《新唐書》卷五十九·藝文志三
+  facsimile: []
+  grade: B
+  grade_note: 維基文庫錄《新唐書》卷五十九；底本未署，據中華書局點校本系統。
+  url: https://zh.wikisource.org/wiki/%E6%96%B0%E5%94%90%E6%9B%B8/%E5%8D%B7059
+  revid: 2017623
+  vol: null
+  quotes:
+  - q014
+  - q026
+  - q119
+- id: zhizhai_09
+  title: 陳振孫《直齋書錄解題》卷九
+  edition: 陳振孫《直齋書錄解題》卷九·道家類
+  facsimile: []
+  grade: B
+  grade_note: 維基文庫錄卷九；底本未署，據武英殿聚珍本系統。
+  url: https://zh.wikisource.org/wiki/%E7%9B%B4%E9%BD%8B%E6%9B%B8%E9%8C%84%E8%A7%A3%E9%A1%8C/%E5%8D%B7%E4%B9%9D
+  revid: 12764147
+  vol: null
+  quotes:
+  - q025
+  - q123
+  - q124
+- id: zhuzi_125
+  title: 《朱子語類》卷一二十五
+  edition: 《朱子語類》卷一百二十五·老莊列
+  facsimile: []
+  grade: B
+  grade_note: 維基文庫錄卷一二五；底本未署，據黎靖德編本系統。
+  url: https://zh.wikisource.org/wiki/%E6%9C%B1%E5%AD%90%E8%AA%9E%E9%A1%9E/125
+  revid: 1542020
+  vol: null
+  quotes:
+  - q101
+  - q104
+  - q115
+  - q128
+  - q129
+  - q136
+- id: zuilu_liezi
+  title: 龔自珍〈最錄列子〉
+  edition: 龔自珍《最錄列子》（《龔定盦全集》）
+  facsimile: []
+  grade: B
+  grade_note: 維基文庫錄文；底本未署，據《龔自珍全集》系統。
+  url: https://zh.wikisource.org/wiki/%E6%9C%80%E9%8C%84%E5%88%97%E5%AD%90
+  revid: 261494
+  vol: null
+  quotes:
+  - q105
+  - q131
+- id: zz_01_xiaoyao
+  title: 《莊子・逍遙遊》
+  edition: 維基文庫《莊子》白文（郭慶藩集釋系統以外之通行錄文）
+  facsimile: []
+  grade: B
+  grade_note: 維基文庫錄《莊子》內篇；底本未署，據郭慶藩《集釋》系統。
+  url: https://zh.wikisource.org/wiki/莊子/逍遙遊
+  revid: null
+  vol: null
+  quotes:
+  - q132
+- id: zz_07_yingdiwang
+  title: 《莊子・應帝王》
+  edition: 維基文庫《莊子》白文（郭慶藩集釋系統以外之通行錄文）
+  facsimile: []
+  grade: B
+  grade_note: 維基文庫錄《莊子》內篇；底本未署，據郭慶藩《集釋》系統。
+  url: https://zh.wikisource.org/wiki/莊子/應帝王
+  revid: null
+  vol: null
+  quotes:
+  - q133
+- id: zz_28_rangwang
+  title: 《莊子・讓王》
+  edition: 維基文庫《莊子》白文（郭慶藩集釋系統以外之通行錄文）
+  facsimile: []
+  grade: B
+  grade_note: 維基文庫錄《莊子》雜篇；底本未署，據郭慶藩《集釋》系統。
+  url: https://zh.wikisource.org/wiki/莊子/讓王
+  revid: null
+  vol: null
+  quotes:
+  - q134

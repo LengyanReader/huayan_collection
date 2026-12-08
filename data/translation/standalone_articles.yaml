@@ -205,6 +205,19 @@ others:
     label: 文献页 · 道家与道教
   updated_at: '2026-12-05'
 
+- id: liezi
+  group: 道家与道教
+  family: daojia
+  order_in_group: 4
+  title: 列子：貴虛、寓言與一個被疑了千年的書
+  title_en: 'Liezi: Prizing Emptiness, Parable, and a Book Suspected for a Thousand Years'
+  title_sub: 五層證據 · 其人其書 · 八篇細讀 · 貴虛與玄學 · 辨偽與道教化 · 版本注家
+  doc: docs/宗派研究/列子：貴虛、寓言與一個被疑了千年的書.md
+  back:
+    tab: gap
+    label: 文献页 · 道家与道教
+  updated_at: '2026-12-08'
+
 - id: daozang-tongkao
   group: 道教与道藏
   family: daozang

@@ -193,6 +193,8 @@ navigation:
         action: {type: link, href: ../articles/laozi.html}
       - label: 莊子：逍遙、齊物與一個被註疏了兩千年的人
         action: {type: link, href: ../articles/zhuangzi.html}
+      - label: 列子：貴虛、寓言與一個被疑了千年的書
+        action: {type: link, href: ../articles/liezi.html}
       - label: 道教与道藏
         action: {type: link, href: ../articles/daozang-tongkao.html}
 

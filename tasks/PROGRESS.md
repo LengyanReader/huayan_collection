@@ -4876,4 +4876,13 @@ done(
 - **v1**：ch19 seg1 已纳入 reprocess（繁体/术语/confidence/zh_compose/zh_pre_v1）；v1 verifier 36 译/21 注/C35+D1/0 error。
 - **G2.2**：b3 ch19 bo_open 旧偏移半词错切，登记〔订正〕→ PASS。
 - **门禁**：G2.2/G2.3/G2.5 PASS；G2.1 FAIL=1（18 5/6、19 1/6＋20–31）；G2.4 manual；全局 verify_demo 4 项跨线既有失败仍在。
-- **next**：ch19 seg2（614 字符/22 shad，必须 3 子段）→ seg3–6；M5 seg5 并行；M6 字形；ch17 祖本。
+- **next**：ch19 seg2（614 字符/22 shad，必须 3 子段）→ seg3–6；M5 seg5 并行；M6 字形；ch17 祖本。## 獨立文章·L.563《列子》交付（2026-12-08）
+
+- **篇名**：〈列子：貴虛、寓言與一個被疑了千年的書〉；24 節，全篇 45,404 CJK（正文約 3.05 萬，不含引文與圖）。
+- **引文**：138 條，B 114／C 24；白文八篇作底本，四庫本無注經文逐字對校；erify_quotes.py 五段全綠（manifest／自測／結構／回源／正文使用）。
+- **圖表**：7 幅 SVG（五層證據、版本譜系、宇宙生成鏈、夢覺光譜、力命四軸、楊朱三讀、疑與封雙時間軸）；11 張表；25 段 EN corresponding。
+- **來源**：workspace/liezi/sources/ 54 條快照，B 44／C 10；manifest 補齊 sha256，莊子旁證 revid 依 workspace/zhuangzi/manifest.json 轉記。
+- **入站**：liezi（daojia／4）已登記；liezi.html 322 KB；390px 0 溢出、console 0 error；建站後僅保留 liezi／index／gap 三個頁面改動，其餘 cache-bust 產物已還原。
+- **待核**：生卒、鄭繆公與鄭繻公、八篇與二十篇、〈楊朱〉〈力命〉作者、佛教影響方向、盧重玄年代、景德加號確年、漢志班固注。
+- **未竟**：馬敘倫、楊伯峻、盧重玄、高守元、敦煌殘卷、姚際恆條、高麗十卷本、域外譯本。
+- **next**：董仲舒篇；系列完成後回頭修訂前五篇引用與信度；push 未授權。
