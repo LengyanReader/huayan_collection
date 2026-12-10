@@ -1,0 +1,492 @@
+tiers:
+  A: 影本親核：引文逐字讀自影本，記版本、卷、頁。
+  B: 定本錄文：所據為明確刻本或點校本，並經該版本系統比對。
+  C: 通行錄文：數位錄文，底本僅大致可指，作索引而不作定讞。
+  D: 轉引：由他書或前人論述轉引，未見原篇。
+note: 本批未目驗影本，故最高為 B。《春秋繁露》引文以維基文庫點校本（有句讀）為讀本，逐字與文淵閣《四庫全書》本、四部叢刊景武英殿聚珍本同卷經文對校：去句讀、異體字正規化後相合者記 B，有字面出入者記 C，並於 grade_note 說明。史傳、史志、目錄與宋以降評議各從其錄文。
+sources:
+- id: chongwen_02
+  title: 《崇文總目》卷二
+  edition: 《崇文總目》卷二（四庫全書本）
+  facsimile: []
+  grade: B
+  grade_note: 維基文庫錄四庫全書本卷二；〈春秋繁露〉條，錄文無句讀。
+  url: https://zh.wikisource.org/wiki/%E5%B4%87%E6%96%87%E7%B8%BD%E7%9B%AE_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B702
+  revid: 758382
+  vol: null
+  quotes:
+  - q019
+- id: fD_01
+  title: 《春秋繁露》卷一
+  edition: 維基文庫《春秋繁露》點校本卷一（標點為維基文庫用戶所加）；文淵閣《四庫全書》本、四部叢刊景武英殿聚珍本同卷對校
+  facsimile: []
+  grade: B
+  grade_note: 點校本文句與四庫本、叢刊本對校：B 4 條、C 0 條；C 者字面有出入，多為異文、避諱字或缺字，仍屬通行錄文。底本未目驗影本〔待核〕。
+  vol: 1
+  quotes:
+  - q002
+  - q036
+  - q119
+  - q160
+  url: https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E7%B9%81%E9%9C%B2_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B701
+  revid: 14100218
+- id: fD_02
+  title: 《春秋繁露》卷二
+  edition: 維基文庫《春秋繁露》點校本卷二（標點為維基文庫用戶所加）；文淵閣《四庫全書》本、四部叢刊景武英殿聚珍本同卷對校
+  facsimile: []
+  grade: B
+  grade_note: 點校本文句與四庫本、叢刊本對校：B 2 條、C 0 條；C 者字面有出入，多為異文、避諱字或缺字，仍屬通行錄文。底本未目驗影本〔待核〕。
+  vol: 2
+  quotes:
+  - q087
+  - q120
+  url: https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E7%B9%81%E9%9C%B2_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B702
+  revid: 14100219
+- id: fD_03
+  title: 《春秋繁露》卷三
+  edition: 維基文庫《春秋繁露》點校本卷三（標點為維基文庫用戶所加）；文淵閣《四庫全書》本、四部叢刊景武英殿聚珍本同卷對校
+  facsimile: []
+  grade: B
+  grade_note: 點校本文句與四庫本、叢刊本對校：B 4 條、C 1 條；C 者字面有出入，多為異文、避諱字或缺字，仍屬通行錄文。底本未目驗影本〔待核〕。
+  vol: 3
+  quotes:
+  - q006
+  - q088
+  - q089
+  - q090
+  - q121
+  url: https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E7%B9%81%E9%9C%B2_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B703
+  revid: 14100220
+- id: fD_04
+  title: 《春秋繁露》卷四
+  edition: 維基文庫《春秋繁露》點校本卷四（標點為維基文庫用戶所加）；文淵閣《四庫全書》本、四部叢刊景武英殿聚珍本同卷對校
+  facsimile: []
+  grade: B
+  grade_note: 點校本文句與四庫本、叢刊本對校：B 2 條、C 1 條；C 者字面有出入，多為異文、避諱字或缺字，仍屬通行錄文。底本未目驗影本〔待核〕。
+  vol: 4
+  quotes:
+  - q007
+  - q064
+  - q067
+  url: https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E7%B9%81%E9%9C%B2_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B704
+  revid: 14100221
+- id: fD_08
+  title: 《春秋繁露》卷八
+  edition: 維基文庫《春秋繁露》點校本卷八（標點為維基文庫用戶所加）；文淵閣《四庫全書》本、四部叢刊景武英殿聚珍本同卷對校
+  facsimile: []
+  grade: B
+  grade_note: 點校本文句與四庫本、叢刊本對校：B 6 條、C 3 條；C 者字面有出入，多為異文、避諱字或缺字，仍屬通行錄文。底本未目驗影本〔待核〕。
+  vol: 8
+  quotes:
+  - q011
+  - q083
+  - q097
+  - q098
+  - q101
+  - q102
+  - q103
+  - q116
+  - q117
+  url: https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E7%B9%81%E9%9C%B2_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B708
+  revid: 14100225
+- id: fD_09
+  title: 《春秋繁露》卷九
+  edition: 維基文庫《春秋繁露》點校本卷九（標點為維基文庫用戶所加）；文淵閣《四庫全書》本、四部叢刊景武英殿聚珍本同卷對校
+  facsimile: []
+  grade: B
+  grade_note: 點校本文句與四庫本、叢刊本對校：B 1 條、C 1 條；C 者字面有出入，多為異文、避諱字或缺字，仍屬通行錄文。底本未目驗影本〔待核〕。
+  vol: 9
+  quotes:
+  - q099
+  - q100
+  url: https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E7%B9%81%E9%9C%B2_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B709
+  revid: 14100226
+- id: fD_10
+  title: 《春秋繁露》卷十
+  edition: 維基文庫《春秋繁露》點校本卷十（標點為維基文庫用戶所加）；文淵閣《四庫全書》本、四部叢刊景武英殿聚珍本同卷對校
+  facsimile: []
+  grade: B
+  grade_note: 點校本文句與四庫本、叢刊本對校：B 5 條、C 4 條；C 者字面有出入，多為異文、避諱字或缺字，仍屬通行錄文。底本未目驗影本〔待核〕。
+  vol: 10
+  quotes:
+  - q008
+  - q012
+  - q069
+  - q104
+  - q105
+  - q106
+  - q107
+  - q108
+  - q111
+  url: https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E7%B9%81%E9%9C%B2_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B710
+  revid: 14100227
+- id: fD_11
+  title: 《春秋繁露》卷十一
+  edition: 維基文庫《春秋繁露》點校本卷十一（標點為維基文庫用戶所加）；文淵閣《四庫全書》本、四部叢刊景武英殿聚珍本同卷對校
+  facsimile: []
+  grade: B
+  grade_note: 點校本文句與四庫本、叢刊本對校：B 5 條、C 3 條；C 者字面有出入，多為異文、避諱字或缺字，仍屬通行錄文。底本未目驗影本〔待核〕。
+  vol: 11
+  quotes:
+  - q009
+  - q062
+  - q063
+  - q066
+  - q068
+  - q070
+  - q071
+  - q074
+  url: https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E7%B9%81%E9%9C%B2_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B711
+  revid: 14100228
+- id: fD_12
+  title: 《春秋繁露》卷十二
+  edition: 維基文庫《春秋繁露》點校本卷十二（標點為維基文庫用戶所加）；文淵閣《四庫全書》本、四部叢刊景武英殿聚珍本同卷對校
+  facsimile: []
+  grade: B
+  grade_note: 點校本文句與四庫本、叢刊本對校：B 2 條、C 1 條；C 者字面有出入，多為異文、避諱字或缺字，仍屬通行錄文。底本未目驗影本〔待核〕。
+  vol: 12
+  quotes:
+  - q010
+  - q072
+  - q077
+  url: https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E7%B9%81%E9%9C%B2_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B712
+  revid: 14100229
+- id: fD_13
+  title: 《春秋繁露》卷十三
+  edition: 維基文庫《春秋繁露》點校本卷十三（標點為維基文庫用戶所加）；文淵閣《四庫全書》本、四部叢刊景武英殿聚珍本同卷對校
+  facsimile: []
+  grade: B
+  grade_note: 點校本文句與四庫本、叢刊本對校：B 6 條、C 4 條；C 者字面有出入，多為異文、避諱字或缺字，仍屬通行錄文。底本未目驗影本〔待核〕。
+  vol: 13
+  quotes:
+  - q013
+  - q014
+  - q065
+  - q073
+  - q075
+  - q082
+  - q122
+  - q123
+  - q124
+  - q125
+  url: https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E7%B9%81%E9%9C%B2_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B713
+  revid: 14100230
+- id: fD_14
+  title: 《春秋繁露》卷十四
+  edition: 維基文庫《春秋繁露》點校本卷十四（標點為維基文庫用戶所加）；文淵閣《四庫全書》本、四部叢刊景武英殿聚珍本同卷對校
+  facsimile: []
+  grade: C
+  grade_note: 點校本文句與四庫本、叢刊本對校：B 0 條、C 1 條；C 者字面有出入，多為異文、避諱字或缺字，仍屬通行錄文。底本未目驗影本〔待核〕。
+  vol: 14
+  quotes:
+  - q076
+  url: https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E7%B9%81%E9%9C%B2_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B714
+  revid: 14100231
+- id: fD_15
+  title: 《春秋繁露》卷十五
+  edition: 維基文庫《春秋繁露》點校本卷十五（標點為維基文庫用戶所加）；文淵閣《四庫全書》本、四部叢刊景武英殿聚珍本同卷對校
+  facsimile: []
+  grade: B
+  grade_note: 點校本文句與四庫本、叢刊本對校：B 1 條、C 0 條；C 者字面有出入，多為異文、避諱字或缺字，仍屬通行錄文。底本未目驗影本〔待核〕。
+  vol: 15
+  quotes:
+  - q081
+  url: https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E7%B9%81%E9%9C%B2_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B715
+  revid: 14100232
+- id: fD_16
+  title: 《春秋繁露》卷十六
+  edition: 維基文庫《春秋繁露》點校本卷十六（標點為維基文庫用戶所加）；文淵閣《四庫全書》本、四部叢刊景武英殿聚珍本同卷對校
+  facsimile: []
+  grade: B
+  grade_note: 點校本文句與四庫本、叢刊本對校：B 1 條、C 3 條；C 者字面有出入，多為異文、避諱字或缺字，仍屬通行錄文。底本未目驗影本〔待核〕。
+  vol: 16
+  quotes:
+  - q078
+  - q079
+  - q080
+  - q126
+  url: https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E7%B9%81%E9%9C%B2_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B716
+  revid: 14100233
+- id: fD_17
+  title: 《春秋繁露》卷十七
+  edition: 維基文庫《春秋繁露》點校本卷十七（標點為維基文庫用戶所加）；文淵閣《四庫全書》本、四部叢刊景武英殿聚珍本同卷對校
+  facsimile: []
+  grade: B
+  grade_note: 點校本文句與四庫本、叢刊本對校：B 1 條、C 2 條；C 者字面有出入，多為異文、避諱字或缺字，仍屬通行錄文。底本未目驗影本〔待核〕。
+  vol: 17
+  quotes:
+  - q037
+  - q127
+  - q128
+  url: https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E7%B9%81%E9%9C%B2_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B717
+  revid: 14100234
+- id: fL_17
+  title: 《春秋繁露》卷十七（樓鑰跋）
+  edition: 文淵閣《四庫全書》本《春秋繁露》卷十七附樓鑰〈跋〉（維基文庫錄文）
+  facsimile: []
+  grade: B
+  grade_note: 樓鑰嘉定三年跋，四庫本與四部叢刊本並見；底本未目驗影本〔待核〕。
+  vol: 17
+  quotes:
+  - q159
+- id: hs_006
+  title: 《漢書》卷六〈武帝紀〉
+  edition: 《漢書》卷六·武帝紀
+  facsimile: []
+  grade: B
+  grade_note: 維基文庫錄《漢書》卷六；贊語「罷黜百家，表章六經」在此，非董奏。
+  url: https://zh.wikisource.org/wiki/%E6%BC%A2%E6%9B%B8/%E5%8D%B7006
+  revid: 12807582
+  vol: null
+  quotes:
+  - q129
+  - q130
+  - q137
+- id: hs_024
+  title: 《漢書》卷二十四〈食貨志〉
+  edition: 《漢書》卷二十四·食貨志（維基文庫錄文）
+  facsimile: []
+  grade: B
+  grade_note: 維基文庫錄《漢書》卷二十四上；限民名田、去奴婢語在此。
+  url: https://zh.wikisource.org/wiki/%E6%BC%A2%E6%9B%B8/%E5%8D%B7024
+  revid: 7498330
+  vol: null
+  quotes:
+  - q112
+  - q113
+  - q114
+  - q115
+  - q118
+- id: hs_027
+  title: 《漢書》卷二十七〈五行志〉
+  edition: 《漢書》卷二十七·五行志（維基文庫錄文）
+  facsimile: []
+  grade: B
+  grade_note: 維基文庫錄《漢書》卷二十七；五行志上下，引董仲舒災異說。
+  url: https://zh.wikisource.org/wiki/%E6%BC%A2%E6%9B%B8/%E5%8D%B7027
+  revid: 5977220
+  vol: null
+  quotes:
+  - q022
+  - q085
+  - q086
+  - q144
+- id: hs_030
+  title: 《漢書》卷三十〈藝文志〉
+  edition: 《漢書》卷三十·藝文志
+  facsimile: []
+  grade: B
+  grade_note: 維基文庫錄《漢書》卷三十；儒家類、春秋類著錄。
+  url: https://zh.wikisource.org/wiki/%E6%BC%A2%E6%9B%B8/%E5%8D%B7030
+  revid: 7908197
+  vol: null
+  quotes:
+  - q015
+  - q016
+  - q133
+- id: hs_056
+  title: 《漢書》卷五十六〈董仲舒傳〉
+  edition: 《漢書》卷五十六·董仲舒傳（維基文庫錄文，注為顏師古）
+  facsimile: []
+  grade: B
+  grade_note: 維基文庫錄《漢書》卷五十六；正文為班固書，顏師古注已刪，不入引文。
+  url: https://zh.wikisource.org/wiki/%E6%BC%A2%E6%9B%B8/%E5%8D%B7056
+  revid: 7913694
+  vol: null
+  quotes:
+  - q001
+  - q003
+  - q005
+  - q017
+  - q023
+  - q024
+  - q025
+  - q026
+  - q027
+  - q028
+  - q029
+  - q030
+  - q034
+  - q040
+  - q041
+  - q042
+  - q043
+  - q044
+  - q045
+  - q046
+  - q047
+  - q048
+  - q049
+  - q050
+  - q051
+  - q052
+  - q053
+  - q054
+  - q055
+  - q056
+  - q057
+  - q058
+  - q059
+  - q060
+  - q061
+  - q084
+  - q094
+  - q131
+  - q132
+  - q140
+- id: hs_075
+  title: 《漢書》卷七十五〈眭兩夏侯京翼李傳〉
+  edition: 《漢書》卷七十五·眭兩夏侯京翼李傳
+  facsimile: []
+  grade: B
+  grade_note: 維基文庫錄《漢書》卷七十五；夏侯始昌、夏侯勝說災異。
+  url: https://zh.wikisource.org/wiki/%E6%BC%A2%E6%9B%B8/%E5%8D%B7075
+  revid: 1474037
+  vol: null
+  quotes:
+  - q145
+  - q146
+- id: hs_088
+  title: 《漢書》卷八十八〈儒林傳〉
+  edition: 《漢書》卷八十八·儒林傳
+  facsimile: []
+  grade: B
+  grade_note: 維基文庫錄《漢書》卷八十八；公孫弘請置博士弟子員、董仲舒弟子。
+  url: https://zh.wikisource.org/wiki/%E6%BC%A2%E6%9B%B8/%E5%8D%B7088
+  revid: 2666364
+  vol: null
+  quotes:
+  - q136
+  - q138
+  - q139
+  - q141
+- id: jingyikao_171
+  title: 朱彝尊《經義考》卷一百七十一
+  edition: 朱彝尊《經義考》卷一百七十一·春秋（四庫全書本）
+  facsimile: []
+  grade: B
+  grade_note: 維基文庫錄四庫全書本卷一百七十一；春秋繁露、春秋決事條，錄文無句讀。
+  url: https://zh.wikisource.org/wiki/%E7%B6%93%E7%BE%A9%E8%80%83_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7171
+  revid: 778489
+  vol: null
+  quotes:
+  - q039
+  - q095
+  - q135
+  - q154
+  - q155
+  - q156
+  - q158
+- id: lunheng_13
+  title: 《論衡・本性》
+  edition: 王充《論衡》本性篇第十三（維基文庫錄文）
+  facsimile: []
+  grade: C
+  grade_note: 維基文庫錄《論衡》卷三本性篇；通行錄文，〔〕為校補符號，引文存其字而去其符。
+  url: https://zh.wikisource.org/wiki/%E8%AB%96%E8%A1%A1/13
+  revid: 2326267
+  vol: null
+  quotes:
+  - q109
+  - q110
+  - q149
+- id: lunheng_43
+  title: 《論衡・變動》
+  edition: 王充《論衡》變動篇第四十三（維基文庫錄文）
+  facsimile: []
+  grade: C
+  grade_note: 維基文庫錄《論衡》卷十五變動篇；通行錄文。
+  url: https://zh.wikisource.org/wiki/%E8%AB%96%E8%A1%A1/43
+  revid: 2325639
+  vol: null
+  quotes:
+  - q147
+  - q148
+- id: siku_029
+  title: 《欽定四庫全書總目》卷二十九
+  edition: 《欽定四庫全書總目》卷二十九·經部二十九·春秋類四（浙本）
+  facsimile: []
+  grade: B
+  grade_note: 維基文庫錄浙本卷二十九經部春秋類四；〈春秋繁露〉提要。
+  url: https://zh.wikisource.org/wiki/%E6%AC%BD%E5%AE%9A%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E7%B8%BD%E7%9B%AE_%28%E6%B5%99%E6%9C%AC%29/%E5%8D%B7029
+  revid: 13500061
+  vol: null
+  quotes:
+  - q004
+  - q020
+  - q032
+  - q033
+  - q038
+  - q096
+- id: sj_121
+  title: 《史記》卷一百二十一〈儒林列傳〉
+  edition: 《史記》卷一百二十一·儒林列傳（維基文庫點校本）
+  facsimile: []
+  grade: B
+  grade_note: 維基文庫點校本《史記》卷一百二十一。
+  url: https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B7121
+  revid: 14097138
+  vol: null
+  quotes:
+  - q142
+- id: suishu_032
+  title: 《隋書》卷三十二〈經籍志〉
+  edition: 《隋書》卷三十二·經籍志一（春秋類）
+  facsimile: []
+  grade: B
+  grade_note: 維基文庫錄《隋書》卷三十二；春秋類著錄。
+  url: https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8/%E5%8D%B732
+  revid: 7904811
+  vol: null
+  quotes:
+  - q018
+  - q150
+- id: taiping_640
+  title: 《太平御覽》卷六百四十
+  edition: 《太平御覽》卷六百四十·刑法部·決獄（四庫全書本）
+  facsimile: []
+  grade: B
+  grade_note: 維基文庫錄四庫全書本卷六百四十刑法部決獄；存董仲舒決獄二事，錄文無句讀。
+  url: https://zh.wikisource.org/wiki/%E5%A4%AA%E5%B9%B3%E5%BE%A1%E8%A6%BD_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B70640
+  revid: 776001
+  vol: null
+  quotes:
+  - q091
+  - q092
+- id: yuhai_040
+  title: 王應麟《玉海》卷四十
+  edition: 王應麟《玉海》卷四十·藝文·春秋（四庫全書本）
+  facsimile: []
+  grade: B
+  grade_note: 維基文庫錄四庫全書本卷四十藝文春秋；董仲舒春秋決獄條。
+  url: https://zh.wikisource.org/wiki/%E7%8E%89%E6%B5%B7_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7040
+  revid: 788672
+  vol: null
+  quotes:
+  - q035
+  - q093
+- id: zhizhai_03
+  title: 陳振孫《直齋書錄解題》卷三
+  edition: 陳振孫《直齋書錄解題》卷三·春秋類
+  facsimile: []
+  grade: B
+  grade_note: 維基文庫錄卷三春秋類；〈春秋繁露〉條。
+  url: https://zh.wikisource.org/wiki/%E7%9B%B4%E9%BD%8B%E6%9B%B8%E9%8C%84%E8%A7%A3%E9%A1%8C/%E5%8D%B7%E4%B8%89
+  revid: 12764142
+  vol: null
+  quotes:
+  - q021
+  - q157
+- id: zhuzi_137
+  title: 《朱子語類》卷一百三十七
+  edition: 《朱子語類》卷一百三十七·戰國漢唐諸子
+  facsimile: []
+  grade: B
+  grade_note: 維基文庫錄卷一百三十七〈戰國漢唐諸子〉；底本未署，據黎靖德編本系統。
+  url: https://zh.wikisource.org/wiki/%E6%9C%B1%E5%AD%90%E8%AA%9E%E9%A1%9E/137
+  revid: 1544735
+  vol: null
+  quotes:
+  - q134
+  - q152
+  - q153

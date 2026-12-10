@@ -166,6 +166,18 @@ others:
     tab: gap
     label: 文献页 · 儒学与经学
   updated_at: '2026-12-07'
+- id: dongzhongshu
+  group: 儒学与经学
+  family: ruxue
+  order_in_group: 6
+  title: 董仲舒：天人、災異與一個為漢制法的儒生
+  title_en: 'Dong Zhongshu: Heaven, Anomaly, and a Confucian Who Legislated for the Han'
+  title_sub: 五层证据 · 其人其书 · 天人三策 · 天元阴阳 · 灾异公羊 · 仁义性三品 · 限田与制度化 · 评价辨伪
+  doc: docs/宗派研究/董仲舒：天人、災異與一個為漢制法的儒生.md
+  back:
+    tab: gap
+    label: 文献页 · 儒学与经学
+  updated_at: '2026-12-10'
 
 - id: daojia-origins
   group: 道家与道教
