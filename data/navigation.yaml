@@ -199,6 +199,8 @@ navigation:
         action: {type: link, href: ../articles/liezi.html}
       - label: 道教与道藏
         action: {type: link, href: ../articles/daozang-tongkao.html}
+      - label: 呂洞賓：內丹、劍仙與一個被追封千年的道士
+        action: {type: link, href: ../articles/lvdongbin.html}
 
   jiaoxing:
     title: 教海行云 · 信解行证

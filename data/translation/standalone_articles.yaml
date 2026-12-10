@@ -243,6 +243,19 @@ others:
     tab: gap
     label: 文献页 · 道教与道藏
   updated_at: '2026-12-01'
+- id: lvdongbin
+  group: 道教与道藏
+  family: daozang
+  order_in_group: 2
+  icon: ☯
+  title: 呂洞賓：內丹、劍仙與一個被追封千年的道士
+  title_en: 'Lü Dongbin: Inner Alchemy, the Sword Immortal, and a Daoist Ennobled for a Thousand Years'
+  title_sub: 五层史料 · 名相里籍 · 生年进士 · 浑成集与吕祖志 · 钟吕丹道 · 十试与剑 · 岳阳三醉 · 全真谱系 · 封号宫观 · 乩坛全书 · 西传辨伪
+  doc: docs/宗派研究/呂洞賓：內丹、劍仙與一個被追封千年的道士.md
+  back:
+    tab: gap
+    label: 文献页 · 道教与道藏
+  updated_at: '2026-12-10'
 - id: sanshiqi
   group: 修学与禅门
   family: practice_zen
