@@ -271,3 +271,12 @@ Each of those bodhisattvas had come from beyond as many world systems as there a
 [11:17:37] seg1 part3 en: raw=106 cleaned=106 complete=True (ok); composed=True
 [11:17:37] --- cleaned ---
 Each and every bodhisattva arrived together with as many bodhisattvas as there are atoms in a buddhafield.
+[10:58:27] seg2 part1 zh: raw=24 cleaned=24 complete=True (ok); composed=False
+[10:58:27] --- cleaned ---
+這些菩薩全都有這樣的名字：即法慧、一切慧、德慧。
+[11:13:35] seg2 part2 zh: raw=17 cleaned=17 complete=True (ok); composed=False
+[11:13:35] --- cleaned ---
+功德慧、精進慧、善慧、智慧、諦慧。
+[11:28:46] seg2 part3 zh: raw=28 cleaned=28 complete=True (ok); composed=False
+[11:28:46] --- cleaned ---
+即勝慧菩薩與妙慧菩薩。這一切菩薩皆從名為某某的世界而來。
