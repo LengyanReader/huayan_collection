@@ -256,6 +256,19 @@ others:
     tab: gap
     label: 文献页 · 道教与道藏
   updated_at: '2026-12-10'
+- id: zhangsanfeng
+  group: 道教与道藏
+  family: daozang
+  order_in_group: 3
+  icon: ☯
+  title: 張三豐：邋遢、隱仙與一個被四次追認的道士
+  title_en: 'Zhang Sanfeng: The Slovenly One, the Hidden Immortal, and a Daoist Four Times Retroactively Recognised'
+  title_sub: 五层史料 · 名相里籍 · 洪武与永乐 · 全集成立 · 八卷丹法 · 显迹叙事 · 太极拳归属 · 乩坛图像 · 清代信仰
+  doc: docs/宗派研究/張三豐：邋遢、隱仙與一個被四次追認的道士.md
+  back:
+    tab: gap
+    label: 文献页 · 道教与道藏
+  updated_at: '2026-12-12'
 - id: sanshiqi
   group: 修学与禅门
   family: practice_zen

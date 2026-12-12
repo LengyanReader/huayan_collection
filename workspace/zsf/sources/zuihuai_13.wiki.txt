@@ -1,0 +1,2 @@
+{{四部叢刊頁眉|title=罪惟錄|section=列傳卷十三上|prev=列傳卷十二下2|next=列傳卷十三上2|type=史|notes=明 查繼佐 撰 吳興劉氏嘉業堂藏手稿本}}
+<pages from="2" to="121" index="Sibu Congkan Sanbian107-查繼佐-罪惟錄-60-40.djvu" />

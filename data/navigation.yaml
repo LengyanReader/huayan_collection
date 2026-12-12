@@ -201,6 +201,8 @@ navigation:
         action: {type: link, href: ../articles/daozang-tongkao.html}
       - label: 呂洞賓：內丹、劍仙與一個被追封千年的道士
         action: {type: link, href: ../articles/lvdongbin.html}
+      - label: 張三豐：邋遢、隱仙與一個被四次追認的道士
+        action: {type: link, href: ../articles/zhangsanfeng.html}
 
   jiaoxing:
     title: 教海行云 · 信解行证
