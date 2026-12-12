@@ -12,7 +12,7 @@ import yaml
 sys.stdout.reconfigure(encoding='utf-8')
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
-DOC = os.path.join(ROOT, 'docs', '宗派研究', '周公：历史人物、周初政治与礼乐典范的形成.md')
+DOC = os.path.join(ROOT, 'docs', '宗派研究', '周公：歷史人物、周初政治與禮樂典範的形成.md')
 
 
 def key(text):

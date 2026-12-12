@@ -87,3 +87,6 @@
 [11:29:01] seg1 en chars=196 gen=1024.6s max_new=200 clipped=False :: Then the bodhisattva Jñānaśrī addressed the bodhisattva Mañj
 [11:29:01] seg1 done
 [11:50:06] seg2 zh chars=202 gen=1264.7s max_new=200 clipped=False :: 諸佛子！菩薩如何才算是具足無有過失的身業呢？# 1. 文殊師利菩薩摩訶薩、觀世音菩薩摩訶薩、得大勢菩薩摩訶薩、香象菩薩摩
+[21:06:19] targeted file=data/translation/tibetan_avatamsaka_trilingual_segments_ch19.json chapter=19 segs=[3, 4, 5, 6] todo=[3, 4, 5, 6]
+[21:07:28] tokenizer ready 68.7s
+[21:07:30] model ready 2.2s dtype=torch.bfloat16 threads=16

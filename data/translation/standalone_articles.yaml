@@ -122,10 +122,10 @@ others:
   group: 儒学与经学
   family: ruxue
   order_in_group: 2
-  title: 周公：历史人物、周初政治与礼乐典范的形成
+  title: 周公：歷史人物、周初政治與禮樂典範的形成
   title_en: 'The Duke of Zhou: Historical Person, Early Zhou Politics, and the Formation of a Ritual Ideal'
-  title_sub: 史料层累 · 摄政东征 · 营洛还政 · 德民官刑 · 礼乐典范
-  doc: docs/宗派研究/周公：历史人物、周初政治与礼乐典范的形成.md
+  title_sub: 史料層累 · 攝政東征 · 營洛還政 · 德民官刑 · 禮樂典範
+  doc: docs/宗派研究/周公：歷史人物、周初政治與禮樂典範的形成.md
   back:
     tab: gap
     label: 文献页 · 儒学与经学

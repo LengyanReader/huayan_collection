@@ -7,3 +7,6 @@
 [chain] batch chapter 15 exit=1
 [chain] waiting pid=23996 -> next chapter 16
 [chain] pid 23996 gone at 10:53:19; launching --chapter 16
+[chain] waiting pid=35060 -> next chapter 20
+[chain] pid 35060 gone at 21:26:10; launching --chapter 20
+[chain] batch chapter 20 exit=3221226091
