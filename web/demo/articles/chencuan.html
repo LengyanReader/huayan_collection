@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>华严宗 · 陳摶：睡仙、圖書易學與一個被層層追認的隱士 · 独立文章</title>
+<script>try{var P=JSON.parse(localStorage.getItem('read-prefs')||'{}'),D=document.documentElement;if(P.night)D.classList.add('night');if(P.scale&&P.scale!==1)D.style.setProperty('--read-scale',String(P.scale));if(P.lh&&P.lh!==1.9)D.style.setProperty('--read-lh',String(P.lh));}catch(e){}</script>
+<link rel="stylesheet" href="../css/common.css?v=202612121734">
+</head>
+<body>
+<div id="page-top" style="position:sticky;top:0;z-index:100">
+<header id="header">
+  <a href="../index.html" class="back-link">&larr; Home</a>
+  <h1>陳摶：睡仙、圖書易學與一個被層層追認的隱士</h1>
+  <span class="art-updated">📝 最后更新：2026-12-12</span>
+  <button id="share-link" class="share-btn" onclick="copyPageLink();return false" title="复制本页独立地址，点击即可直达">🔗 分享地址</button>
+  <button id="lang-toggle" class="lang-btn" onclick="toggleSiteLang();return false" title="阅读语言：中英对照 ⇄ 仅中文">🌐 中·EN</button>
+  <span style="margin-left:auto;font-size:0.7em;color:var(--text2);text-decoration:none">📄 独立文章页</span>
+</header>
+<div style="background:rgba(196,107,93,0.08);border-bottom:1px solid rgba(196,107,93,0.25);padding:6px 16px;font-size:0.72em;color:var(--red);text-align:center">
+⚠️ 声明：本站内容尚处于初始梳理阶段，在完整性、准确度、详实度、深度等方面均有不足，仅供参考；敬请多提建议，以助完善内容。
+</div>
+<div style="padding:5px 16px;border-bottom:1px solid var(--line);font-size:0.76em;display:flex;gap:16px;align-items:center;background:rgba(94,139,158,0.06);flex-wrap:wrap">
+  <a href="javascript:history.back()" style="color:var(--blue);text-decoration:none;font-weight:600">← 返回上一步</a>
+  <span style="opacity:0.45">|</span>
+  <a href="../tabs/gap.html" style="color:var(--blue);text-decoration:none">返回到：文献页 · 道教与道藏 ›</a>
+  <span style="margin-left:auto;opacity:0.75;color:var(--text2)"><a href="../index.html" style="color:var(--text2);text-decoration:none">首页 ›</a></span>
+</div>
+</div>
+<main class="content content-article" id="article-root"></main>
+<div id="share-toast" style="position:fixed;left:50%;bottom:36px;transform:translateX(-50%);background:rgba(31,36,42,0.96);color:#fff;padding:10px 18px;border-radius:8px;font-size:0.82em;display:none;z-index:999;box-shadow:0 4px 16px rgba(0,0,0,0.3)"></div>
+
+<script src="../js/common.js?v=202612121734"></script>
+<script>
+function copyPageLink(){
+  var url = window.location.href;
+  var toast = document.getElementById('share-toast');
+  function done(msg, ok){
+    if(toast){ toast.textContent = msg; toast.style.display='block'; setTimeout(function(){ toast.style.display='none'; }, 2600); }
+    return ok;
+  }
+  function fallback(u){
+    var ta = document.createElement('textarea'); ta.value = u; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); done('✅ 本页独立地址已复制：' + u, true); }
+    catch(e){ done('📋 请手动复制地址：' + u, false); }
+    document.body.removeChild(ta);
+  }
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(url).then(function(){ done('✅ 本页独立地址已复制：' + url, true); },
+      function(){ fallback(url); });
+  } else {
+    fallback(url);
+  }
+}
+</script>
+
+<script>
+(function(){
+  var MAP = {"法显西行": "person_110", "鸠摩罗什": "person_103", "佛驮跋陀罗": "person_006", "杜顺": "person_001", "智俨": "person_002", "法藏": "person_003", "澄观": "person_004", "宗密": "person_005", "实叉难陀": "person_007", "般若": "person_008", "义天": "person_010", "净源": "person_011", "月霞": "person_012", "海云继梦": "person_042", "南亭": "person_015", "成一": "person_016", "贤度": "person_017", "智光": "person_018", "应慈": "person_031", "常惺": "person_013", "支娄迦谶": "person_007b", "审祥": "person_050", "钦因": "person_041", "真禅": "person_044", "慧光": "person_090", "元晓": "person_060", "义湘": "person_061", "慧苑": "person_070", "子璿": "person_091", "均如": "person_062", "续法": "person_080", "良弁": "person_j01", "实忠": "person_j02", "等定": "person_j03", "圣宝": "person_j04", "观贤": "person_j05", "明惠": "person_j06", "凝然": "person_j07", "思元慧三": "person_f01", "成观法师": "person_126", "体化性果": "person_f02", "了中": "person_032", "賢首": "person_003", "康藏法藏": "person_003", "雲華": "person_002", "澄觀": "person_004", "清涼": "person_004", "義天": "person_010", "義湘": "person_061", "元曉": "person_060", "審祥": "person_050", "實叉難陀": "person_007", "佛陀跋陀罗": "person_006", "應慈": "person_031", "續法": "person_080", "淨源": "person_011"};
+  var NAMES = Object.keys(MAP).sort(function(a,b){return b.length-a.length;});
+  var BASE = '../famai/shanhe.html';
+  function skip(node){
+    var p = node.parentElement;
+    while(p && p !== document.body){
+      var tag = p.tagName.toUpperCase();
+      if(tag==='A'||tag==='CODE'||tag==='PRE'||tag==='BLOCKQUOTE'||tag==='SVG') return true;
+      var cls = p.getAttribute ? (p.getAttribute('class')||'') : '';
+      if(/\b(q|quote|cite-card|lic)\b/.test(cls)) return true;
+      p = p.parentElement;
+    }
+    return false;
+  }
+  function linkify(){
+    var root = document.getElementById('article-root');
+    if(!root) return;
+    var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+    var edits = [];
+    var tn;
+    while((tn = walker.nextNode())){
+      if(skip(tn)) continue;
+      var text = tn.textContent;
+      for(var i=0;i<NAMES.length;i++){
+        var nm = NAMES[i], pos = text.indexOf(nm);
+        if(pos < 0) continue;
+        edits.push({node:tn, name:nm, pid:MAP[nm], pos:pos});
+        break;
+      }
+    }
+    for(var j=edits.length-1;j>=0;j--){
+      var e = edits[j];
+      var t = e.node.textContent;
+      var idx = t.indexOf(e.name);
+      if(idx < 0) continue;
+      var before = t.slice(0, idx), after = t.slice(idx + e.name.length);
+      var a = document.createElement('a');
+      a.href = BASE + '?master=' + e.pid;
+      a.className = 'lin-deeplink';
+      a.title = '在山河法脉地图中展开 ' + e.name;
+      a.textContent = e.name;
+      var frag = document.createDocumentFragment();
+      if(before) frag.appendChild(document.createTextNode(before));
+      frag.appendChild(a);
+      if(after) frag.appendChild(document.createTextNode(after));
+      e.node.parentNode.replaceChild(frag, e.node);
+    }
+    if(edits.length) console.log('[lin-deeplink] linked ' + edits.length + ' mentions');
+  }
+  if(document.readyState==='complete') setTimeout(linkify,100);
+  else window.addEventListener('load', function(){ setTimeout(linkify,100); });
+})();
+</script>
+<style>
+.lin-deeplink{color:var(--gold,#b8863c);text-decoration:none;border-bottom:1px dashed var(--gold,#b8863c);cursor:pointer;font-weight:600}
+.lin-deeplink:hover{color:var(--red,#a83a24);border-bottom-color:var(--red,#a83a24)}
+</style>
+
+<script>
+var ARTICLE = {"id": "chencuan", "file": "articles/chencuan.html", "title": "陳摶：睡仙、圖書易學與一個被層層追認的隱士", "title_sub": "五层史料 · 名相里籍 · 生卒寿数 · 周世宗三问 · 入宋与太宗朝 · 睡与相术 · 著述考 · 图书谱系 · 易龙图 · 无极图太极图 · 华山信仰 · 层累追认", "title_en": "Chen Tuan: The Sleeping Immortal, the Diagram-Studies of the Yi, and a Recluse Retrospectively Canonised Layer by Layer", "icon": "☯", "version": "", "meta": "", "doc": "docs/宗派研究/陳摶：睡仙、圖書易學與一個被層層追認的隱士.md", "doc_md": "# 陳摶：睡仙、圖書易學與一個被層層追認的隱士\n\n> **內容提要**：他生於唐末，死於宋初，一生只做了一件事：不入局。後世卻把《先天圖》、《河圖》、《洛書》、《太極圖》一併掛在他的名下，又把他請進睡鄉、相術、內丹、導引與地方信仰。這一篇要做的，是把「陳摶」拆回五層：正史裏的隱逸、筆記裏的異人、道門傳記裏的仙人、易學譜系裏的祖師、以及今日仍在使用的那個文化符號。本文的判斷是：陳摶其人的可信內核，只是一個拒絕出仕的隱士；圖書易學的祖師身份、睡仙的信仰身份、太極拳的祖師身份，都是後世一層層追認上去的。因此讀陳摶，要問的不是「他活了幾歲」，而是「哪一層材料在什麼時候把什麼東西掛到了他的名字上」。\n\n> **EN corresponding · Content Summary**\n>\n> Chen Tuan was born at the end of the Tang and died in the early Song, and did one thing all his life: he refused to enter the game. Later ages hung the *Xiantian tu*, the *Hetu*, the *Luoshu* and the *Taijitu* on his name, then installed him in the land of sleep, in physiognomy, in inner alchemy, in daoyin, and in local cults. This essay dismantles \"Chen Tuan\" into five strata: the recluse of the dynastic history, the prodigy of the notebooks, the immortal of Daoist hagiography, the patriarch of diagram studies, and the cultural sign still in use today. The argument is that the credible core is only a recluse who refused office; the patriarchate of diagram studies, the devotional identity of the sleeping immortal, and the lineage of taiji boxing were all retroactively attached, layer by layer. The question is therefore not how long he lived, but which stratum attached what to his name, and when.\n\n---\n\n## 凡例與閱讀路徑\n\n### 一、引文與信度\n\n本篇引文，一律自所據數字底本逐字切出，去行內換行後比對字序；標點依文意施讀，不增減一字。每條引文後附出處與信度級別，級別如下：\n\n| 級別 | 含義 | 本篇情形 |\n|---|---|---|\n| **A** | 曾目驗原刻、影本或可信掃描，並逐字核對 | 本批**無**。陳摶無宋元原刻傳世，所據皆後代刻本之錄文 |\n| **B** | 定本之錄文（正史、道藏、名家文集），版本可考 | 主要級別。《宋史》武英殿本、《東都事略》適園叢書本、正統道藏本《太華希夷志》等 |\n| **C** | 通行錄文、晚出刻本、數字代本經轉換或校記刪存者 | 《太華希夷志》維基文庫錄文訛字較多；《正易心法》通行本 |\n| **D** | 轉引、類書、無從核對者 | 僅作線索，不入正文引文 |\n\n《太華希夷志》一書，維基文庫錄文出於近代整理，訛字極多（如「陳搏」當作「陳摶」、「韶」當作「詔」、「喝」當作「嗎」），且夾有後人按語。本篇引用時**存原字形**，另以〔底本作某，當作某〕標注，不代為改正；其可信度按 C 級處理，凡與《宋史》、《東都事略》、《邵氏聞見錄》相合者，取其互證，不合者標〔待核〕。\n\n凡屬本文推斷，標〔本文判斷〕；凡材料未見、工作未做，標〔未竟〕；凡異說并存而未能定奪，標〔待核〕。**講者之誤、底本之誤，只標不改。**\n\n### 二、版本與代本\n\n陳摶其人，正史有傳而事蹟簡；筆記甚多而真偽雜；道門傳記最詳而仙話最重。本篇所據，分四系：\n\n1. **正史系**：《宋史》卷四五七〈隱逸上〉陳摶本傳，武英殿本；卷四三五〈儒林五〉朱震傳，載圖書傳授譜系；卷四三一〈儒林一〉李之才傳；卷二百六〈藝文志〉著錄。\n2. **編年與政書系**：《東都事略》卷一一八〈隱逸傳〉；《續資治通鑑長編》卷九。\n3. **宋人筆記系**：邵伯溫《邵氏聞見錄》卷七、文瑩《湘山野錄》卷上卷下、《玉壺清話》、王闢之《澠水燕談錄》卷四、張端義《貴耳集》、吳處厚《青箱雜記》等。\n4. **道門與易學系**：元張輅《太華希夷志》二卷（正統道藏本）、《陰真君還丹歌註》（舊題陳摶註）、《正易心法》（舊題麻衣道者撰、陳摶註）、清黃宗羲等《宋元學案》卷九〈百源學案〉。\n\n維基文庫諸頁，均經本地代理 `127.0.0.1:7890` 取得，逐條記錄 revid、字數與訪問日期，存於 `workspace/cc/manifest.json`。所依版本已在引文出處中隨條注明。\n\n### 三、三條閱讀路徑\n\n- **史料路**（p03–p09）：先看五層材料如何互相矛盾，再看正史傳記如何把一個隱士寫成「方外之士」，最後看卒年、壽數、賜號這些硬點上的異說。\n- **易學路**（p13–p17）：從《指玄篇》到《先天圖》，從朱震所記譜系到「莫知其所自」，追問一個問題——陳摶究竟是圖書之學的源頭，還是後人追認的源頭。\n- **信仰路**（p10–p12、p18–p21）：睡、相、丹、像。四者都是身體技術，也都是後世加封的入口。\n\n### 四、本篇邊界\n\n本篇不處理三事：其一，陳摶詩文的全面輯佚（《全宋詩》《全宋文》所收，僅擇要引用）；其二，華山地方信仰與現代旅遊開發的田野調查；其三，圖書易學在日本的流傳。三事均入附錄 C〔未竟〕。\n\n> **EN corresponding · Conventions and reading paths.** Every quotation is cut verbatim from the digital witness named after it, compared after removing intra-line breaks, and punctuated by sense without adding or dropping a character. No **A** grade appears in this batch: no Song or Yuan original of Chen Tuan survives, and all witnesses are later editions or transcriptions. **B** covers standard editions (the Wuyingdian *Songshi*, the Shiyuan *Dongdu shilue*, the Zhengtong Daozang *Taihua Xiyi zhi*); **C** covers the corrupt Wikisource transcription of the *Taihua Xiyi zhi* and late recensions such as the *Zhengyi xinfa*. Errors in the witness are preserved and flagged, never silently corrected. Three reading paths are offered: the documentary path (how five strata contradict each other), the *Yi*-studies path (whether Chen Tuan is the source of diagram studies or the retrospectively appointed source), and the devotional path (sleep, physiognomy, alchemy, icons). Three exclusions are declared: full collection of his verse and prose, fieldwork on Mount Hua cults and tourism, and the Japanese transmission of diagram studies.\n\n---\n\n## 一、四種陳摶\n\n談陳摶，第一件難事不是材料少，而是材料太多，且彼此不是同一個人。\n\n第一種陳摶，是《宋史·隱逸傳》裏的陳摶：亳州真源人，字圖南，後唐長興中舉進士不第，隱武當山九室巖，服氣辟穀二十餘年，移居華山雲臺觀。周世宗召問黃白之術，他答「陛下為四海之主，當以致治為念」；宋太宗賜號「希夷先生」，他辭官還山；端拱二年卒於張超谷石室。這個陳摶，是一個有政治判斷力的隱士，不是神仙。\n\n第二種陳摶，是宋人筆記裏的陳摶：騎白騾、帶惡少年數百欲入汴州，中途聽說趙匡胤登極，大笑墜騾，說「天下於是定矣」；能逆知人意，齋中懸瓢，道士賈休復心裏想要，他已知道；能相人，一見錢若水便知「急流中勇退」，一見張詠便知「子當為貴公卿」。這個陳摶，是異人，是術士，是談資。\n\n第三種陳摶，是道門傳記裏的陳摶：《太華希夷志》說他幼時青衣媼乳之，「令汝更無嗜欲」；說五老人領他凌空馭風，一夕自武當至華山；說他壽一百一十八歲，卒後七日肢體猶溫，五色雲蔽洞口累日不散。這個陳摶，是仙人。\n\n第四種陳摶，是易學譜系裏的陳摶：朱震說「陳摶以《先天圖》傳种放，放傳穆修，穆修傳李之才，之才傳邵雍」；又說「放以《河圖》、《洛書》傳李溉」，一支下開劉牧；「穆修以《太極圖》傳周惇頤」，一支下開二程。這個陳摶，是宋代理學圖書之學的總源頭。\n\n四種陳摶，時間上層層累積，性質上卻互相排斥：正史強調他不言術，筆記熱衷於他有術，道門傳記把他寫成術的化身，易學譜系則把「術」提升為「道」。四者之中，哪一個是真的？正確的問法不是「哪一個真」，而是「哪一層材料、在哪一個問題上、可以信到什麼程度」。\n\n本篇的做法，是先立史料階梯，再逐層追問。凡是正史與筆記相合者，取其輪廓；凡是道門傳記孤證者，存其故事而標其性質；凡是易學譜系，則追到朱震、李之才、邵伯溫這幾處宋代文本，看「傳自陳摶」這句話，究竟是宋人的共識，還是某一派的建構。\n\n| 層 | 材料 | 主要功能 | 信度 |\n|---|---|---|---|\n| 一 | 《宋史》《東都事略》 | 生卒、仕隱、賜號、著述 | B |\n| 二 | 《續資治通鑑長編》 | 編年定位 | B |\n| 三 | 邵伯溫、文瑩、王闢之等筆記 | 逸事、異說、口語 | B |\n| 四 | 《太華希夷志》 | 仙話、儀式、地方記憶 | C |\n| 五 | 明清方志、小說、今日敘述 | 接受史、文化符號 | D |\n\n> **EN corresponding · Four Chen Tuans.** The difficulty is not a shortage of sources but their excess, and they do not describe the same man. The first is the recluse of the *Songshi*: a failed examination candidate who refused the Zhou Shizong's question on alchemy with a lesson on governance, declined office under Taizong, and died in a stone chamber in 989. The second is the prodigy of the Song notebooks: the man who fell off his mule laughing when he heard that Zhao Kuangyin had ascended, who knew what his guests wanted before they spoke, who read faces. The third is the immortal of Daoist hagiography: suckled by a blue-robed woman, carried through the air from Wudang to Hua by five elders, dying at 118 with his limbs still warm after seven days. The fourth is the patriarch of diagram studies: the man through whom Zhu Zhen traced the *Xiantian tu*, the *Hetu* and the *Luoshu*, and the *Taijitu*. The strata accumulate in time and exclude one another in substance. The right question is not which one is true, but which stratum can be trusted, on which question, to what degree.\n\n## 二、名相：摶、圖南、扶搖子、希夷\n\n陳摶之名，本身即是一則小型的接受史。\n\n「摶」字從手從專，本義是捏聚成團。《莊子·逍遙遊》寫鵬「摶扶搖而上者九萬里」，字「圖南」又與「而後乃今將圖南」相應。名與字合觀，是「摶風圖南」四字——這是戰國寓言裏大鵬的動作，不是隱士的動作。宋人是否作此解，未見明文；但《宋史》記他「常自號扶搖子」，正與「摶扶搖」同出一源，其取義可知〔本文判斷〕。\n\n| 稱謂 | 出處 | 性質 |\n|---|---|---|\n| 陳摶，字圖南 | 《宋史》卷四五七 | 正史本名 |\n| 扶搖子 | 《宋史》卷四五七 | 自號 |\n| 白雲先生 | 《澠水燕談錄》卷四、《太華希夷志》 | 周世宗所賜（一說） |\n| 希夷先生 | 《宋史》卷四五七、《東都事略》卷一一八 | 宋太宗所賜 |\n| 希逸先生 | 《東都事略》卷一一八 | 異文，當是傳寫之誤 |\n| 陳希夷、陳圖南、陳真人 | 宋人筆記、道門傳記 | 通稱 |\n| 睡仙、希夷祖師 | 明清以後 | 民俗與宗教稱號 |\n\n籍貫也有異說。《宋史》作「亳州真源人」，《東都事略》作「亳州眞源人也」，「真」作「眞」，一字之異，只是刻本字形。《貴耳集》引《談苑》卻說「陳摶，字圖南，唐譙郡人」。譙郡即亳州之境，唐稱譙郡，宋稱亳州，其實一地；《談苑》用唐名，是追述的口氣。至於《太華希夷志》作「亳州貞源人」，則以「貞」代「真」，避宋仁宗趙禎諱而改，是宋刻本避諱的痕跡。\n\n> 陳摶，字圖南，亳州真源人。（《宋史》卷四百五十七〈隱逸上〉（武英殿本；維基文庫錄文），B）\n\n> 陳摶，字圖南，亳州眞源人也。（《東都事略》卷一百十八〈隱逸傳〉（適園叢書本；維基文庫錄文），B）\n\n> 《談苑》云：陳摶，字圖南，唐譙郡人。（《貴耳集》卷中（通行錄文；維基文庫合卷本），B）\n\n「希夷」二字，出自《老子》「視之不見名曰夷，聽之不聞名曰希」。賜號「希夷先生」，是把《老子》第十四章的話用作封號，意思是「視聽之外」。《宋史》記太宗「下詔賜號『希夷先生』，仍賜紫衣一襲」。《東都事略》卻寫作「賜號希逸先生」。「逸」與「夷」形音俱近，南宋刻本已誤；《邵氏聞見錄》引作「希夷」，可正《東都事略》之失。\n\n> 上益重之，下詔賜號『希夷先生』，仍賜紫衣一襲，留摶闕下，令有司增葺所止雲臺觀。（《宋史》卷四百五十七〈隱逸上〉（武英殿本；維基文庫錄文），B）\n\n> 賜號希逸先生。（《東都事略》卷一百十八〈隱逸傳〉（適園叢書本；維基文庫錄文），B）〔底本作「希逸」，當作「希夷」〕\n\n賜號的時間，也有兩說。《宋史》繫於「太平興國中來朝」之後、「九年復來朝」之時；《貴耳集》引《談苑》說「太宗召之，雍熙初，賜號希夷先生」。雍熙元年即太平興國九年（984），二者其實同年，只是紀元改易。此點看似細碎，卻是後來所有年譜的分歧所在：以太平興國紀年，則在九年；以雍熙紀年，則在元年。本篇統一用「太平興國九年（984）」並注雍熙元年。\n\n> 太宗召之，雍熙初，賜號『希夷先生』。（《貴耳集》卷中引《談苑》（通行錄文），B）\n\n還有「白雲先生」一號。《澠水燕談錄》說「陳摶，周世宗常召見，賜號白雲先生」，《太華希夷志》亦云世宗「賜號白雲先生」；而《宋史》只記世宗「命為諫議大夫，固辭不受」，不載賜號。這是正史與筆記的典型落差：正史省去方術性的封號，筆記載之。二者不必強合，並存可也。\n\n> 陳摶，周世宗常召見，賜號白雲先生。（《澠水燕談錄》卷四（通行錄文），B）\n\n名相既明，可見「陳摶」不是一個固定的指稱，而是一組稱號的疊加：名是莊子的動作，字是莊子的方向，自號是莊子的風，賜號是《老子》的視聽，民俗稱號則是後人的想像。一個人被命名的方式，往往先於他的傳記，規定了後人如何看他。\n\n> **EN corresponding · Names.** The name itself is a small reception history. *Tuan* means to gather into a ball; in the *Zhuangzi* the Peng \"beats the whirlwind upward ninety thousand li\", and the courtesy name *Tunan* (\"southward\") answers the same passage. Name and courtesy name together spell the Peng's flight, not a recluse's gesture; that he called himself *Fuyaozi* (\"whirlwind master\") confirms the allusion, though no Song text spells it out. Native place is given as Bozhou Zhenyuan in the *Songshi* and *Dongdu shilue*, as Tang Tanjun in the *Guier ji* (the Tang name of the same prefecture), and as \"Zhenyuan\" written with a taboo variant in the *Taihua Xiyi zhi*. The title *Xiyi* comes from *Laozi* 14, \"looked at and not seen, named yi; listened to and not heard, named xi\". The *Dongdu shilue*'s \"Xiyi\" is a scribal error corrected by the *Shaoshi wenjian lu*. The *Baiyun xiansheng* title appears only in notebooks and Daoist hagiography, not in the dynastic history: a typical divergence between court record and anecdote.\n\n## 三、五層材料與各自的邊界\n\n陳摶的材料，可以排成五層。層級不是「可信度排行榜」，而是「能承擔什麼判斷」的分工。\n\n第一層是正史。《宋史》卷四五七把他放在〈隱逸傳〉之首，與戚同文、种放、魏野、林逋同卷。這個位置本身就是判斷：他不是〈方伎傳〉的人物，不是〈道學傳〉的人物，而是「隱逸」。傳序說：\n\n> 然而高蹈遠引若陳摶者，終莫得而致之，豈非二卦之上九者乎？（《宋史》卷四百五十七〈隱逸上〉傳序（武英殿本；維基文庫錄文），B）\n\n「終莫得而致之」——朝廷始終請不動他。這是正史給陳摶定的調：不受徵召，所以可敬。同卷又收种放，而种放晚節出仕、廣置田產、被王嗣宗彈劾，正與陳摶構成對照。〈隱逸傳〉的敘事邏輯，是「真隱」與「假隱」的比較，不是神仙列傳。\n\n第二層是編年與政書。《續資治通鑑長編》卷九記太祖朝事，《東都事略》卷一一八有獨立的陳摶傳。這一層的價值，在於把逸事放回年代：哪一年入朝、哪一年賜號、哪一年卒。可惜《長編》卷九未檢得陳摶條，這一缺口只能留待後補〔未竟〕。\n\n第三層是宋人筆記。邵伯溫《邵氏聞見錄》卷七、文瑩《湘山野錄》、王闢之《澠水燕談錄》、張端義《貴耳集》、文瑩《玉壺清話》，五書所記互有出入，也互有印證。這一層最生動，也最需要小心：筆記的作者離陳摶已遠，所記多為「聞之某人」，且喜以因果報應收束故事。\n\n第四層是道門傳記。元張輅《太華希夷志》二卷，是現存最詳的陳摶傳。但作者在序裏已自陳其方法：\n\n> 公務之暇，釆古書所錄，或諺語之談，其高風峻節，信乎前宋一代之異人也……內有差訛，鄙俗傳者之誤，誌其固陋，就撰以補綴之。（《太華希夷志》卷首張轄序（正統道藏本；維基文庫錄文），C）〔底本署「張轄」，當作「張輅」；「釆」即「採」〕\n\n「採古書所錄，或諺語之談」——材料來源是古書加諺語；「內有差訛……就撰以補綴之」——明知有誤，仍以己意補綴。這是研究者的自白，也是使用者的警告：此書可以讀，不可以盡信。\n\n第五層是明清以來的方志、小說、戲曲與今日的文化敘述。這一層不提供陳摶的事實，只提供「陳摶」這個符號如何被使用：睡仙、希夷老祖、華山老道、太極拳先祖〔待核〕。它的價值在接受史，不在傳記。\n\n<figure style=\"margin:20px 0 24px\">\n<div class=\"scroll-x\" role=\"region\" aria-label=\"陳摶史料的五個層次與各自可支持的判斷，窄屏可橫向滾動\">\n<svg viewBox=\"0 0 940 470\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;min-width:860px;max-width:980px;height:auto;display:block\" role=\"img\" aria-labelledby=\"cc-layer-title cc-layer-desc\">\n<title id=\"cc-layer-title\">陳摶史料的五個層次</title>\n<desc id=\"cc-layer-desc\">由宋代正史到明清民俗共五層，每層標出代表文獻、年代與它能支持的判斷。</desc>\n<text x=\"24\" y=\"30\" font-size=\"19\" font-weight=\"600\" fill=\"currentColor\">五層材料，五種能證的範圍</text>\n<text x=\"24\" y=\"52\" font-size=\"12\" opacity=\"0.6\" fill=\"currentColor\">層級不是可信度排名；愈下層愈晚出，但未必愈不可用，關鍵在它能承擔什麼判斷</text>\n<g font-size=\"13\">\n<rect x=\"24\" y=\"72\" width=\"892\" height=\"66\" rx=\"6\" fill=\"#4a5a6a\" opacity=\"0.10\" stroke=\"#4a5a6a\" stroke-opacity=\"0.40\"/>\n<text x=\"40\" y=\"96\" font-size=\"14.5\" font-weight=\"600\" fill=\"currentColor\">層1 · 正史（元修《宋史》，取材宋國史）</text>\n<text x=\"40\" y=\"118\" font-size=\"11.5\" opacity=\"0.78\" fill=\"currentColor\">卷457〈隱逸傳〉・卷435 朱震傳　→　生卒、仕隱、賜號、著述、圖書譜系　｜　不能證：仙話、睡功細節</text>\n<rect x=\"24\" y=\"146\" width=\"892\" height=\"66\" rx=\"6\" fill=\"#6a5a4a\" opacity=\"0.10\" stroke=\"#6a5a4a\" stroke-opacity=\"0.40\"/>\n<text x=\"40\" y=\"170\" font-size=\"14.5\" font-weight=\"600\" fill=\"currentColor\">層2 · 編年與政書（北宋—南宋）</text>\n<text x=\"40\" y=\"192\" font-size=\"11.5\" opacity=\"0.78\" fill=\"currentColor\">《東都事略》卷118・《續資治通鑑長編》　→　入朝年份、太宗禮遇、詔書　｜　不能證：細節真偽</text>\n<rect x=\"24\" y=\"220\" width=\"892\" height=\"66\" rx=\"6\" fill=\"#4a6a5a\" opacity=\"0.10\" stroke=\"#4a6a5a\" stroke-opacity=\"0.40\"/>\n<text x=\"40\" y=\"244\" font-size=\"14.5\" font-weight=\"600\" fill=\"currentColor\">層3 · 宋人筆記（北宋末—南宋）</text>\n<text x=\"40\" y=\"266\" font-size=\"11.5\" opacity=\"0.78\" fill=\"currentColor\">《邵氏聞見錄》卷7・《湘山野錄》・《澠水燕談錄》卷4・《貴耳集》　→　逸事、異說、口語　｜　不能證：系統生平</text>\n<rect x=\"24\" y=\"294\" width=\"892\" height=\"66\" rx=\"6\" fill=\"#6a4a4a\" opacity=\"0.10\" stroke=\"#6a4a4a\" stroke-opacity=\"0.40\"/>\n<text x=\"40\" y=\"318\" font-size=\"14.5\" font-weight=\"600\" fill=\"currentColor\">層4 · 道門傳記（元）</text>\n<text x=\"40\" y=\"340\" font-size=\"11.5\" opacity=\"0.78\" fill=\"currentColor\">《太華希夷志》二卷　→　仙話結構、儀式記憶、地方傳說　｜　不能證：史實，且錄文訛字多</text>\n<rect x=\"24\" y=\"368\" width=\"892\" height=\"66\" rx=\"6\" fill=\"#5a5a5a\" opacity=\"0.10\" stroke=\"#5a5a5a\" stroke-opacity=\"0.40\"/>\n<text x=\"40\" y=\"392\" font-size=\"14.5\" font-weight=\"600\" fill=\"currentColor\">層5 · 明清方志、小說、今日敘述</text>\n<text x=\"40\" y=\"414\" font-size=\"11.5\" opacity=\"0.78\" fill=\"currentColor\">睡仙故事・希夷老祖・養生書・太極拳附會　→　符號如何被使用　｜　不能證：任何宋代事實</text>\n</g>\n</svg>\n</div>\n<figcaption style=\"font-size:12px;opacity:.65;margin-top:8px\">圖一　五層史料與各自能證的邊界。同一事件在不同層出現，只能算一次證據。</figcaption>\n</figure>\n\n| 層 | 代表文獻 | 成立年代 | 信度 | 能承擔的判斷 | 不能承擔 |\n|---|---|---|---|---|---|\n| 1 | 《宋史》卷四五七 | 元至正五年（1345）成書，取材宋國史 | B | 生卒、賜號、著述、隱逸定位 | 仙話、睡功細節 |\n| 2 | 《東都事略》卷一一八 | 南宋（王稱，約 1186） | B | 入朝、建儲、墜騾諸事之別本 | 細節真偽 |\n| 3 | 《邵氏聞見錄》卷七 | 南宋紹興二年（1132）後 | B | 北宋士人記憶、麻衣道者、种放 | 系統生平 |\n| 4 | 《太華希夷志》 | 元延祐元年（1314）序 | C | 仙話結構、華山地方記憶 | 史實 |\n| 5 | 明清方志與今日敘述 | 明—今 | D | 接受史 | 宋代事實 |\n\n需要說明的是，「層」不等於「假」。第四層的仙話，往往保留了第一層沒有的細節：例如「五老人」領他自武當至華山，正史只說「移居華山」，不言如何移；仙話補上「如何」，卻把「如何」說成了神蹟。讀者的任務，是從神蹟裡取出「他確實到過武當，也確實到了華山」這個骨架，而不接受「五龍馭風」這個血肉。\n\n> **EN corresponding · Five strata and their limits.** The sources fall into five strata, and the strata are not a credibility ranking but a division of labour. (1) The dynastic history places him at the head of the *Recluses* chapter, beside Qi Tongwen, Zhong Fang, Wei Ye and Lin Bu; its preface says the court \"never could obtain him\", and the chapter's logic is the contrast between true and false reclusion, not a register of immortals. (2) Chronicles and political compendia supply dates. (3) Song notebooks supply anecdote, and are the most vivid and the most suspect. (4) The Yuan Daoist biography *Taihua Xiyi zhi* is the fullest life, and its own preface admits that it gathered \"old books and vulgar talk\" and patched up known errors: readable, not fully trustworthy. (5) Ming-Qing gazetteers, fiction and modern narrative yield only the afterlives of the sign. A lower stratum is not automatically false: the hagiography preserves the detail that he moved from Wudang to Hua, which the dynastic history merely states, while turning the how into a dragon-carried flight. The reader's task is to keep the skeleton and refuse the flesh.\n\n## 四、生卒與壽數：一個沒有生年的傳記\n\n陳摶的生年，無考。這不是材料散佚，而是材料從一開始就不記。正史記卒不記生，筆記只記「年百餘歲」、「年近百歲」這類約數，道門傳記則給出一個整數：一百一十八歲。\n\n卒年倒是清楚的。《宋史》繫於端拱二年：\n\n> 端拱初，忽謂弟子賈德昇曰：『汝可於張超谷鑿石為室，吾將憩焉。』二年秋七月，石室成，摶手書數百言為表，其略曰：『臣摶大數有終，聖朝難戀，已於今月二十二日化形於蓮花峰下張超谷中。』如期而卒，經七日支體猶溫。（《宋史》卷四百五十七〈隱逸上〉（武英殿本；維基文庫錄文），B）\n\n端拱二年即公元 989 年，七月二十二日。這是全篇最硬的一個日期，正史、道門傳記、後世年譜皆無異說。\n\n「經七日支體猶溫」一語，正史照錄，說明元人修《宋史》時，所據宋國史已把道教式的屍解敘事寫進傳記。這一句不是史官考實的結果，而是材料的原貌；我們可以引用它證明「宋人這樣記」，不能引用它證明「屍體真的溫了七日」。\n\n壽數則有三說：\n\n| 說法 | 出處 | 換算生年 | 評估 |\n|---|---|---|---|\n| 一百一十八歲 | 《太華希夷志》卷下 | 約 872 年 | 道門成數，與下條不合 |\n| 「年近百歲」（太平興國九年，984） | 《宋史》卷四五七太宗語 | 約 885 年 | 皇帝當面所見，較近實 |\n| 「年百餘歲」 | 《玉壺清話》 | 約 880 年前 | 約數，無精確值 |\n\n《宋史》記太宗對宰相宋琪說：\n\n> 摶居華山已四十餘年，度其年近百歲。（《宋史》卷四百五十七〈隱逸上〉（武英殿本；維基文庫錄文），B）\n\n太平興國九年（984）「年近百歲」，則生年約在 885 年前後；若壽一百一十八，則生年當在 872 年，984 年時已一百一十二歲，不能說「近百歲」。兩說相差十餘年，不能調和。\n\n道門傳記的算法，或別有來源。《太華希夷志》記他「年已七十餘」始抵華山；若生 872，則七十餘歲正當 940 年代，與後周世宗顯德三年（956）召見時八十四歲亦不合。反之，若生 885 前後，顯德三年約七十歲，「年已七十餘」乃合。兩相比較，**「年近百歲」與「七十餘抵華山」兩條可以互證，一百一十八歲之說則孤立**〔本文判斷〕。\n\n> 是時年已七十餘，遂抵華山，得古雲臺觀故基，闢刑榛而居之。（《太華希夷志》卷上（正統道藏本；維基文庫錄文），C）〔「闢刑榛」當作「闢荊榛」〕\n\n> 至期以燭，及夕命滅之，令弟子各休息。既曙，則以左手支頤而終，壽一百一十八歲。（《太華希夷志》卷下（正統道藏本；維基文庫錄文），C）\n\n「左手支頤而終」是一個圖像化的死法：側臥、支頤，正是後世「睡仙」像的姿勢。陳摶之死，在道門記憶裏被寫成他一生睡的姿勢的完成。這一點，比壽數更重要：它說明「睡」不是生前的癖好，而是貫穿生死的象徵。\n\n至於籍貫的今地，亳州真源縣，唐屬亳州，宋大中祥符七年改稱衛真縣，今屬河南鹿邑一帶〔待核：具體沿革與今縣歸屬，諸家說法不一〕。此點不影響傳記主線，但影響地方文化敘述：河南鹿邑與安徽亳州，今天都在爭「陳摶故里」。學術上只能說「唐宋亳州真源縣」，不能替地方觀光裁決。\n\n> **EN corresponding · Birth, death and longevity.** No birth year is recorded, and this is not loss but original silence: the dynastic history records only the death, notebooks give round figures, hagiography gives 118. The death is firm: the twenty-second day of the seventh month of Duangong 2 (989), in a stone chamber at Zhangchao Valley, his limbs still warm after seven days — a Daoist corpse-liberation motif already present in the Song state history that the Yuan editors copied, so it proves what Song men wrote, not what happened. The longevity claims conflict: 118 years implies a birth around 872, but Taizong in 984 called him \"nearly a hundred\", implying about 885, and the hagiography's \"over seventy when he reached Hua\" fits the latter. The two mutually supporting figures are to be preferred over the isolated 118. The posture of death, left hand supporting the cheek, is the posture of the sleeping immortal: his death is written as the completion of his sleep.\n\n## 五、舉進士不第與武當九室巖\n\n陳摶的傳記，從一場失敗的考試開始。\n\n> 及長，讀經史百家之言，一見成誦，悉無遺忘，頗以詩名。後唐長興中，舉進士不第，遂不求祿仕，以山水為樂。（《宋史》卷四百五十七〈隱逸上〉（武英殿本；維基文庫錄文），B）\n\n後唐長興（930–933）是明宗李嗣源的年號，前後四年。陳摶在這幾年應進士舉，不第，此後不再求仕。這一筆很重要：他不是生來就無意功名，而是考過、失敗了，才轉向山水。宋人筆記把他寫成「有大志」的隱士，正與此合。\n\n> 少時嘗舉進士，不第，遂不樂仕，有大志。隱武當山，移居華山雲臺觀。（《東都事略》卷一百十八〈隱逸傳〉（適園叢書本；維基文庫錄文），B）\n\n「有大志」三字，與〈隱逸傳〉的「高蹈遠引」形成張力。一個真正無心世事的人，不必被說成「有大志」；正因為他有，隱居才成為選擇，而不是無能。這一點，是理解陳摶政治言論的關鍵：他對周世宗說「當以致治為念」，不是方外人的套話，而是一個落第士人對治道的持續關切。\n\n隱居的起因，正史記為一次相遇：\n\n> 自言嘗遇孫君仿、麞皮處士二人者，高尚之人也，語摶曰：『武當山九室巖可以隱居。』摶往棲焉。因服氣辟穀歷二十餘年，但日飲酒數杯。移居華山雲臺觀，又止少華石室。每寢處，多百餘日不起。（《宋史》卷四百五十七〈隱逸上〉（武英殿本；維基文庫錄文），B）\n\n「自言」二字，是史官的謹慎：這段是陳摶自己說的，不是史官考得的。孫君仿、麞皮處士二人，別書或作「孫君房」，「麞」或作「獐」：\n\n> 自言：頃與亳州道士丁少微、華山陳摶結遊於關洛，嘗遇孫君房獐皮處士。（《玉壺清話》卷八（通行錄文；維基文庫合卷本），B）\n\n此條是道士蘇澄隱對宋太祖語，見於《玉壺清話》，又見《東都事略》蘇澄隱傳。同一相遇，一系於陳摶，一系於蘇澄隱，說明這是當時關洛道士圈子共有的傳說，不是陳摶一人的專利〔本文判斷〕。\n\n武當山九室巖，是陳摶的第一個隱居地。二十餘年服氣辟穀，「但日飲酒數杯」——辟穀而飲酒，是道教辟穀術的常見變體：不食五穀，而以酒行氣。這一句比任何仙話都更能說明他的修行方式：不是不吃，而是不吃穀物。\n\n道門傳記則把「移居華山」寫成神蹟：\n\n> 或傳夜靜焚香讀《易》，有五老人至，應眉皓髮，容貌古怪，常來聽誦，居日久，搏問之，老人對曰：吾儕即玆山日月池龍也……異日，希夷默坐，五龍忽詣，令先生閉目，凌空馭風，終宵至華山。（《太華希夷志》卷上（正統道藏本；維基文庫錄文），C）〔「搏」當作「摶」，「應眉」當作「龐眉」，「玆」當作「茲」〕\n\n「五老人」是龍，聽《易》，然後馭風送他到華山。這個故事的功能，是把「武當→華山」的地理移動，解釋為《易》的傳授與龍的護送。骨架是：他確實從武當到了華山；血肉是：五龍馭風。取骨架，棄血肉。\n\n值得注意的是「夜靜焚香讀《易》」一句。正史說他「好讀《易》，手不釋卷」，道門傳記說他夜讀《易》而龍來聽——兩層材料在「讀《易》」這一點上完全一致。這提示我們：陳摶與《易》的關係，是他傳記中最穩固的部分，比他與任何一部丹經的關係都穩固。\n\n| 事蹟 | 《宋史》 | 《東都事略》 | 筆記 | 道門傳記 |\n|---|---|---|---|---|\n| 舉進士不第 | 後唐長興中 | 少時 | — | 後唐長興中 |\n| 遇孫君仿、麞皮處士 | 有 | — | 《玉壺清話》系於蘇澄隱 | 有 |\n| 隱武當九室巖 | 有 | 有 | — | 有，加五龍馭風 |\n| 辟穀二十餘年 | 有 | — | — | 有 |\n| 移居華山雲臺觀 | 有 | 有 | — | 有，加神蹟 |\n\n> **EN corresponding · Failure, Wudang, and the move to Hua.** The biography begins with a failed examination: in the Changxing era of the Later Tang (930–33) he sat for the *jinshi* and failed, after which he gave up office. The *Dongdu shilue* adds that he \"had great ambitions\", a detail in tension with the recluses chapter and essential for reading his political remarks: withdrawal was a choice, not incapacity. The move to Wudang begins with a meeting, prefaced by \"he himself said\" — the historian's caution — with Sun Junfang and the Deer-skin Adept, who told him that the Nine-Chamber Cliff was fit for reclusion. He practised breath-retention and grain avoidance for over twenty years, drinking only a few cups of wine a day: not fasting, but abstaining from grain. The hagiography turns the later move to Hua into five dragons carrying him through the air after listening to his *Yi* recitation. The skeleton is that he did move from Wudang to Hua; the flesh is the dragons. Both strata agree, however, that he read the *Yi*: this is the most stable element in his biography.\n\n## 六、周世宗的三問與「白雲先生」\n\n陳摶第一次進入政治中心，是後周世宗顯德三年（956）。\n\n> 周世宗好黃白術，有以摶名聞者，顯德三年，命華州送至闕下。留止禁中月餘，從容問其術，摶對曰：『陛下為四海之主，當以致治為念，奈何留意黃白之事乎？』世宗不之責，命為諫議大夫，固辭不受。既知其無他術，放還所止，詔本州長吏歲時存問。（《宋史》卷四百五十七〈隱逸上〉（武英殿本；維基文庫錄文），B）\n\n這一段是陳摶傳記的政治核心。世宗要的是黃白——煉金、煉丹、長生；陳摶答的是致治——你是四海之主，該想的是治天下。這個回答，把「術」換成了「道」，把方士的技術問題換成了君主的責任問題。世宗不責備他，反而任命他為諫議大夫；他不受；世宗知道他「無他術」，放還。\n\n「既知其無他術」六字，是正史的判斷：世宗原本以為他有煉金術，試過之後，知道他沒有。這與後來的神仙敘事相反——神仙敘事說他什麼都會，正史說他什麼都不會，只會說一句「當以致治為念」。\n\n《東都事略》的記載較簡，但補出「辭不受」的動作：\n\n> 世宗命爲諫議大夫，辭不受。（《東都事略》卷一百十八〈隱逸傳〉（適園叢書本；維基文庫錄文），B）\n\n道門傳記則把「留止禁中月餘」寫成一場睡眠實驗：\n\n> 周世宗召至闕下，令於禁中肩戶以試之，月餘，始開，熟寢如故，始異之。因問以黃白之術，搏曰：陛下為天下君，當以蒼生為念，豈宜留意於此乎？（《太華希夷志》卷上（正統道藏本；維基文庫錄文），C）〔「肩戶」當作「扃戶」，「搏」當作「摶」〕\n\n「扃戶以試之，月餘始開，熟寢如故」——把正史的「留止禁中月餘」改寫成「關門一個月，他一直在睡」。同一個月餘，正史用來說明世宗觀察他，道門用來說明他睡功深。材料的骨架相同，解釋相反。\n\n這一改寫，正是「睡仙」形象的起點。此後所有的睡故事，都從這一間被關上的門生出來。\n\n顯德五年，世宗又有賞賜：\n\n> 五年，成州刺史朱憲陛辭赴任，世宗令齎帛五十匹、茶三十斤賜摶。（《宋史》卷四百五十七〈隱逸上〉（武英殿本；維基文庫錄文），B）\n\n賜帛與茶，是對隱士的常規禮遇，不含官職，也不含封號。正史不記「白雲先生」之號，而《澠水燕談錄》與《太華希夷志》記之。若世宗確曾賜號，正史不應漏載；若未賜，筆記何以言之鑿鑿？合理的解釋是：賜號之事出於華山地方記憶或道門追述，正史不取〔本文判斷〕。此點列為〔待核〕，不影響主線。\n\n> 陳摶，周世宗常召見，賜號白雲先生。（《澠水燕談錄》卷四（通行錄文），B）\n\n周世宗與陳摶的關係，還可以從另一個角度看：世宗是五代最有為的君主，正要統一南北，卻在顯德六年北伐途中病逝。陳摶對他說「當以致治為念」，一年後世宗死，天下歸宋。陳摶的預言能力，在小說裏被放大；在正史裏，只留下這一句君臣問答。而這一句，已經足夠說明他對政治的理解：不是不要治，而是治不在煉金。\n\n> **EN corresponding · Zhou Shizong's three questions.** Chen Tuan first entered the political centre in 956, when Shizong, who was interested in transmutation, had him brought to the capital and asked about the art. His answer — \"as lord of the Four Seas, Your Majesty should think of order, why dwell on yellow and white?\" — swapped technique for governance, and the emperor, having learned that he had \"no other art\", let him go. The *Dongdu shilue* adds the refusal of the remonstrant office; the hagiography rewrites the month at court as a sleep experiment: the door was barred for a month, and he was still asleep when it opened. The same month serves the historian as an observation and the hagiographer as proof of sleep mastery, and this is the seed of the Sleeping Immortal. In 958 the court sent him fifty bolts of silk and thirty catties of tea: a conventional courtesy, no office, no title. That the title *Baiyun xiansheng* appears only in notebooks and hagiography suggests a local or Daoist memory the dynastic history declined to take up.\n\n## 七、入宋：墜騾大笑與兩朝禮遇\n\n宋太祖趙匡胤登極，在陳摶的傳記裏，是一個戲劇性的時刻。\n\n> 常乘白騾，從惡少年數百，欲入汴州，中途聞藝祖登極，大笑墜騾曰：『天下於是定矣！』遂入華山爲道上，葺唐雲臺觀居之。（《邵氏聞見錄》卷七（通行錄文），B）〔「道上」當作「道士」〕\n\n白騾、惡少年數百、欲入汴州——這是一個有政治野心的人的排場。聽到趙匡胤登極，大笑，從騾背上跌下來，說「天下於是定矣」，然後入華山為道士。這個故事把陳摶從「隱士」變成了「曾經想有為、而終於放棄的人」：他不是不想入局，而是看到局已定，才不入。\n\n《東都事略》作「白驢」，不言「惡少年數百」；「藝祖召，不至」一語，邵氏亦有之，而《東都事略》此處只接太宗召見：\n\n> 嘗乗白驢欲入汴，中塗聞太祖登極，大笑墜驢，曰：『天下於是定矣！』（《東都事略》卷一百十八〈隱逸傳〉（適園叢書本；維基文庫錄文），B）\n\n「騾」與「驢」，一字之異。騾健而驢緩，墜騾較墜驢更戲劇；《邵氏聞見錄》作騾，《東都事略》作驢，兩本各自成文，不能強定。此類異文，正是筆記材料的常態。\n\n《太華希夷志》則把同一場景移到了長安，且變成與趙普同席：\n\n> 宋太祖與趙普遊長安，希夷逢之，笑而墮驢曰：真人亦在世矣。輒握太祖之手曰：可市飲乎？……普坐席左，搏怒，一手引之曰：紫微帝垣一小星，輒據上次，可乎？（《太華希夷志》卷上（正統道藏本；維基文庫錄文），C）〔「搏」當作「摶」〕\n\n這個版本把「聞登極」改成「遇太祖於長安」，把「天下定矣」改成「真人亦在世矣」，又添出趙普坐次的故事。三個版本，三種政治姿態：邵氏本是被動的嘆服，東都本是被動的判斷，太華本是主動的識真主。層級愈低，陳摶愈像神仙。\n\n正史對這一段，只取結果，不取故事：\n\n> 太平興國中來朝，太宗待之甚厚。九年復來朝，上益加禮重……因遣中使送至中書。（《宋史》卷四百五十七〈隱逸上〉（武英殿本；維基文庫錄文），B）\n\n「太平興國中來朝」，未記年份；「九年復來朝」，即 984 年。兩次入朝，一次在太平興國中（976–983），一次在九年。賜號「希夷先生」，即在第二次。\n\n正史又記太宗對宰相宋琪說的一段話，是理解宋初朝廷如何看陳摶的關鍵：\n\n> 摶獨善其身，不干勢利，所謂方外之士也。摶居華山已四十餘年，度其年近百歲。自言經承五代離亂，幸天下太平，故來朝覲。與之語，甚可聽。（《宋史》卷四百五十七〈隱逸上〉（武英殿本；維基文庫錄文），B）\n\n「獨善其身，不干勢利」——這是朝廷給他的定位：不干預權力。「方外之士」——不是官，不是道士，是體制外的人。「經承五代離亂，幸天下太平，故來朝覲」——他把入朝解釋為對太平的慶賀，而不是對權力的靠攏。這幾句話，把一個曾經想入汴州的野心家，改寫成一個來朝賀的太平遺老。\n\n<figure style=\"margin:20px 0 24px\">\n<div class=\"scroll-x\" role=\"region\" aria-label=\"陳摶生平與五代宋初政局對照時間軸，窄屏可橫向滾動\">\n<svg viewBox=\"0 0 960 500\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;min-width:880px;max-width:1000px;height:auto;display:block\" role=\"img\" aria-labelledby=\"cc-time-title cc-time-desc\">\n<title id=\"cc-time-title\">陳摶生平與五代宋初政局對照</title>\n<desc id=\"cc-time-desc\">上軸為政局，下軸為陳摶事蹟，由後唐長興年間至宋真宗大中祥符四年。</desc>\n<text x=\"24\" y=\"30\" font-size=\"19\" font-weight=\"600\" fill=\"currentColor\">一個人的一生，橫跨五個朝代</text>\n<text x=\"24\" y=\"52\" font-size=\"12\" opacity=\"0.6\" fill=\"currentColor\">上軸：政權更迭；下軸：陳摶行止。生年無考，故下軸以「約」標示</text>\n<line x1=\"40\" y1=\"120\" x2=\"920\" y2=\"120\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"2\"/>\n<line x1=\"40\" y1=\"330\" x2=\"920\" y2=\"330\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"2\"/>\n<g font-size=\"11.5\" fill=\"currentColor\">\n<text x=\"70\" y=\"100\" opacity=\"0.75\">後唐長興（930–933）</text>\n<text x=\"250\" y=\"100\" opacity=\"0.75\">後周顯德（954–959）</text>\n<text x=\"440\" y=\"100\" opacity=\"0.75\">宋建隆—開寶（960–976）</text>\n<text x=\"660\" y=\"100\" opacity=\"0.75\">太平興國（976–984）</text>\n<text x=\"840\" y=\"100\" opacity=\"0.75\">端拱—祥符（988–1011）</text>\n<g stroke=\"currentColor\" stroke-opacity=\"0.45\">\n<line x1=\"110\" y1=\"114\" x2=\"110\" y2=\"126\"/><line x1=\"285\" y1=\"114\" x2=\"285\" y2=\"126\"/>\n<line x1=\"480\" y1=\"114\" x2=\"480\" y2=\"126\"/><line x1=\"700\" y1=\"114\" x2=\"700\" y2=\"126\"/>\n<line x1=\"860\" y1=\"114\" x2=\"860\" y2=\"126\"/>\n</g>\n<text x=\"110\" y=\"158\" text-anchor=\"middle\">舉進士不第</text>\n<text x=\"110\" y=\"176\" text-anchor=\"middle\" opacity=\"0.65\">約 930s</text>\n<text x=\"285\" y=\"158\" text-anchor=\"middle\">世宗召問黃白</text>\n<text x=\"285\" y=\"176\" text-anchor=\"middle\" opacity=\"0.65\">顯德三年 956</text>\n<text x=\"480\" y=\"158\" text-anchor=\"middle\">聞太祖登極</text>\n<text x=\"480\" y=\"176\" text-anchor=\"middle\" opacity=\"0.65\">960 前後</text>\n<text x=\"700\" y=\"158\" text-anchor=\"middle\">入朝・賜號希夷</text>\n<text x=\"700\" y=\"176\" text-anchor=\"middle\" opacity=\"0.65\">太平興國九年 984</text>\n<text x=\"860\" y=\"158\" text-anchor=\"middle\">真宗幸雲臺觀</text>\n<text x=\"860\" y=\"176\" text-anchor=\"middle\" opacity=\"0.65\">祥符四年 1011</text>\n<line x1=\"110\" y1=\"182\" x2=\"110\" y2=\"330\" stroke=\"currentColor\" stroke-opacity=\"0.18\" stroke-dasharray=\"3 4\"/>\n<line x1=\"285\" y1=\"182\" x2=\"285\" y2=\"330\" stroke=\"currentColor\" stroke-opacity=\"0.18\" stroke-dasharray=\"3 4\"/>\n<line x1=\"480\" y1=\"182\" x2=\"480\" y2=\"330\" stroke=\"currentColor\" stroke-opacity=\"0.18\" stroke-dasharray=\"3 4\"/>\n<line x1=\"700\" y1=\"182\" x2=\"700\" y2=\"330\" stroke=\"currentColor\" stroke-opacity=\"0.18\" stroke-dasharray=\"3 4\"/>\n<line x1=\"860\" y1=\"182\" x2=\"860\" y2=\"330\" stroke=\"currentColor\" stroke-opacity=\"0.18\" stroke-dasharray=\"3 4\"/>\n</g>\n<g font-size=\"11.5\" fill=\"currentColor\">\n<text x=\"110\" y=\"360\" text-anchor=\"middle\">隱武當九室巖</text>\n<text x=\"110\" y=\"378\" text-anchor=\"middle\" opacity=\"0.65\">辟穀二十餘年</text>\n<text x=\"285\" y=\"360\" text-anchor=\"middle\">移居華山雲臺觀</text>\n<text x=\"285\" y=\"378\" text-anchor=\"middle\" opacity=\"0.65\">約 950s</text>\n<text x=\"480\" y=\"360\" text-anchor=\"middle\">宋太祖召，不至</text>\n<text x=\"480\" y=\"378\" text-anchor=\"middle\" opacity=\"0.65\">建隆—開寶間</text>\n<text x=\"700\" y=\"360\" text-anchor=\"middle\">辭官還山</text>\n<text x=\"700\" y=\"378\" text-anchor=\"middle\" opacity=\"0.65\">賜紫衣・增葺雲臺觀</text>\n<text x=\"860\" y=\"360\" text-anchor=\"middle\">卒於張超谷石室</text>\n<text x=\"860\" y=\"378\" text-anchor=\"middle\" opacity=\"0.65\">端拱二年 989</text>\n</g>\n<g stroke=\"currentColor\" stroke-opacity=\"0.45\">\n<line x1=\"110\" y1=\"324\" x2=\"110\" y2=\"336\"/><line x1=\"285\" y1=\"324\" x2=\"285\" y2=\"336\"/>\n<line x1=\"480\" y1=\"324\" x2=\"480\" y2=\"336\"/><line x1=\"700\" y1=\"324\" x2=\"700\" y2=\"336\"/>\n<line x1=\"860\" y1=\"324\" x2=\"860\" y2=\"336\"/>\n</g>\n<g font-size=\"12\" fill=\"currentColor\">\n<rect x=\"40\" y=\"410\" width=\"880\" height=\"56\" rx=\"6\" fill=\"currentColor\" opacity=\"0.06\"/>\n<text x=\"56\" y=\"432\" opacity=\"0.85\">生年無考：太宗 984 年稱其「年近百歲」，據此約生於 885 年前後；道門記壽 118 歲，則生年約 872，兩說不合。</text>\n<text x=\"56\" y=\"452\" opacity=\"0.85\">「白雲先生」之號僅見筆記與道門傳記；「希夷先生」見正史，時間為太平興國九年（雍熙元年，984）。</text>\n</g>\n</svg>\n</div>\n<figcaption style=\"font-size:12px;opacity:.65;margin-top:8px\">圖二　生平與政局對照。上軸取政權，下軸取行止；生年無考，故不標絕對年份。</figcaption>\n</figure>\n\n| 時間 | 政局 | 陳摶行止 | 出處 |\n|---|---|---|---|\n| 930–933 | 後唐明宗長興 | 舉進士不第 | 《宋史》 |\n| 約 940s | 後晉—後周 | 隱武當九室巖，辟穀 | 《宋史》 |\n| 約 950s | 後周 | 移居華山雲臺觀 | 《宋史》 |\n| 956 | 後周顯德三年 | 世宗召問黃白，辭諫議大夫 | 《宋史》 |\n| 958 | 顯德五年 | 世宗賜帛、茶 | 《宋史》 |\n| 960 | 宋建隆元年 | 聞太祖登極，大笑墜騾 | 《邵氏聞見錄》 |\n| 976–983 | 太平興國中 | 來朝，太宗禮重 | 《宋史》 |\n| 984 | 太平興國九年 | 復來朝，賜號希夷 | 《宋史》 |\n| 989 | 端拱二年 | 卒於張超谷 | 《宋史》 |\n| 1011 | 大中祥符四年 | 真宗幸雲臺觀，除觀田租 | 《宋史》 |\n\n> **EN corresponding · Entering the Song.** The most theatrical moment is the mule. The *Shaoshi wenjian lu* has him riding a white mule with hundreds of rough youths toward Bianzhou; hearing that Zhao Kuangyin had ascended, he laughed so hard that he fell off, crying \"the realm is settled now\", and became a Hua Daoist. The *Dongdu shilue* has a white donkey; the *Taihua Xiyi zhi* moves the scene to Chang'an, turns it into a meeting with the future Taizu, and adds a seating quarrel with Zhao Pu. Three versions, three political stances: passive admiration, passive judgement, active recognition of the true lord. The lower the stratum, the more immortal he becomes. The dynastic history keeps only the result: visits in the Taiping Xingguo era, a second visit in 984, the title *Xiyi*, and Taizong's summary — \"he keeps to himself and does not meddle in profit or power, a man outside the system\" — which converts a former aspirant into a congratulant of peace.\n\n## 八、太宗朝：不談修養的修養論\n\n太平興國年間的兩次入朝，留下了陳摶傳記中最長的一段對話。\n\n太宗把他送到中書省，讓宰相宋琪等人從容問「玄默修養之道」。陳摶的回答，是一篇徹底的政治答辯：\n\n> 摶山野之人，於時無用，亦不知神仙黃白之事，吐納養生之理，非有方術可傳。假令白日沖天，亦何益於世？今聖上龍顏秀異，有天人之表，博達古今，深究治亂，真有道仁聖之主也。正君臣協心同德、興化致治之秋，勤行修煉，無出於此。（《宋史》卷四百五十七〈隱逸上〉（武英殿本；維基文庫錄文），B）\n\n「不知神仙黃白之事，吐納養生之理，非有方術可傳」——他否認自己有任何方術。「假令白日沖天，亦何益於世」——即使白日飛升，對世間有何益處？「勤行修煉，無出於此」——真正的修煉，就是君臣同心、興化致治。\n\n這段話，後世內丹家讀來一定不舒服：一位被奉為內丹祖師的人，在正史裏公開否認自己懂吐納養生。但這句話極可能是真的——不是因為他不懂，而是因為他在朝堂上選擇這樣說。把「修養」定義為「治國」，是隱士面對君主時最安全的修辭：既不承認有術，也不否定有道。\n\n《澠水燕談錄》保留了一個更具體的版本：\n\n> 上方欲征河東，先生諫止。會軍已興，令寢於禦園。兵還，果無功。百餘日方起，恩禮特異，賜號希夷。（《澠水燕談錄》卷四（通行錄文），B）\n\n太宗征河東（北漢），在太平興國四年（979）。陳摶諫止，太宗不聽，結果「兵還，果無功」——其實宋軍滅了北漢，只是攻遼失利。筆記把「無功」記在河東之役，與史實不盡合〔待核〕。但這個故事的功能很清楚：陳摶有先見，且敢諫。\n\n道門傳記把「諫止」寫成「預言」：\n\n> 時上方欲征河東，先生諫止之，會軍已興，命先生寢於御園，兵還，果無功。睡百餘日方起，帝驚異，加號恩禮特厚。（《太華希夷志》卷上（正統道藏本；維基文庫錄文），C）\n\n「睡百餘日方起」——又一次把政治事件寫成睡眠表演。征河東期間，他在御園裏睡了一百多天，醒來戰事已結束。這個細節在正史中沒有，在筆記中也沒有，是道門傳記的獨立貢獻。\n\n相真宗的故事，見於邵伯溫與《貴耳集》：\n\n> 帝以其善相人也，遣詣南衙見眞宗，及門亟還，問其故，曰：『王門廝役皆將相也，何必見王？』建儲之議遂定。（《邵氏聞見錄》卷七（通行錄文），B）\n\n> 太宗諭陳摶往見諸王。至壽王邸即回，云：『壽王門下皆將相。』張耆、夏守贇、楊崇勳皆登樞府。（《貴耳集》卷中（通行錄文），B）\n\n這個故事說：陳摶到壽王府門口就回頭，因為「王門廝役皆將相」，不必見王。太宗因此定了建儲之議。從史實看，真宗立為太子在至道元年（995），陳摶已卒六年，此說時間不合〔待核〕；但故事的重點不在年份，而在「相」——陳摶看的是門下僕役的氣象，不是王本人。這是相術的最高境界：不相手，相其所使。\n\n太宗賜宴送行，見於正史：\n\n> 上屢與之屬和詩賦，數月放還山。（《宋史》卷四百五十七〈隱逸上〉（武英殿本；維基文庫錄文），B）\n\n道門傳記補出臨別的四字與詩：\n\n> 先生入內，堅辭還山，帝懇求濟世安民之術，先生不兔索紙筆書四字：遠近輕重。帝不諭其意。先生解之曰：遠者，遠招賢士；近者，近去佞臣；輕者，輕賦萬民；重者，重賞三軍。（《太華希夷志》卷上（正統道藏本；維基文庫錄文），C）〔「不兔」當作「不免」〕\n\n「遠近輕重」四字，是陳摶全部政治思想最凝練的表述：遠招賢、近去佞、輕賦、重賞。四條都不是方術，都是治術。這個版本不見於正史，是否真出陳摶之口，無從證明〔待核〕；但它與正史「當以致治為念」的立場完全一致，可以視為同一思想的通俗化。\n\n> 十年蹤跡踏紅塵，為憶青山入夢頻。紫陌縱榮爭及睡，朱門雖貴不如貧。愁聞劍戟扶危主，悶聽笙歌聒醉人。攜取舊書歸舊隱，野花啼烏一般春。（《太華希夷志》卷上〈辭朝詩〉（正統道藏本；維基文庫錄文），C）〔「啼烏」當作「啼鳥」〕\n\n這首詩若真出陳摶，則「紫陌縱榮爭及睡，朱門雖貴不如貧」兩句，正是他一生選擇的注腳。但《太華希夷志》錄文訛字多，詩的可靠性只能到 C 級；《全宋詩》是否收此詩、文字有無異同，本篇未及逐一比對〔未竟〕。\n\n> **EN corresponding · The Taizong court.** The longest dialogue in the biography is a political defence. Asked by the chancellor Song Qi about \"the art of profound silence and self-cultivation\", Chen Tuan denies having any art at all: \"I know nothing of immortals or transmutation, of breath retention or nourishing life; were I to ascend in daylight, what good would it do the world?\" The real cultivation, he says, is concord between ruler and minister and the ordering of the realm. Later alchemists must find this embarrassing, but it is probably authentic as a court performance: defining cultivation as governance was the safest rhetoric available to a recluse. The *Mianshui yantan lu* adds his remonstrance against the campaign in Hedong; the hagiography turns the campaign into another sleep of a hundred days and adds the four characters *yuan jin qing zhong* — recruit the worthy far off, dismiss the flatterer near at hand, lighten taxes, reward the army. The story of reading the future Zhenzong's household at the gate is chronologically impossible (the prince was made heir in 995, six years after Chen Tuan's death), but its point is the method: he reads the servants, not the prince.\n\n## 九、化形、五色雲與身後的香火\n\n陳摶的死，正史寫得節制：石室成，手書數百言為表，如期而卒，七日支體猶溫，五色雲蔽洞口，彌月不散。這是一段典型的道教屍解敘事，卻被完整寫進了《宋史·隱逸傳》。\n\n道門傳記寫得更細：\n\n> 先生臨卒，草奏疏，人莫見其言，遣弟子賈德升持所賜龜鶴并青綜馬，詣闕以進。上獨覽久之，以所獻物復賜德升，仍加紫服，號曰悟真先生。（《太華希夷志》卷下（正統道藏本；維基文庫錄文），C）〔「青綜馬」當作「青騣馬」〕\n\n臨終上疏，內容無人得見，只把朝廷歷年所賜的龜鶴、馬匹送回——這是一個象徵性的動作：受賜之物，死後還朝。太宗把東西又賜還給弟子，並賜賈德升紫服、號「悟真先生」。這一段透露了陳摶與朝廷的關係：不是臣屬，而是受禮遇的方外之士；死後，這份禮遇轉移到弟子身上。\n\n> 至期以燭，及夕命滅之，令弟子各休息。既曙，則以左手支頤而終，壽一百一十八歲。經七日，肢體猶溫。有五色雲蔽塞洞口，累日不散。（《太華希夷志》卷下（正統道藏本；維基文庫錄文），C）\n\n「以左手支頤而終」——側臥支頤，是睡姿，也是佛像中「吉祥臥」的變形。陳摶以睡著名，死時也以睡的姿勢離世。這不是巧合，而是傳記作者有意為之：把死亡寫成睡眠的完成，從而把「睡」提升為一種解脫法門。\n\n死後，華山雲臺觀成為祭祀中心。真宗大中祥符四年（1011），真宗西祀汾陰，順道到華陰：\n\n> 大中祥符四年，真宗幸華陰，至雲臺觀，閱摶畫像，除其觀田租。（《宋史》卷四百五十七〈隱逸上〉（武英殿本；維基文庫錄文），B）\n\n「閱摶畫像」——真宗看的不是塑像，是畫像；「除其觀田租」——免除雲臺觀的田租。這兩件事，一是確認圖像，二是給予經濟支持，正是把一個私人隱居地轉變為官方認可的祭祀場所的標準動作。\n\n《太華希夷志》更補出「佇立凝思久之」：\n\n> 真宗祀汾陰，駐蹕華陰，再幸雲臺，閱先生遺像，佇立凝思久之，命除其觀田租，召對道士武子華等賜紫服。（《太華希夷志》卷下（正統道藏本；維基文庫錄文），C）\n\n「佇立凝思久之」是傳記作者的想像，但「除田租」、「賜紫服」是制度性的事實：雲臺觀的道士，從此有了官方身分。\n\n真宗與陳摶還有一則政治讖語，見於《貴耳集》：\n\n> 真宗忽問陳摶國祚靈長之數。陳奏云：『過唐不及漢，紙錢使不得。』已先知紙錢之讖。（《貴耳集》卷中（通行錄文），B）\n\n「過唐不及漢」——宋朝國祚超過唐，不及漢；「紙錢使不得」——紙錢用不得，暗指紙幣（交子）之弊，或指冥紙之讖。這則故事把陳摶寫成能預知三百年後國運的人。真宗即位時陳摶已死（997 年真宗即位，陳摶卒於 989），此條時間不合，是小說家言〔待核〕；但它說明南宋人已經把陳摶當作國運預言者。\n\n身後的香火，還有另一條線：華山地方。陳摶生前居雲臺觀，死後葬張超谷，華山道士世代以他為祖師。這條線在元代《太華希夷志》成書時達到頂點：張輅以河中府幕職的身分，為一位三百年前的隱士立傳，理由是「其高風峻節，信乎前宋一代之異人也」。地方官為地方先賢立傳，是元代華山道教重建自身正統的一環〔本文判斷〕。\n\n| 時間 | 事件 | 出處 | 性質 |\n|---|---|---|---|\n| 989 | 卒於張超谷石室 | 《宋史》 | 史實 |\n| 989 | 臨終上疏，還所賜龜鶴 | 《太華希夷志》 | 道門敘事 |\n| 1011 | 真宗幸雲臺觀，閱畫像，除田租 | 《宋史》 | 制度性事實 |\n| 元 | 張輅撰《太華希夷志》 | 書序 | 地方道教重建 |\n| 明清 | 華山希夷祠、睡仙信仰 | 方志 | 民俗 |\n\n> **EN corresponding · Death, clouds, and cult.** The death is written twice: the dynastic history gives the stone chamber, the memorial in his own hand, the seven days of warmth and the five-coloured cloud; the hagiography adds the farewell memorial whose content no one saw, the return of the imperial gifts, the left hand supporting the cheek, and the age of 118. The posture is the sleep posture: death is written as the completion of sleep, and sleep is thereby promoted to a method of liberation. After death the cloud-terrace abbey became a cult centre. In 1011 Zhenzong, returning from the Feng and Fen sacrifices, visited Huayin, viewed the portrait and exempted the abbey from land tax — the standard double act of recognising an image and funding a shrine. The *Guier ji* adds a prophecy on the dynasty's duration (\"longer than Tang, shorter than Han; paper money will not do\"), impossible in chronology since Zhenzong ascended in 997, eight years after Chen Tuan's death: by the Southern Song he had become a prognosticator of the state.\n\n## 十、睡：從生理到象徵\n\n陳摶最著名的特徵，是睡。\n\n正史只記一句：「每寢處，多百餘日不起。」這句話在《宋史》的語境裏，是異人行徑的一部分，與「服氣辟穀」並列。但到了宋人筆記，睡變成了獨立的主題：\n\n> 華山陳真人而隱於睡，小則亙月，大則幾年方一覺。馮翊羽士寇朝一事處士，得睡之大略，還全神觀，唯睡而已。小童劉垂範往，寇其徒以睡告劉，坐寢外，聞鼻鼾之聲雄美可聽。曰：『寇先生睡有樂，乃華胥調。』……劉以濃墨塗滿紙，題曰《混沌譜》？（《貴耳集》卷中（通行錄文），B）\n\n「隱於睡」三字，是理解陳摶睡故事的關鍵。他不是愛睡，而是**以睡為隱**：睡覺是最好的拒絕——不朝、不見、不答、不仕，都可以用「他在睡」來完成。寇朝一學得「睡之大略」，劉垂範聽到鼾聲，說這是「華胥調」，又塗墨成《混沌譜》——睡被音樂化、被文本化，成為一種可以傳承的技藝。\n\n道門傳記則把睡寫成一套完整的自我表述。《太華希夷志》錄〈睡歌〉：\n\n> 臣愛睡，臣愛睡，不外氈，不蓋被。片石枕頭，簑衣覆地，南北任眠，東西隨睡。轟雷掣電泰山摧，萬丈海水空裹墜。驪龍叫感鬼神驚，臣當怠時正鼾睡。（《太華希夷志》卷上〈睡歌〉（正統道藏本；維基文庫錄文），C）〔「叫感」當作「叫喊」，「怠時」當作「睡時」〕\n\n這首歌的邏輯是：外面天崩地裂，我在睡。睡是對世界的絕對不理會，也是對世界的最徹底評價——沒有什麼值得醒來。\n\n同書又記一段更具體的睡：\n\n> 先生初在周顯德中，人訪其居，窺其戶聞然，惟獸跡烏聲而已。有樵於山麓者，見其遺骸塵翳，迫而視之，乃先生也，捫其心獨暖，良久，氣還而起曰：『睡適酣矣，奚為擾我。』（《太華希夷志》卷上（正統道藏本；維基文庫錄文），C）〔「聞然」當作「闃然」，「烏聲」當作「鳥聲」〕\n\n樵夫以為是遺骸，摸心口還有暖氣，良久醒來，說「睡適酣矣，奚為擾我」。這個故事把睡推到極端：睡到像死，死與睡不可分。前面說他「以左手支頤而終」，正是同一個邏輯的終點。\n\n睡的第三義，是政治。陳摶對周世宗、宋太宗的多次拒絕，在道門敘事裏都被寫成「睡」：\n\n> 太宗曰：寡人召卿來，方期陰陽燮理……不意先生只說山中之樂，惟睡為念，信有說乎。先生曰：然。（《太華希夷志》卷上（正統道藏本；維基文庫錄文），C）\n\n太宗問他：我召你來，是希望你調理陰陽，你卻只說山中之樂、只想睡，這是什麼意思？陳摶答：是的。這一個「然」字，等於承認：睡就是我的答案。\n\n<figure style=\"margin:20px 0 24px\">\n<div class=\"scroll-x\" role=\"region\" aria-label=\"陳摶之睡的三重讀法，窄屏可橫向滾動\">\n<svg viewBox=\"0 0 940 400\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;min-width:860px;max-width:980px;height:auto;display:block\" role=\"img\" aria-labelledby=\"cc-sleep-title cc-sleep-desc\">\n<title id=\"cc-sleep-title\">陳摶之睡的三重讀法</title>\n<desc id=\"cc-sleep-desc\">生理之睡、政治之睡、象徵之睡三層，各有材料依據與後世用途。</desc>\n<text x=\"24\" y=\"30\" font-size=\"19\" font-weight=\"600\" fill=\"currentColor\">睡的三重讀法</text>\n<text x=\"24\" y=\"52\" font-size=\"12\" opacity=\"0.6\" fill=\"currentColor\">同一個「睡」字，在正史、筆記、道門傳記裏承擔的功能不同</text>\n<g>\n<rect x=\"24\" y=\"76\" width=\"282\" height=\"270\" rx=\"8\" fill=\"#4a5a6a\" opacity=\"0.09\" stroke=\"#4a5a6a\" stroke-opacity=\"0.35\"/>\n<text x=\"44\" y=\"106\" font-size=\"15\" font-weight=\"600\" fill=\"currentColor\">生理之睡</text>\n<text x=\"44\" y=\"132\" font-size=\"11.5\" opacity=\"0.78\" fill=\"currentColor\">辟穀久臥、服氣、少食</text>\n<text x=\"44\" y=\"154\" font-size=\"11.5\" opacity=\"0.78\" fill=\"currentColor\">「每寢處，多百餘日不起」</text>\n<text x=\"44\" y=\"182\" font-size=\"11.5\" opacity=\"0.6\" fill=\"currentColor\">材料：《宋史》本傳</text>\n<text x=\"44\" y=\"210\" font-size=\"11.5\" opacity=\"0.6\" fill=\"currentColor\">功能：解釋異人行徑</text>\n<text x=\"44\" y=\"238\" font-size=\"11.5\" opacity=\"0.6\" fill=\"currentColor\">可信：較高，然細節不可考</text>\n<rect x=\"44\" y=\"262\" width=\"242\" height=\"62\" rx=\"5\" fill=\"currentColor\" opacity=\"0.05\"/>\n<text x=\"56\" y=\"284\" font-size=\"11\" opacity=\"0.8\" fill=\"currentColor\">睡眠作為修行副產品：</text>\n<text x=\"56\" y=\"304\" font-size=\"11\" opacity=\"0.8\" fill=\"currentColor\">少食則代謝低，久臥可致。</text>\n</g>\n<g>\n<rect x=\"330\" y=\"76\" width=\"282\" height=\"270\" rx=\"8\" fill=\"#6a5a4a\" opacity=\"0.09\" stroke=\"#6a5a4a\" stroke-opacity=\"0.35\"/>\n<text x=\"350\" y=\"106\" font-size=\"15\" font-weight=\"600\" fill=\"currentColor\">政治之睡</text>\n<text x=\"350\" y=\"132\" font-size=\"11.5\" opacity=\"0.78\" fill=\"currentColor\">不朝、不見、不答、不仕</text>\n<text x=\"350\" y=\"154\" font-size=\"11.5\" opacity=\"0.78\" fill=\"currentColor\">「惟睡為念」＝拒絕的修辭</text>\n<text x=\"350\" y=\"182\" font-size=\"11.5\" opacity=\"0.6\" fill=\"currentColor\">材料：《太華希夷志》問答</text>\n<text x=\"350\" y=\"210\" font-size=\"11.5\" opacity=\"0.6\" fill=\"currentColor\">功能：把政治拒絕自然化</text>\n<text x=\"350\" y=\"238\" font-size=\"11.5\" opacity=\"0.6\" fill=\"currentColor\">可信：故事框架，非實錄</text>\n<rect x=\"350\" y=\"262\" width=\"242\" height=\"62\" rx=\"5\" fill=\"currentColor\" opacity=\"0.05\"/>\n<text x=\"362\" y=\"284\" font-size=\"11\" opacity=\"0.8\" fill=\"currentColor\">「睡」是最溫和的抗命：</text>\n<text x=\"362\" y=\"304\" font-size=\"11\" opacity=\"0.8\" fill=\"currentColor\">無罪、無怒、無可奈何。</text>\n</g>\n<g>\n<rect x=\"636\" y=\"76\" width=\"282\" height=\"270\" rx=\"8\" fill=\"#4a6a5a\" opacity=\"0.09\" stroke=\"#4a6a5a\" stroke-opacity=\"0.35\"/>\n<text x=\"656\" y=\"106\" font-size=\"15\" font-weight=\"600\" fill=\"currentColor\">象徵之睡</text>\n<text x=\"656\" y=\"132\" font-size=\"11.5\" opacity=\"0.78\" fill=\"currentColor\">華胥、混沌、屍解、睡仙</text>\n<text x=\"656\" y=\"154\" font-size=\"11.5\" opacity=\"0.78\" fill=\"currentColor\">「以左手支頤而終」</text>\n<text x=\"656\" y=\"182\" font-size=\"11.5\" opacity=\"0.6\" fill=\"currentColor\">材料：〈睡歌〉、卒記</text>\n<text x=\"656\" y=\"210\" font-size=\"11.5\" opacity=\"0.6\" fill=\"currentColor\">功能：把死亡納入睡</text>\n<text x=\"656\" y=\"238\" font-size=\"11.5\" opacity=\"0.6\" fill=\"currentColor\">可信：象徵，非事實</text>\n<rect x=\"656\" y=\"262\" width=\"242\" height=\"62\" rx=\"5\" fill=\"currentColor\" opacity=\"0.05\"/>\n<text x=\"668\" y=\"284\" font-size=\"11\" opacity=\"0.8\" fill=\"currentColor\">睡＝不生不死之態：</text>\n<text x=\"668\" y=\"304\" font-size=\"11\" opacity=\"0.8\" fill=\"currentColor\">明清睡仙像之依據。</text>\n</g>\n</svg>\n</div>\n<figcaption style=\"font-size:12px;opacity:.65;margin-top:8px\">圖三　睡的三重讀法。三者並非互相排斥，而是同一故事的三種功能。</figcaption>\n</figure>\n\n三義之中，最容易被忽略的是第二義。後世讀陳摶，多愛其睡之瀟灑，少問其睡之政治。其實，一個被皇帝兩次召見、兩次辭官的人，他的睡不可能只是養生。睡是他最後的拒絕權：你不能再問我，因為我睡了。\n\n> **EN corresponding · Sleep.** Sleep is Chen Tuan's signature. The dynastic history gives one line: \"whenever he slept, he often did not rise for over a hundred days.\" In the notebooks sleep becomes a theme: the *Guier ji* says he \"hid in sleep\", that a minor month, a major year, and that the Daoist Kou Chaoyi learned its \"general outline\" and slept ever after, while a boy who heard his snoring called it \"the Huaxu mode\" and inked a sheet entitled *Chaos Score*. In hagiography sleep becomes a self-description: the \"Sleep Song\" sets a collapsing world against his snoring; the woodcutter who takes him for a corpse finds warmth at his heart and hears \"I was sleeping soundly, why disturb me?\" The third sense is political: when Taizong complains that he speaks only of mountain joys and thinks only of sleep, Chen Tuan answers \"Yes.\" Sleep is the mildest form of refusal — no crime, no anger, no appeal. The figure separates the physiological, the political and the symbolic, and insists that the second is the one modern readers forget.\n\n## 十一、相與先知：麻衣道者與錢若水\n\n陳摶在筆記裏最常見的身分，不是隱士，而是相師。\n\n最著名的一則，是錢若水。\n\n> 錢文僖公若水，少時謁陳摶求相骨法，陳戒曰：『過半月，請子卻來。』錢如期而往，至則邀入山齋地爐中。一老僧擁壞衲瞑目附火於爐旁。錢揖之，其僧開目微應，無遇待之禮。錢頗慊之。三人者嘿坐持久，陳發語問曰：『如何？』僧擺頭曰：『無此等骨。』（《湘山野錄》卷下（通行錄文），B）\n\n老僧看也不看，只擺頭說「無此等骨」。陳摶再問，老僧說：「急流中勇退人也。」——這不是仙骨，是官骨，而且是一個知道在急流中退下來的官。後來錢若水登科，為樞密副使，四十歲致仕，正應此語。\n\n《邵氏聞見錄》與《貴耳集》所記略同，而老僧的身分，三書一致：麻衣道者。\n\n> 錢若水謁陳摶求相，約曰：『過半月來。』至期，陳邀入山齋。山中一老僧擁衲附火，錢揖之，僧開目而已，默然坐。久之，陳問僧曰：『如何？』僧搖頭，曰：『無此等骨。』陳語若水曰：『吾見子神觀清粹，謂可學神仙。余見之未精，不敢奉許，決之老僧。渠云：子無仙骨，但可作貴公卿，亦急流勇退。』僧即麻衣道者。（《貴耳集》卷中（通行錄文），B）\n\n這個故事的結構值得注意：陳摶自己不能決，要請麻衣道者決。也就是說，在小說裏，陳摶之上還有一位更高的相師。麻衣道者是陳摶的「師」，也是他的「裁判」。這就為後來《正易心法》題「麻衣道者撰、陳摶註」埋下伏筆：麻衣是師，陳摶是弟子，師弟關係先在小說裏成立，再在易學譜系裏被使用〔本文判斷〕。\n\n陳摶相張詠，是另一則名篇：\n\n> 希夷有風鑒，一見之，謂曰：『子當為貴公卿，一生辛苦。譬猶人家張筵，方笙歌鼎沸，忽中庖火起，座客無奈，惟賴子滅之。然祿在後年，此地非棲憩之所。』……希夷以詩遺之云：『征吳入蜀是尋常，鼎沸笙歌救火忙。乞得江南佳麗地，卻應多謝腦邊瘡。』（《湘山野錄》卷上（通行錄文），B）\n\n「張筵」、「庖火」、「救火」——這是一個極精確的政治比喻：張詠不是盛世的宰相，而是亂局的救火隊。後來張詠兩入蜀平李順、王均之亂，又移杭州，最後因腦瘡乞金陵養老，一一應驗。詩中「乞得江南佳麗地，卻應多謝腦邊瘡」，把病痛說成恩賜，是小說家的巧思。\n\n正史則記兩件較樸素的事：逆知人意與遠程預知。\n\n> 能逆知人意，齋中有大瓢掛壁上，道士賈休復心欲之，摶已知其意，謂休復曰：『子來非有他，蓋欲吾瓢爾。』呼侍者取以與之，休復大驚，以為神。（《宋史》卷四百五十七〈隱逸上〉（武英殿本；維基文庫錄文），B）\n\n> 有郭沆者，少居華陰，夜宿雲臺觀。摶中夜呼令趣歸，沆未決；有頃，復曰：『可勿歸矣。』明日，沆還家，果中夜母暴得心痛幾死，食頃而愈。（《宋史》卷四百五十七〈隱逸上〉（武英殿本；維基文庫錄文），B）\n\n瓢與郭沆，一近一遠：近的知人心，遠的知家中事。這兩條被寫進正史，說明宋國史已接受陳摶有「先知」能力；但敘事極為節制，只記結果，不記法術。這與筆記的「麻衣道者」、「無此等骨」形成對比：正史去術語，筆記存術語。\n\n相術在陳摶著作中也留下一部書名。《宋史·藝文志》著錄：\n\n> 陳摶《人倫風鑒》一卷。（《宋史》卷二百六〈藝文志五〉（武英殿本；維基文庫錄文），B）\n\n《人倫風鑒》今不傳，是否真出陳摶，無從判斷。但這條著錄證明：至少在元代史臣所見的宋代書目中，陳摶已被視為相術作者。這與筆記的相師形象互相支持，也與《太華希夷志》「善人倫風鑒」的評語一致。\n\n> 世以先生爲神仙，善人倫風鑒，淺矣。至康節先生，實傳其道於先生之細者，尚以比漢『四皓』云。（《邵氏聞見錄》卷七（通行錄文），B）\n\n邵伯溫這句話，是宋人對陳摶接受史的自覺批評：世人只知他善相、是神仙，太淺了；真正傳其道的，是邵雍，而邵雍所傳，只是陳摶之學的「細者」。這一句「淺矣」，既貶低相術，也抬高邵雍，是邵氏家學的立場。\n\n| 故事 | 對象 | 出處 | 功能 |\n|---|---|---|---|\n| 麻衣道者看骨 | 錢若水 | 《湘山野錄》《邵氏聞見錄》《貴耳集》 | 確立麻衣為師 |\n| 救火比喻 | 張詠 | 《湘山野錄》 | 政治預言 |\n| 瓢 | 賈休復 | 《宋史》 | 知人心 |\n| 郭沆母病 | 郭沆 | 《宋史》 | 遠程預知 |\n| 骨相當貴 | 种放 | 《邵氏聞見錄》《東都事略》 | 命定論 |\n\n> **EN corresponding · Physiognomy and foreknowledge.** In the notebooks Chen Tuan is most often a physiognomist. The classic case is Qian Ruoshui: Chen Tuan cannot decide, sends for an old monk who glances at the visitor and shakes his head — \"no such bones\" — then adds \"a man who will retreat in the swift current\". The monk is the Ma-yi Daozhe, and the story's structure matters: Chen Tuan himself must defer to a higher reader. The hierarchy of master and disciple is thus established in anecdote before it is used in the *Yi*-studies genealogy that makes Ma-yi the author and Chen Tuan the commentator of the *Zhengyi xinfa*. The Zhang Yong story turns physiognomy into political metaphor: Zhang is not a chancellor of peace but a fire-brigade, who will \"put out the kitchen fire while the banquet sings\" — fulfilled in his two campaigns in Shu and his final illness. The dynastic history keeps only the restrained cases: the gourd that Jia Xiufu wanted before he asked, and the night call that saved Guo Hang's mother. It records results without technical terms, while the notebooks keep the terms. The *Songshi* bibliography lists a *Renlun fengjian* in one scroll under his name, now lost: proof only that by the Yuan the catalogue already made him a writer on physiognomy.\n\n## 十二、華山齋中：呂洞賓、李琪與种放\n\n陳摶隱居華山，不是獨居。正史記他的齋中有客：\n\n> 華陰隱士李琪，自言唐開元中郎官，已數百歲，人罕見者；關西逸人呂洞賓有劍術，百餘歲而童顏，步履輕疾，頃刻數百里，世以為神仙。皆數來摶齋中，人咸異之。（《宋史》卷四百五十七〈隱逸上〉（武英殿本；維基文庫錄文），B）\n\n李琪自稱唐開元中郎官，已數百歲；呂洞賓有劍術，百餘歲而童顏，頃刻數百里。兩人「皆數來摶齋中」，時人覺得怪異。這段話出自正史，說明宋國史已把呂洞賓寫成真實存在過的異人，且與陳摶有交往。\n\n呂洞賓與陳摶的關係，後世越寫越具體。《太華希夷志》有一則陳堯佐的見聞：\n\n> 陳堯佐知華州，一日謁希夷先生，坐定與語。少頃，有一道士風姿英爽，目如點漆，真神仙中人也。徑入坐次，希夷急避尊位……堯佐曰：此何人？希夷曰：即洞賓也。堯佐悔愕不已。（《太華希夷志》卷下（正統道藏本；維基文庫錄文），C）\n\n陳摶見呂洞賓進來，急忙讓出尊位；陳堯佐不認識，事後才知是呂洞賓，悔恨不已。這個故事的功能，是替呂洞賓在華山譜系裏定位：連陳摶都要讓座。而陳摶讓座，反過來也抬高了陳摶——能與呂洞賓平起平坐的人，自然不是普通道士。\n\n《宋史》記呂洞賓與李琪「皆數來摶齋中」，卻不記他們談了什麼。這個沉默很有意思：正史承認他們往來，卻不記錄內容，因為內容是丹訣，不可書。而道門傳記正好補上內容，卻又寫得像小說。兩層材料合觀，可以得出一個謹慎的結論：陳摶與呂洞賓的交往，在宋代已成一種「華山神仙圈」的公共記憶；至於他們是否真的討論過丹法，無法證明〔本文判斷〕。\n\n种放是另一個關鍵人物。他本是終南山隱士，聞陳摶之名而來：\n\n> 种先生放，字明逸，隱居終南山豹林谷，聞華山陳希夷先生之風，往見之。希夷先生一日令灑掃庭除，曰：『當有嘉客至。』明逸作樵夫，拜庭下，希夷挽之而上曰：『君豈樵者？二十年後，當爲顯官，名聲聞於天下。』（《邵氏聞見錄》卷七（通行錄文），B）\n\n种放扮作樵夫，陳摶一見就說「君豈樵者」，並預言二十年後當為顯官。後來种放果然以司諫赴召，真宗攜其手登龍圖閣。這個故事在《東都事略》、《湘山野錄》、《澠水燕談錄》中都有異文，細節互有出入，但骨架一致：陳摶識人於微，种放終究不能隱。\n\n陳摶還預言种放的壽命與後嗣：\n\n> 希夷又謂明逸曰：『君不娶，可得中壽。』明逸從之，至六十歲卒。先是希夷爲明逸卜上世葬地於豹林谷下，不定穴。既葬，希夷見之言：『地固佳，安穴稍後，世世當出名將。』明逸不娶，無子，自其侄世衡至今，爲將帥有聲。（《邵氏聞見錄》卷七（通行錄文），B）\n\n「君不娶，可得中壽」——不娶妻，可以活到中壽；种放聽從，六十歲卒。又為他卜葬地，說「安穴稍後，世世當出名將」；种放無子，侄種世衡以下，果為名將。這一段把相術、風水、命定論編在一起，是北宋士人解釋种放家族興衰的方式。\n\n值得注意的是：陳摶與种放的關係，後來被易學譜系吸收。朱震說「陳摶以《先天圖》傳种放」，正是把這段師生情誼，改寫成圖書傳授的第一環。換句話說，种放不僅是陳摶的客人，也是陳摶之學的出口。\n\n| 人物 | 身分 | 與陳摶的關係 | 出處 |\n|---|---|---|---|\n| 呂洞賓 | 關西逸人，有劍術 | 數來齋中，陳摶讓座 | 《宋史》、《太華希夷志》 |\n| 李琪 | 華陰隱士，自稱唐開元郎官 | 數來齋中 | 《宋史》 |\n| 蘇澄隱 | 道士，與丁少微交遊 | 同遊關洛，共遇孫君房 | 《玉壺清話》、《東都事略》 |\n| 种放 | 終南隱士 | 聞風來見，受相術與葬地之教 | 《邵氏聞見錄》 |\n| 賈德升 | 弟子 | 鑿石室，臨終上疏 | 《宋史》、《太華希夷志》 |\n| 武子華 | 雲臺觀道士 | 真宗召對賜紫 | 《太華希夷志》 |\n\n> **EN corresponding · The Hua study.** Chen Tuan did not live alone. The dynastic history already places two guests in his study: Li Qi, a Huayin recluse who claimed to have been an official under Kaiyuan and to be several centuries old, and the \"escapee of the passes\" Lü Dongbin, a swordsman with a boy's face who could cover hundreds of li in a moment. Both \"came often to Tuan's study, and people found it strange\". That the official history records Lü as a real anomalous man, and as Chen Tuan's guest, is remarkable. The hagiography develops the friendship: when Lü enters, Chen Tuan hurriedly yields the seat of honour, and the prefect Chen Yaozuo only learns afterwards whom he has seen. The official history admits the acquaintance but not its content — because the content is alchemy, not to be written — while hagiography supplies the content as fiction. The cautious conclusion: by the Song the \"Hua immortal circle\" was public memory; whether they discussed alchemy cannot be proved. Zhong Fang is the other key figure: the Zhongnan recluse who came disguised as a woodcutter, was told \"how could you be a woodcutter?\", and was predicted to become a famous official within twenty years. The same relation was later absorbed into the *Yi*-studies genealogy as the first link of transmission.\n\n## 十三、著述考（上）：《指玄篇》與詩文集\n\n陳摶的著作，正史有一份清單：\n\n> 摶好讀《易》，手不釋卷。常自號『扶搖子』，著《指玄篇》八十一章，言導養及還丹之事。宰相王溥亦著八十一章以箋其指。摶又有《三峰寓言》及《高陽集》、《釣潭集》，詩六百餘首。（《宋史》卷四百五十七〈隱逸上〉（武英殿本；維基文庫錄文），B）\n\n這份清單有五項：《指玄篇》八十一章、《三峰寓言》、《高陽集》、《釣潭集》、詩六百餘首。其中《指玄篇》最重要，因為它是陳摶被奉為內丹祖師的文本依據。\n\n「宰相王溥亦著八十一章以箋其指」——王溥是宋初宰相，曾修《唐會要》。他為《指玄篇》作箋，說明此書在宋初已進入高層士人的閱讀範圍。這條記載也暗示：《指玄篇》原本可能有韻文、有注釋，否則不必「箋其指」。\n\n道門傳記的數字略有不同：\n\n> 先生著《指玄篇》八十章，《入室還丹詩》五十首，又作《釣潭集》萬餘字，皆靦縷道妙，包括至真，其言簡而理深。（《太華希夷志》卷下（正統道藏本；維基文庫錄文），C）〔「靦縷」當作「覼縷」〕\n\n正史作「八十一章」，道門作「八十章」，一章之差，或為舉成數，或為傳寫之誤。「《入室還丹詩》五十首」則是正史未載的新書名。\n\n同書又記這些書的來歷：\n\n> 先生沒後，有弟子曾孫武尊師，因文正范公指教，得《入室還丹詩》於京師凝真院，得《三峰寓言》於太華李寧處士，得《指玄篇》於赤城張無夢，得《釣潭集》於張中庸進士，共三百篇餘，乃纂先生傳集並《養生要旨》及《李真人服餌法》。（《太華希夷志》卷下（正統道藏本；維基文庫錄文），C）\n\n這一段是陳摶著作流傳的關鍵材料：他死後，著作散在四處——《入室還丹詩》在京城凝真院，《三峰寓言》在華山李寧處，《指玄篇》在赤城張無夢處，《釣潭集》在進士張中庸處。弟子武尊師（或作「武尊師」，身分待考）經范仲淹指教，四處訪求，合為三百餘篇。\n\n「得《指玄篇》於赤城張無夢」一語尤可注意。張無夢是北宋著名道士，陳摶弟子，居天台赤城。這條記載把《指玄篇》的流傳，繫在陳摶—張無夢—武尊師這條線上，與正史所記王溥作箋，是兩條不同的流傳路徑。\n\n| 書名 | 卷/篇 | 內容 | 存佚 | 依據 |\n|---|---|---|---|---|\n| 《指玄篇》 | 81 章（一作 80 章） | 導養、還丹 | 佚，輯本待考 | 《宋史》卷四五七 |\n| 《入室還丹詩》 | 50 首 | 還丹 | 佚 | 《太華希夷志》 |\n| 《三峰寓言》 | 50 首（一作 50 篇） | 寓言 | 佚 | 《太華希夷志》 |\n| 《高陽集》 | 未詳 | 詩文 | 佚 | 《宋史》卷四五七 |\n| 《釣潭集》 | 萬餘字 | 詩文 | 佚 | 《宋史》卷四五七 |\n| 《人倫風鑒》 | 1 卷 | 相術 | 佚 | 《宋史》卷二〇六 |\n| 詩 | 600 餘首 | 詩 | 散見 | 《宋史》卷四五七 |\n\n《三峰寓言》的篇數，也有異說。《宋史》不言篇數，《太華希夷志》卷上說「著《三峰寓言》五十首」，卷下又說「共三百篇餘」。五十與三百，相差甚遠；可能五十是《三峰寓言》的篇數，三百是四種書的總數。此點〔待核〕。\n\n詩六百餘首，今存者遠少於此。《全宋詩》所收陳摶詩，與《太華希夷志》所錄，重疊者若干、異文者若干，本篇未及逐首比對〔未竟〕。可以確定的是：陳摶在宋代以詩名，正史說他「頗以詩名」，又說「詩六百餘首」；但今天能讀到的，多是道門傳記與筆記所引的零篇。\n\n著述的清單，本身就是一個接受史的問題：正史給他五種書，道門給他七種，後世又添上《陰真君還丹歌註》、《正易心法註》、《龍圖序》、《太極圖》——書愈多，人愈像祖師。哪些真是他寫的，哪些是後人題名，須逐部考。下一節先考兩部最可疑的註本。\n\n> **EN corresponding · Works (1).** The dynastic history lists five items: the *Zhixuan pian* in eighty-one chapters \"on guiding and nourishing and on return-elixir\", the *Sanfeng yuyan*, the *Gaoyang ji*, the *Diaotan ji*, and over six hundred poems. It adds that the chancellor Wang Pu wrote eighty-one chapters \"to gloss its meaning\", which shows the book circulating among early Song officials. The hagiography gives eighty chapters, adds fifty *Rushi huandan* poems, and — more importantly — tells how the works survived: after his death they lay scattered in four places, the *Huandan* poems in a capital chapel, the *Yuyan* with a Hua recluse, the *Zhixuan pian* with the Daoist Zhang Wumeng at Chicheng, the *Diaotan ji* with a jinshi; a disciple gathered them into some three hundred pieces. The figure of fifty versus three hundred is unresolved. Of six hundred poems, few survive; a full collation against the *Quan Song shi* remains undone. The list itself is a reception history: the more titles accrue, the more he resembles a patriarch.\n\n## 十四、著述考（下）：兩部註本的真偽\n\n陳摶名下有兩部註本，一部是《陰真君還丹歌註》，一部是《正易心法註》。兩部都收入道藏系統，也都問題重重。\n\n先說《陰真君還丹歌註》。此書舊題陳摶註，正文是《陰真君還丹歌》，註文逐句解釋。開篇：\n\n> 北方正氣為河車，……河車者，北方氣流歸南方，以火煉水成塵，得變為河車下元精也。（《陰真君還丹歌註》（正統道藏本；維基文庫錄文），B）\n\n這是典型的內丹語言：以北方水、南方火、河車、下元精，講述精氣沿任督運行。但繼續讀下去，會遇到另一類文字：\n\n> 房中至甚五級者，大肥不堪用，大瘦不堪用。道三合五級者，是十五已上，二十已下，是中道。人氣二十已上，並是不堪使用。（《陰真君還丹歌註》（正統道藏本；維基文庫錄文），B）\n\n「十五已上，二十已下」——這是男女雙修的擇偶標準，不是清修。全註中「探上丹田玉泉中水」、「以心火修煉之，入下丹田」、「若養之令伏，陰死陽生」等語，都指向陰陽雙修一派。\n\n這就產生一個尖銳的問題：一個被後世奉為清修派祖師、以「睡」和「辟穀」著稱的陳摶，為什麼會註一部雙修歌訣？\n\n三種可能。其一，此註非陳摶所作，後人託名。其二，陳摶確曾註此歌，而其學兼採陰陽，後世清修派為尊者諱，遂諱言此事。其三，註文經後人增改，原本清修，後來攙入雙修。三說均無直接證據，只能說：**這部註本的存在，證明至少有一派丹家願意把雙修之學掛在陳摶名下**〔本文判斷〕。\n\n再說《正易心法》。此書舊題麻衣道者撰、陳摶註，四十二章，每章四句，講卦畫與象數。開篇：\n\n> 羲黃易道，包括萬象。須知落處，方有實用。（《正易心法》第一章（通行錄文；維基文庫錄文），C）\n\n> 易道不傳，乃有周孔。周孔孤行，易道復晦。（《正易心法》第四章（通行錄文；維基文庫錄文），C）\n\n「易道不傳，乃有周孔。周孔孤行，易道復晦」——這句話把周公、孔子說成「易道」中斷的原因，口氣極大，絕非宋代經生所能言。它更像是一位象數家的宣言：真正的易在卦畫，不在文字；周孔作了文字，易道反而晦了。\n\n此書的真偽，宋人已有爭議。相傳朱熹曾疑其為戴師愈偽作，理由是書中語句「不類麻衣」；但本篇未及核朱熹原文，此說暫列〔待核〕。可以確定的是：此書在宋代已流傳，且被歸入麻衣—陳摶一系。而麻衣道者在筆記中本是陳摶的「師」，這就使《正易心法》的師承結構顯得過於完美：師撰、弟子註，正好補上圖書易學譜系最前端的一環。\n\n太完美的譜系，往往可疑。圖書易學的傳授鏈是：麻衣→陳摶→种放→穆修→李之才→邵雍。這條鏈上，麻衣與陳摶的關係，靠的是《正易心法》；陳摶與种放的關係，靠的是《先天圖》；种放以下的關係，靠的是朱震、李之才傳。也就是說，**鏈條的前兩環，正好由兩部來歷不明的書支撐**〔本文判斷〕。\n\n| 書 | 題署 | 道藏/著錄 | 內容特徵 | 真偽評估 |\n|---|---|---|---|---|\n| 《陰真君還丹歌註》 | 陰真君撰，陳摶註 | 正統道藏 | 內丹，兼房中雙修 | 註文是否陳摶作，〔待核〕 |\n| 《正易心法》 | 麻衣道者撰，陳摶註 | 通行本 | 象數、卦畫，斥周孔 | 宋人已疑偽，〔待核〕 |\n\n兩部書的共同點是：它們都替陳摶補上了他原本沒有的身分——《還丹歌註》補上「丹家」，《正易心法註》補上「易學宗師」。而這兩個身分，正是後世最需要的。陳摶的歷史形象本是隱士，隱士可以欣賞，卻不能崇拜；只有變成丹家與易學宗師，才值得崇拜。\n\n> **EN corresponding · Works (2): two commentaries.** Two commentaries carry his name. The *Yin zhenjun huandan ge zhu* expounds inner alchemy in standard language — the northern water, southern fire, the river cart, the lower elixir — but at one point prescribes partners \"above fifteen and below twenty\", which is sexual dual cultivation, not the quietist practice later ascribed to him. Either the commentary is pseudepigraphic, or Chen Tuan's learning included dual cultivation and later quietists suppressed it, or the text was interpolated. No direct evidence decides; what the book proves is that some alchemical lineage wished to attach dual cultivation to his name. The *Zhengyi xinfa*, attributed to Ma-yi with Chen Tuan's commentary, opens by declaring that the *Yi* was not transmitted, that Zhou and Confucius \"walked alone\" and obscured it: a claim no Song classicist could make, and a perfect fit for the front end of the diagram genealogy. Zhu Xi is said to have suspected it as a forgery by Dai Shiyu; the original passage has not been checked here and the claim is flagged. The structural point stands: the first two links of the chain — Ma-yi to Chen Tuan, Chen Tuan to Zhong Fang — rest precisely on two books of doubtful provenance. A genealogy too perfect is a genealogy to suspect.\n\n## 十五、圖書易學的譜系：一條被反覆講述的傳授鏈\n\n陳摶之所以重要，最終不在睡，不在相，而在一個譜系。\n\n南宋朱震在《漢上易解》裏，第一次完整寫出這條鏈：\n\n> 陳摶以《先天圖》傳种放，放傳穆修，穆修傳李之才，之才傳邵雍。放以《河圖》、《洛書》傳李溉，溉傳許堅，許堅傳范諤昌，諤昌傳劉牧。穆修以《太極圖》傳周惇頤，惇頤傳程顥、程頤。（《宋史》卷四百三十五〈儒林五〉朱震傳（武英殿本；維基文庫錄文），B）\n\n這一段把三條支線併在一處：\n\n1. **先天圖線**：陳摶→种放→穆修→李之才→邵雍。\n2. **河圖洛書線**：种放→李溉→許堅→范諤昌→劉牧。\n3. **太極圖線**：穆修→周敦頤→二程。\n\n三線同源於陳摶，分叉於种放、穆修。這是一個極整齊的譜系：一個源頭，兩次分叉，三個終點（邵雍、劉牧、二程）。整齊得令人不安。\n\n《宋史·李之才傳》給出第二個版本，較簡，但更肯定：\n\n> 脩之《易》受之种放，放受之陳摶，源流最遠，其圖書象數變通之妙，秦、漢以來鮮有知者。（《宋史》卷四百三十一〈儒林一〉李之才傳（武英殿本；維基文庫錄文），B）\n\n「源流最遠」——史臣接受了這條譜系，並且用它來解釋李之才之學的稀有。《宋史》兩處記載互相支持，說明元人修史時，這條譜系已是定論。\n\n但宋人自己的記載，並不一致。《貴耳集》作：\n\n> 濮上陳摶以《先天圖》傳種放，放傳穆修，修傳李之才，之才傳邵雍。放以《河圖》、《洛書》傳許堅，堅傳范諤昌，諤昌傳劉牧。修以《太極圖》傳惇頤，惇頤傳二程。（《貴耳集》卷中（通行錄文），B）\n\n三處異文：其一，「濮上陳摶」——濮上即濮陽，與亳州真源不合；其二，河洛線作「放傳許堅」，少了「李溉」一環；其三，「修傳李之才」與朱震同。同一條譜系，南宋兩種記載已有一環之差。\n\n《宋元學案》又作：\n\n> 考其初，《先天封圖》傳自陳摶，摶以授種放，放授穆修，修授李之才，之才以授先生。（《宋元學案》卷九〈百源學案上〉（通行錄文），B）〔「封圖」當作「卦圖」〕\n\n《宋元學案》用「先天卦圖」，「封」乃底本之訛；朱震用「先天圖」，一字之差，指同一物。\n\n道門傳記的版本最特別：\n\n> 希夷先生好讀《易》，以數學授穆脩伯長，脩授李之才挺之，挺之授康節邵堯夫，堯夫以象授神放，放授蘆江許堅，堅授藝誇昌，一枝傳於南方也。（《太華希夷志》卷下（正統道藏本；維基文庫錄文），C）〔「神放」當作「种放」，「藝誇昌」當作「范諤昌」〕\n\n這個版本把「陳摶→种放」一環省去，直接說「以數學授穆脩」；又把「种放」放在邵雍之後，說「堯夫以象授神放」——完全是另一條鏈。同一部書，卷上還說「以象授神放」，前後亦不一致。道門傳記的譜系，不可據以校勘朱震，只能說明：到了元代，陳摶傳《易》的故事已經有多種地方版本。\n\n<figure style=\"margin:20px 0 24px\">\n<div class=\"scroll-x\" role=\"region\" aria-label=\"圖書易學傳授譜系的三個版本對照，窄屏可橫向滾動\">\n<svg viewBox=\"0 0 960 520\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;min-width:880px;max-width:1000px;height:auto;display:block\" role=\"img\" aria-labelledby=\"cc-lineage-title cc-lineage-desc\">\n<title id=\"cc-lineage-title\">圖書易學傳授譜系三版本對照</title>\n<desc id=\"cc-lineage-desc\">朱震、貴耳集、太華希夷志三種記載的譜系差異，標出分叉與異文。</desc>\n<text x=\"24\" y=\"30\" font-size=\"19\" font-weight=\"600\" fill=\"currentColor\">一條譜系，三種寫法</text>\n<text x=\"24\" y=\"52\" font-size=\"12\" opacity=\"0.6\" fill=\"currentColor\">主鏈：陳摶→种放→穆修→李之才→邵雍；分叉：河洛、太極圖。虛線為異文或可疑環節</text>\n<g font-size=\"12.5\" fill=\"currentColor\">\n<text x=\"24\" y=\"88\" font-size=\"13\" font-weight=\"600\">朱震《漢上易解》（《宋史》卷435）</text>\n<rect x=\"24\" y=\"100\" width=\"120\" height=\"40\" rx=\"5\" fill=\"currentColor\" opacity=\"0.10\" stroke=\"currentColor\" stroke-opacity=\"0.35\"/>\n<text x=\"84\" y=\"125\" text-anchor=\"middle\">陳摶</text>\n<rect x=\"184\" y=\"100\" width=\"120\" height=\"40\" rx=\"5\" fill=\"currentColor\" opacity=\"0.10\" stroke=\"currentColor\" stroke-opacity=\"0.35\"/>\n<text x=\"244\" y=\"125\" text-anchor=\"middle\">种放</text>\n<rect x=\"344\" y=\"100\" width=\"120\" height=\"40\" rx=\"5\" fill=\"currentColor\" opacity=\"0.10\" stroke=\"currentColor\" stroke-opacity=\"0.35\"/>\n<text x=\"404\" y=\"125\" text-anchor=\"middle\">穆修</text>\n<rect x=\"504\" y=\"100\" width=\"120\" height=\"40\" rx=\"5\" fill=\"currentColor\" opacity=\"0.10\" stroke=\"currentColor\" stroke-opacity=\"0.35\"/>\n<text x=\"564\" y=\"125\" text-anchor=\"middle\">李之才</text>\n<rect x=\"664\" y=\"100\" width=\"120\" height=\"40\" rx=\"5\" fill=\"currentColor\" opacity=\"0.10\" stroke=\"currentColor\" stroke-opacity=\"0.35\"/>\n<text x=\"724\" y=\"125\" text-anchor=\"middle\">邵雍</text>\n<g stroke=\"currentColor\" stroke-opacity=\"0.5\">\n<line x1=\"144\" y1=\"120\" x2=\"182\" y2=\"120\"/><line x1=\"304\" y1=\"120\" x2=\"342\" y2=\"120\"/>\n<line x1=\"464\" y1=\"120\" x2=\"502\" y2=\"120\"/><line x1=\"624\" y1=\"120\" x2=\"662\" y2=\"120\"/>\n</g>\n<text x=\"84\" y=\"166\" text-anchor=\"middle\" font-size=\"11\" opacity=\"0.6\">先天圖</text>\n<rect x=\"184\" y=\"176\" width=\"120\" height=\"34\" rx=\"5\" fill=\"currentColor\" opacity=\"0.06\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/>\n<text x=\"244\" y=\"198\" text-anchor=\"middle\" font-size=\"11.5\">李溉</text>\n<rect x=\"344\" y=\"176\" width=\"120\" height=\"34\" rx=\"5\" fill=\"currentColor\" opacity=\"0.06\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/>\n<text x=\"404\" y=\"198\" text-anchor=\"middle\" font-size=\"11.5\">許堅</text>\n<rect x=\"504\" y=\"176\" width=\"120\" height=\"34\" rx=\"5\" fill=\"currentColor\" opacity=\"0.06\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/>\n<text x=\"564\" y=\"198\" text-anchor=\"middle\" font-size=\"11.5\">范諤昌</text>\n<rect x=\"664\" y=\"176\" width=\"120\" height=\"34\" rx=\"5\" fill=\"currentColor\" opacity=\"0.06\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/>\n<text x=\"724\" y=\"198\" text-anchor=\"middle\" font-size=\"11.5\">劉牧</text>\n<line x1=\"244\" y1=\"140\" x2=\"244\" y2=\"174\" stroke=\"currentColor\" stroke-opacity=\"0.35\"/>\n<g stroke=\"currentColor\" stroke-opacity=\"0.35\">\n<line x1=\"304\" y1=\"193\" x2=\"342\" y2=\"193\"/><line x1=\"464\" y1=\"193\" x2=\"502\" y2=\"193\"/><line x1=\"624\" y1=\"193\" x2=\"662\" y2=\"193\"/>\n</g>\n<text x=\"244\" y=\"232\" text-anchor=\"middle\" font-size=\"10.5\" opacity=\"0.6\">河圖・洛書</text>\n<line x1=\"404\" y1=\"140\" x2=\"404\" y2=\"256\" stroke=\"currentColor\" stroke-opacity=\"0.35\"/>\n<rect x=\"344\" y=\"256\" width=\"120\" height=\"34\" rx=\"5\" fill=\"currentColor\" opacity=\"0.06\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/>\n<text x=\"404\" y=\"278\" text-anchor=\"middle\" font-size=\"11.5\">周敦頤</text>\n<rect x=\"504\" y=\"256\" width=\"120\" height=\"34\" rx=\"5\" fill=\"currentColor\" opacity=\"0.06\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/>\n<text x=\"564\" y=\"278\" text-anchor=\"middle\" font-size=\"11.5\">二程</text>\n<line x1=\"464\" y1=\"273\" x2=\"502\" y2=\"273\" stroke=\"currentColor\" stroke-opacity=\"0.35\"/>\n<text x=\"404\" y=\"312\" text-anchor=\"middle\" font-size=\"10.5\" opacity=\"0.6\">太極圖</text>\n</g>\n<g font-size=\"12\" fill=\"currentColor\">\n<text x=\"24\" y=\"360\" font-size=\"13\" font-weight=\"600\">異文對照</text>\n<text x=\"24\" y=\"386\" font-size=\"11.5\" opacity=\"0.85\">《貴耳集》：「濮上陳摶」；河洛線作「放傳許堅」，無李溉一環。</text>\n<text x=\"24\" y=\"408\" font-size=\"11.5\" opacity=\"0.85\">《太華希夷志》：「以數學授穆脩」，無种放；又云「堯夫以象授神放」，次序全異。</text>\n<text x=\"24\" y=\"430\" font-size=\"11.5\" opacity=\"0.85\">朱震末句：「其論《圖》、《書》授受源委如此，蓋莫知其所自云。」</text>\n<rect x=\"24\" y=\"448\" width=\"912\" height=\"52\" rx=\"6\" fill=\"currentColor\" opacity=\"0.05\"/>\n<text x=\"40\" y=\"470\" font-size=\"11.5\" opacity=\"0.8\">三版本同源而互異，說明「陳摶傳圖」是南宋以來的共同記憶，而非一份可逐字復原的師承檔案。</text>\n<text x=\"40\" y=\"490\" font-size=\"11.5\" opacity=\"0.8\">可以確定：邵雍之學出於李之才；李之才、穆修、种放之間有師承；至於最前一環，證據最弱。</text>\n</g>\n</svg>\n</div>\n<figcaption style=\"font-size:12px;opacity:.65;margin-top:8px\">圖四　圖書易學譜系三版本對照。實線為三書共有的環節，虛線與註文為異說。</figcaption>\n</figure>\n\n| 環節 | 朱震 | 貴耳集 | 太華希夷志 | 宋史李之才傳 |\n|---|---|---|---|---|\n| 陳摶→种放 | 有 | 有 | 無 | 有 |\n| 种放→穆修 | 有 | 有 | 無（陳摶直接授穆修） | 有 |\n| 穆修→李之才 | 有 | 有 | 有 | 有 |\n| 李之才→邵雍 | 有 | 有 | 有 | 有 |\n| 河洛線 | 李溉→許堅→范諤昌→劉牧 | 許堅→范諤昌→劉牧 | 許堅→范諤昌 | — |\n| 太極圖線 | 穆修→周敦頤→二程 | 同 | 未言 | — |\n\n最後是朱震自己的保留：\n\n> 其論《圖》、《書》授受源委如此，蓋莫知其所自云。（《宋史》卷四百三十五〈儒林五〉朱震傳（武英殿本；維基文庫錄文），B）\n\n「蓋莫知其所自云」——連寫下這條譜系的人，都說不知道它的來源。這句話是整條譜系最重要的註腳：朱震陳述它，但不為它背書。後世引用朱震，多引前半而略去這一句；本篇把它補回。\n\n> **EN corresponding · The genealogy.** Zhu Zhen's *Hanshang Yijie*, quoted in the *Songshi*, gives the first full chain: Chen Tuan transmits the *Xiantian tu* to Zhong Fang, Zhong to Mu Xiu, Mu to Li Zhicai, Li to Shao Yong; a branch runs from Zhong Fang through Li Gai, Xu Jian and Fan Echang to Liu Mu; another from Mu Xiu through Zhou Dunyi to the two Cheng brothers. Three branches, one source, two forks, three termini — too tidy to be comfortable. The *Songshi*'s life of Li Zhicai endorses it (\"the source is the farthest\"), and the *Guier ji* repeats it with variants: \"Chen Tuan of Pushang\", and a river-diagram branch that omits Li Gai. The *Taihua Xiyi zhi* gives a wholly different order, omitting Zhong Fang and placing him after Shao Yong. The most important words are Zhu Zhen's own: \"as for the transmission of the Diagrams and the Writing, no one knows whence it came.\" Later citations quote the chain and omit the caveat; this essay restores it.\n\n## 十六、《易龍圖》與河洛之數\n\n如果說《先天圖》是陳摶在理學史上的第一個身分，那麼《易龍圖》就是第二個。\n\n《宋史·藝文志》易類著錄：\n\n> 陳摶《易龍圖》一卷。（《宋史》卷二百二〈藝文志一〉（武英殿本；維基文庫錄文），B）\n\n這條著錄極重要：它證明南宋國史所據的宋代書目，確實登錄過一部題為陳摶所撰的《易龍圖》，且只有一卷。同卷緊接著是范諤昌《大易源流圖》一卷、《證墜簡》一卷，再往下是劉牧《新注周易》十一卷、《卦德通論》一卷、《易數鉤隱圖》一卷。\n\n這個排列順序，正與朱震所記的河洛傳授線相應：陳摶《易龍圖》→范諤昌《大易源流圖》→劉牧《易數鉤隱圖》。書目相鄰，未必有師承；但三者同屬「圖」類，且范、劉二人正是朱震譜系中陳摶的再傳、三傳。書目與譜系，在此互相印證。\n\n《易龍圖》今不存。傳世的《龍圖序》一篇，文字見於後世易圖文獻，是否即陳摶原序，學界有爭議〔待核〕。序中講「龍圖」的數與位，以天地之數五十有五為骨幹，是河圖、洛書之學的先聲。本篇未得《易龍圖》原書或早期刊本，只能據書目與轉引討論，此為材料缺口〔未竟〕。\n\n河洛之學的核心，是「圖」與「書」的數位分配。劉牧以九宮為河圖、十數為洛書，朱熹、蔡元定則反之。這一場爭論，起於北宋中葉，延續到明清。陳摶被追認為源頭，但他的《易龍圖》究竟主張哪一種分配，因原書失傳，無法斷定〔待核〕。\n\n可以確定的是：**「圖」在陳摶之學中，比「文」更根本。** 這一點，道門所傳的《正易心法》說得最明白：\n\n> 卦象示人，本無文字。使人消息，吉凶嘿會。（《正易心法》第三章（通行錄文；維基文庫錄文），C）\n\n卦象給人看，本來沒有文字；讓人在象上體會消息，吉凶默會於心。這是圖書易學的綱領：文字是後起的，圖象才是本初。若陳摶確有此說，則他與其說是「易學家」，不如說是「圖象家」。\n\n但這裡有一個方法論的陷阱：我們用來證明陳摶重圖的《正易心法》，本身真偽未定；我們用來證明他傳圖的朱震譜系，末句又說「莫知其所自」。也就是說，**陳摶的圖書易學，是用兩份可信度不足的文獻互相支撐起來的**〔本文判斷〕。\n\n這不是說陳摶與圖書之學無關。恰恰相反：正因為南宋以後所有人都相信他有關，他才在事實上成為圖書之學的源頭——不是因為他寫了那些圖，而是因為後人把圖掛在他名下，並依此建立師承、注疏與正統。歷史上的陳摶，與其說是圖書之學的作者，不如說是它的「授權者」。\n\n| 文獻 | 著錄/引用 | 與陳摶的關係 | 存佚 |\n|---|---|---|---|\n| 《易龍圖》 | 《宋史》卷二〇二，一卷 | 題陳摶撰 | 佚 |\n| 《大易源流圖》 | 《宋史》卷二〇二，一卷 | 范諤昌撰，朱震列為陳摶三傳 | 佚 |\n| 《易數鉤隱圖》 | 《宋史》卷二〇二，一卷 | 劉牧撰，朱震列為陳摶四傳 | 存 |\n| 《龍圖序》 | 後世易圖文獻轉引 | 題陳摶撰 | 真偽待核 |\n\n> **EN corresponding · The *Yi longtu* and the Ho-Lo numbers.** The *Songshi* bibliography lists \"Chen Tuan, *Yi longtu*, one scroll\", immediately followed by Fan Echang's *Dayi yuanliu tu* and Liu Mu's *Yishu gouyin tu* — precisely the Ho-Lo branch of Zhu Zhen's genealogy. The adjacency of catalogue entries is not proof of transmission, but catalogue and genealogy corroborate each other. The book is lost; the *Longtu xu* survives only in later diagram literature, and whether it is Chen Tuan's preface is disputed. The core of Ho-Lo learning is the numerical assignment of diagram and writing; Liu Mu took nine-palace as Hetu and ten as Luoshu, Zhu Xi and Cai Yuanding reversed it, and the debate ran to the Ming and Qing. Which assignment Chen Tuan held cannot be determined without the book. What can be said is that in this tradition image precedes text, as the *Zhengyi xinfa* puts it: \"the hexagrams show themselves to men, originally without writing.\" But the methodological trap is obvious: the book that proves he prized diagrams is itself of doubtful authenticity, and the genealogy that proves he transmitted them ends with \"no one knows whence it came.\" Chen Tuan is less the author of diagram studies than its authoriser.\n\n## 十七、無極圖與太極圖：一張圖的改造\n\n圖書易學的最後一環，是《太極圖》。\n\n朱震說：「穆修以《太極圖》傳周惇頤，惇頤傳程顥、程頤。」這句話把《太極圖》的來源，接到陳摶—穆修一線。但周敦頤自己的《太極圖說》，開篇卻是：\n\n> 自無極而為太極。太極動而生陽，動極而靜，靜而生陰，靜極復動。一動一靜，互為其根；分陰分陽，兩儀立焉。（周敦頤《太極圖說》（通行錄文；維基文庫錄文），B）\n\n「自無極而為太極」——從無極生出太極。這個「自」字與「為」字，後來成為理學史上的一樁公案。朱熹認為原文當作「無極而太極」，多出的「自」、「為」二字是後人增入；但現存早期文本多作「自無極而為太極」〔待核：朱熹改本與原始文本的關係，須核《周子全書》諸本〕。\n\n無論如何，周敦頤的圖說，結構是：無極→太極→陰陽→五行→萬物→人極。這是一個宇宙生成論的圖式。\n\n而陳摶名下的《無極圖》，據明清學者復原，結構是：玄牝之門→煉精化氣→煉氣化神→五氣朝元→煉神還虛。這是一個內丹修煉的圖式。\n\n兩個圖式，方向相反：一個從上往下（宇宙生成），一個從下往上（逆煉成仙）。明清學者（黃宗炎、毛奇齡、胡渭等）因此提出一個著名的論點：周敦頤的《太極圖》，是將陳摶的《無極圖》「逆轉」改造而成——把丹家的「逆煉」改成儒家的「順生」。\n\n這個論點是否成立，學界至今爭論〔待核〕。但它的重要性不在結論，而在它揭示的問題：**同一張圖，可以讀成宇宙論，也可以讀成內丹術；閱讀方向一變，學派就變了。** 陳摶的名字之所以卡在兩者之間，正因為他同時被丹家與儒家認領。\n\n<figure style=\"margin:20px 0 24px\">\n<div class=\"scroll-x\" role=\"region\" aria-label=\"無極圖與太極圖的兩種讀法對照，窄屏可橫向滾動\">\n<svg viewBox=\"0 0 940 480\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;min-width:860px;max-width:980px;height:auto;display:block\" role=\"img\" aria-labelledby=\"cc-taiji-title cc-taiji-desc\">\n<title id=\"cc-taiji-title\">無極圖與太極圖的兩種讀法</title>\n<desc id=\"cc-taiji-desc\">左為內丹逆煉的五階，右為宇宙生成的五階，箭頭方向相反，節點一一對應。</desc>\n<text x=\"24\" y=\"30\" font-size=\"19\" font-weight=\"600\" fill=\"currentColor\">一張圖，兩個方向</text>\n<text x=\"24\" y=\"52\" font-size=\"12\" opacity=\"0.6\" fill=\"currentColor\">左：道教內丹「逆煉成仙」，由下而上；右：理學「順生萬物」，由上而下</text>\n<g font-size=\"12.5\" fill=\"currentColor\">\n<text x=\"120\" y=\"92\" font-size=\"13.5\" font-weight=\"600\" text-anchor=\"middle\">《無極圖》・丹法五階</text>\n<text x=\"700\" y=\"92\" font-size=\"13.5\" font-weight=\"600\" text-anchor=\"middle\">《太極圖說》・生成五階</text>\n<g>\n<rect x=\"40\" y=\"110\" width=\"160\" height=\"46\" rx=\"6\" fill=\"#5a4a6a\" opacity=\"0.10\" stroke=\"#5a4a6a\" stroke-opacity=\"0.35\"/>\n<text x=\"120\" y=\"138\" text-anchor=\"middle\">煉神還虛</text>\n<rect x=\"40\" y=\"172\" width=\"160\" height=\"46\" rx=\"6\" fill=\"#5a4a6a\" opacity=\"0.10\" stroke=\"#5a4a6a\" stroke-opacity=\"0.35\"/>\n<text x=\"120\" y=\"200\" text-anchor=\"middle\">五氣朝元</text>\n<rect x=\"40\" y=\"234\" width=\"160\" height=\"46\" rx=\"6\" fill=\"#5a4a6a\" opacity=\"0.10\" stroke=\"#5a4a6a\" stroke-opacity=\"0.35\"/>\n<text x=\"120\" y=\"262\" text-anchor=\"middle\">煉氣化神</text>\n<rect x=\"40\" y=\"296\" width=\"160\" height=\"46\" rx=\"6\" fill=\"#5a4a6a\" opacity=\"0.10\" stroke=\"#5a4a6a\" stroke-opacity=\"0.35\"/>\n<text x=\"120\" y=\"324\" text-anchor=\"middle\">煉精化氣</text>\n<rect x=\"40\" y=\"358\" width=\"160\" height=\"46\" rx=\"6\" fill=\"#5a4a6a\" opacity=\"0.10\" stroke=\"#5a4a6a\" stroke-opacity=\"0.35\"/>\n<text x=\"120\" y=\"386\" text-anchor=\"middle\">玄牝之門</text>\n<g stroke=\"currentColor\" stroke-opacity=\"0.4\">\n<line x1=\"120\" y1=\"156\" x2=\"120\" y2=\"170\"/><line x1=\"120\" y1=\"218\" x2=\"120\" y2=\"232\"/>\n<line x1=\"120\" y1=\"280\" x2=\"120\" y2=\"294\"/><line x1=\"120\" y1=\"342\" x2=\"120\" y2=\"356\"/>\n</g>\n</g>\n<g>\n<rect x=\"620\" y=\"110\" width=\"160\" height=\"46\" rx=\"6\" fill=\"#4a6a5a\" opacity=\"0.10\" stroke=\"#4a6a5a\" stroke-opacity=\"0.35\"/>\n<text x=\"700\" y=\"138\" text-anchor=\"middle\">無極而太極</text>\n<rect x=\"620\" y=\"172\" width=\"160\" height=\"46\" rx=\"6\" fill=\"#4a6a5a\" opacity=\"0.10\" stroke=\"#4a6a5a\" stroke-opacity=\"0.35\"/>\n<text x=\"700\" y=\"200\" text-anchor=\"middle\">陰陽兩儀</text>\n<rect x=\"620\" y=\"234\" width=\"160\" height=\"46\" rx=\"6\" fill=\"#4a6a5a\" opacity=\"0.10\" stroke=\"#4a6a5a\" stroke-opacity=\"0.35\"/>\n<text x=\"700\" y=\"262\" text-anchor=\"middle\">五行四時</text>\n<rect x=\"620\" y=\"296\" width=\"160\" height=\"46\" rx=\"6\" fill=\"#4a6a5a\" opacity=\"0.10\" stroke=\"#4a6a5a\" stroke-opacity=\"0.35\"/>\n<text x=\"700\" y=\"324\" text-anchor=\"middle\">男女萬物</text>\n<rect x=\"620\" y=\"358\" width=\"160\" height=\"46\" rx=\"6\" fill=\"#4a6a5a\" opacity=\"0.10\" stroke=\"#4a6a5a\" stroke-opacity=\"0.35\"/>\n<text x=\"700\" y=\"386\" text-anchor=\"middle\">聖人立人極</text>\n<g stroke=\"currentColor\" stroke-opacity=\"0.4\">\n<line x1=\"700\" y1=\"156\" x2=\"700\" y2=\"170\"/><line x1=\"700\" y1=\"218\" x2=\"700\" y2=\"232\"/>\n<line x1=\"700\" y1=\"280\" x2=\"700\" y2=\"294\"/><line x1=\"700\" y1=\"342\" x2=\"700\" y2=\"356\"/>\n</g>\n</g>\n<g stroke=\"currentColor\" stroke-opacity=\"0.22\" stroke-dasharray=\"4 5\">\n<line x1=\"200\" y1=\"133\" x2=\"620\" y2=\"133\"/><line x1=\"200\" y1=\"195\" x2=\"620\" y2=\"195\"/>\n<line x1=\"200\" y1=\"257\" x2=\"620\" y2=\"257\"/><line x1=\"200\" y1=\"319\" x2=\"620\" y2=\"319\"/>\n<line x1=\"200\" y1=\"381\" x2=\"620\" y2=\"381\"/>\n</g>\n<text x=\"410\" y=\"126\" text-anchor=\"middle\" font-size=\"10.5\" opacity=\"0.55\">還虛＝太極</text>\n<text x=\"410\" y=\"188\" text-anchor=\"middle\" font-size=\"10.5\" opacity=\"0.55\">朝元＝五行</text>\n<text x=\"410\" y=\"250\" text-anchor=\"middle\" font-size=\"10.5\" opacity=\"0.55\">化神＝兩儀</text>\n<text x=\"410\" y=\"312\" text-anchor=\"middle\" font-size=\"10.5\" opacity=\"0.55\">化氣＝萬物</text>\n<text x=\"410\" y=\"374\" text-anchor=\"middle\" font-size=\"10.5\" opacity=\"0.55\">玄牝＝人極</text>\n<rect x=\"24\" y=\"424\" width=\"892\" height=\"44\" rx=\"6\" fill=\"currentColor\" opacity=\"0.05\"/>\n<text x=\"40\" y=\"444\" font-size=\"11.5\" opacity=\"0.8\">此種對應出於明清學者復原，非宋人原文；圖式是否真出陳摶，學界有爭〔待核〕。</text>\n<text x=\"40\" y=\"462\" font-size=\"11.5\" opacity=\"0.8\">確定者：朱震將《太極圖》繫於穆修；周敦頤《圖說》文本作「自無極而為太極」。</text>\n</g>\n</svg>\n</div>\n<figcaption style=\"font-size:12px;opacity:.65;margin-top:8px\">圖五　無極圖與太極圖的兩種讀法。虛線為明清學者所擬的對應，非宋代原文。</figcaption>\n</figure>\n\n| 圖式 | 來源 | 方向 | 終點 | 性質 |\n|---|---|---|---|---|\n| 《無極圖》 | 舊題陳摶，明清復原 | 由下而上 | 煉神還虛 | 內丹 |\n| 《太極圖》 | 周敦頤，朱震繫於穆修 | 由上而下 | 聖人立人極 | 理學 |\n| 《先天圖》 | 朱震繫於陳摶→种放 | 對列 | 六十四卦方位 | 象數 |\n\n周敦頤的《通書》，另有「誠」的體系，與圖說相輔：\n\n> 誠者，聖人之本。『大哉乾元，萬物資始』，誠之源也。（周敦頤《通書·誠上》（通行錄文；維基文庫錄文），B）\n\n如果說《太極圖說》講的是宇宙如何生成，《通書》講的是人如何成聖。二者合觀，才是周敦頤的完整體系。而陳摶在這裏的位置，只是一個「圖的來源」；他的丹法、他的睡、他的相術，都被留在圖外。\n\n這正是追認的代價：當一個人被奉為某個傳統的源頭，他本人就被簡化為一個名字。陳摶成了「圖書易學之祖」，他的睡與相，反而成了多餘的枝節。\n\n> **EN corresponding · The Wuji tu and the Taijitu.** Zhu Zhen says Mu Xiu transmitted the *Taijitu* to Zhou Dunyi. Zhou's *Taijitu shuo* opens \"from Wuji comes Taiji\" — the two characters *zi* and *wei* later became a philological crux, since Zhu Xi argued for \"Wuji and Taiji\" without them. The diagram's structure runs Wuji → Taiji → Yin-Yang → Five Phases → myriad things → the human ultimate: a cosmogony. The *Wuji tu* under Chen Tuan's name, as reconstructed by Ming-Qing scholars, runs from the gate of mystery upward through refining essence, breath and spirit to the return of emptiness: an alchemical ascent. The two run in opposite directions, and Ming-Qing critics argued that Zhou reversed the alchemists' ascent into a Confucian descent. Whether this is true remains disputed, but the problem it exposes is real: the same diagram can be read as cosmogony or as alchemy, and a change of direction changes the school. Chen Tuan's name sticks between the two because both alchemists and Confucians claimed him. The cost of canonisation is simplification: as the ancestor of diagram studies, his sleep and his physiognomy become mere branches.\n\n## 十八、丹法與「落便宜」：一種反向的技術\n\n《指玄篇》已佚，只留下書名、篇數與一句提要：「言導養及還丹之事。」要問陳摶的丹法究竟是什麼，材料只給三個側面，而且彼此不相連屬。\n\n第一個側面，是註文的技術語言。舊題他註的《陰真君還丹歌》，講「心火」：\n\n> 朱雀者，火也，在地者南方丙丁火，在天者熒惑星也。在地為火，在人為心，其火生滅由人，大包天地，細入毫釐，制之則止，放之則狂，經中呼為明火。（《陰真君還丹歌註》（正統道藏本；維基文庫錄文），B）\n\n「其火生滅由人」——火不是外物，是可由人控制的；「制之則止，放之則狂」——丹法的全部難處，在「制」與「放」之間。這是內丹的一般語言，不專屬陳摶；但它說明，掛在他名下的丹學，核心是火候。\n\n第二個側面，是宮廷的贈詩。《太華希夷志》錄太宗御賜詩：\n\n> 只向身邊有大還，胎神月殿在秋天。三靈密象誰分別，尸質清虛本自然。（《太華希夷志》卷下（正統道藏本；維基文庫錄文），C）\n\n「只向身邊有大還」——大還丹不在外面，就在自己身上；「尸質清虛本自然」——連形質都可以清虛。皇帝用丹語贈隱士，隱士用治道答皇帝：同一場對話，兩套語言。這首詩未必真出太宗，但它是元代道門記憶裏的「君臣丹談」，比正史的任何一句都更能說明陳摶在宗教史上的位置。\n\n第三個側面，是邵雍轉述的兩句話：\n\n> 康節先生嘗誦希夷先生之語曰：『得便宜事，不可再作；得便宜處，不可再去。』又曰：『落便宜，是得便宜。』（《邵氏聞見錄》卷七（通行錄文），B）\n\n「落便宜，是得便宜」——吃虧就是佔便宜。這句話與丹法看似無關，其實同構：丹法是「逆煉」，把精氣神往上收；倫理是「逆取」，把利益往外推。兩者都是反向操作〔本文判斷〕。陳摶留給後世最可靠的一句話，不是丹訣，而是這句吃虧的格言；這本身就是一個諷刺。\n\n道門傳記還補了一句睡法的來歷：\n\n> 或云睡法即龍教也。龍善睡，故云。（《太華希夷志》卷上（正統道藏本；維基文庫錄文），C）\n\n把睡說成龍的傳授，是給一個生理習慣加上神聖系譜。於是「睡」也成了一種技術：有師承、有口訣、有功效。陳摶的丹法，大概就是這樣被補全的：先有一個失傳的書名，再有心火、還丹、睡法三種語言，最後合成一位祖師。\n\n| 側面 | 材料 | 語言 | 可信度 |\n|---|---|---|---|\n| 丹書 | 《陰真君還丹歌註》 | 火候、河車 | 註文是否陳摶作〔待核〕 |\n| 宮廷 | 太宗御賜詩 | 大還、尸質 | C（道門錄文） |\n| 倫理 | 邵雍轉述 | 落便宜 | B（邵伯溫記） |\n| 睡法 | 《太華希夷志》 | 龍教 | C（仙話） |\n\n四者之中，只有第三項出於北宋士人的可靠記述，且與丹法無關。這提示一個方法：要談陳摶的思想，先要分清「他說的」與「後人替他說的」。前者少，後者多；前者短，後者長。\n\n還可補一筆：太華希夷志說他「至諸奇說吆曜之事，則未嘗為也」——連道門傳記都承認，他不表演奇術。這句話與正史「既知其無他術」遙相呼應，卻出自一部以仙話為主的書。材料的自我矛盾，往往比材料的一致更有信息。\n\n> **EN corresponding · Alchemy and \"taking the loss\".** The *Zhixuan pian* is lost, leaving a title, a chapter count and one summary: it spoke of \"guiding and nourishing, and the return elixir\". Three unconnected sides of his alchemy survive. First, the technical language of the commentary attributed to him: the \"fire of the heart\" that \"stops when controlled and runs wild when released\" — standard inner-alchemical talk of the firing times, not unique to him. Second, a court poem in the *Taihua Xiyi zhi*: \"the great return is only beside you; the corpse-substance is clear and empty by nature\" — the emperor speaking alchemy to a recluse who answers with governance, two languages in one conversation. Third, two maxims Shao Yong repeated from him: \"do not do a profitable thing twice, do not go twice to a profitable place\", and \"to take the loss is to gain\". The maxim looks unrelated to alchemy but is structurally the same: alchemy refines upward, ethics yields outward — both reverse the ordinary direction. Of the four sides only the maxims rest on reliable Northern Song testimony, and they say nothing about alchemy. The hagiography even admits that \"as for marvels and prodigies, he never performed them\" — the same restraint as the dynastic history's \"no other art\", but spoken by a book of marvels.\n\n## 十九、華山：從隱居地到信仰地理\n\n陳摶與華山的關係，不是「住在哪裏」那麼簡單，而是一組地點的疊加：雲臺觀、少華石室、玉泉觀、張超谷石室、蓮花峰。每一處都有材料，每一處的功能不同。\n\n正史給的是骨架：他「移居華山雲臺觀，又止少華石室」，最後「於張超谷鑿石為室」，化形於蓮花峰下。這四個地名，構成他一生的空間軌跡：從道觀到石室，從石室到死所。\n\n道門傳記補了一個正史沒有的地點：玉泉觀。\n\n> 先生恐皇帝再來，宣上玉泉觀，遁逃坐靜去了。（《太華希夷志》卷上（正統道藏本；維基文庫錄文），C）\n\n「遁逃坐靜」四字很妙：皇帝要來，他就躲到更高的玉泉觀去打坐。這與「睡」是同一種拒絕，只是換了空間：睡覺是時間上的不見，上山是地理上的不見。玉泉觀因此在後世成為華山道教的重要宮觀，而它的神聖性，有一部分正來自這個「躲皇帝」的故事。\n\n死後，雲臺觀由隱居地變成祠廟。邵伯溫記真宗西祀汾陰：\n\n> 眞宗即位，先生已化，因西祀汾陰，幸雲臺觀，謁其祠，加禮焉，帝知建儲之有助也。（《邵氏聞見錄》卷七（通行錄文），B）\n\n「謁其祠」——不是「閱其畫像」，而是進祠行禮。正史說「閱摶畫像，除其觀田租」，筆記說「謁其祠」，兩條合觀，才看得出一個完整的過程：先有畫像，再有祠堂；先有禮敬，再有田租。圖像、建築、經濟，三件事同時發生，一個私人隱居地才變成公共祭祀中心。\n\n華山地方記憶還添了物產一項：\n\n> 大靈豆，華山陳真人有靈豆，服一粒，四十九日不饑，筋力如故，顏色若嬰兒，世罕得服之者。（《貴耳集》卷中（通行錄文），B）\n\n「靈豆」是華山的土產，被說成陳摶的遺物。這種「物」的記憶，比祠堂更日常：祠堂要官員維護，靈豆只需口耳相傳。一粒豆可以四十九日不饑，這是辟穀傳說的地方版本，也是華山道教招徠信眾的資源。\n\n士人則以詩來記憶他。張詠自成都召還，寄詩華山：\n\n> 世人大底重官榮，見我西歸夾道迎。應被華山高士笑，天真喪盡得浮生。（《貴耳集》卷中（通行錄文），B）\n\n這是張詠的自嘲：世人看重官榮，夾道迎接；華山上的高士若看見，會笑我天真喪盡。詩是寄給陳摶的，陳摶是否收到無從知，但「華山高士」從此成為一個固定的對照物：在山上看山下，一切榮耀都可笑。\n\n還有一則改詩的故事，見於邵伯溫：\n\n> 《隱武當山詩》云：『他年南面去，記得此山名。』本朝張鄧公改『南面』爲『南嶽』，題其後云：『蘚壁題詩志何大，可憐今老華圖南。』（《邵氏聞見錄》卷七（通行錄文），B）\n\n陳摶原詩說「他年南面去」——南面，是君主的坐向；張鄧公（張士遜）把它改成「南嶽」——南方的山。一字之改，把政治野心改成山水行蹤。張士遜又題詩說「可憐今老華圖南」：當年志氣多大，如今老在華山。這正是後世對陳摶的標準讀法：先承認他曾有大志，再欣賞他終於放下。\n\n<figure style=\"margin:20px 0 24px\">\n<div class=\"scroll-x\" role=\"region\" aria-label=\"陳摶與華山的地點分佈及四種記憶媒介，窄屏可橫向滾動\">\n<svg viewBox=\"0 0 960 560\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;min-width:880px;max-width:1000px;height:auto;display:block\" role=\"img\" aria-labelledby=\"cc-hua-title cc-hua-desc\">\n<title id=\"cc-hua-title\">陳摶與華山：地點與媒介</title>\n<desc id=\"cc-hua-desc\">左為華山剖面示意，標出少華石室、雲臺觀、玉泉觀、張超谷石室、蓮花峰五處；右為祠祀、田租、物產、題詩四種記憶媒介。</desc>\n<text x=\"24\" y=\"30\" font-size=\"19\" font-weight=\"600\" fill=\"currentColor\">一座山如何記住一個人</text>\n<text x=\"24\" y=\"52\" font-size=\"12\" opacity=\"0.6\" fill=\"currentColor\">左：五個地點（示意，非比例）；右：四種媒介。括號內為主要史料</text>\n<path d=\"M40 450 L120 390 L190 410 L260 330 L340 360 L420 270 L500 300 L580 200 L660 250 L720 180 L800 260 L900 450 Z\" fill=\"currentColor\" opacity=\"0.06\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/>\n<g font-size=\"11.5\" fill=\"currentColor\">\n<circle cx=\"140\" cy=\"392\" r=\"5\" fill=\"currentColor\" opacity=\"0.6\"/>\n<text x=\"152\" y=\"388\" font-weight=\"600\">少華石室</text>\n<text x=\"152\" y=\"406\" font-size=\"10.5\" opacity=\"0.65\">《宋史》「又止少華石室」</text>\n<circle cx=\"270\" cy=\"322\" r=\"6\" fill=\"currentColor\" opacity=\"0.75\"/>\n<text x=\"284\" y=\"316\" font-weight=\"600\">雲臺觀</text>\n<text x=\"284\" y=\"334\" font-size=\"10.5\" opacity=\"0.65\">移居・賜號・增葺・除田租</text>\n<circle cx=\"390\" cy=\"252\" r=\"5\" fill=\"currentColor\" opacity=\"0.6\"/>\n<text x=\"404\" y=\"246\" font-weight=\"600\">玉泉觀</text>\n<text x=\"404\" y=\"264\" font-size=\"10.5\" opacity=\"0.65\">《太華希夷志》「遁逃坐靜」</text>\n<circle cx=\"512\" cy=\"186\" r=\"6\" fill=\"currentColor\" opacity=\"0.75\"/>\n<text x=\"526\" y=\"180\" font-weight=\"600\">張超谷石室</text>\n<text x=\"526\" y=\"198\" font-size=\"10.5\" opacity=\"0.65\">端拱二年（989）化形</text>\n<circle cx=\"626\" cy=\"128\" r=\"5\" fill=\"currentColor\" opacity=\"0.6\"/>\n<text x=\"640\" y=\"122\" font-weight=\"600\">蓮花峰</text>\n<text x=\"640\" y=\"140\" font-size=\"10.5\" opacity=\"0.65\">化形處・五色雲</text>\n<path d=\"M140 392 L270 322 L390 252 L512 186 L626 128\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.3\" stroke-dasharray=\"4 5\"/>\n<text x=\"40\" y=\"480\" font-size=\"10.5\" opacity=\"0.55\">山麓</text>\n<text x=\"850\" y=\"480\" font-size=\"10.5\" opacity=\"0.55\">山頂方向</text>\n</g>\n<g font-size=\"12\" fill=\"currentColor\">\n<rect x=\"700\" y=\"70\" width=\"236\" height=\"380\" rx=\"8\" fill=\"currentColor\" opacity=\"0.04\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/>\n<text x=\"716\" y=\"98\" font-size=\"14\" font-weight=\"600\">四種媒介</text>\n<text x=\"716\" y=\"130\" font-size=\"11.5\" font-weight=\"600\">祠祀</text>\n<text x=\"716\" y=\"149\" font-size=\"10.5\" opacity=\"0.68\">邵伯溫：真宗「謁其祠」</text>\n<text x=\"716\" y=\"182\" font-size=\"11.5\" font-weight=\"600\">田租</text>\n<text x=\"716\" y=\"201\" font-size=\"10.5\" opacity=\"0.68\">《宋史》：「除其觀田租」</text>\n<text x=\"716\" y=\"234\" font-size=\"11.5\" font-weight=\"600\">物產</text>\n<text x=\"716\" y=\"253\" font-size=\"10.5\" opacity=\"0.68\">《貴耳集》：「華山陳真人</text>\n<text x=\"716\" y=\"270\" font-size=\"10.5\" opacity=\"0.68\">有靈豆」</text>\n<text x=\"716\" y=\"303\" font-size=\"11.5\" font-weight=\"600\">題詩</text>\n<text x=\"716\" y=\"322\" font-size=\"10.5\" opacity=\"0.68\">張詠寄詩・張士遜改字</text>\n<text x=\"716\" y=\"356\" font-size=\"10.5\" opacity=\"0.6\">四者之中，祠與租靠官府，</text>\n<text x=\"716\" y=\"374\" font-size=\"10.5\" opacity=\"0.6\">物與詩靠民間；上層給正統，</text>\n<text x=\"716\" y=\"392\" font-size=\"10.5\" opacity=\"0.6\">下層給流傳。</text>\n<text x=\"716\" y=\"424\" font-size=\"10.5\" opacity=\"0.55\">山的神聖性，不是他帶來的，</text>\n<text x=\"716\" y=\"442\" font-size=\"10.5\" opacity=\"0.55\">是後人不斷回來看他的結果。</text>\n</g>\n<g font-size=\"10.5\" fill=\"currentColor\">\n<rect x=\"24\" y=\"500\" width=\"912\" height=\"40\" rx=\"6\" fill=\"currentColor\" opacity=\"0.05\"/>\n<text x=\"40\" y=\"525\" opacity=\"0.8\">圖為示意：少華石室在少華山，與華山主峰非一處；諸地點的相對位置與海拔均不按比例。</text>\n</g>\n</svg>\n</div>\n<figcaption style=\"font-size:12px;opacity:.65;margin-top:8px\">圖六　華山的地點與記憶媒介。左為空間，右為制度與民俗；兩者合觀，才看得見「聖地」的形成。</figcaption>\n</figure>\n\n把五個地點與四種媒介合起來看，可以得到一個結論：陳摶之於華山，不是「佔有一座山」，而是「被一座山反覆使用」。生前，山給他地方住；死後，山拿他的名字做招牌。祠祀、田租、靈豆、題詩，四種媒介各自運作，彼此不必協調，卻共同把一個隱士變成山神。\n\n| 地點 | 時期 | 事件 | 出處 |\n|---|---|---|---|\n| 少華石室 | 五代 | 移居華山後的別居 | 《宋史》 |\n| 雲臺觀 | 後周—宋 | 居所、賜號、增葺、除田租 | 《宋史》 |\n| 玉泉觀 | 宋（傳說） | 避召，「遁逃坐靜」 | 《太華希夷志》 |\n| 張超谷石室 | 989 | 鑿室、化形 | 《宋史》 |\n| 蓮花峰 | 989 | 化形處，五色雲 | 《宋史》、《太華希夷志》 |\n| 希夷祠 | 1011 前後 | 真宗「謁其祠」 | 《邵氏聞見錄》 |\n\n> **EN corresponding · Mount Hua.** Chen Tuan's relation to Hua is not a residence but an accumulation of places: the Cloud-Terrace Abbey, the Shaohua stone chamber, the Jade-Spring Abbey, the Zhangchao chamber and Lotus Peak. The dynastic history supplies the skeleton — abbey, chamber, death-place; hagiography adds the Jade-Spring Abbey, where he \"fled and sat in meditation\" to avoid another imperial summons: the same refusal as sleep, performed in space rather than time. After death the abbey became a shrine: Shao Bowen has Zhenzong, returning from the Fen sacrifice, \"pay homage at his shrine\", while the dynastic history has him view the portrait and exempt the abbey from land tax — image, building and revenue together turning a private retreat into a public cult. Local memory adds the \"numinous beans\" that stave off hunger for forty-nine days, and scholars add poems: Zhang Yong's self-mockery about official glory, and Zhang Shixun's alteration of \"southward\" to \"southern mountain\" in Chen Tuan's own verse, turning ambition into landscape. The conclusion: Chen Tuan did not occupy a mountain; the mountain repeatedly used him. Shrines and tax exemptions gave orthodoxy, beans and poems gave circulation, and together they made a recluse into a mountain god.\n\n## 二十、層累：五個陳摶如何疊成一個祖師\n\n前面十九節，其實一直在做同一件事：把材料分層。這一節把分層的結果合起來看，回答一個問題——一個隱士，怎樣變成祖師？\n\n先看最反直覺的一點：神異化不是從道門開始的，正史裏已經有了。《東都事略》記他的出生：\n\n> 始四五歳，戲渦水岸側，有青衣媪召置懷中，乳之，自是聰悟日益。（《東都事略》卷一百十八〈隱逸傳〉（適園叢書本；維基文庫錄文），B）\n\n青衣婦人把他抱在懷裏哺乳，從此聰悟日增。這是典型的聖賢誕生故事，與《宋史》「讀經史百家之言，一見成誦」互為表裏。也就是說，最早一層材料已經不完全是「史」，而是「傳」：它要解釋的不是他讀了什麼書，而是他為什麼天生異於常人。\n\n第二層是筆記的異人。這一層最愛講命定，而命定需要一個更高的裁判。种放見陳摶，陳摶說：\n\n> 種放見陳圖南，曰：『意謂子有仙風道骨，奈何尚隔一塵？』一塵謂五百年也。『他日必白衣作諫議。然名者，古今之美器，造物者深忌於天地間，無全名。子名將起，物必敗之。』放晚節果如圖南所言。（《貴耳集》卷中（通行錄文），B）\n\n「尚隔一塵」，一塵是五百年。這句話把种放的一生壓縮成一個距離：他離神仙只差五百年，所以註定做不了神仙，只能做官。而「名者，古今之美器，造物者深忌」——名聲太好，上天會嫉妒，所以「物必敗之」。這是北宋士人解釋「种放晚節不終」的方式：不是他變節，是命該如此。\n\n第三層是道門的仙人。《太華希夷志》有一句話，把陳摶的自我定位寫得極清楚：\n\n> 先生負經濟才，初五代問自晉漢之際，每聞一朝革命，輒顰蹙數日，人有問者，瞪目不答。先生攬鏡自照曰：非仙而即帝，其自任如此。（《太華希夷志》卷上（正統道藏本；維基文庫錄文），C）\n\n「非仙而即帝」——不是仙，就是帝。這句話的野心，比「有大志」三個字具體得多：他把自己放在「仙」與「帝」兩個最高位置之間，二者必居其一。結果兩者都沒做成，於是被後世做成第三種：祖師。\n\n道門傳記為了把他擡成祖師，難免改動年表。《太華希夷志》記太宗三宣，其中一道詔書說：\n\n> 御詩曰：三度宣卿不赴朝，關河千里莫辭勞。鑿山選玉終須得，點鐵成金未見燒。（《太華希夷志》卷上（正統道藏本；維基文庫錄文），C）\n\n這幾句被繫在「至道元年」（995）。可是陳摶卒於端拱二年（989），至道元年他已死了六年。這不是抄錯一個字，而是整段敘事被往後挪，好讓「三宣」的戲劇更完整。材料的年代一錯，故事反而更圓滿——這正是層累的典型手法。\n\n有趣的是，同一部書又自設限制：\n\n> 至諸奇說吆曜之事，則未嘗為也。（《太華希夷志》卷下（正統道藏本；維基文庫錄文），C）\n\n「吆曜」是炫惑、表演之意：那些奇談炫技之事，他從來不做。道門傳記一邊給他添神蹟，一邊聲明他不表演神蹟。這不是自相矛盾，而是兩種需求並存：宮觀需要神蹟來吸引香火，士人需要「不炫」來維持體面。於是同一個傳主，既會馭風，又不肯表演。\n\n<figure style=\"margin:20px 0 24px\">\n<div class=\"scroll-x\" role=\"region\" aria-label=\"陳摶形象層累的五個階段，各階段的新增主張與需求者，窄屏可橫向滾動\">\n<svg viewBox=\"0 0 980 600\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;min-width:900px;max-width:1020px;height:auto;display:block\" role=\"img\" aria-labelledby=\"cc-layer2-title cc-layer2-desc\">\n<title id=\"cc-layer2-title\">陳摶形象的層累</title>\n<desc id=\"cc-layer2-desc\">由宋元正史到當代共五層，逐層標出年代、代表文獻、新增主張、需求者與證據強度。</desc>\n<text x=\"24\" y=\"30\" font-size=\"19\" font-weight=\"600\" fill=\"currentColor\">五層追認：每一層解決一個問題</text>\n<text x=\"24\" y=\"52\" font-size=\"12\" opacity=\"0.6\" fill=\"currentColor\">由左至右為時間；每往右一層，事實密度下降，功能密度上升</text>\n<g font-size=\"11\" fill=\"currentColor\">\n<rect x=\"24\" y=\"76\" width=\"176\" height=\"430\" rx=\"7\" fill=\"#4a5a6a\" opacity=\"0.09\" stroke=\"#4a5a6a\" stroke-opacity=\"0.35\"/>\n<text x=\"38\" y=\"102\" font-size=\"13.5\" font-weight=\"600\">層1 · 隱逸</text>\n<text x=\"38\" y=\"122\" font-size=\"10.5\" opacity=\"0.65\">元修《宋史》取材宋國史</text>\n<text x=\"38\" y=\"152\" font-size=\"11\" font-weight=\"600\">新增</text>\n<text x=\"38\" y=\"170\" font-size=\"10.5\" opacity=\"0.78\">生卒、賜號、著述；</text>\n<text x=\"38\" y=\"186\" font-size=\"10.5\" opacity=\"0.78\">「不干勢利」的定位；</text>\n<text x=\"38\" y=\"202\" font-size=\"10.5\" opacity=\"0.78\">「既知其無他術」。</text>\n<text x=\"38\" y=\"232\" font-size=\"11\" font-weight=\"600\">需求者</text>\n<text x=\"38\" y=\"250\" font-size=\"10.5\" opacity=\"0.78\">朝廷：樹立不仕的</text>\n<text x=\"38\" y=\"266\" font-size=\"10.5\" opacity=\"0.78\">榜樣，與「假隱」</text>\n<text x=\"38\" y=\"282\" font-size=\"10.5\" opacity=\"0.78\">（种放）作對照。</text>\n<text x=\"38\" y=\"312\" font-size=\"11\" font-weight=\"600\">證據</text>\n<text x=\"38\" y=\"330\" font-size=\"10.5\" opacity=\"0.78\">B：正史、編年</text>\n<text x=\"38\" y=\"346\" font-size=\"10.5\" opacity=\"0.78\">互證，輪廓可信。</text>\n<text x=\"38\" y=\"382\" font-size=\"10.5\" opacity=\"0.55\">不能證：仙話、</text>\n<text x=\"38\" y=\"398\" font-size=\"10.5\" opacity=\"0.55\">睡功細節。</text>\n<rect x=\"216\" y=\"76\" width=\"176\" height=\"430\" rx=\"7\" fill=\"#6a5a4a\" opacity=\"0.09\" stroke=\"#6a5a4a\" stroke-opacity=\"0.35\"/>\n<text x=\"230\" y=\"102\" font-size=\"13.5\" font-weight=\"600\">層2 · 異人</text>\n<text x=\"230\" y=\"122\" font-size=\"10.5\" opacity=\"0.65\">北宋末—南宋筆記</text>\n<text x=\"230\" y=\"152\" font-size=\"11\" font-weight=\"600\">新增</text>\n<text x=\"230\" y=\"170\" font-size=\"10.5\" opacity=\"0.78\">墜驢大笑、逆知人意、</text>\n<text x=\"230\" y=\"186\" font-size=\"10.5\" opacity=\"0.78\">麻衣看骨、种放「尚隔</text>\n<text x=\"230\" y=\"202\" font-size=\"10.5\" opacity=\"0.78\">一塵」、河東之戰。</text>\n<text x=\"230\" y=\"232\" font-size=\"11\" font-weight=\"600\">需求者</text>\n<text x=\"230\" y=\"250\" font-size=\"10.5\" opacity=\"0.78\">士人：談資、命定論、</text>\n<text x=\"230\" y=\"266\" font-size=\"10.5\" opacity=\"0.78\">對「名成身敗」的</text>\n<text x=\"230\" y=\"282\" font-size=\"10.5\" opacity=\"0.78\">自我解釋。</text>\n<text x=\"230\" y=\"312\" font-size=\"11\" font-weight=\"600\">證據</text>\n<text x=\"230\" y=\"330\" font-size=\"10.5\" opacity=\"0.78\">B：宋人記宋事，</text>\n<text x=\"230\" y=\"346\" font-size=\"10.5\" opacity=\"0.78\">近實而多轉述。</text>\n<text x=\"230\" y=\"382\" font-size=\"10.5\" opacity=\"0.55\">不能證：系統生平；</text>\n<text x=\"230\" y=\"398\" font-size=\"10.5\" opacity=\"0.55\">細節互相矛盾。</text>\n<rect x=\"408\" y=\"76\" width=\"176\" height=\"430\" rx=\"7\" fill=\"#4a6a5a\" opacity=\"0.09\" stroke=\"#4a6a5a\" stroke-opacity=\"0.35\"/>\n<text x=\"422\" y=\"102\" font-size=\"13.5\" font-weight=\"600\">層3 · 仙人</text>\n<text x=\"422\" y=\"122\" font-size=\"10.5\" opacity=\"0.65\">元《太華希夷志》</text>\n<text x=\"422\" y=\"152\" font-size=\"11\" font-weight=\"600\">新增</text>\n<text x=\"422\" y=\"170\" font-size=\"10.5\" opacity=\"0.78\">青衣媼、五龍馭風、</text>\n<text x=\"422\" y=\"186\" font-size=\"10.5\" opacity=\"0.78\">睡法龍教、壽118、</text>\n<text x=\"422\" y=\"202\" font-size=\"10.5\" opacity=\"0.78\">屍解、五色雲。</text>\n<text x=\"422\" y=\"232\" font-size=\"11\" font-weight=\"600\">需求者</text>\n<text x=\"422\" y=\"250\" font-size=\"10.5\" opacity=\"0.78\">華山道門：祖師、</text>\n<text x=\"422\" y=\"266\" font-size=\"10.5\" opacity=\"0.78\">宮觀正統、香火與</text>\n<text x=\"422\" y=\"282\" font-size=\"10.5\" opacity=\"0.78\">地方記憶。</text>\n<text x=\"422\" y=\"312\" font-size=\"11\" font-weight=\"600\">證據</text>\n<text x=\"422\" y=\"330\" font-size=\"10.5\" opacity=\"0.78\">C：錄文訛字多，</text>\n<text x=\"422\" y=\"346\" font-size=\"10.5\" opacity=\"0.78\">年表有硬傷（至道</text>\n<text x=\"422\" y=\"362\" font-size=\"10.5\" opacity=\"0.78\">元年已在卒後）。</text>\n<text x=\"422\" y=\"398\" font-size=\"10.5\" opacity=\"0.55\">不能證：任何</text>\n<text x=\"422\" y=\"414\" font-size=\"10.5\" opacity=\"0.55\">宋代史實。</text>\n<rect x=\"600\" y=\"76\" width=\"176\" height=\"430\" rx=\"7\" fill=\"#5a4a6a\" opacity=\"0.09\" stroke=\"#5a4a6a\" stroke-opacity=\"0.35\"/>\n<text x=\"614\" y=\"102\" font-size=\"13.5\" font-weight=\"600\">層4 · 祖師</text>\n<text x=\"614\" y=\"122\" font-size=\"10.5\" opacity=\"0.65\">南宋—元易學譜系</text>\n<text x=\"614\" y=\"152\" font-size=\"11\" font-weight=\"600\">新增</text>\n<text x=\"614\" y=\"170\" font-size=\"10.5\" opacity=\"0.78\">《先天圖》《河圖》</text>\n<text x=\"614\" y=\"186\" font-size=\"10.5\" opacity=\"0.78\">《洛書》《太極圖》</text>\n<text x=\"614\" y=\"202\" font-size=\"10.5\" opacity=\"0.78\">皆傳自陳摶。</text>\n<text x=\"614\" y=\"232\" font-size=\"11\" font-weight=\"600\">需求者</text>\n<text x=\"614\" y=\"250\" font-size=\"10.5\" opacity=\"0.78\">理學：為圖書之學</text>\n<text x=\"614\" y=\"266\" font-size=\"10.5\" opacity=\"0.78\">找一個早於周、邵</text>\n<text x=\"614\" y=\"282\" font-size=\"10.5\" opacity=\"0.78\">的源頭。</text>\n<text x=\"614\" y=\"312\" font-size=\"11\" font-weight=\"600\">證據</text>\n<text x=\"614\" y=\"330\" font-size=\"10.5\" opacity=\"0.78\">B/C：朱震記譜系，</text>\n<text x=\"614\" y=\"346\" font-size=\"10.5\" opacity=\"0.78\">末句自云「莫知其</text>\n<text x=\"614\" y=\"362\" font-size=\"10.5\" opacity=\"0.78\">所自」；《易龍圖》</text>\n<text x=\"614\" y=\"378\" font-size=\"10.5\" opacity=\"0.78\">僅存書目。</text>\n<text x=\"614\" y=\"414\" font-size=\"10.5\" opacity=\"0.55\">不能證：他曾</text>\n<text x=\"614\" y=\"430\" font-size=\"10.5\" opacity=\"0.55\">親撰諸圖。</text>\n<rect x=\"792\" y=\"76\" width=\"164\" height=\"430\" rx=\"7\" fill=\"#5a5a5a\" opacity=\"0.09\" stroke=\"#5a5a5a\" stroke-opacity=\"0.35\"/>\n<text x=\"806\" y=\"102\" font-size=\"13.5\" font-weight=\"600\">層5 · 符號</text>\n<text x=\"806\" y=\"122\" font-size=\"10.5\" opacity=\"0.65\">明清—當代</text>\n<text x=\"806\" y=\"152\" font-size=\"11\" font-weight=\"600\">新增</text>\n<text x=\"806\" y=\"170\" font-size=\"10.5\" opacity=\"0.78\">睡仙、希夷老祖、</text>\n<text x=\"806\" y=\"186\" font-size=\"10.5\" opacity=\"0.78\">養生書、太極拳</text>\n<text x=\"806\" y=\"202\" font-size=\"10.5\" opacity=\"0.78\">先祖、故里之爭。</text>\n<text x=\"806\" y=\"232\" font-size=\"11\" font-weight=\"600\">需求者</text>\n<text x=\"806\" y=\"250\" font-size=\"10.5\" opacity=\"0.78\">地方、市場、</text>\n<text x=\"806\" y=\"266\" font-size=\"10.5\" opacity=\"0.78\">武術與養生產業。</text>\n<text x=\"806\" y=\"312\" font-size=\"11\" font-weight=\"600\">證據</text>\n<text x=\"806\" y=\"330\" font-size=\"10.5\" opacity=\"0.78\">D：多為晚出</text>\n<text x=\"806\" y=\"346\" font-size=\"10.5\" opacity=\"0.78\">附會，無宋代</text>\n<text x=\"806\" y=\"362\" font-size=\"10.5\" opacity=\"0.78\">文獻支撐。</text>\n<text x=\"806\" y=\"398\" font-size=\"10.5\" opacity=\"0.55\">不能證：任何</text>\n<text x=\"806\" y=\"414\" font-size=\"10.5\" opacity=\"0.55\">歷史事實；</text>\n<text x=\"806\" y=\"430\" font-size=\"10.5\" opacity=\"0.55\">只能證用途。</text>\n</g>\n<g stroke=\"currentColor\" stroke-opacity=\"0.35\">\n<line x1=\"24\" y1=\"536\" x2=\"956\" y2=\"536\"/>\n<line x1=\"946\" y1=\"530\" x2=\"956\" y2=\"536\"/><line x1=\"946\" y1=\"542\" x2=\"956\" y2=\"536\"/>\n</g>\n<text x=\"24\" y=\"560\" font-size=\"11.5\" opacity=\"0.65\">時間 →　同一事件在不同層出現，只算一次證據；重複的次數，不是可信度。</text>\n<text x=\"24\" y=\"584\" font-size=\"11.5\" opacity=\"0.65\">追認不是偽造：每一層都出於真實需求，只是需求不該冒充事實。</text>\n</svg>\n</div>\n<figcaption style=\"font-size:12px;opacity:.65;margin-top:8px\">圖七　陳摶形象的五層追認。左端最接近史料，右端最接近用途；判斷時須先問「這是哪一層」。}</figcaption>\n</figure>\n\n| 層 | 年代 | 代表文獻 | 新增主張 | 誰需要它 | 證據 |\n|---|---|---|---|---|---|\n| 1 隱逸 | 元 | 《宋史》卷四五七 | 生卒、賜號、著述 | 朝廷 | B |\n| 2 異人 | 北宋末—南宋 | 邵氏、湘山、貴耳 | 墜驢、相人、先知 | 士人 | B |\n| 3 仙人 | 元 | 《太華希夷志》 | 五龍、屍解、118 歲 | 華山道門 | C |\n| 4 祖師 | 南宋—元 | 朱震、李之才傳 | 圖書四種皆傳自陳摶 | 理學 | B/C |\n| 5 符號 | 明清—今 | 方志、小說、養生書 | 睡仙、太極拳、故里 | 地方與市場 | D |\n\n層累說的用處，不在於「揭穿」，而在於「定位」。當你看到一則陳摶故事，先問它屬於哪一層，再問它服務於誰，最後才問它有沒有事實依據。這樣問，不會得到一個「真正的陳摶」——那個人已經不可復原——但會得到一個可用的坐標系。\n\n> **EN corresponding · Accretion.** The previous sections have been sorting the sources; this one puts the layers together. The first surprise is that sanctification begins in the dynastic history itself: the *Dongdu shilue* already has a blue-robed woman suckling the four- or five-year-old boy, a sage's nativity story rather than a record. The second layer is the notebook prodigy, whose favourite theme is fate: Chen Tuan tells Zhong Fang that he is \"still one dust-mote away\" — five hundred years — from immortality, and that a great name invites the envy of Heaven. The third is the Daoist immortal, whose self-description is the most revealing line in the hagiography: \"either an immortal or an emperor\". The same book moves the three summons to 995, six years after his death, to complete the drama, and yet also insists that \"as for marvels and prodigies, he never performed them\" — two needs coexisting, the shrine's need for miracles and the scholar's need for restraint. The fourth layer is the *Yi*-studies patriarch; the fifth, the modern symbol. Accretion is not forgery: every layer answers a real need. The method is not to unmask but to locate — ask which layer, serving whom, with what evidence.\n\n## 二十一、現代的陳摶：拳譜、養生與故里\n\n陳摶在現代有三種用途：武術、養生、地方。\n\n先說武術。太極拳的源流，清代以來愈推愈古：一說創自張三丰，一說創自陳王廷，一說更早溯源到陳摶。三說之中，陳摶一說出現最晚，也最缺文獻。宋元材料裏沒有「太極拳」三字，陳摶的傳記裏也沒有一套拳法；把《太極圖》與太極拳連起來，是名稱的聯想，不是師承的證據〔待核〕。張三丰篇已詳辨此點，此處只補一句：**一位以「睡」著名的人，被後世奉為一種「動」的拳術的祖先，這本身就是接受史的奇觀。**\n\n再說養生。明清養生書好託名陳摶，最著名的是所謂「陳希夷睡訣」與「二十四氣導引坐功圖」。前者講側臥、調息、守丹田，後者按二十四節氣排列坐功姿勢。兩者都晚出，是否與陳摶有關，無宋代文獻可證〔待核〕。但它們之所以能託名，正因為陳摶的傳記裡本來就有「服氣辟穀」、「每寢處多百餘日不起」這些話。養生書需要的是一個既會睡、又會煉氣的名字，陳摶正好兩個都有。\n\n地方則更直接。河南鹿邑與安徽亳州，今天都在爭「陳摶故里」。學術上只能說：他是唐宋亳州真源縣人；真源在宋大中祥符七年改稱衛真，其地今屬河南鹿邑一帶，與安徽亳州相鄰。兩地之爭，爭的不是縣志，是旅遊與文化品牌。這種操作並不始於今日。元代的張輅已經做過一次：\n\n> 愚除晉寧河中府之幕職，密邇華山，稔聞希夷先生遺事。（《太華希夷志》卷首張轄序（正統道藏本；維基文庫錄文），C）〔底本署「張轄」，當作「張輅」〕\n\n一個河中府的幕職，因為地近華山、熟聞遺事，就為三百年前的隱士立傳。這是地方官為地方先賢立傳的標準動機：先有地緣，再有傳記；傳記成立，地方就有了文化資本。今日的故里之爭，只是同一個動機的現代版本。\n\n| 用途 | 主要內容 | 文獻依據 | 評估 |\n|---|---|---|---|\n| 武術 | 太極拳先祖 | 清以後拳譜 | 晚出附會〔待核〕 |\n| 養生 | 睡訣、導引坐功圖 | 明清養生書 | 託名，無宋證〔待核〕 |\n| 地方 | 故里、祠廟、旅遊 | 方志、今人敘述 | 文化品牌，非史學結論 |\n| 學術 | 圖書易學、隱逸研究 | 宋元文獻 | 可以嚴肅討論 |\n\n學術研究是第四種用途，也是唯一需要區分「事實」與「符號」的用途。清人胡渭《易圖明辨》、黃宗炎《圖學辨惑》、毛奇齡《太極圖說遺議》，已经把圖書之學的源流問題尖銳化；現代學界對陳摶與《先天圖》的關係，仍有爭論。本篇未及逐一核對這些著作的版本與論證〔未竟〕，只能說：**爭論的焦點從來不是「陳摶有沒有名」，而是「那些圖是不是他的」。**\n\n四種用途可以並存，但不可以互相代替。武術需要祖師，養生需要權威，地方需要品牌，學術需要證據——四種需要都真實，四種答案卻不必相同。把武術的陳摶、養生的陳摶、地方的陳摶，當作歷史的陳摶，就是拿用途冒充事實。\n\n> **EN corresponding · The modern Chen Tuan.** Modernity uses him three ways: martial arts, health culture, and place branding. The Taiji-boxing lineage was pushed ever further back in the Qing; the Chen Tuan attribution is the latest and the thinnest, since no Song or Yuan text knows the term \"Taiji boxing\", and linking the *Taijitu* to a boxing style is an association of names, not a transmission. Ming-Qing health books attribute \"sleep formulas\" and a twenty-four-solar-term seated daoyin chart to him; both are late and unverifiable, but they could borrow his name precisely because his biography already contained grain avoidance and hundred-day sleeps. The native-place dispute between Luyi and Bozhou is a modern version of what Zhang Lu did in the Yuan: a local official, \"near Mount Hua and long familiar with the remains of his affairs\", wrote a life of a man three centuries dead, turning geography into cultural capital. Academic study is the fourth use, and the only one obliged to separate fact from sign. The four uses may coexist but cannot substitute for one another: boxing needs an ancestor, health culture an authority, a locality a brand, scholarship evidence.\n\n## 二十二、不入局的人\n\n陳摶一生只做了一件事：不入局。\n\n第一次不入局，是科舉。後唐長興中舉進士不第，此後不再求仕。第二次不入局，是官職。周世宗命為諫議大夫，辭不受；宋太宗欲以為諫議大夫，懇辭。第三次不入局，是問答。皇帝問黃白，他答致治；問修養，他答君臣同德；問陰陽燮理，他說只想睡。三次拒絕，形式不同，邏輯一致：**你可以召我，但不能用我。**\n\n不入局的人，本應被歷史忘記。陳摶沒有被忘記，反而被拉進五個局：正史的隱逸局、筆記的異人局、道門的仙人局、理學的祖師局、現代的文化局。每一個局都需要他，因為每一個局都缺一個「源頭」。源頭不必真，只要夠早、夠有名、夠模糊。陳摶三樣都具備：他早，他名滿天下，他的材料少到可以隨便補。\n\n於是他成了中國歷史上最奇特的隱士：以「不入局」成名，因「不入局」被追認，最後被追認成所有局的局內人。\n\n這部長文做了三件事，也可以說留下三個教訓。\n\n第一，材料的層級先於人物的形象。談陳摶，先要問這是哪一層的材料：正史、筆記、道門傳記、易學譜系，還是現代敘述。層級不同，能證的範圍就不同；把晚出的仙話當作宋史，或把宋史當作唯一的真實，都是錯的。\n\n第二，祖師是一個職位，不是一份傳記。一個人被奉為祖師，不是因為他寫了某部書，而是因為某一群人需要一個祖師。陳摶之於圖書易學，正是如此：朱震寫下譜系，末句卻說「莫知其所自」。這句話比譜系本身更值得記住。\n\n第三，拒絕也可以被消費。陳摶的睡、他的辭官、他的「不知」，都被後世做成商品：睡仙像、養生訣、太極拳、故里門票。這不是說後世虛偽，而是說任何一種「不作聲」的姿態，都會被賦予聲音。沉默一旦出名，就不再是沉默。\n\n最後，回到邵雍轉述的那兩句話。邵雍是宋代理學家裏最懂陳摶的人，他終身誦之，並寫進詩裏：\n\n> 珍重至人嘗有語，落便宜是得便宜。（《邵氏聞見錄》卷七（通行錄文），B）\n\n「落便宜，是得便宜」——吃虧就是佔便宜。這句話沒有一個字談易學，沒有一個字談丹法，卻是陳摶留給後世最可靠的話。它說的不是策略，而是一種姿態：不爭，所以無人能與之爭；不入局，所以無人能將他將死。\n\n當然，這句話也被追認了。它被寫進詩，被收進筆記，被後人引用成格言，最後成為「陳摶智慧」的一部分。連他的不爭，都成了一種可被爭奪的遺產。\n\n如果陳摶今天醒來，看見華山腳下的塑像、養生館的招牌、太極拳的譜系、兩縣的故里碑，他大概不會生氣，也不會辯解。他會找一塊石頭，枕著，再睡過去。\n\n> **EN corresponding · The man who would not join.** Chen Tuan did one thing all his life: he refused to join. He failed the examination and stopped seeking office; he declined the remonstrant's post under Zhou Shizong and again under Taizong; and when asked about alchemy, cultivation or cosmic ordering, he answered with governance, with concord, or with sleep. The logic is constant: you may summon me, but you cannot use me. A man who refuses to join should be forgotten, yet he was pulled into five games — the dynastic history's reclusion, the notebooks' prodigy, the Daoists' immortal, the Confucians' patriarch, the modern culture industry — because every game lacks an origin, and an origin need only be early, famous and vague. He was all three. Hence the strangest of recluses: famous for not joining, canonised for not joining, and finally enrolled in every game. Three lessons remain. First, the stratum of a source precedes the image of a person. Second, patriarch is an office, not a biography: Zhu Zhen's chain ends with \"no one knows whence it came\", and that sentence matters more than the chain. Third, refusal itself can be consumed: silence, once famous, is no longer silence. The most reliable sentence he left is the maxim Shao Yong repeated — \"to take the loss is to gain\" — which says nothing of the *Yi* or of alchemy, and was itself canonised into \"Chen Tuan's wisdom\". If he woke today, he would not argue. He would find a stone, pillow his head, and go back to sleep.\n\n## 附錄 A　年表\n\n年表的功能不是重建生平，而是把材料的分佈攤平：哪一年、什麼事、見於哪一層、信度如何。陳摶生年無考，故前兩條並列兩說，一為推算，一為道門成數，不強合。\n\n| 年代 | 事件 | 出處 | 層 | 信度 |\n|---|---|---|---|---|\n| 約 885（推算） | 生；太宗於 984 年稱其「年近百歲」，據此逆推 | 《宋史》卷四五七 | 1 | B〔本文判斷〕 |\n| 872（道門說） | 若壽一百一十八，則生於此年 | 《太華希夷志》卷下 | 3 | C〔待核〕 |\n| 930–933 | 後唐長興中舉進士，不第，遂不求祿仕 | 《宋史》卷四五七 | 1 | B |\n| 約 940 年代 | 隱武當山九室巖，服氣辟穀二十餘年 | 《宋史》卷四五七 | 1 | B |\n| 約 950 年代 | 移居華山雲臺觀，又止少華石室 | 《宋史》卷四五七 | 1 | B |\n| 956 | 周世宗顯德三年，召問黃白之術，辭諫議大夫 | 《宋史》卷四五七 | 1 | B |\n| 958 | 顯德五年，世宗賜帛五十匹、茶三十斤 | 《宋史》卷四五七 | 1 | B |\n| 960 | 聞太祖登極，大笑墜騾，曰「天下於是定矣」 | 《邵氏聞見錄》卷七 | 2 | B |\n| 976–983 | 太平興國中來朝，太宗待之甚厚 | 《宋史》卷四五七 | 1 | B |\n| 984 | 太平興國九年（雍熙元年）復來朝，賜號希夷先生 | 《宋史》卷四五七 | 1 | B |\n| 989 | 端拱二年七月二十二日，化形於張超谷石室 | 《宋史》卷四五七 | 1 | B |\n| 1011 | 大中祥符四年，真宗幸華陰，閱畫像，除雲臺觀田租 | 《宋史》卷四五七 | 1 | B |\n| 1132 後 | 邵伯溫記陳摶逸事、麻衣道者、种放 | 《邵氏聞見錄》卷七 | 2 | B |\n| 南宋 | 朱震《漢上易解》記圖書傳授譜系 | 《宋史》卷四三五 | 4 | B |\n| 1314 | 張輅《太華希夷志》序 | 卷首 | 3 | C |\n| 1345 | 《宋史》成書（至正五年） | — | 1 | B |\n| 清 | 胡渭、黃宗炎、毛奇齡考圖書源流 | 《易圖明辨》等 | 5 | B〔未核〕 |\n| 清—今 | 太極拳、養生書、故里敘述層出不窮 | 方志、今人敘述 | 5 | D |\n\n〔本文判斷〕這張表最要緊的是「層」與「信度」兩欄。同一個「生年」，出於道門傳記（層 3）與出於正史推算（層 1），性質不同；同一個「賜號」，見於正史與見於筆記，可信度也不同。讀者若只看年份，會以為這是一份生平；看了後兩欄，才知道這是一份材料的分布圖。\n\n## 附錄 B　引文索引\n\n下表按引文編號排列，列出所據版本與篇目、所在節、字數與信度。引文全文見正文各節；逐檔字數、revid、版本與訪問日期見 `workspace/cc/manifest.json`。諸書多無卷次可繫者，不設「卷」欄；同一書在不同來源中字形有異者，各照所據，不靜默改字。\n\n| 編號 | 版本・篇 | 所在節 | 字數 | 信度 |\n|---|---|---|---:|---|\n| q001 | 《宋史》卷四百五十七〈隱逸上〉（武英殿本；維基文庫錄文） | 二、名相：摶、圖南、扶搖子、希夷 | 13 | B |\n| q002 | 《東都事略》卷一百十八〈隱逸傳〉（適園叢書本；維基文庫錄文） | 二、名相：摶、圖南、扶搖子、希夷 | 14 | B |\n| q003 | 《貴耳集》卷中（通行錄文；維基文庫合卷本） | 二、名相：摶、圖南、扶搖子、希夷 | 18 | B |\n| q004 | 《宋史》卷四百五十七〈隱逸上〉（武英殿本；維基文庫錄文） | 二、名相：摶、圖南、扶搖子、希夷 | 39 | B |\n| q005 | 《東都事略》卷一百十八〈隱逸傳〉（適園叢書本；維基文庫錄文） | 二、名相：摶、圖南、扶搖子、希夷 | 7 | B |\n| q006 | 《貴耳集》卷中引《談苑》（通行錄文） | 二、名相：摶、圖南、扶搖子、希夷 | 18 | B |\n| q007 | 《澠水燕談錄》卷四（通行錄文） | 二、名相：摶、圖南、扶搖子、希夷 | 17 | B |\n| q008 | 《宋史》卷四百五十七〈隱逸上〉傳序（武英殿本；維基文庫錄文） | 三、五層材料與各自的邊界 | 28 | B |\n| q009 | 《太華希夷志》卷首張轄序（正統道藏本；維基文庫錄文） | 三、五層材料與各自的邊界 | 59 | C |\n| q010 | 《宋史》卷四百五十七〈隱逸上〉（武英殿本；維基文庫錄文） | 四、生卒與壽數：一個沒有生年的傳記 | 101 | B |\n| q011 | 《宋史》卷四百五十七〈隱逸上〉（武英殿本；維基文庫錄文） | 四、生卒與壽數：一個沒有生年的傳記 | 17 | B |\n| q012 | 《太華希夷志》卷上（正統道藏本；維基文庫錄文） | 四、生卒與壽數：一個沒有生年的傳記 | 28 | C |\n| q013 | 《太華希夷志》卷下（正統道藏本；維基文庫錄文） | 四、生卒與壽數：一個沒有生年的傳記 | 38 | C |\n| q014 | 《宋史》卷四百五十七〈隱逸上〉（武英殿本；維基文庫錄文） | 五、舉進士不第與武當九室巖 | 50 | B |\n| q015 | 《東都事略》卷一百十八〈隱逸傳〉（適園叢書本；維基文庫錄文） | 五、舉進士不第與武當九室巖 | 32 | B |\n| q016 | 《宋史》卷四百五十七〈隱逸上〉（武英殿本；維基文庫錄文） | 五、舉進士不第與武當九室巖 | 88 | B |\n| q017 | 《玉壺清話》卷八（通行錄文；維基文庫合卷本） | 五、舉進士不第與武當九室巖 | 33 | B |\n| q018 | 《太華希夷志》卷上（正統道藏本；維基文庫錄文） | 五、舉進士不第與武當九室巖 | 87 | C |\n| q019 | 《宋史》卷四百五十七〈隱逸上〉（武英殿本；維基文庫錄文） | 六、周世宗的三問與「白雲先生」 | 112 | B |\n| q020 | 《東都事略》卷一百十八〈隱逸傳〉（適園叢書本；維基文庫錄文） | 六、周世宗的三問與「白雲先生」 | 13 | B |\n| q021 | 《太華希夷志》卷上（正統道藏本；維基文庫錄文） | 六、周世宗的三問與「白雲先生」 | 66 | C |\n| q022 | 《宋史》卷四百五十七〈隱逸上〉（武英殿本；維基文庫錄文） | 六、周世宗的三問與「白雲先生」 | 30 | B |\n| q023 | 《澠水燕談錄》卷四（通行錄文） | 六、周世宗的三問與「白雲先生」 | 17 | B |\n| q024 | 《邵氏聞見錄》卷七（通行錄文） | 七、入宋：墜騾大笑與兩朝禮遇 | 56 | B |\n| q025 | 《東都事略》卷一百十八〈隱逸傳〉（適園叢書本；維基文庫錄文） | 七、入宋：墜騾大笑與兩朝禮遇 | 32 | B |\n| q026 | 《太華希夷志》卷上（正統道藏本；維基文庫錄文） | 七、入宋：墜騾大笑與兩朝禮遇 | 73 | C |\n| q027 | 《宋史》卷四百五十七〈隱逸上〉（武英殿本；維基文庫錄文） | 七、入宋：墜騾大笑與兩朝禮遇 | 37 | B |\n| q028 | 《宋史》卷四百五十七〈隱逸上〉（武英殿本；維基文庫錄文） | 七、入宋：墜騾大笑與兩朝禮遇 | 64 | B |\n| q029 | 《宋史》卷四百五十七〈隱逸上〉（武英殿本；維基文庫錄文） | 八、太宗朝：不談修養的修養論 | 106 | B |\n| q030 | 《澠水燕談錄》卷四（通行錄文） | 八、太宗朝：不談修養的修養論 | 46 | B |\n| q031 | 《太華希夷志》卷上（正統道藏本；維基文庫錄文） | 八、太宗朝：不談修養的修養論 | 52 | C |\n| q032 | 《邵氏聞見錄》卷七（通行錄文） | 八、太宗朝：不談修養的修養論 | 50 | B |\n| q033 | 《貴耳集》卷中（通行錄文） | 八、太宗朝：不談修養的修養論 | 44 | B |\n| q034 | 《宋史》卷四百五十七〈隱逸上〉（武英殿本；維基文庫錄文） | 八、太宗朝：不談修養的修養論 | 15 | B |\n| q035 | 《太華希夷志》卷上（正統道藏本；維基文庫錄文） | 八、太宗朝：不談修養的修養論 | 80 | C |\n| q036 | 《太華希夷志》卷上〈辭朝詩〉（正統道藏本；維基文庫錄文） | 八、太宗朝：不談修養的修養論 | 64 | C |\n| q037 | 《太華希夷志》卷下（正統道藏本；維基文庫錄文） | 九、化形、五色雲與身後的香火 | 63 | C |\n| q038 | 《太華希夷志》卷下（正統道藏本；維基文庫錄文） | 九、化形、五色雲與身後的香火 | 61 | C |\n| q039 | 《宋史》卷四百五十七〈隱逸上〉（武英殿本；維基文庫錄文） | 九、化形、五色雲與身後的香火 | 29 | B |\n| q040 | 《太華希夷志》卷下（正統道藏本；維基文庫錄文） | 九、化形、五色雲與身後的香火 | 48 | C |\n| q041 | 《貴耳集》卷中（通行錄文） | 九、化形、五色雲與身後的香火 | 39 | B |\n| q042 | 《貴耳集》卷中（通行錄文） | 十、睡：從生理到象徵 | 113 | B |\n| q043 | 《太華希夷志》卷上〈睡歌〉（正統道藏本；維基文庫錄文） | 十、睡：從生理到象徵 | 68 | C |\n| q044 | 《太華希夷志》卷上（正統道藏本；維基文庫錄文） | 十、睡：從生理到象徵 | 79 | C |\n| q045 | 《太華希夷志》卷上（正統道藏本；維基文庫錄文） | 十、睡：從生理到象徵 | 45 | C |\n| q046 | 《湘山野錄》卷下（通行錄文） | 十一、相與先知：麻衣道者與錢若水 | 115 | B |\n| q047 | 《貴耳集》卷中（通行錄文） | 十一、相與先知：麻衣道者與錢若水 | 144 | B |\n| q048 | 《湘山野錄》卷上（通行錄文） | 十一、相與先知：麻衣道者與錢若水 | 115 | B |\n| q049 | 《宋史》卷四百五十七〈隱逸上〉（武英殿本；維基文庫錄文） | 十一、相與先知：麻衣道者與錢若水 | 66 | B |\n| q050 | 《宋史》卷四百五十七〈隱逸上〉（武英殿本；維基文庫錄文） | 十一、相與先知：麻衣道者與錢若水 | 64 | B |\n| q051 | 《宋史》卷二百六〈藝文志五〉（武英殿本；維基文庫錄文） | 十一、相與先知：麻衣道者與錢若水 | 11 | B |\n| q052 | 《邵氏聞見錄》卷七（通行錄文） | 十一、相與先知：麻衣道者與錢若水 | 44 | B |\n| q053 | 《宋史》卷四百五十七〈隱逸上〉（武英殿本；維基文庫錄文） | 十二、華山齋中：呂洞賓、李琪與种放 | 73 | B |\n| q054 | 《太華希夷志》卷下（正統道藏本；維基文庫錄文） | 十二、華山齋中：呂洞賓、李琪與种放 | 81 | C |\n| q055 | 《邵氏聞見錄》卷七（通行錄文） | 十二、華山齋中：呂洞賓、李琪與种放 | 97 | B |\n| q056 | 《邵氏聞見錄》卷七（通行錄文） | 十二、華山齋中：呂洞賓、李琪與种放 | 101 | B |\n| q057 | 《宋史》卷四百五十七〈隱逸上〉（武英殿本；維基文庫錄文） | 十三、著述考（上）：《指玄篇》與詩文集 | 84 | B |\n| q058 | 《太華希夷志》卷下（正統道藏本；維基文庫錄文） | 十三、著述考（上）：《指玄篇》與詩文集 | 52 | C |\n| q059 | 《太華希夷志》卷下（正統道藏本；維基文庫錄文） | 十三、著述考（上）：《指玄篇》與詩文集 | 107 | C |\n| q060 | 《陰真君還丹歌註》（正統道藏本；維基文庫錄文） | 十四、著述考（下）：兩部註本的真偽 | 39 | B |\n| q061 | 《陰真君還丹歌註》（正統道藏本；維基文庫錄文） | 十四、著述考（下）：兩部註本的真偽 | 56 | B |\n| q062 | 《正易心法》第一章（通行錄文；維基文庫錄文） | 十四、著述考（下）：兩部註本的真偽 | 20 | C |\n| q063 | 《正易心法》第四章（通行錄文；維基文庫錄文） | 十四、著述考（下）：兩部註本的真偽 | 20 | C |\n| q064 | 《宋史》卷四百三十五〈儒林五〉朱震傳（武英殿本；維基文庫錄文） | 十五、圖書易學的譜系：一條被反覆講述的傳授鏈 | 85 | B |\n| q065 | 《宋史》卷四百三十一〈儒林一〉李之才傳（武英殿本；維基文庫錄文） | 十五、圖書易學的譜系：一條被反覆講述的傳授鏈 | 41 | B |\n| q066 | 《貴耳集》卷中（通行錄文） | 十五、圖書易學的譜系：一條被反覆講述的傳授鏈 | 75 | B |\n| q067 | 《宋元學案》卷九〈百源學案上〉（通行錄文） | 十五、圖書易學的譜系：一條被反覆講述的傳授鏈 | 39 | B |\n| q068 | 《太華希夷志》卷下（正統道藏本；維基文庫錄文） | 十五、圖書易學的譜系：一條被反覆講述的傳授鏈 | 65 | C |\n| q069 | 《宋史》卷四百三十五〈儒林五〉朱震傳（武英殿本；維基文庫錄文） | 十五、圖書易學的譜系：一條被反覆講述的傳授鏈 | 24 | B |\n| q070 | 《宋史》卷二百二〈藝文志一〉（武英殿本；維基文庫錄文） | 十六、《易龍圖》與河洛之數 | 10 | B |\n| q071 | 《正易心法》第三章（通行錄文；維基文庫錄文） | 十六、《易龍圖》與河洛之數 | 20 | C |\n| q072 | 周敦頤《太極圖說》（通行錄文；維基文庫錄文） | 十七、無極圖與太極圖：一張圖的改造 | 50 | B |\n| q073 | 周敦頤《通書·誠上》（通行錄文；維基文庫錄文） | 十七、無極圖與太極圖：一張圖的改造 | 25 | B |\n| q074 | 《陰真君還丹歌註》（正統道藏本；維基文庫錄文） | 十八、丹法與「落便宜」：一種反向的技術 | 68 | B |\n| q075 | 《太華希夷志》卷下（正統道藏本；維基文庫錄文） | 十八、丹法與「落便宜」：一種反向的技術 | 32 | C |\n| q076 | 《邵氏聞見錄》卷七（通行錄文） | 十八、丹法與「落便宜」：一種反向的技術 | 50 | B |\n| q077 | 《太華希夷志》卷上（正統道藏本；維基文庫錄文） | 十八、丹法與「落便宜」：一種反向的技術 | 16 | C |\n| q078 | 《太華希夷志》卷上（正統道藏本；維基文庫錄文） | 十九、華山：從隱居地到信仰地理 | 21 | C |\n| q079 | 《邵氏聞見錄》卷七（通行錄文） | 十九、華山：從隱居地到信仰地理 | 38 | B |\n| q080 | 《貴耳集》卷中（通行錄文） | 十九、華山：從隱居地到信仰地理 | 42 | B |\n| q081 | 《貴耳集》卷中（通行錄文） | 十九、華山：從隱居地到信仰地理 | 32 | B |\n| q082 | 《邵氏聞見錄》卷七（通行錄文） | 十九、華山：從隱居地到信仰地理 | 62 | B |\n| q083 | 《東都事略》卷一百十八〈隱逸傳〉（適園叢書本；維基文庫錄文） | 二十、層累：五個陳摶如何疊成一個祖師 | 30 | B |\n| q084 | 《貴耳集》卷中（通行錄文） | 二十、層累：五個陳摶如何疊成一個祖師 | 90 | B |\n| q085 | 《太華希夷志》卷上（正統道藏本；維基文庫錄文） | 二十、層累：五個陳摶如何疊成一個祖師 | 60 | C |\n| q086 | 《太華希夷志》卷上（正統道藏本；維基文庫錄文） | 二十、層累：五個陳摶如何疊成一個祖師 | 36 | C |\n| q087 | 《太華希夷志》卷下（正統道藏本；維基文庫錄文） | 二十、層累：五個陳摶如何疊成一個祖師 | 15 | C |\n| q088 | 《太華希夷志》卷首張轄序（正統道藏本；維基文庫錄文） | 二十一、現代的陳摶：拳譜、養生與故里 | 25 | C |\n| q089 | 《邵氏聞見錄》卷七（通行錄文） | 二十二、不入局的人 | 16 | B |\n\n**統計**：共 89 條，其中 B（定本錄文）60、C（通行錄文）29。每條引文均自所據快照逐字切出，去行內換行後比對，字序相合；標點依文意施讀，不增減一字。B 為《宋史》武英殿本、《東都事略》適園叢書本、《邵氏聞見錄》等宋元筆記通行本之錄文；C 為《太華希夷志》正統道藏本之維基文庫錄文（OCR 訛字較多）及《正易心法》通行本之錄文。《正易心法》代本原為簡體，引文經繁簡轉換並施句讀，字序仍一一可對，原錄文見 `workspace/cc/sources/zhengyi.txt`；此類經轉換者共 3 條。本批未目驗影本，故無 A 級。\n\n\n## 附錄 C　未竟書目\n\n以下各條，或為材料未見，或為工作未做；前者是缺口，後者是範圍，兩者都不應藏起來。\n\n- **《易龍圖》原書**：《宋史·藝文志》著錄一卷，今佚；傳世《龍圖序》是否即其原序，本文未及判定〔未竟〕。\n- **《指玄篇》輯本**：八十一章（一作八十章），王溥箋，今佚；《道藏》及輯佚書中是否有殘篇，本文未及普查〔未竟〕。\n- **《三峰寓言》《高陽集》《釣潭集》**：三書均佚，篇卷、輯文、異名，本文未及考〔未竟〕。\n- **《全宋詩》《全宋文》陳摶卷**：所收詩文與《太華希夷志》所錄之異同，未及逐首比對〔未竟〕。\n- **朱熹疑《正易心法》**：相傳朱熹指為戴師愈偽作，本文未核原文，只據通行說法〔待核〕。\n- **《陰真君還丹歌註》作者**：舊題陳摶註，註文兼房中術，是否出陳摶，無直接證據〔待核〕。\n- **《太極圖說》「自無極而為太極」**：朱熹改本與早期文本的關係，須核《周子全書》諸本〔待核〕。\n- **陳摶與呂洞賓**：道門文獻所記交往甚多，宋代以前材料未見，本文只取《宋史》與《太華希夷志》〔未竟〕。\n- **華山地方志**：《華山志》《華陰縣志》諸種，本文未見，祠廟、田產、祭祀材料均待補〔未竟〕。\n- **華山、武當石刻**：陳摶詩文石刻與希夷祠碑，本文未見拓本或影本〔未竟〕。\n- **《太華希夷志》版本**：所據為維基文庫錄文，正統道藏原刻本及其他明清抄本，未及對勘〔待核〕。\n- **圖書易學研究史**：胡渭、黃宗炎、毛奇齡以下，至現代學界的爭論，本文只及其輪廓〔未竟〕。\n- **日本與歐美研究**：關於陳摶、圖書易學、睡仙信仰的日文、英文論著，本文僅知其存在〔未竟〕。\n- **故里之爭的地方文獻**：鹿邑、亳州兩地的方志、碑刻、旅遊敘述，本文未取樣〔未竟·待後續批〕。\n\n〔本文判斷〕未竟書目的作用，是把「本文沒做」與「本文做了但證據不足」分開。前者如《易龍圖》、輯佚、石刻，是範圍；後者如朱熹疑偽、還丹歌註、太極圖說異文，是缺口。讀者若要繼續，前者是題目，後者是風險。\n\n## 附錄 D　名錄\n\n| 名 | 身分 | 見於 |\n|---|---|---|\n| 陳摶（圖南、扶搖子、希夷先生、白雲先生） | 本文傳主 | 全書 |\n| 孫君仿、麞皮處士 | 傳說中勸其隱武當的「高尚之人」 | 《宋史》卷四五七 |\n| 蘇澄隱 | 道士，宋太祖召問養生 | 《玉壺清話》、《東都事略》 |\n| 丁少微 | 亳州道士，與蘇澄隱、陳摶結遊 | 《玉壺清話》 |\n| 周世宗（柴榮） | 後周皇帝，召問黃白 | 《宋史》卷四五七 |\n| 宋太祖（趙匡胤） | 宋朝開國皇帝，召之不至 | 《宋史》、《東都事略》 |\n| 宋太宗（趙光義） | 賜號希夷先生 | 《宋史》卷四五七 |\n| 宋真宗（趙恆） | 幸雲臺觀，閱像、除田租 | 《宋史》卷四五七 |\n| 宋琪 | 太宗朝宰相，問修養之道 | 《宋史》卷四五七 |\n| 王溥 | 宋初宰相，箋《指玄篇》八十一章 | 《宋史》卷四五七 |\n| 張詠（乖崖） | 北宋名臣，寄詩華山 | 《貴耳集》 |\n| 錢若水 | 北宋樞密副使，麻衣看骨 | 《湘山野錄》、《邵氏聞見錄》 |\n| 麻衣道者 | 老僧，陳摶所尊禮 | 《邵氏聞見錄》、《貴耳集》 |\n| 种放（明逸） | 終南隱士，受陳摶相術與葬地之教 | 《邵氏聞見錄》、《東都事略》 |\n| 種世衡 | 种放之侄，北宋名將 | 《邵氏聞見錄》 |\n| 穆修（伯長） | 古文家，傳《太極圖》於周敦頤 | 《宋史》卷四三五 |\n| 李之才（挺之） | 易學家，傳邵雍 | 《宋史》卷四三一 |\n| 邵雍（康節） | 北宋理學家，百源學派宗師 | 《宋史》、《宋元學案》 |\n| 邵伯溫 | 邵雍之子，《聞見錄》作者 | 《邵氏聞見錄》 |\n| 周敦頤（惇頤） | 北宋理學家，《太極圖說》作者 | 《宋史》卷四二七 |\n| 程顥、程頤 | 二程，受學周敦頤 | 《宋史》卷四二七 |\n| 劉牧（長民） | 北宋易學家，《易數鉤隱圖》作者 | 《宋史》卷二〇二 |\n| 范諤昌 | 北宋易學家，《大易源流圖》作者 | 《宋史》卷二〇二 |\n| 許堅、李溉 | 朱震所記河洛傳授鏈中人物 | 《宋史》卷四三五 |\n| 朱震（漢上） | 南宋易學家，記圖書傳授譜系 | 《宋史》卷四三五 |\n| 呂洞賓 | 傳說中的道士，數來陳摶齋中 | 《宋史》卷四五七 |\n| 李琪 | 華陰隱士，自稱唐開元郎官 | 《宋史》卷四五七 |\n| 賈德升（德昇） | 陳摶弟子，鑿石室、臨終上疏 | 《宋史》、《太華希夷志》 |\n| 武子華 | 雲臺觀道士，真宗召對賜紫 | 《太華希夷志》 |\n| 武尊師 | 陳摶曾孫弟子，訪求遺書 | 《太華希夷志》 |\n| 陳堯佐 | 知華州，見呂洞賓於陳摶坐上 | 《太華希夷志》 |\n| 張輅（訥齋） | 元河中府幕職，《太華希夷志》纂者 | 卷首序 |\n| 張無夢 | 北宋道士，《指玄篇》藏書者 | 《太華希夷志》 |\n| 張士遜（鄧公） | 北宋宰相，改陳摶詩「南面」為「南嶽」 | 《邵氏聞見錄》 |\n| 寇朝一 | 馮翊道士，學陳摶之睡 | 《貴耳集》 |\n| 劉垂範 | 小童，聽寇朝一鼾聲，作《混沌譜》 | 《貴耳集》 |\n\n〔本文判斷〕名錄的作用，不是代替索引，而是讓讀者一眼看到「誰與誰有關係」。表中「見於」一欄，只列本文實際引用過的書；未引用而相關的人名，已見正文，不重複。\n\n## 參考來源與版本說明\n\n### 一、信度分級\n\n| 級 | 定義 | 本批判定 |\n|---|---|---|\n| A | 影本親核（原刻、原拓、原件） | 無 |\n| B | 定本錄文（正史殿本、道藏本、宋元筆記通行本） | 《宋史》、《東都事略》、《邵氏聞見錄》、《湘山野錄》、《貴耳集》等 |\n| C | 通行錄文、晚出刻本、數字代本經轉換或校記刪存者 | 《太華希夷志》維基文庫錄文、《正易心法》通行本 |\n| D | 轉引（未見原書，據他書轉引） | 明清方志、今人敘述、太極拳附會 |\n\n本批全部材料均為錄文，無一件影本親核，故無 A 級。B 級指「所據錄文出於一個可指認的定本」，不等於「已核原刻」；C 級多存異體、俗字、OCR 訛字，不代表引文全不可用。凡底本有誤者，只標不改，例如《太華希夷志》「陳搏」當作「陳摶」、「韶」當作「詔」、「肩戶」當作「扃戶」，本文或存原字，或於引文後以〔〕標注，不代為改正。\n\n### 二、主要來源\n\n| 來源 | 版本 | 級 | 用途 |\n|---|---|---|---|\n| 《宋史》卷四五七〈隱逸上〉 | 武英殿本；維基文庫錄文 | B | 陳摶本傳，全篇主幹 |\n| 《宋史》卷四三五〈儒林五〉 | 武英殿本；維基文庫錄文 | B | 朱震傳，圖書譜系 |\n| 《宋史》卷四三一〈儒林一〉 | 武英殿本；維基文庫錄文 | B | 李之才傳，譜系旁證 |\n| 《宋史》卷二〇二〈藝文志一〉 | 武英殿本；維基文庫錄文 | B | 《易龍圖》著錄 |\n| 《宋史》卷二〇六〈藝文志五〉 | 武英殿本；維基文庫錄文 | B | 《人倫風鑒》著錄 |\n| 《宋史》卷四二七〈道學一〉 | 武英殿本；維基文庫錄文 | B | 周敦頤、二程 |\n| 《東都事略》卷一一八 | 適園叢書本；維基文庫錄文 | B | 別本傳記、墜驢、賜號異文 |\n| 《續資治通鑑長編》卷九 | 浙江書局本；維基文庫錄文 | B | 編年背景（未檢得陳摶條） |\n| 《邵氏聞見錄》卷七 | 通行錄文 | B | 墜騾、麻衣、种放、康節誦語 |\n| 《湘山野錄》卷上、卷下 | 通行錄文 | B | 錢若水、張詠 |\n| 《貴耳集》卷中 | 通行錄文 | B | 睡、相、靈豆、張詠詩、國祚讖 |\n| 《澠水燕談錄》卷四 | 通行錄文 | B | 白雲先生、諫征河東 |\n| 《玉壺清話》 | 通行錄文 | B | 蘇澄隱、孫君房 |\n| 《太華希夷志》二卷 | 正統道藏本；維基文庫錄文 | C | 仙話、詔書、睡歌、化形 |\n| 《陰真君還丹歌註》 | 正統道藏本；維基文庫錄文 | B | 內丹火候 |\n| 《正易心法》 | 維基文庫錄文（簡體） | C | 圖象易學綱領 |\n| 《宋元學案》卷九〈百源學案〉 | 通行錄文 | B | 邵雍學派、譜系 |\n| 周敦頤《太極圖說》 | 通行錄文 | B | 無極而太極 |\n| 周敦頤《通書》 | 通行錄文 | B | 誠學 |\n| 《郡齋讀書志》《直齋書錄解題》 | 通行錄文 | B | 書目著錄，備查 |\n\n其餘快照（《青箱雜記》《齊東野語》《老學庵筆記》《能改齋漫錄》《東坡志林》《五代史補》《遵生八牋》及《宋史》卷四二八、四四二、四五九等）已存 `workspace/cc/sources/`，本批未直接引用，備查。\n\n### 三、技術說明\n\n- **數字代本**：維基文庫（`zh.wikisource.org`）經本地代理 `127.0.0.1:7890` 取得，僅作數字代本；所依版本已於各條 `edition` 欄注明。`ctext.org` 全篇未用。\n- **引文處理**：自快照逐字切出，去行內換行；異體字、避諱字、底本錯訛一律照錄，不歸一、不改正。惟《正易心法》代本原為簡體，引文經繁簡轉換並施句讀，字序一一可對，原錄文見 `sources/zhengyi.txt`；此類經轉換者，`quotes.yaml` 的 `verify` 欄仍存原切片，可覆核。\n- **OCR 材料**：《太華希夷志》維基文庫錄文出於近代整理，訛字極多（「陳搏」「張轄」「韶」「喝」「靦縷」等），本文引用時或存原字，或於引文後標注，不據以改正史傳，可信度按 C 級處理。\n- **訪問日期**：2026-12-12（+08:00），逐條見 `workspace/cc/manifest.json`。\n- **校對流程**：`inline2spec.py` 自正文切出引文並編號 → `assemble.py` 組裝、生成附錄 B → `verify_quotes.py` 四項核對（來源完整性、逐字回源、欄位編號、正文使用）。未經此三關者，不入正文。\n\n> **EN corresponding · Appendices.** The chronology flattens the distribution of evidence: year, event, source, layer, reliability. Chen Tuan's birth is unknown, so the first two rows give a calculated date (about 885, from Taizong's \"nearly a hundred\" in 984) and the hagiographic date (872, from the 118-year lifespan) side by side, without forcing them together. The crucial columns are the last two: the same \"title granted\" seen in a dynastic history and in a notebook are different kinds of claim. Appendix B indexes every quotation with edition, section, length and tier; full texts are in the body, and per-file revids, character counts and access dates are in the manifest. Appendix C separates material not seen from work not done: the lost *Yi longtu*, *Zhixuan pian*, *Sanfeng yuyan*, *Gaoyang ji* and *Diaotan ji*, the *Quan Song shi* collation, Zhu Xi's alleged suspicion of the *Zhengyi xinfa*, the authorship of the *Huandan ge* commentary, the textual crux in the *Taijitu shuo*, Chen Tuan and Lü Dongbin, Hua gazetteers and stone inscriptions, the Daozang editions, the history of diagram-studies scholarship, Japanese and Western research, and the modern native-place dispute. Appendix D is a name-list whose \"found in\" column cites only works actually quoted. The sources section defines four tiers: A, facsimile checked (none); B, transcription of an identifiable edition; C, late or corrupt transcriptions, including the Wikisource *Taihua Xiyi zhi* with its many OCR errors; D, second-hand leads. All material is transcription, so there is no A; B means the transcription derives from an identifiable edition, not that the woodblock was examined; errors in the base text are marked, never corrected. Wikisource was reached through the local proxy and used only as a digital witness; ctext.org was not used at all.\n", "data_source": "", "data_pool": "practice", "back": {"tab": "gap", "label": "文献页 · 道教与道藏"}, "updated_at": "2026-12-12"};
+</script>
+<script>
+// ═══ 独立文章页渲染器 (articles/<id>.html) ═══
+// ARTICLE 已由 build.py 内嵌；依赖 common.js 中的 _mdFullToHTML/_mdInline/_mdDocEmbed。
+function renderArticle(){
+  var a=(typeof ARTICLE!=='undefined')?ARTICLE:null;
+  var root=document.getElementById('article-root');
+  if(!root){return;}
+  if(!a){root.innerHTML='<p style=font-size:0.85em;color:var(--red)>文章数据缺失（ARTICLE 未定义）。</p>';return;}
+
+  var embed=(typeof _mdDocEmbed==='function')?_mdDocEmbed(a.doc_md||''):{html:'',toc:[]};
+  var h='';
+
+  // ── 面包屑 ──
+  h+='<div style="font-size:0.74em;color:var(--text2);margin-bottom:12px;">';
+  h+='<a href="../index.html" style="color:var(--blue);text-decoration:none">主页</a> › ';
+  h+='<a href="index.html" style="color:var(--blue);text-decoration:none">独立文章目录</a>';
+  if(a.back && a.back.tab){
+    h+=' › <a href="../tabs/'+a.back.tab+'.html" style="color:var(--blue);text-decoration:none">'+a.back.label+'</a>';
+  }
+  h+='</div>';
+
+  // ── 页头横幅 ──
+  h+='<div style="background:linear-gradient(120deg,rgba(184,134,60,0.12),rgba(94,139,158,0.08));border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin-bottom:16px;">';
+  h+='  <div style="font-size:0.76em;color:var(--text2);letter-spacing:0.5px">📄 独立文章页</div>';
+  h+='  <h2 data-skip-toc="1" style="color:var(--gold);margin:6px 0 4px">'+(a.icon?a.icon+' ':'')+a.title+'</h2>';
+  if(a.title_sub)h+='  <div style="font-size:0.85em;color:var(--text2)">'+a.title_sub+'</div>';
+  if(a.title_en)h+='  <div class="en-line" style="font-size:0.8em;color:var(--text2);font-style:italic">'+a.title_en+'</div>';
+  if(a.version)h+='  <div style="font-size:0.78em;color:var(--text2);margin-top:6px">'+a.version+'</div>';
+  if(a.back && a.back.tab){
+    h+='  <a href="../tabs/'+a.back.tab+'.html" style="font-size:0.75em;color:var(--blue);margin-top:10px;display:inline-block">← 返回 '+a.back.label+'</a>';
+  }
+  h+='</div>';
+
+  // ── 导览 ──
+  if(a.meta){
+    h+='<div class="section" style="border-left:4px solid var(--gold)" data-chrome="1"><h2>📌 导览</h2>';
+    h+='<p style="font-size:0.8em;line-height:1.9;white-space:pre-line">'+_mdInline(a.meta)+'</p></div>';
+  }
+
+  // ── 自动目录 ──
+  if(embed.toc.length){
+    h+='<div class="section" data-chrome="1"><h2>🧭 本文目录</h2>';
+    h+='<div style="column-width:250px;column-gap:26px;font-size:0.8em;line-height:1.75">';
+    embed.toc.forEach(function(t){
+      var pad=(t.lv>2?'padding-left:'+((t.lv-2)*16)+'px;':'');
+      h+='<div style="'+pad+'"><a href="#'+t.id+'" style="color:'+(t.lv===2?'var(--gold)':'var(--text2)')+';text-decoration:none">'+t.text+'</a></div>';
+    });
+    h+='</div></div>';
+  }
+
+  // ── 会众全景流程图（MiaoyanFlow；简明结构流程图；置于目录之后、全文之前）──
+  if((typeof renderMiaoyanFlow==='function')&&(typeof ARTICLE_ASSEMBLY!=='undefined')&&ARTICLE_ASSEMBLY&&(ARTICLE_ASSEMBLY.classes||[]).length){
+    h+='<div class="section" data-chrome="1" id="article-flow" style="border-left:4px solid var(--gold)"></div>';
+  }
+
+  // ── 全文 ──
+  h+='<div class="section" style="border-left:4px solid var(--gold)" id="article-full">';
+  h+='<h2 data-skip-toc="1" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px"><span>📄 '+a.title+' · 全文</span>';
+  h+='<span style="display:flex;gap:6px;flex-wrap:wrap">';
+  // 名相会处知识图谱：仅当 build.py 内嵌了 ARTICLE_GRAPH（即 SQLite 中有本文名相表）时出现
+  if((typeof ARTICLE_GRAPH!=='undefined')&&ARTICLE_GRAPH&&(ARTICLE_GRAPH.terms||[]).length){
+    var _n=(ARTICLE_GRAPH.terms||[]).length,_e=(ARTICLE_GRAPH.links||[]).length;
+    h+='<button class="f-nav-btn" onclick="openGraphPanel()" title="查看本文名相节点、边与信度分级">🕸 名相会处（'+_n+' 节点／'+_e+' 边）</button>';
+  }
+  // 会众名号数据剖面：仅当 build.py 内嵌了 ARTICLE_EDA（SQLite 中有本文 EDA 表）时出现
+  if((typeof ARTICLE_EDA!=='undefined')&&ARTICLE_EDA&&ARTICLE_EDA.payload){
+    var _m=ARTICLE_EDA.metrics||{};
+    h+='<button class="f-nav-btn" onclick="edaGo()" title="查看会众名号的词素切分、语义域、群组剖面与共现网络">🔬 会众名号剖面（'+(_m.tokens_total||0)+' 词素位／'+(_m.distinct_tokens||0)+' 词素）</button>';
+  }
+  // 数据科学层：仅当 build.py 内嵌 ARTICLE_BI（本文有 miaoyan_bi.yaml 分析）时出现
+  if((typeof ARTICLE_BI!=='undefined')&&ARTICLE_BI&&(typeof renderArticleBI==='function')){
+    var _b=(ARTICLE_BI.scorecard&&ARTICLE_BI.scorecard.items)||[];
+    h+='<button class="f-nav-btn" onclick="biGo()" title="跳至数据科学分析层：漏斗、语义域、交叉表、相似度、聚类、PCA、网络与稳健性">📊 数据科学（'+_b.length+' 项）</button>';
+  }
+  // 数据科学层（四视角）：仅当 build.py 内嵌 ARTICLE_DS（本文有 *_studies.yaml）时出现
+  if((typeof ARTICLE_DS!=='undefined')&&ARTICLE_DS&&ARTICLE_DS.linguistic){
+    h+='<button class="f-nav-btn" onclick="dsGo()" title="跳至数据科学层：语言统计·代数组合·拓扑·几何（同调·谱几何）四视角">📐 数据科学（四视角）</button>';
+  }
+  // 连环画 · 分镜信息图：仅当 build.py 内嵌 MIAOYAN_NARR / MIAOYAN_SB 任一时出现
+  // （静态版面 + 维度信息图，取代原两套 Canvas 播放器）
+  if((typeof renderStoryComic==='function')&&
+     (((typeof MIAOYAN_NARR!=='undefined')&&MIAOYAN_NARR&&(MIAOYAN_NARR.beats||[]).length)||
+      ((typeof MIAOYAN_SB!=='undefined')&&MIAOYAN_SB&&(MIAOYAN_SB.acts||[]).length))){
+    var _parts=[];
+    if((typeof MIAOYAN_SB!=='undefined')&&MIAOYAN_SB&&(MIAOYAN_SB.acts||[]).length){
+      var _sbn=0;(MIAOYAN_SB.acts||[]).forEach(function(x){_sbn+=((x.shots)||[]).length;});
+      _parts.push(MIAOYAN_SB.acts.length+' 幕 '+_sbn+' 镜');
+    }
+    if((typeof MIAOYAN_NARR!=='undefined')&&MIAOYAN_NARR&&(MIAOYAN_NARR.beats||[]).length){
+      _parts.push(MIAOYAN_NARR.beats.length+' 拍');
+    }
+    h+='<button class="f-nav-btn" onclick="comicGo()" title="跳至连环画式分镜总览与各维度信息图（静态·可检索可打印）">🎞 连环画·信息图（'+_parts.join(' · ')+'）</button>';
+  }
+  // 会众全景流程：仅当 build.py 内嵌了 ARTICLE_ASSEMBLY 且已加载 renderMiaoyanFlow 时出现
+  if((typeof renderMiaoyanFlow==='function')&&(typeof ARTICLE_ASSEMBLY!=='undefined')&&ARTICLE_ASSEMBLY&&(ARTICLE_ASSEMBLY.classes||[]).length){
+    var _afc=(ARTICLE_ASSEMBLY.classes||[]),_afn=0;_afc.forEach(function(c){_afn+=(c.members||[]).length;});
+    h+='<button class="f-nav-btn" onclick="flowGo()" title="跳至会众全景流程图：依经文列次四十类五环之结构流程图">🗺️ 全景流程（'+_afc.length+' 类／'+_afn+' 名）</button>';
+  }
+  h+='<button id="article-en-toggle" class="f-nav-btn" onclick="toggleArticleEN()" title="在「含英文批注」与「仅中文正文」之间切换显示">🌐 英文批注：显示</button>';
+  h+='</span></h2>';
+  h+=embed.html;
+  h+='</div>';
+
+  // ── 会众名号数据剖面（EDA；仅当 build.py 内嵌 ARTICLE_EDA 时出现，由 common.js renderArticleEDA 填充）──
+  // 交互面板一律纳入默认折叠壳（panel-fold），点开方显；内容渲染入壳内 #article-eda-inner。
+  if((typeof ARTICLE_EDA!=='undefined')&&ARTICLE_EDA&&ARTICLE_EDA.payload){
+    h+='<div class="section" data-chrome="1" id="article-eda" style="border-left:4px solid var(--gold);padding:0">';
+    h+=(typeof _foldShellHtml==='function')?_foldShellHtml('article-eda-inner','🔬 会众名号 · 数据剖面（交互）'):'';
+    h+='</div>';
+  }
+
+  // ── 相关艺术品 · 文物 · 壁画 · 考古（renderArticleArtifacts 自带 <details> 折叠，无需再包）──
+  if((typeof ARTICLE_ARTIFACTS!=='undefined')&&ARTICLE_ARTIFACTS&&(ARTICLE_ARTIFACTS.items||[]).length){
+    h+='<div class="section" data-chrome="1" id="article-artifacts" style="border-left:4px solid var(--gold)"></div>';
+  }
+
+  // ── 数据科学层（miaoyan_bi.yaml 解释层；置于页脚之前）──
+  // 面板自带 h2，恒展开会成附录十一后之独立一节；今包进折叠壳，内容渲染入 #bi-report-inner。
+  if(typeof renderArticleBI==='function'){
+    try{
+      var _biHtml=renderArticleBI();
+      if(_biHtml){
+        h+='<div class="section" data-chrome="1" style="border-left:4px solid var(--gold);padding:0">';
+        h+=(typeof _foldShellHtml==='function')?_foldShellHtml('bi-report-inner','📊 数据科学（解释·交互）'):_biHtml;
+        h+='</div>';
+      }
+    }catch(e){}
+  }
+
+  // ── 数据科学层（四视角）面板：仅当内嵌 ARTICLE_DS 时出现（内容渲染入壳内 #ds-inner）──
+  if((typeof ARTICLE_DS!=='undefined')&&ARTICLE_DS&&ARTICLE_DS.linguistic){
+    h+='<div class="section" data-chrome="1" id="article-ds" style="border-left:4px solid var(--gold);padding:0">';
+    h+=(typeof _foldShellHtml==='function')?_foldShellHtml('ds-inner','📐 数据科学 · 四视角（语言统计·代数组合·拓扑·几何（同调·谱））'):'';
+    h+='</div>';
+  }
+
+  // ── 连环画式分镜总览 + 维度信息图（story_comic.js；静态零 Canvas）──
+  // 仅当内嵌 MIAOYAN_NARR 或 MIAOYAN_SB 时出现；内容渲染入壳内 #story-comic-inner。
+  if((typeof renderStoryComic==='function')&&
+     (((typeof MIAOYAN_NARR!=='undefined')&&MIAOYAN_NARR&&(MIAOYAN_NARR.beats||[]).length)||
+      ((typeof MIAOYAN_SB!=='undefined')&&MIAOYAN_SB&&(MIAOYAN_SB.acts||[]).length))){
+    h+='<div class="section" data-chrome="1" id="story-comic" style="border-left:4px solid var(--gold);padding:0">';
+    h+=(typeof _foldShellHtml==='function')?_foldShellHtml('story-comic-inner','🎞 连环画 · 分镜信息图'):'';
+    h+='</div>';
+  }
+
+  // ── 页脚 ──
+  h+='<div style="margin-top:18px;padding-top:10px;border-top:1px solid var(--line);font-size:0.74em;color:var(--text2)">';
+  h+='<a href="index.html" style="color:var(--blue);text-decoration:none">📚 返回独立文章目录</a>';
+  if(a.back && a.back.tab){
+    h+=' · <a href="../tabs/'+a.back.tab+'.html" style="color:var(--blue);text-decoration:none">'+a.back.label+'</a>';
+  }
+  h+='</div>';
+
+  root.innerHTML=h;
+
+  function revealArticleTarget(el) {
+    if (window._reveal) window._reveal(el);
+    if (el.classList && el.classList.contains('secfold')) {
+      el.classList.remove('is-folded');
+      el.setAttribute('aria-expanded', 'true');
+    }
+    return el;
+  }
+
+  // 目录和文内引用须先展开折叠祖先，再避开顶部 sticky 页头。
+  root.addEventListener('click', function (e) {
+    if (e.defaultPrevented || e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    var a = e.target.closest ? e.target.closest('a[href^="#"]') : null;
+    if (!a) return;
+    var el = document.getElementById(a.getAttribute('href').slice(1));
+    if (!el) return;
+    e.preventDefault();
+    revealArticleTarget(el);
+    var sticky = document.getElementById('page-top');
+    var gap = sticky ? sticky.getBoundingClientRect().height + 8 : 0;
+    window.scrollTo({ top: Math.max(0, el.getBoundingClientRect().top + window.scrollY - gap), behavior: 'smooth' });
+    if (history.replaceState) history.replaceState(null, '', '#' + el.id);
+  });
+
+  // ── 命中文档名相（自动扫描＋显式标记）──
+  if(typeof _markTermRefs==='function' && document.getElementById('article-full')){
+    _markTermRefs('#article-full');
+  }
+  // ── 正文配图收为缩略图，点击看原图 ──
+  if(typeof initDocImages==='function' && document.getElementById('article-full')){
+    initDocImages('#article-full');
+  }
+  // ── 相关艺术品/文物/壁画/考古（默认折叠）──
+  if(typeof renderArticleArtifacts==='function' && document.getElementById('article-artifacts')){
+    renderArticleArtifacts('#article-artifacts');
+  }
+  // ── 会众名号数据剖面（EDA）：渲染入折叠壳内 ──
+  if(typeof renderArticleEDA==='function' && document.getElementById('article-eda-inner')){
+    renderArticleEDA('#article-eda-inner');
+  }
+  // ── 数据科学层（BI）：渲染入折叠壳内 #bi-report-inner（此前只发空壳，面板恒为空，2026-10-08 修复）──
+  if(typeof renderArticleBI==='function' && document.getElementById('bi-report-inner')){
+    try{ document.getElementById('bi-report-inner').innerHTML=renderArticleBI(); }catch(e){ console.warn('bi', e); }
+  }
+  // ── 数据科学层（四视角）：渲染入折叠壳内 #ds-inner ──
+  if(typeof renderDataScience==='function' && document.getElementById('ds-inner')){
+    try{ renderDataScience('#ds-inner'); }catch(e){ console.warn('ds', e); }
+  }
+
+  // ── 会众全景流程图（MiaoyanFlow；简明结构流程图）──
+  if(typeof renderMiaoyanFlow==='function' && document.getElementById('article-flow')){
+    try{ renderMiaoyanFlow('#article-flow'); }catch(e){ console.warn('flow', e); }
+  }
+
+  // ── 连环画 · 分镜信息图（静态）：渲染入折叠壳内 #story-comic-inner ──
+  if(typeof renderStoryComic==='function' && document.getElementById('story-comic-inner')){
+    try{ renderStoryComic('#story-comic-inner'); }catch(e){ console.warn('story-comic', e); }
+  }
+
+  // ── 阅读模式：识别「英文/术语批注」块，支持仅中文正文切换 ──
+  _initArticleENMode();
+
+  // ── 章节级折叠：h2/h3/h4/h5 分级折叠（默认全部折叠；标题 ▾ 号点击可单独收展）──
+  // 依站点设置：正文（含附录）所有标题层次默认折叠。
+  // 惟 EDA/数据科学/连环画·信息图 三面板已各自纳入 <details class="panel-fold"> 折叠壳，
+  // 若再施 _foldDoc 便会「壳折叠＋内层节折叠」双重套叠，点开壳仍见其内复折——故此处不再对
+  // 该三者施折叠；仅正文 #article-full 与页首会众流程 #article-flow 仍按 h2–h5 分级折叠。
+  // 各节工具栏一概不生成（noBar），改由页首「一套」页面级控件统管全页折叠/展开。
+  if(typeof _foldDoc==='function'){
+    try{ _foldDoc('#article-full', {noBar:true}); }catch(e){}
+    try{ _foldDoc('#article-flow .miaoyan-flow', {label:'会众全景流程', noBar:true}); }catch(e){}
+  }
+  // ── 页面级统一控件：整页仅此一对「全部折叠／全部展开」，兼管章节折叠与 <details>（表·图）──
+  if(typeof _installPageBar==='function'){
+    try{ _installPageBar({mountSel:'#article-full', rootSel:'#article-root'}); }catch(e){}
+  }
+
+  // ── 支持 #锚点 直达（目录跳转用真实 id 锚点；先展开折叠祖先节）──
+  if(location.hash){
+    setTimeout(function(){
+      var el=document.getElementById(location.hash.slice(1));
+      if (el) {
+        revealArticleTarget(el);
+        var sticky = document.getElementById('page-top');
+        var gap = sticky ? sticky.getBoundingClientRect().height + 8 : 0;
+        window.scrollTo({ top: Math.max(0, el.getBoundingClientRect().top + window.scrollY - gap), behavior: 'auto' });
+      }
+    },80);
+  }
+  // ── Mermaid 图表渲染（已禁用，使用 HTML/CSS 可视化） ──
+}
+
+if(document.readyState!=='loading'){renderArticle();}
+else{document.addEventListener('DOMContentLoaded',renderArticle);}
+
+// 会众名号数据剖面：自页头按钮跳至该节。三面板（EDA/数据科学/叙事）现默认折叠，
+// 故须经 _scrollReveal 先展开其折叠壳再滚动，否则滚至一处空白折叠条。
+function edaGo(){
+  if(typeof _scrollReveal==='function' && _scrollReveal('article-eda')) return;
+  var el=document.getElementById('article-eda'); if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
+}
+function biGo(){ // scroll to data-science layer
+  if(typeof _scrollReveal==='function' && _scrollReveal('bi-report')){ if(history.replaceState) history.replaceState(null,'','#bi-report'); return; }
+  var el=document.getElementById('bi-report');
+  if(!el)return;
+  el.scrollIntoView({behavior:'smooth',block:'start'});
+  if(history.replaceState) history.replaceState(null,'','#bi-report');
+}
+
+function comicGo(){ // scroll to storyboard-strip + information graphics panel
+  if(typeof _scrollReveal==='function' && _scrollReveal('story-comic')){ if(history.replaceState) history.replaceState(null,'','#story-comic'); return; }
+  var el=document.getElementById('story-comic');
+  if(!el)return;
+  el.scrollIntoView({behavior:'smooth',block:'start'});
+  if(history.replaceState) history.replaceState(null,'','#story-comic');
+}
+
+function flowGo(){ // scroll to assembly panorama flow diagram
+  var el=document.getElementById('article-flow');
+  if(!el)return;
+  el.scrollIntoView({behavior:'smooth',block:'start'});
+  if(history.replaceState) history.replaceState(null,'','#article-flow');
+}
+
+function dsGo(){ // scroll to data-science (four lenses) panel
+  if(typeof _scrollReveal==='function' && _scrollReveal('article-ds')){ if(history.replaceState) history.replaceState(null,'','#article-ds'); return; }
+  var el=document.getElementById('article-ds');
+  if(!el)return;
+  el.scrollIntoView({behavior:'smooth',block:'start'});
+  if(history.replaceState) history.replaceState(null,'','#article-ds');
+}
+
+// ═══ 多语对读阅读模式：折叠/展开英文批注块 ═══
+// 批注块特征：以「英译对读 / 节级英译要义 / 术语格义 / 主题对读注 / 卷末批注」开头的 blockquote 视作「外文批注」，
+// 可一键切换「仅中文正文」阅读；页头「源文本/对读体例」等研究说明块不受影响。
+function _initArticleENMode(){
+  var s=document.getElementById('article-en-style');
+  if(!s){
+    s=document.createElement('style');
+    s.id='article-en-style';
+    s.textContent='#article-full.en-hidden blockquote.en-block{display:none}';
+    document.head.appendChild(s);
+  }
+  var full=document.getElementById('article-full');
+  if(full&&!full.dataset.enMarked){
+    full.dataset.enMarked='1';
+    full.querySelectorAll('blockquote').forEach(function(bq){
+      var txt=(bq.textContent||'').replace(/\s+/g,' ').trim();
+      if(/^(英译对读|EN对应|EN\s*corresponding|EN\s*note|EN\s*register|EN\s*block|🔑|术语格义|主题对读注|卷末批注)/i.test(txt)) bq.classList.add('en-block');
+    });
+  }
+  _applyArticleENMode();
+}
+function toggleArticleEN(){
+  var cur=(sessionStorage.getItem('article_en_hide')||'')==='1';
+  sessionStorage.setItem('article_en_hide', cur?'0':'1');
+  localStorage.removeItem('article_en_hide');
+  _applyArticleENMode();
+  var block=document.getElementById('article-full');
+  if(block){
+    block.scrollIntoView({behavior:'smooth',block:'start'});
+    setTimeout(function(){window.scrollBy(0,-140);},200);
+  }
+}
+function _applyArticleENMode(){
+  var full=document.getElementById('article-full');
+  var btn=document.getElementById('article-en-toggle');
+  var hide=(sessionStorage.getItem('article_en_hide')||'')==='1';
+  if(full) full.classList.toggle('en-hidden', hide);
+  if(btn) btn.textContent=hide?'🌐 英文批注：展开':'🌐 英文批注：显示';
+}/* ============================================================================
+ * renderArticleBI —— 世主妙严品数据科学层渲染
+ *
+ * 守「严禁假信息」四条：
+ *  1. 一切数字与文字皆来自注入的 ARTICLE_BI（源自 data/translation/miaoyan_bi.yaml），
+ *     前端零硬编码数值；无数据即不渲染该节，绝不补空猜测。
+ *  2. 方法（method）、口径（note）、限制（caveat）与网络截断（truncation）原样呈现，
+ *     不得省略改写——省了限制，结论就会被误读为「经文事实」。
+ *  3. 三层不得混同：经文事实(assembly) → 编辑析构(EDA) → 解释判断(数据科学层)。
+ *     故本层各节标题皆标 [数据科学]，且 scorecard 刻意不给综合总分。
+ *  4. 图表仅绘制既有矩阵，不外推、不插值、不跨轴比较（归一后尤忌）。
+ * ==========================================================================*/
+function renderArticleBI(){
+  var bi = (typeof ARTICLE_BI !== 'undefined') ? ARTICLE_BI : null;
+  if(!bi) return '';
+
+  /* ---------- 小工具 ---------- */
+  function esc(t){return String(t==null?'':t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+  function md(t){return esc(t).replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>');}
+  function zhEn(zh,en){var s='';if(zh)s+='<div>'+md(zh)+'</div>';if(en)s+='<div class="en-line" style="color:var(--text2)">📖 '+md(en)+'</div>';return s;}
+  function num(v,d){
+    if(v===null||v===undefined||v==='')return '—';
+    var x=Number(v); if(!isFinite(x))return '—';
+    if(Math.abs(x)>=10000)return x.toFixed(0).replace(/\B(?=(\d{3})+(?!\d))/g,',');
+    if(Number.isInteger(x))return String(x);
+    return x.toFixed(d===undefined?4:d).replace(/0+$/,'').replace(/\.$/,'');
+  }
+  function pct(v,d){return (v===null||v===undefined)?'—':(num(v*100,d===undefined?2:d)+'%');}
+  function tbl(head,rows){
+    var s='<table class="bi-tbl">';
+    if(head)s+='<tr>'+head.map(function(x){return '<th>'+esc(x)+'</th>';}).join('')+'</tr>';
+    rows.forEach(function(r){s+='<tr>'+r.map(function(c){return '<td>'+(c==null?'':c)+'</td>';}).join('')+'</tr>';});
+    return s+'</table>';
+  }
+  function kv(k,v){return tbl(null,[[esc(k),'<span style="text-align:right;font-family:var(--mono,monospace)">'+v+'</span>']]);}
+  function note(zh,en){return '<div class="bi-note">'+zhEn(zh,en)+'</div>';}
+  function caveat(zh,en){
+    if(!zh&&!en)return '';
+    return '<div class="bi-caveat">⚠️ '+zhEn(zh,en)+'</div>';
+  }
+  /* 分节：折叠门，首节默认展开 */
+  var secState={};
+  function sec(id,icon,title,titleEn,body,openByDefault){
+    var open = secState[id]!==undefined ? secState[id] : !!openByDefault;
+    return '<div class="wu-door'+(open?' open':'')+'" id="'+id+'" onclick="this.classList.toggle(\'open\')">'
+      +'<span class="arrow">▶</span><span class="ttl">'+icon+' '+esc(title)+'</span>'
+      +(titleEn?'<div class="en-line" style="font-size:0.62em;color:var(--text2);margin-left:18px;margin-bottom:4px">📖 '+esc(titleEn)+'</div>':'')
+      +'<div class="body">'+body+'</div></div>';
+  }
+
+  var h='';
+  h+='<section id="bi-report">';
+  h+='<h2>📊 数据科学</h2>';
+  h+='<div class="en-line" style="font-size:0.66em;color:var(--text2);margin:-6px 0 10px">📖 Data Science</div>';
+
+  /* ---------- 0. 分层声明与总则 ---------- */
+  var head='';
+  if(bi.disclaimer&&(bi.disclaimer.zh||bi.disclaimer.en)) head+=note(bi.disclaimer.zh,bi.disclaimer.en);
+  var m=bi.method||{};
+  if(m.pipeline_zh)    head+='<div class="bi-li"><b>三层分源</b>：'+zhEn(m.pipeline_zh,m.pipeline_en)+'</div>';
+  if(m.determinism_zh) head+='<div class="bi-li"><b>可复现</b>：'+zhEn(m.determinism_zh,m.determinism_en)+'</div>';
+  if(m.deps_zh)        head+='<div class="bi-li"><b>零新增依赖</b>：'+zhEn(m.deps_zh,m.deps_en)+'</div>';
+  if(m.integrity_zh)   head+='<div class="bi-li"><b>不改动 EDA</b>：'+zhEn(m.integrity_zh,m.integrity_en)+'</div>';
+  h+=sec('bi-method','🔬','读法总则（分层 · 可复现 · 不改动上游）','How to Read This Report (Layers · Reproducibility)',head,true);
+
+  /* ---------- 1. 网络截断声明（置于一切中心性结论之前）---------- */
+  var nw=bi.network||{};
+  var tr=nw.truncation;
+  if(tr){
+    var tb='';
+    tb+='<div class="bi-caveat bi-caveat-warn">🔻 '+zhEn(tr.zh,tr.en)+'</div>';
+    tb+=tbl(['共现对之计量','数值'],[
+      ['全部相邻共现对',num(tr.n_all_pairs)],
+      ['实际入网之边（权重最高前 N）',num(tr.n_used_edges)],
+      ['被截断之对',num(tr.n_dropped_pairs)],
+      ['截断比例',pct(tr.dropped_pct,2)]
+    ]);
+    if(tr.pair_counting_zh) tb+=note(tr.pair_counting_zh,tr.pair_counting_en);
+    h+=sec('bi-truncation','🔻','网络截断声明（中心性之适用范围）','Network Truncation: Scope of Centrality Claims',tb,true);
+  }
+
+  /* ---------- 2. 记分卡 ---------- */
+  var sc=bi.scorecard;
+  if(sc&&sc.items&&sc.items.length){
+    var b='';
+    b+=note(sc.note,sc.note_en);
+    b+='<div class="bi-kpis">';
+    sc.items.forEach(function(it){
+      b+='<div class="bi-kpi"><div class="bi-kpi-v">'+esc(it.display!==undefined?it.display:num(it.value))+'</div>'
+        +'<div class="bi-kpi-k">'+esc(it.zh)+'</div>'
+        +(it.definition?'<div class="bi-kpi-d">'+esc(it.definition)+'</div>':'')
+        +(it.en?'<div class="en-line bi-kpi-d">📖 '+esc(it.en)+'</div>':'')+'</div>';
+    });
+    b+='</div>';
+    h+=sec('bi-scorecard','🪧','记分卡（分项列示 · 刻意不给综合总分）','Scorecard (Components Only — No Composite Score)',b,true);
+  }
+
+  /* ---------- 3. 漏斗（两轨不可连读）---------- */
+  var fn=bi.funnel;
+  if(fn){
+    var b=note(fn.note,fn.note_en);
+    function track(title,zh,en){
+      var s='<h4>'+esc(zh)+(en?'<span class="en-line" style="font-size:0.7em;color:var(--text2)"> 📖 '+esc(en)+'</span>':'')+'</h4>';
+      var st=zh&&zh.stages||[];
+      var mx=0; st.forEach(function(x){if(Number(x.n)>mx)mx=Number(x.n);});
+      st.forEach(function(x){
+        var w=mx?Number(x.n)/mx*100:0;
+        s+='<div class="bi-stage"><div class="bi-stage-h">'
+          +'<span class="bi-stage-zh">'+esc(x.zh)+'</span>'
+          +'<span class="bi-stage-n">'+num(x.n)+'　<span style="color:var(--text2)">'+pct(x.pct_of_track,1)+'</span></span></div>'
+          +'<div class="bi-bar"><span style="width:'+w.toFixed(1)+'%"></span></div>'
+          +(x.definition?'<div class="bi-stage-d">'+esc(x.definition)+(x.en?'<div class="en-line">📖 '+esc(x.en)+'</div>':'')+'</div>':'')
+          +'</div>';
+      });
+      return s;
+    }
+    if(fn.track_names)  b+=track('names',fn.track_names.zh,fn.track_names.en);
+    if(fn.track_tokens) b+=track('tokens',fn.track_tokens.zh,fn.track_tokens.en);
+    if(fn.conversion){
+      b+='<table class="bi-tbl" style="margin-top:8px"><tr><th>换算</th><th>值</th></tr>'
+        +'<tr><td>每名平均析为几位词素</td><td style="text-align:right">'+num(fn.conversion.tokens_per_name,4)+'</td></tr>'
+        +'<tr><td>无核名（记 ∅）</td><td style="text-align:right">'+num(fn.conversion.no_core)+'</td></tr></table>';
+    }
+    var g=fn.grades||{};
+    if(Object.keys(g).length){
+      var grows=[];
+      ['high','medium','low'].forEach(function(k){
+        var x=g[k]; if(!x)return;
+        grows.push([esc(k),num(x.n),pct(x.pct,2),esc(x.zh)+(x.duty?'<div style="font-size:0.85em;color:var(--text2)">'+esc(x.duty)+'</div>':'')
+          +(x.en?'<div class="en-line" style="font-size:0.9em;color:var(--text2)">📖 '+esc(x.en)+(x.duty_en?' · '+esc(x.duty_en):'')+'</div>':'')]);
+      });
+      b+=tbl(['判读等级','词素位','占比','说明 · 义务'],grows);
+    }
+    if(fn.reconciliation){
+      b+=note(fn.reconciliation.zh,fn.reconciliation.en);
+      b+=caveat(fn.reconciliation.caveat_zh,fn.reconciliation.caveat_en);
+    }
+    h+=sec('bi-funnel','📉','转换漏斗（一名析为多位 · 属扩张非流失）','Conversion Funnel (Expansion, Not Attrition)',b,false);
+  }
+
+  /* ---------- 4. 语义域景观 ---------- */
+  var dl=bi.domain_landscape;
+  if(dl&&dl.rows&&dl.rows.length){
+    var b=note(dl.note,dl.note_en);
+    var mx=0; dl.rows.forEach(function(r){if(Number(r.n)>mx)mx=Number(r.n);});
+    var rows=dl.rows.map(function(r){
+      var w=mx?Number(r.n)/mx*100:0;
+      return [ '<span style="display:inline-block;width:9px;height:9px;border-radius:2px;background:'+esc(r.color||'var(--gold)')+';margin-right:5px"></span>'+esc(r.zh||r.key),
+        String(r.rank),num(r.n),pct(r.pct,2),pct(r.cum_pct,2),
+        '<div class="bi-bar" style="min-width:70px"><span style="width:'+w.toFixed(1)+'%;background:'+esc(r.color||'var(--gold)')+'"></span></div>' ];
+    });
+    b+=tbl(['语义域','#','词素位','占比','累计','分布'],rows);
+    var c=dl.concentration||{};
+    if(c.hhi!==undefined){
+      b+=tbl(['集中度量','值','读法'],[
+        ['HHI（Σp²）',num(c.hhi,6),c.hhi_note+(c.hhi_note_en?'<div class="en-line" style="font-size:0.9em;color:var(--text2)">📖 '+esc(c.hhi_note_en)+'</div>':'')],
+        ['归一化熵',num(c.normalized_entropy,4),'0＝全聚于一项，1＝完全均布'],
+        ['有效域数 e^H',num(c.effective_domains,3),c.effective_note+(c.effective_note_en?'<div class="en-line" style="font-size:0.9em;color:var(--text2)">📖 '+esc(c.effective_note_en)+'</div>':'')]
+      ]);
+    }
+    h+=sec('bi-domain','🧭','语义域景观（构词层面貌 · 非教义权重）','Semantic-Domain Landscape (Morphemic Surface, Not Doctrinal Weight)',b,false);
+  }
+
+  /* ---------- 5. 群组 × 域 交叉表 ---------- */
+  var ct=bi.crosstab;
+  if(ct&&ct.matrix&&ct.groups&&ct.domains){
+    var b=note(ct.note,ct.note_en);
+    /* 行为语义域(17)，列为群组(5) */
+    var G=ct.groups,D=ct.domains;
+    var CW=Math.max(52,Math.min(74,Math.floor(820/Math.max(1,G.length))));
+    var LW=Math.max(92,Math.min(150,Math.floor(260/Math.max(1,D.length))*3));
+    var W=LW+G.length*CW+16, H=D.length*19+40;
+    var mx=0; ct.matrix.forEach(function(r){r.forEach(function(v){if(Number(v)>mx)mx=Number(v);});});
+    var svg='<svg viewBox="0 0 '+W+' '+H+'" style="width:100%;min-width:'+Math.min(W,900)+'px;height:auto" role="img" aria-label="group by domain heatmap">';
+    svg+='<text x="4" y="12" font-size="10" fill="currentColor">域 ＼ 群</text>';
+    G.forEach(function(g,j){
+      var cx=LW+j*CW+CW/2;
+      svg+='<text x="'+cx+'" y="12" font-size="9.5" fill="currentColor" text-anchor="end" transform="rotate(-42 '+cx+' 12)">'+esc(g.zh)+'</text>';
+    });
+    D.forEach(function(dm,i){
+      var y=22+i*19;
+      svg+='<text x="'+(LW-6)+'" y="'+(y+12)+'" font-size="9.5" text-anchor="end" fill="currentColor">'+esc(dm.zh||dm.key)+'</text>';
+      for(var j=0;j<G.length;j++){
+        var v=Number(ct.matrix[i][j]||0), t=mx?v/mx:0;
+        svg+='<rect x="'+(LW+j*CW)+'" y="'+y+'" width="'+(CW-2)+'" height="17" fill="var(--gold)" opacity="'+(0.05+0.62*t).toFixed(3)+'"><title>'+esc(dm.zh)+' / '+esc(G[j].zh)+': '+v+'</title></rect>';
+        if(v>0) svg+='<text x="'+(LW+j*CW+CW/2-1)+'" y="'+(y+12)+'" font-size="9" text-anchor="middle" fill="'+(t>0.55?'#1a1410':'currentColor')+'">'+v+'</text>';
+      }
+    });
+    svg+='</svg>';
+    b+='<div style="overflow-x:auto">'+svg+'</div>';
+    if(ct.chi2!==undefined){
+      b+=tbl(['统计量','值'],[
+        ['χ²',num(ct.chi2,4)],
+        ['自由度 df',num(ct.df)],
+        ['Cramér’s V',num(ct.cramers_v,4)],
+        ['p 值',esc(ct.p_approx_txt||num(ct.p_approx))+(ct.p_approx_txt_en?'<div class="en-line" style="font-size:0.9em;color:var(--text2)">📖 '+esc(ct.p_approx_txt_en)+'</div>':'')],
+        ['Wilson–Hilferty z',num(ct.p_wh_z,4)]
+      ]);
+    }
+    if(ct.df_note_zh)    b+=note(ct.df_note_zh,ct.df_note_en);
+    if(ct.v_strength_zh) b+=note(ct.v_strength_zh,ct.v_strength_en);
+    if(ct.p_note)        b+=note(ct.p_note,ct.p_note_en);
+    function liftTable(title,arr,color){
+      if(!arr||!arr.length)return '';
+      var s='<h4>'+esc(title)+'</h4>';
+      s+=tbl(['语义域','群组','观测','期望','lift'],arr.slice(0,12).map(function(r){
+        var hi=Number(r.lift)>1;
+        return [esc(r.domain_zh),esc(r.group_zh),num(r.obs),num(r.exp,2),
+          '<b style="color:'+(hi?'var(--gold)':'var(--text2)')+'">'+num(r.lift,3)+'</b>'];
+      }));
+      return s;
+    }
+    b+=liftTable('偏好此域之组合（lift > 1）· 前 12',ct.top_over);
+    b+=liftTable('回避此域之组合（lift < 1）· 前 12',ct.top_under);
+    h+=sec('bi-crosstab','🧮','群组 × 语义域 交叉表与独立性检验','Group × Domain Crosstab & Test of Independence',b,false);
+  }
+
+  /* ---------- 6. 相似度 ---------- */
+  var sm=bi.similarity;
+  if(sm){
+    var b=note((sm.space_zh||'')+'<br>'+(sm.caveat_zh||''),'');
+    if(sm.space_en) b+='<div class="en-line" style="color:var(--text2);font-size:0.9em">📖 '+esc(sm.space_en)+(sm.caveat_en?'<br>'+esc(sm.caveat_en):'')+'</div>';
+    if(sm.matrix&&sm.names&&sm.names.length){
+      var N=Math.min(sm.names.length,30);
+      var SZ=Math.max(360,Math.min(600,N*17));
+      var cell=SZ/N, LW2=Math.max(70,Math.min(130,SZ*0.22));
+      var W2=LW2+SZ+8, H2=22+SZ+8;
+      var mx3=0; for(var i=0;i<N;i++)for(var j=0;j<N;j++){var vv=Number(sm.matrix[i][j]||0);if(vv>mx3)mx3=vv;}
+      var svg2='<svg viewBox="0 0 '+W2+' '+H2+'" style="width:100%;max-width:780px;height:auto" role="img" aria-label="similarity heatmap">';
+      for(var i=0;i<N;i++)for(var j=0;j<N;j++){
+        var v=Number(sm.matrix[i][j]||0), t=mx3?v/mx3:0;
+        svg2+='<rect x="'+(LW2+j*cell)+'" y="'+(22+i*cell)+'" width="'+Math.max(1,cell-1)+'" height="'+Math.max(1,cell-1)+'" fill="var(--gold)" opacity="'+(0.05+0.6*t).toFixed(3)+'"><title>'+esc(sm.names[i])+' ↔ '+esc(sm.names[j])+': '+num(v,4)+'</title></rect>';
+      }
+      for(var i=0;i<N;i++){
+        svg2+='<text x="'+(LW2-4)+'" y="'+(28+i*cell)+'" font-size="8.5" text-anchor="end" fill="currentColor">'+esc(sm.names[i])+'</text>';
+        svg2+='<text x="'+(LW2+i*cell+2)+'" y="17" font-size="8.5" fill="currentColor" transform="rotate(-60 '+(LW2+i*cell+2)+' 17)">'+esc(sm.names[i])+'</text>';
+      }
+      svg2+='</svg>';
+      b+='<div style="overflow-x:auto">'+svg2+'</div>';
+      b+='<div style="font-size:0.74em;color:var(--text2);margin-top:4px">'+N+' / '+sm.names.length+' 类（按相似度矩阵前 '+N+' 类绘制；完整 40×40 见 YAML）</div>';
+    }
+    if(sm.within_mean!==undefined){
+      b+=tbl(['平均相似度','值','n'],[
+        ['同群组内',num(sm.within_mean,4),num(sm.within_n)],
+        ['跨群组',num(sm.across_mean,4),num(sm.across_n)]
+      ]);
+    }
+    if(sm.verdict_zh) b+=note(sm.verdict_zh,sm.verdict_en);
+    var cf=sm.confound;
+    if(cf){
+      if(cf.adj_same_template_mean!==undefined){
+        b+=tbl(['去混淆（同为类尾同字者 vs 不同）','值'],[
+          ['相邻且同类尾',num(cf.adj_same_template_mean,4)],
+          ['相邻但类尾不同',num(cf.adj_diff_template_mean,4)],
+          ['差（同−异）',num(cf.same_minus_diff,4)]
+        ]);
+      }
+      if(cf.tail_of_class) b+=note('类尾（模板代理）为：'+(cf.tail_of_class||[]).slice(0,12).map(function(t){return esc(t.cat)+'→'+esc(t.tail);}).join('、')+' …（共 '+(cf.tail_of_class||[]).length+' 类）','');
+    }
+    h+=sec('bi-sim','🔗','类间相似度（构词层语汇 · 非词义向量）','Inter-Class Similarity (Lexical Composition, Not Semantic Embedding)',b,false);
+  }
+
+  /* ---------- 7. 聚类 ---------- */
+  var cl=bi.clustering;
+  if(cl){
+    var b='';
+    b+=caveat(cl.caveat_zh,cl.caveat_en);
+    if(cl.method_zh) b+=note(cl.method_zh,cl.method_en);
+    if(cl.stability_method_zh) b+=note(cl.stability_method_zh,cl.stability_method_en);
+    b+=tbl(['选定项','值'],[
+      ['最佳簇数 k',num(cl.best_k)],
+      ['平均轮廓系数',num(cl.best_silhouette,4)],
+      ['扫描区间','k = '+(cl.k_range||[]).join(' … ')],
+      ['共形相关系数',num(cl.cophenetic_corr,4)]
+    ]);
+    if(cl.k_boundary_note_zh) b+=note(cl.k_boundary_note_zh,cl.k_boundary_note_en);
+    if(cl.weak_structure_zh)   b+=note(cl.weak_structure_zh,cl.weak_structure_en);
+    if(cl.cophenetic_note_zh)  b+=note(cl.cophenetic_note_zh,cl.cophenetic_note_en);
+    /* k–轮廓曲线 */
+    if(cl.curve&&cl.curve.length){
+      var W4=560,H4=200,P4=38;
+      var xs=cl.curve.map(function(c){return Number(c.k);});
+      var ys=cl.curve.map(function(c){return Number(c.silhouette);});
+      var x0=Math.min.apply(null,xs),x1=Math.max.apply(null,xs);
+      var y0=Math.min.apply(null,ys),y1=Math.max.apply(null,ys);
+      var sx=function(v){return P4+(x1===x0?0:(v-x0)/(x1-x0)*(W4-2*P4));};
+      var sy=function(v){return H4-P4-(y1===y0?0:(v-y0)/(y1-y0)*(H4-2*P4));};
+      var pts=cl.curve.map(function(c){return sx(Number(c.k)).toFixed(1)+','+sy(Number(c.silhouette)).toFixed(1);}).join(' ');
+      var svg4='<svg viewBox="0 0 '+W4+' '+H4+'" style="width:100%;max-width:600px;height:auto" role="img" aria-label="silhouette curve">';
+      svg4+='<line x1="'+P4+'" y1="'+(H4-P4)+'" x2="'+(W4-P4)+'" y2="'+(H4-P4)+'" stroke="currentColor" opacity="0.35"/>';
+      svg4+='<polyline points="'+pts+'" fill="none" stroke="var(--gold)" stroke-width="1.6"/>';
+      cl.curve.forEach(function(c){
+        var bk=Number(c.k)===Number(cl.best_k);
+        svg4+='<circle cx="'+sx(Number(c.k)).toFixed(1)+'" cy="'+sy(Number(c.silhouette)).toFixed(1)+'" r="'+(bk?4.5:2.4)+'" fill="'+(bk?'var(--gold)':'currentColor')+'" opacity="'+(bk?1:0.6)+'"><title>k='+c.k+': '+num(c.silhouette,4)+'</title></circle>';
+        svg4+='<text x="'+sx(Number(c.k)).toFixed(1)+'" y="'+(H4-P4+12)+'" font-size="8.5" text-anchor="middle" fill="currentColor">'+c.k+'</text>';
+      });
+      svg4+='<text x="4" y="12" font-size="9.5" fill="currentColor">轮廓系数</text><text x="'+(W4-4)+'" y="'+(H4-6)+'" font-size="9.5" text-anchor="end" fill="currentColor">k</text>';
+      svg4+='</svg>';
+      b+='<div style="overflow-x:auto">'+svg4+'</div>';
+    }
+    /* 簇成员 */
+    if(cl.clusters&&cl.clusters.length){
+      var rows=cl.clusters.map(function(c,ci){
+        var mem=c.members||[];
+        var gmap={}; mem.forEach(function(m){gmap[m.group_zh||m.group]=(gmap[m.group_zh||m.group]||0)+1;});
+        var memTxt=mem.map(function(m){return esc(m.cat);}).join('、');
+        return ['C'+(ci+1),String(mem.length),
+          mem.length?esc(Object.keys(gmap).map(function(k){return k+'×'+gmap[k];}).join('　')):'—',
+          '<span style="font-size:0.86em">'+memTxt+'</span>'];
+      });
+      b+=tbl(['簇','规模','群组构成','成员类'],rows);
+    }
+    h+=sec('bi-cluster','🌿','聚类结构（探索性切分 · 非经文自有类别）','Cluster Structure (Exploratory Partition, Not Sutra-given)',b,false);
+  }
+
+  /* ---------- 8. PCA ---------- */
+  var pc=bi.pca;
+  if(pc){
+    var b=caveat(pc.caveat_zh,pc.caveat_en);
+    if(pc.method_zh) b+=note(pc.method_zh,pc.method_en);
+    if(pc.explained&&pc.explained.length){
+      var W5=560,H5=170,P5=36;
+      var mx5=0; pc.explained.forEach(function(e){if(Number(e.pct)>mx5)mx5=Number(e.pct);});
+      var svg5='<svg viewBox="0 0 '+W5+' '+H5+'" style="width:100%;max-width:600px;height:auto" role="img" aria-label="explained variance">';
+      var bw=W5/(pc.explained.length*1.7);
+      pc.explained.forEach(function(e,i){
+        var v=Number(e.pct), hgt=mx5?v/mx5*(H5-2*P5):0;
+        var x=P5+i*bw*1.7,y=H5-P5-hgt;
+        svg5+='<rect x="'+x.toFixed(1)+'" y="'+y.toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+hgt.toFixed(1)+'" fill="var(--gold)" opacity="0.75"><title>PC'+e.pc+': '+pct(v,2)+'</title></rect>';
+        svg5+='<text x="'+(x+bw/2).toFixed(1)+'" y="'+(y-4).toFixed(1)+'" font-size="9" text-anchor="middle" fill="currentColor">'+pct(v,1)+'</text>';
+        svg5+='<text x="'+(x+bw/2).toFixed(1)+'" y="'+(H5-P5+12)+'" font-size="9" text-anchor="middle" fill="currentColor">PC'+e.pc+'</text>';
+      });
+      svg5+='<line x1="'+P5+'" y1="'+(H5-P5)+'" x2="'+(W5-P5)+'" y2="'+(H5-P5)+'" stroke="currentColor" opacity="0.35"/>';
+      svg5+='</svg>';
+      b+='<div style="overflow-x:auto">'+svg5+'</div>';
+    }
+    if(pc.points&&pc.points.length){
+      var xs=pc.points.map(function(p){return Number(p.x);});
+      var ys=pc.points.map(function(p){return Number(p.y);});
+      var xa=Math.min.apply(null,xs),xb=Math.max.apply(null,xs);
+      var ya=Math.min.apply(null,ys),yb=Math.max.apply(null,ys);
+      var W6=640,H6=440,P6=46;
+      var sx=function(v){return P6+(xb===xa?0:(v-xa)/(xb-xa)*(W6-2*P6));};
+      var sy=function(v){return H6-P6-(yb===ya?0:(v-ya)/(yb-ya)*(H6-2*P6));};
+      var gc=pc.group_centroids||{};
+      var gcol={}; var pal=['#b8863c','#5e8b9e','#8b5e8b','#6b8b3c','#a05e3c'];
+      Object.keys(gc||{}).forEach(function(g,i){gcol[g]=pal[i%pal.length];});
+      var svg6='<svg viewBox="0 0 '+W6+' '+H6+'" style="width:100%;max-width:660px;height:auto" role="img" aria-label="PCA scatter">';
+      svg6+='<line x1="'+P6+'" y1="'+(H6-P6)+'" x2="'+(W6-P6)+'" y2="'+(H6-P6)+'" stroke="currentColor" opacity="0.35"/>';
+      svg6+='<line x1="'+P6+'" y1="'+P6+'" x2="'+P6+'" y2="'+(H6-P6)+'" stroke="currentColor" opacity="0.35"/>';
+      svg6+='<line x1="'+P6+'" y1="'+(sy(0).toFixed(1))+'" x2="'+(W6-P6)+'" y2="'+(sy(0).toFixed(1))+'" stroke="currentColor" opacity="0.16" stroke-dasharray="3 3"/>';
+      svg6+='<line x1="'+sx(0).toFixed(1)+'" y1="'+P6+'" x2="'+sx(0).toFixed(1)+'" y2="'+(H6-P6)+'" stroke="currentColor" opacity="0.16" stroke-dasharray="3 3"/>';
+      pc.points.forEach(function(p){
+        var cx=sx(Number(p.x)),cy=sy(Number(p.y));
+        var r=Math.max(3,Math.min(9,Math.sqrt(Number(p.n_named||1))*1.5));
+        svg6+='<circle cx="'+cx.toFixed(1)+'" cy="'+cy.toFixed(1)+'" r="'+r.toFixed(1)+'" fill="'+(gcol[p.group]||'var(--gold)')+'" opacity="0.8"><title>'+esc(p.cat)+' ('+esc(p.group_zh)+'): n_named='+num(p.n_named)+'</title></circle>';
+      });
+      Object.keys(gc||{}).forEach(function(g){
+        var c0=gc[g]; if(!c0)return;
+        var cx=sx(Number(c0.x!==undefined?c0.x:c0.cx)),cy=sy(Number(c0.y!==undefined?c0.y:c0.cy));
+        svg6+='<path d="M'+(cx-6)+','+cy+'L'+(cx+6)+','+cy+'M'+cx+','+(cy-6)+'L'+cx+','+(cy+6)+'" stroke="'+(gcol[g]||'currentColor')+'" stroke-width="1.8"/>';
+      });
+      svg6+='<text x="'+(W6/2)+'" y="'+(H6-8)+'" font-size="10" text-anchor="middle" fill="currentColor">PC1</text>';
+      svg6+='<text x="12" y="'+(H6/2)+'" font-size="10" text-anchor="middle" fill="currentColor" transform="rotate(-90 12 '+(H6/2)+')">PC2</text>';
+      svg6+='</svg>';
+      b+='<div style="overflow-x:auto">'+svg6+'</div>';
+      var leg='<div class="bi-legend">';
+      Object.keys(gc||{}).forEach(function(g){
+        leg+='<span class="bi-lg"><i style="background:'+(gcol[g]||'var(--gold)')+'"></i>'+esc((gc[g]&&(gc[g].zh||gc[g].group_zh))||g)+'</span>';
+      });
+      b+=leg+'</div>';
+      b+='<div style="font-size:0.74em;color:var(--text2)">气泡大小＝该类名号数；十字＝群组重心（40 类逐类实点，未作任何外推）</div>';
+    }
+    h+=sec('bi-pca','📐','主成分分析（降维观察 · 投影有损）','PCA (Dimension Reduction; Projection Is Lossy)',b,false);
+  }
+
+  /* ---------- 9. 帕累托 ---------- */
+  var pa=bi.pareto;
+  if(pa&&pa.series&&pa.series.length){
+    var b=note(pa.note_zh,pa.note_en);
+    var rows=pa.series.map(function(s){
+      return [esc(s.label)+(s.label_en?'<div class="en-line" style="font-size:0.9em;color:var(--text2)">📖 '+esc(s.label_en)+'</div>':''),
+        num(s.total),num(s.n_items),num(s.k80),pct(s.k80_pct_items,2)];
+    });
+    b+=tbl(['量度','总频次','项数','k80','k80 占项数比'],rows);
+    /* 首项累计曲线（取第一组之 points） */
+    var s0=pa.series[0];
+    if(s0&&s0.points&&s0.points.length){
+      var pts=s0.points.slice(0,40);
+      var W7=600,H7=220,P7=40;
+      var xs7=pts.map(function(p){return Number(p.rank);});
+      var ys7=pts.map(function(p){return Number(p.cum_pct);});
+      var x7a=Math.min.apply(null,xs7),x7b=Math.max.apply(null,xs7);
+      var y7a=Math.min.apply(null,ys7),y7b=Math.max.apply(null,ys7);
+      var sx7=function(v){return P7+(x7b===x7a?0:(v-x7a)/(x7b-x7a)*(W7-2*P7));};
+      var sy7=function(v){return H7-P7-(y7b===y7a?0:(v-y7a)/(y7b-y7a)*(H7-2*P7));};
+      var svg7='<svg viewBox="0 0 '+W7+' '+H7+'" style="width:100%;max-width:640px;height:auto" role="img" aria-label="cumulative curve">';
+      /* 80% 参考线 */
+      var y80=sy7(0.8);
+      svg7+='<line x1="'+P7+'" y1="'+y80.toFixed(1)+'" x2="'+(W7-P7)+'" y2="'+y80.toFixed(1)+'" stroke="var(--red)" stroke-width="1" stroke-dasharray="4 3" opacity="0.8"/>';
+      svg7+='<text x="'+(W7-P7)+'" y="'+(y80-4).toFixed(1)+'" font-size="9" text-anchor="end" fill="var(--red)">80% 线</text>';
+      svg7+='<line x1="'+P7+'" y1="'+(H7-P7)+'" x2="'+(W7-P7)+'" y2="'+(H7-P7)+'" stroke="currentColor" opacity="0.35"/>';
+      svg7+='<polyline points="'+pts.map(function(p){return sx7(Number(p.rank)).toFixed(1)+','+sy7(Number(p.cum_pct)).toFixed(1);}).join(' ')+'" fill="none" stroke="var(--gold)" stroke-width="1.8"/>';
+      pts.forEach(function(p){
+        svg7+='<circle cx="'+sx7(Number(p.rank)).toFixed(1)+'" cy="'+sy7(Number(p.cum_pct)).toFixed(1)+'" r="2.2" fill="var(--gold)"><title>#'+p.rank+' '+esc(p.key)+' n='+num(p.n)+' 累计 '+pct(p.cum_pct,2)+'</title></circle>';
+      });
+      svg7+='<text x="4" y="12" font-size="9.5" fill="currentColor">'+esc(s0.label)+' · 累计占比（前 '+pts.length+' 项）</text>';
+      svg7+='<text x="'+(W7/2)+'" y="'+(H7-6)+'" font-size="9.5" text-anchor="middle" fill="currentColor">位次 rank</text>';
+      svg7+='</svg>';
+      b+='<div style="overflow-x:auto">'+svg7+'</div>';
+    }
+    h+=sec('bi-pareto','📊','帕累托与集中度（语汇集中于少数词素）','Pareto & Concentration',b,false);
+  }
+
+  /* ---------- 10. 网络中心性（必置于截断声明之后）---------- */
+  if(nw&&(nw.n_nodes!==undefined)){
+    var b=note(nw.note_zh,nw.note_en);
+    b+=caveat('本页以下中心性数值仅为**强共现子图**上之中心性，'+num(tr?tr.n_used_edges:0)+' 边（自全部 '+num(tr?tr.n_all_pairs:0)+' 对截断而来），**非全网之中心性**。','All centrality figures below are computed on the strong-co-occurrence subgraph, not on the full network.');
+    b+=tbl(['网络规模','值'],[
+      ['节点数（不同词素）',num(nw.n_nodes)],
+      ['入网边数',num(nw.n_edges)],
+      ['活跃节点（入网者）',num(nw.n_active)],
+      ['孤立节点（零共现）',num(nw.isolated)]
+    ]);
+    if(nw.isolated_note_zh) b+=note(nw.isolated_note_zh,nw.isolated_note_en);
+    if(nw.top_pagerank&&nw.top_pagerank.length){
+      b+='<h4>PageRank（前 12）</h4>';
+      b+=tbl(['词素','语义域','出现次数','PageRank','度'],[
+        nw.top_pagerank.slice(0,12).map(function(r){
+          return [esc(r.zh||r.id),esc(r.domain||''),num(r.n),num(r.pagerank,6),num(r.degree)];
+        })
+      ]);
+    }
+    if(nw.top_betweenness&&nw.top_betweenness.length){
+      b+='<h4>介数中心性（前 10）</h4>';
+      b+=tbl(['词素','语义域','介数'],[
+        nw.top_betweenness.slice(0,10).map(function(r){
+          return [esc(r.zh||r.id),esc(r.domain||''),num(r.betweenness!==undefined?r.betweenness:r.value,6)];
+        })
+      ]);
+    }
+    if(nw.communities&&nw.communities.length){
+      b+='<h4>社群（'+(nw.communities||[]).length+' 个 · 覆盖 '+pct(nw.community_coverage,1)+'）</h4>';
+      b+=tbl(['社群','规模','代表词素（前 8）'],[
+        nw.communities.slice(0,12).map(function(c,i){
+          var mem=c.members||[];
+          return ['G'+(i+1),num(c.size!==undefined?c.size:mem.length),
+            '<span style="font-size:0.86em">'+mem.slice(0,8).map(function(m){return esc(m.zh||m.id);}).join('、')+'</span>'];
+        })
+      ]);
+    }
+    if(nw.method_zh) b+=note(nw.method_zh,nw.method_en);
+    h+=sec('bi-network','🕸️','词素共现网络中心性（限强共现子图）','Morpheme Co-occurrence Centrality (Strong Subgraph Only)',b,false);
+  }
+
+  /* ---------- 11. 序位置换检验 ---------- */
+  var od=bi.ordinal;
+  if(od){
+    var b=note(od.note_zh,od.note_en);
+    if(od.method_zh) b+=note(od.method_zh,od.method_en);
+    b+=tbl(['观测量','值'],[
+      ['相邻类平均相似度（观测）',num(od.adjacent_mean,4)],
+      ['零分布均值（随机置换）',num(od.null_mean,4)],
+      ['零分布标准差',num(od.null_sd,4)],
+      ['z 值',num(od.z,4)],
+      ['p 值（正态近似）',od.p===0?'< 1e-9':num(od.p,6)],
+      ['全部两两平均相似度',num(od.all_pairs_mean,4)],
+      ['同群组相邻对',num(od.same_group_adjacent,4)],
+      ['跨群组相邻对',num(od.cross_group_adjacent,4)]
+    ]);
+    var cf2=od.confound;
+    if(cf2&&cf2.adj_same_template_mean!==undefined){
+      b+=tbl(['去混淆（模板代理＝类尾）','值'],[
+        ['相邻且同类尾',num(cf2.adj_same_template_mean,4)],
+        ['相邻但类尾不同',num(cf2.adj_diff_template_mean,4)],
+        ['差（同−异）',num(cf2.same_minus_diff,4)]
+      ]);
+      b+=caveat('模板标签为**类首名末字之代理**（如「主城神」「主地神」皆以「神」为类尾），系分析层之代理变量，非经文所定之语义类。','Template labels are a proxy derived from the last character of each class name, not a sutra-given semantic class.');
+    }
+    if(od.segments&&od.segments.length){
+      b+=tbl(['分段','类次范围','类数','段内相邻平均相似度'],[
+        od.segments.map(function(s){
+          return [esc(s.zh||s.group),(s.from_idx!==undefined?(s.from_idx+'–'+s.to_idx):'—'),num(s.n_classes),num(s.mean_sim_internal,4)];
+        })
+      ]);
+    }
+    if(od.conclusion_zh) b+='<div class="bi-find">'+zhEn(od.conclusion_zh,od.conclusion_en)+'</div>';
+    h+=sec('bi-ordinal','🔢','序位结构检验（类次编排含语义梯度？）','Ordinal Structure Test: Is Sutra Order Semantic?',b,false);
+  }
+
+  /* ---------- 12. 质量与稳健性 ---------- */
+  var q=bi.quality;
+  if(q){
+    var b=note(q.note_zh,q.note_en);
+    if(q.grade_policy_zh) b+='<div class="bi-caveat">'+zhEn(q.grade_policy_zh,q.grade_policy_en)+'</div>';
+    if(q.robustness&&q.robustness.length){
+      var rows=q.robustness.map(function(r){
+        return [esc(r.id||''),'<b>'+md(r.claim_zh||r.zh||'')+'</b>'+(r.claim_en?'<div class="en-line" style="font-size:0.9em;color:var(--text2)">📖 '+esc(r.claim_en||r.en)+'</div>':'')
+          ,md(r.finding_zh||r.result_zh||r.result||'')+(r.finding_en||r.result_en?'<div class="en-line" style="font-size:0.9em;color:var(--text2)">📖 '+esc(r.finding_en||r.result_en)+'</div>':'')];
+      });
+      b+=tbl(['#','稳健性检验','结果'],rows);
+    }
+    if(q.worst_classes&&q.worst_classes.length){
+      b+='<h4>判读存疑率最高之群</h4>';
+      b+=tbl(['群组','判读存疑率'],[
+        q.worst_classes.slice(0,8).map(function(r){
+          return [esc(r.zh||r.key||r.group_zh),pct(r.rate!==undefined?r.rate:r.pct,2)];
+        })
+      ]);
+    }
+    if(q.outliers&&q.outliers.length){
+      b+='<h4>离群类（语汇面貌与他类皆不相近）</h4>';
+      b+=tbl(['类','群组','与他类平均相似度'],[
+        q.outliers.map(function(r){return [esc(r.cat),esc(r.group_zh),num(r.mean_sim,4)];})
+      ]);
+      if(q.outlier_note_zh) b+=note(q.outlier_note_zh,q.outlier_note_en);
+    }
+    h+=sec('bi-quality','✅','数据质量与稳健性（度量分析自身之可信度）','Data Quality & Robustness (Reliability of This Analysis)',b,false);
+  }
+
+  /* ---------- 13. 结论摘要 ---------- */
+  var ex=bi.executive;
+  if(ex&&ex.findings&&ex.findings.length){
+    var b=note(ex.note_zh,ex.note_en);
+    b+='<ol class="bi-findings">';
+    ex.findings.forEach(function(f){
+      b+='<li>'+(f.id?'<b>'+esc(f.id)+'</b>　':'')+md(f.zh||f.text_zh||'')
+        +(f.en||f.text_en?'<div class="en-line" style="color:var(--text2);font-size:0.94em">📖 '+md(f.en||f.text_en)+'</div>':'')
+        +(f.evidence?'<div style="font-size:0.78em;color:var(--text2);margin-top:2px">🔎 证据：'+esc(f.evidence)+'</div>':'')+'</li>';
+    });
+    b+='</ol>';
+    h+=sec('bi-exec','📌','分析结论（解释层 · 非经文）','Findings (Interpretive Layer, Not Sutra Text)',b,false);
+  }
+
+  h+='</section>';
+  return h;
+}
+
+</script>
+<script src="../js/reading_pos.js?v=202612121734"></script>
+
+</body>
+</html>

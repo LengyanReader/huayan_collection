@@ -269,6 +269,19 @@ others:
     tab: gap
     label: 文献页 · 道教与道藏
   updated_at: '2026-12-12'
+- id: chencuan
+  group: 道教与道藏
+  family: daozang
+  order_in_group: 4
+  icon: ☯
+  title: 陳摶：睡仙、圖書易學與一個被層層追認的隱士
+  title_en: 'Chen Tuan: The Sleeping Immortal, the Diagram-Studies of the Yi, and a Recluse Retrospectively Canonised Layer by Layer'
+  title_sub: 五层史料 · 名相里籍 · 生卒寿数 · 周世宗三问 · 入宋与太宗朝 · 睡与相术 · 著述考 · 图书谱系 · 易龙图 · 无极图太极图 · 华山信仰 · 层累追认
+  doc: docs/宗派研究/陳摶：睡仙、圖書易學與一個被層層追認的隱士.md
+  back:
+    tab: gap
+    label: 文献页 · 道教与道藏
+  updated_at: '2026-12-12'
 - id: sanshiqi
   group: 修学与禅门
   family: practice_zen

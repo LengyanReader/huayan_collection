@@ -203,6 +203,8 @@ navigation:
         action: {type: link, href: ../articles/lvdongbin.html}
       - label: 張三豐：邋遢、隱仙與一個被四次追認的道士
         action: {type: link, href: ../articles/zhangsanfeng.html}
+      - label: 陳摶：睡仙、圖書易學與一個被層層追認的隱士
+        action: {type: link, href: ../articles/chencuan.html}
 
   jiaoxing:
     title: 教海行云 · 信解行证
