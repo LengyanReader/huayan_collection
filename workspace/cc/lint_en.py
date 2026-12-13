@@ -5,7 +5,7 @@ import sys
 
 sys.stdout.reconfigure(encoding='utf-8')
 
-files = ['周公：历史人物、周初政治与礼乐典范的形成.md',
+files = ['周公：歷史人物、周初政治與禮樂典範的形成.md',
          '孔子：史料、觀念與後世形象.md',
          '孟子：性善、仁政與士的尊嚴.md',
          '老子：道、無為與一個被神化的作者.md',
