@@ -380,6 +380,21 @@ others:
     label: 文献页 · 华严经学
   views:
   - avatamsaka-studies
+- id: huayan-pin-metrics
+  group: 经论茶歇
+  family: huayan_xidu
+  order_in_group: 3
+  icon: 📊
+  title: 华严经细读·三十九品实测总表
+  title_sub: 篇幅·结构·会次·两译总量 · 净 CJK 统一口径 · 程序复算·可复核
+  updated_at: '2026-12-14'
+  doc: docs/经学文献/华严经细读/华严经细读_三十九品实测总表.md
+  back:
+    tab: gap
+    view: avatamsaka-studies
+    label: 文献页 · 华严经学
+  views:
+  - avatamsaka-studies
 - id: shizhu-miaoyan
   group: 经论茶歇
   family: huayan_xidu
